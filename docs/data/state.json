@@ -2781,6 +2781,284 @@
    "title": "Machine learning threat detection in Elastic Security",
    "score": 0.0,
    "source": "elastic"
+  },
+  "https://www.sekoia.com/blog/when-intelligence-becomes-the-threat-cyber-defense-must-evolve": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:44Z",
+   "title": "MI6 Warns On AI Warfare: What It Means For Cyber Defense",
+   "score": 0.0,
+   "source": "sekoia"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:44Z",
+   "title": "Microsoft security advisory (AV26-1236)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:45Z",
+   "title": "Red Hat security advisory (AV26-1235)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:46Z",
+   "title": "Apache security advisory (AV26-1234)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:47Z",
+   "title": "Dell security advisory (AV26-1233)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1166": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:48Z",
+   "title": "Atlassian security advisory (AV26-1166) – Update 1",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:48Z",
+   "title": "30 new rules for GitHub attacks that start with a stolen identity",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:49Z",
+   "title": "Microsoft security advisory (AV26-1232)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:49Z",
+   "title": "Four AWS containment workflows that run on one analyst approval",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:50Z",
+   "title": "Google security advisory (AV26-1231)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:51Z",
+   "title": "Acronis security advisory (AV26-1230)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://nsm.no/aktuelt/nsm-anbefaler-en-rask-overgang-til-kvantesikker-kryptografi": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:52Z",
+   "title": "NSM anbefaler en rask overgang til kvantesikker kryptografi",
+   "score": 0.0,
+   "source": "nsm"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:53Z",
+   "title": "TeamViewer security advisory (AV26-1229)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:53Z",
+   "title": "Fortra security advisory (AV26-1228)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:55Z",
+   "title": "Mitel security advisory (AV26-1227)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/vbulletin-security-advisory-av26-1226": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:56Z",
+   "title": "vBulletin security advisory (AV26-1226)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/opentext-security-advisory-av26-1225": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:57Z",
+   "title": "OpenText security advisory (AV26-1225)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:57Z",
+   "title": "How Elastic’s SOC decided to let AI close 12% of cases on its own",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1223": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:58Z",
+   "title": "Citrix security advisory (AV26-1223)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1214": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:50:59Z",
+   "title": "Red Hat security advisory (AV26-1214)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1222": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:00Z",
+   "title": "WatchGuard security advisory (AV26-1222)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:01Z",
+   "title": "Veeam security advisory (AV26-777) – Update 1",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/control-systems-advantech-security-advisory-av26-1221": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:01Z",
+   "title": "[Control systems] Advantech security advisory (AV26-1221)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1220": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:03Z",
+   "title": "HPE security advisory (AV26-1220)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://www.sekoia.com/blog/the-foundation-that-we-feel-is-behind-sekoias-inclusion-in-the-first-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:03Z",
+   "title": "Sekoia in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+   "score": 0.0,
+   "source": "sekoia"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:04Z",
+   "title": "Django security advisory (AV26-1219)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:04Z",
+   "title": "94% noise and 20 silent rules: What our first automated detection tuning run found",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/apache-struts-security-advisory-av26-1218": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:04Z",
+   "title": "Apache Struts security advisory (AV26-1218)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av26-1217": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:06Z",
+   "title": "Zyxel security advisory (AV26-1217)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/control-systems-codesys-security-advisory-av26-1216": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:07Z",
+   "title": "[Control systems] Codesys security advisory (AV26-1216)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cert.europa.eu/publications/threat-intelligence/cb26-12/": {
+   "status": "included",
+   "ts": "2026-12-11T13:51:08Z",
+   "id": "6818089c22e1"
+  },
+  "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:08Z",
+   "title": "Press play on Elastic Security 9.6, banger after banger",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.elastic.co/security-labs/blog/ai-soc-agents-alertzero-workers": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:09Z",
+   "title": "AlertZero in Elastic Security: Every alert answered. Every decision yours",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:10Z",
+   "title": "Elastic ships 143 detection rules for AI agents and LLM platforms",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.elastic.co/security-labs/blog/prompt-injection-detection-ai-agents": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:11Z",
+   "title": "Thinking fast about prompt injection: New System 1 models in Elastic",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.elastic.co/security-labs/blog/mitre-atlas-elastic-security-detection-coverage": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:12Z",
+   "title": "Mapping the AI threat landscape: MITRE ATLAS comes to Elastic Security",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:13Z",
+   "title": "NSM deler tiltak mot sårbarhet i Azure API Management",
+   "score": 0.0,
+   "source": "nsm"
+  },
+  "https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:14Z",
+   "title": "From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.sekoia.com/blog/on-premises-vs-cloud-how-to-choose-a-deployment-model-for-your-soc": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:14Z",
+   "title": "On-Premises vs. Cloud: Choosing the Right SOC Deployment",
+   "score": 0.0,
+   "source": "sekoia"
+  },
+  "https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/": {
+   "status": "excluded",
+   "ts": "2026-12-11T13:51:14Z",
+   "title": "My IoT devices are no longer supported – is my smart home safe?",
+   "score": 0.0,
+   "source": "eset"
   }
  },
  "http_cache": {
@@ -2853,12 +3131,12 @@
    "last_modified": "Thu, 10 Dec 2026 19:22:37 GMT"
   },
   "https://www.proofpoint.com/us/threat-insight-blog.xml": {
-   "etag": "\"1796996005\"",
-   "last_modified": "Fri, 11 Dec 2026 13:33:25 GMT"
+   "etag": "\"1796996132\"",
+   "last_modified": "Fri, 11 Dec 2026 13:35:32 GMT"
   },
   "https://www.sekoia.com/blog/rss.xml": {
    "etag": null,
-   "last_modified": "Thu, 10 Dec 2026 15:22:06 GMT"
+   "last_modified": "Thu, 10 Dec 2026 15:54:48 GMT"
   },
   "https://feeds.fortinet.com/fortinet/blog/threat-research": {
    "etag": "\"9dc5937ef5a73ad7032e56c814be3904\"",
@@ -2875,52 +3153,52 @@
  },
  "sources": {
   "cisa": {
-   "last_checked": "2026-12-11T13:43:04Z",
+   "last_checked": "2026-12-11T13:49:04Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T13:43:04Z"
+   "last_ok": "2026-12-11T13:49:04Z"
   },
   "ncsc-uk": {
-   "last_checked": "2026-12-11T13:43:04Z",
+   "last_checked": "2026-12-11T13:49:04Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:43:04Z"
+   "last_ok": "2026-12-11T13:49:04Z"
   },
   "cert-fr": {
-   "last_checked": "2026-12-11T13:43:04Z",
+   "last_checked": "2026-12-11T13:49:04Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:43:04Z"
+   "last_ok": "2026-12-11T13:49:04Z"
   },
   "cert-eu": {
-   "last_checked": "2026-12-11T13:43:05Z",
+   "last_checked": "2026-12-11T13:49:05Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T13:43:05Z"
+   "last_ok": "2026-12-11T13:49:05Z"
   },
   "cccs": {
-   "last_checked": "2026-12-11T13:43:05Z",
+   "last_checked": "2026-12-11T13:49:06Z",
    "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-11T13:43:05Z"
+   "last_ok": "2026-12-11T13:49:06Z"
   },
   "asd-acsc": {
-   "last_checked": "2026-12-11T13:44:33Z",
+   "last_checked": "2026-12-11T13:50:33Z",
    "entries": 0,
    "last_error": "feed: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
    "ok": false
   },
   "nsm": {
-   "last_checked": "2026-12-11T13:44:34Z",
+   "last_checked": "2026-12-11T13:50:34Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:34Z"
+   "last_ok": "2026-12-11T13:50:34Z"
   },
   "google-gtig": {
-   "last_checked": "2026-12-11T13:44:36Z",
+   "last_checked": "2026-12-11T13:50:36Z",
    "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:36Z"
+   "last_ok": "2026-12-11T13:50:36Z"
   },
   "google-tag": {
    "last_checked": "2026-12-11T11:50:11Z",
@@ -2929,112 +3207,112 @@
    "ok": false
   },
   "microsoft": {
-   "last_checked": "2026-12-11T13:44:36Z",
+   "last_checked": "2026-12-11T13:50:37Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:36Z"
+   "last_ok": "2026-12-11T13:50:37Z"
   },
   "talos": {
-   "last_checked": "2026-12-11T13:44:36Z",
+   "last_checked": "2026-12-11T13:50:37Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:36Z"
+   "last_ok": "2026-12-11T13:50:37Z"
   },
   "unit42": {
-   "last_checked": "2026-12-11T13:44:36Z",
+   "last_checked": "2026-12-11T13:50:37Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:36Z"
+   "last_ok": "2026-12-11T13:50:37Z"
   },
   "eset": {
-   "last_checked": "2026-12-11T13:44:37Z",
+   "last_checked": "2026-12-11T13:50:37Z",
    "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:37Z"
+   "last_ok": "2026-12-11T13:50:37Z"
   },
   "lumen-bll": {
-   "last_checked": "2026-12-11T13:44:37Z",
+   "last_checked": "2026-12-11T13:50:37Z",
    "entries": 1,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:37Z"
+   "last_ok": "2026-12-11T13:50:37Z"
   },
   "crowdstrike": {
-   "last_checked": "2026-12-11T13:44:37Z",
+   "last_checked": "2026-12-11T13:50:37Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:37Z"
+   "last_ok": "2026-12-11T13:50:37Z"
   },
   "recorded-future": {
-   "last_checked": "2026-12-11T13:44:37Z",
+   "last_checked": "2026-12-11T13:50:37Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:37Z"
+   "last_ok": "2026-12-11T13:50:37Z"
   },
   "sentinellabs": {
-   "last_checked": "2026-12-11T13:44:37Z",
+   "last_checked": "2026-12-11T13:50:38Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:37Z"
+   "last_ok": "2026-12-11T13:50:38Z"
   },
   "checkpoint": {
-   "last_checked": "2026-12-11T13:44:37Z",
+   "last_checked": "2026-12-11T13:50:38Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:37Z"
+   "last_ok": "2026-12-11T13:50:38Z"
   },
   "securelist": {
-   "last_checked": "2026-12-11T13:44:38Z",
+   "last_checked": "2026-12-11T13:50:38Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:38Z"
+   "last_ok": "2026-12-11T13:50:38Z"
   },
   "symantec": {
-   "last_checked": "2026-12-11T13:44:38Z",
+   "last_checked": "2026-12-11T13:50:39Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:38Z"
+   "last_ok": "2026-12-11T13:50:39Z"
   },
   "volexity": {
-   "last_checked": "2026-12-11T13:44:39Z",
+   "last_checked": "2026-12-11T13:50:39Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:39Z"
+   "last_ok": "2026-12-11T13:50:39Z"
   },
   "proofpoint": {
-   "last_checked": "2026-12-11T13:44:39Z",
+   "last_checked": "2026-12-11T13:50:39Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:39Z"
+   "last_ok": "2026-12-11T13:50:39Z"
   },
   "sekoia": {
-   "last_checked": "2026-12-11T13:44:39Z",
+   "last_checked": "2026-12-11T13:50:40Z",
    "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:39Z"
+   "last_ok": "2026-12-11T13:50:40Z"
   },
   "trendmicro": {
-   "last_checked": "2026-12-11T13:44:40Z",
+   "last_checked": "2026-12-11T13:50:40Z",
    "entries": 12,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:40Z"
+   "last_ok": "2026-12-11T13:50:40Z"
   },
   "fortiguard": {
-   "last_checked": "2026-12-11T13:44:40Z",
+   "last_checked": "2026-12-11T13:50:40Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:40Z"
+   "last_ok": "2026-12-11T13:50:40Z"
   },
   "elastic": {
-   "last_checked": "2026-12-11T13:44:42Z",
+   "last_checked": "2026-12-11T13:50:43Z",
    "entries": 328,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:42Z"
+   "last_ok": "2026-12-11T13:50:43Z"
   },
   "the-record": {
-   "last_checked": "2026-12-11T13:44:43Z",
+   "last_checked": "2026-12-11T13:50:43Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-11T13:44:43Z"
+   "last_ok": "2026-12-11T13:50:43Z"
   }
  }
 }

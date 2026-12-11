@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--48149983-81cb-5178-91ee-33e81eee4a65",
+ "id": "bundle--23d880d7-abe9-570b-aa76-5c47ed6f6584",
  "objects": [
   {
    "type": "identity",
@@ -2506,6 +2506,80 @@
    ]
   },
   {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--fee11953-fbfb-50ee-ba24-abab5f9bf637",
+   "created": "2026-12-01T15:10:00.000Z",
+   "modified": "2026-12-01T15:10:00.000Z",
+   "name": "CVE-2026-123890",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-123890"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--f89f5544-f647-55f2-8a45-010fccafa291",
+   "created": "2026-12-01T15:10:00.000Z",
+   "modified": "2026-12-01T15:10:00.000Z",
+   "name": "CVE-2026-132165",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-132165"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--8e36ab6c-9915-5d51-9e85-e583f83a7cbf",
+   "created": "2026-12-01T15:10:00.000Z",
+   "modified": "2026-12-01T15:10:00.000Z",
+   "name": "CVE-2026-90436",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-90436"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--57732aec-c689-59d4-a7a4-0ef491efde82",
+   "created": "2026-12-01T15:10:00.000Z",
+   "modified": "2026-12-01T15:10:00.000Z",
+   "name": "Cyber Brief 26-12 - November 2026",
+   "published": "2026-12-01T15:10:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "CERT-EU – Threat Intelligence rapporterer aktivitet knyttet til Kina: Salt Typhoon (Kina, MSS-tilknyttede selskaper). Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-123890, CVE-2026-132165, CVE-2026-90436.",
+   "labels": [
+    "prioritet:kritisk",
+    "land:china"
+   ],
+   "object_refs": [
+    "vulnerability--fee11953-fbfb-50ee-ba24-abab5f9bf637",
+    "vulnerability--f89f5544-f647-55f2-8a45-010fccafa291",
+    "vulnerability--8e36ab6c-9915-5d51-9e85-e583f83a7cbf"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "CERT-EU – Threat Intelligence",
+     "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-12/"
+    }
+   ]
+  },
+  {
    "type": "intrusion-set",
    "spec_version": "2.1",
    "id": "intrusion-set--e3e70233-1f6f-5f3f-9ba1-352b1dcc6d37",
@@ -3172,21 +3246,6 @@
     {
      "source_name": "cve",
      "external_id": "CVE-2026-102764"
-    }
-   ]
-  },
-  {
-   "type": "vulnerability",
-   "spec_version": "2.1",
-   "id": "vulnerability--fee11953-fbfb-50ee-ba24-abab5f9bf637",
-   "created": "2026-11-19T14:00:00.000Z",
-   "modified": "2026-11-19T14:00:00.000Z",
-   "name": "CVE-2026-123890",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "cve",
-     "external_id": "CVE-2026-123890"
     }
    ]
   },

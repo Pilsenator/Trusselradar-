@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-11T13:45:12Z</updated>
+<updated>2026-12-11T13:51:14Z</updated>
 <entry>
 <title>[HØY] StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing</title>
 <id>urn:trusselradar:item:d967a6322b9c</id>
@@ -38,6 +38,15 @@
 <updated>2026-12-10T06:00:00Z</updated>
 <author><name>CrowdStrike Blog</name></author>
 <summary>CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-114938, CVE-2026-142748.</summary>
+</entry>
+<entry>
+<title>[KRITISK] Cyber Brief 26-12 - November 2026</title>
+<id>urn:trusselradar:item:6818089c22e1</id>
+<link href="https://cert.europa.eu/publications/threat-intelligence/cb26-12/"/>
+<link rel="related" href="https://cert.europa.eu/publications/threat-intelligence/cb26-12/"/>
+<updated>2026-12-01T15:10:00Z</updated>
+<author><name>CERT-EU – Threat Intelligence</name></author>
+<summary>CERT-EU – Threat Intelligence rapporterer aktivitet knyttet til Kina: Salt Typhoon (Kina, MSS-tilknyttede selskaper). Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-123890, CVE-2026-132165, CVE-2026-90436. Aktører: Salt Typhoon</summary>
 </entry>
 <entry>
 <title>[KRITISK] ARMORY CASTLE Exploits vSphere</title>
