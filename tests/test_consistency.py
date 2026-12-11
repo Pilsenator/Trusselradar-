@@ -113,3 +113,17 @@ def test_latest_posts_block_does_not_leak_actors_or_cves():
     assert a.score < CFG.settings["state_score_threshold"] and not a.primary
     # an IOC table where every hash is hyperlinked must survive
     assert "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08" in art.text
+
+
+def test_dated_recent_posts_block_is_removed():
+    art = html_to_article((FIX / "article_template_dates.html").read_text(), "https://vendor.example/blog/y")
+    assert "CVE-2026-114938" not in art.text and "Patch Tuesday" not in art.text
+    assert "VAPOR PANDA continued" in art.text
+
+
+def test_attack_timeline_in_article_is_kept():
+    html = ("<html><body><article><h1>Intrusion timeline</h1><p>APT28 activity.</p><ul>"
+            "<li>2026-11-02: initial access via VPN appliance</li><li>2026-11-05: lateral movement to HSS</li>"
+            "<li>2026-11-09: exfiltration of subscriber data</li></ul></article></body></html>")
+    art = html_to_article(html, "https://x.example/t")
+    assert "lateral movement to HSS" in art.text

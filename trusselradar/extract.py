@@ -146,6 +146,14 @@ def html_to_article(html: str, base_url: str) -> Article:
 _IOC_LIKE_RE = re.compile(r"\[\.\]|\(\.\)|hxxp|\b[a-fA-F0-9]{32,}\b|\b\d{1,3}(?:\.\d{1,3}){3}\b")
 
 
+_DATE_RE = re.compile(
+    r"\b\d{1,2}/\d{1,2}/\d{2,4}\b|\b\d{4}-\d{2}-\d{2}\b|"
+    r"\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.? \d{1,2},? \d{4}\b|"
+    r"\b\d{1,2}\.? (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.? \d{4}\b",
+    re.IGNORECASE,
+)
+
+
 def _strip_link_lists(root) -> None:
     """Remove link-dense blocks inside the article (\"latest posts\", \"related reading\",
     tag clouds). Such page-template content otherwise leaks actor names and CVEs from *other*
@@ -155,18 +163,18 @@ def _strip_link_lists(root) -> None:
     for el in reversed(root.find_all(["ul", "ol", "div", "section", "table", "p"])):
         if el is root or el.parent is None:
             continue
-        anchors = el.find_all("a")
-        if len(anchors) < 3:
-            continue
         text = el.get_text(" ", strip=True)
-        if not text or len(text) > 4000:
+        if not text or len(text) > 4000 or _IOC_LIKE_RE.search(text):
             continue
-        link_chars = sum(len(a.get_text(" ", strip=True)) for a in anchors)
-        if link_chars / len(text) < 0.55:
-            continue
-        if _IOC_LIKE_RE.search(text):
-            continue
-        el.decompose()
+        anchors = el.find_all("a")
+        link_dense = len(anchors) >= 3 and sum(len(a.get_text(" ", strip=True)) for a in anchors) / len(text) >= 0.55
+        # Lists of other posts with a date per entry ("12/10/26 New details on …")
+        n_dates = len(_DATE_RE.findall(text))
+        # Require card-like structure (links or headings) so real timelines in the article survive
+        cardlike = len(anchors) >= 2 or len(el.find_all(["h2", "h3", "h4", "h5"])) >= 3
+        date_dense = cardlike and n_dates >= 3 and len(text) / n_dates < 220
+        if link_dense or date_dense:
+            el.decompose()
 
 
 def find_ioc_links(article: Article, max_links: int = 6) -> list[str]:
