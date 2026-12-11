@@ -3520,6 +3520,117 @@
    "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
    "score": 4.5,
    "source": "securelist"
+  },
+  "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/": {
+   "status": "included",
+   "ts": "2026-12-11T14:13:04Z",
+   "id": "ddd1c90d5303"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:13:05Z",
+   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:13:06Z",
+   "title": "CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:13:06Z",
+   "title": "The Rise of ARTEX: How Security Leaders Must Respond",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:13:07Z",
+   "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:13:09Z",
+   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:13:10Z",
+   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:13:11Z",
+   "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:13:12Z",
+   "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:13:13Z",
+   "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://cert.europa.eu/publications/threat-intelligence/cb26-12/": {
+   "status": "included",
+   "ts": "2026-12-11T14:13:14Z",
+   "id": "6818089c22e1"
+  },
+  "https://www.sekoia.com/blog/neighbors-being-neighborly-a-glimpse-into-the-india-china-cyber-espionage-landscape": {
+   "status": "included",
+   "ts": "2026-12-11T14:13:15Z",
+   "id": "db23bb79b942"
+  },
+  "https://www.sekoia.com/blog/the-intelligence-asymmetry-the-strategic-case-for-autonomous-defensive-intelligence": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:13:15Z",
+   "title": "Intelligence Asymmetry: The Strategic Case For Autonomous Defensive Intelligence",
+   "score": 0.0,
+   "source": "sekoia"
+  },
+  "https://www.sekoia.com/blog/the-cold-chain-on-fire-unpatched-danfoss-controllers-exploited": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:13:16Z",
+   "title": "Cold Chain Attack: Unpatched Danfoss Controllers Exploited",
+   "score": 0.0,
+   "source": "sekoia"
+  },
+  "https://cert.europa.eu/publications/threat-intelligence/cb26-11/": {
+   "status": "included",
+   "ts": "2026-12-11T14:13:17Z",
+   "id": "db830ff79d37"
+  },
+  "https://www.sekoia.com/blog/the-future-of-soc-deployment-freedom": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:13:17Z",
+   "title": "The Future Of The SOC Is Deployment Freedom",
+   "score": 0.0,
+   "source": "sekoia"
+  },
+  "https://www.sekoia.com/blog/php2shell-was-exploited-before-the-patch-expect-more-of-it": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:13:18Z",
+   "title": "PHP2Shell Was Exploited Before the Patch",
+   "score": 0.0,
+   "source": "sekoia"
   }
  },
  "http_cache": {
@@ -3588,12 +3699,12 @@
    "last_modified": "Thu, 10 Dec 2026 19:22:37 GMT"
   },
   "https://www.proofpoint.com/us/threat-insight-blog.xml": {
-   "etag": "\"1796998121\"",
-   "last_modified": "Fri, 11 Dec 2026 14:08:41 GMT"
+   "etag": "\"1796998378\"",
+   "last_modified": "Fri, 11 Dec 2026 14:12:58 GMT"
   },
   "https://www.sekoia.com/blog/rss.xml": {
    "etag": null,
-   "last_modified": "Thu, 10 Dec 2026 15:23:00 GMT"
+   "last_modified": "Thu, 10 Dec 2026 15:54:48 GMT"
   },
   "https://feeds.fortinet.com/fortinet/blog/threat-research": {
    "etag": "\"9dc5937ef5a73ad7032e56c814be3904\"",
@@ -3606,56 +3717,60 @@
   "https://therecord.media/feed/": {
    "etag": null,
    "last_modified": null
+  },
+  "https://www.crowdstrike.com/en-us/blog/feed": {
+   "etag": "\"154b-66256034a0afa-gzip\"",
+   "last_modified": "Fri, 11 Dec 2026 06:43:42 GMT"
   }
  },
  "sources": {
   "cisa": {
-   "last_checked": "2026-12-11T14:07:03Z",
+   "last_checked": "2026-12-11T14:11:21Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:07:03Z"
+   "last_ok": "2026-12-11T14:11:21Z"
   },
   "ncsc-uk": {
-   "last_checked": "2026-12-11T14:07:03Z",
-   "entries": 20,
+   "last_checked": "2026-12-11T14:11:21Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:07:03Z"
+   "last_ok": "2026-12-11T14:11:21Z"
   },
   "cert-fr": {
-   "last_checked": "2026-12-11T14:07:03Z",
-   "entries": 40,
+   "last_checked": "2026-12-11T14:11:21Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:07:03Z"
+   "last_ok": "2026-12-11T14:11:21Z"
   },
   "cert-eu": {
-   "last_checked": "2026-12-11T14:07:05Z",
+   "last_checked": "2026-12-11T14:11:22Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:07:05Z"
+   "last_ok": "2026-12-11T14:11:22Z"
   },
   "cccs": {
-   "last_checked": "2026-12-11T14:07:06Z",
+   "last_checked": "2026-12-11T14:11:22Z",
    "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-11T14:07:06Z"
+   "last_ok": "2026-12-11T14:11:22Z"
   },
   "asd-acsc": {
-   "last_checked": "2026-12-11T14:08:34Z",
+   "last_checked": "2026-12-11T14:12:50Z",
    "entries": 0,
    "last_error": "feed: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
    "ok": false
   },
   "nsm": {
-   "last_checked": "2026-12-11T14:08:34Z",
+   "last_checked": "2026-12-11T14:12:52Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:34Z"
+   "last_ok": "2026-12-11T14:12:52Z"
   },
   "google-gtig": {
-   "last_checked": "2026-12-11T14:08:37Z",
+   "last_checked": "2026-12-11T14:12:55Z",
    "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:37Z"
+   "last_ok": "2026-12-11T14:12:55Z"
   },
   "google-tag": {
    "last_checked": "2026-12-11T11:50:11Z",
@@ -3664,112 +3779,112 @@
    "ok": false
   },
   "microsoft": {
-   "last_checked": "2026-12-11T14:08:37Z",
-   "entries": 10,
+   "last_checked": "2026-12-11T14:12:55Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:37Z"
+   "last_ok": "2026-12-11T14:12:55Z"
   },
   "talos": {
-   "last_checked": "2026-12-11T14:08:37Z",
-   "entries": 15,
+   "last_checked": "2026-12-11T14:12:55Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:37Z"
+   "last_ok": "2026-12-11T14:12:55Z"
   },
   "unit42": {
-   "last_checked": "2026-12-11T14:08:37Z",
-   "entries": 15,
+   "last_checked": "2026-12-11T14:12:55Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:37Z"
+   "last_ok": "2026-12-11T14:12:55Z"
   },
   "eset": {
-   "last_checked": "2026-12-11T14:08:38Z",
+   "last_checked": "2026-12-11T14:12:55Z",
    "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:38Z"
+   "last_ok": "2026-12-11T14:12:55Z"
   },
   "lumen-bll": {
-   "last_checked": "2026-12-11T14:08:38Z",
+   "last_checked": "2026-12-11T14:12:55Z",
    "entries": 1,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:38Z"
+   "last_ok": "2026-12-11T14:12:55Z"
   },
   "crowdstrike": {
-   "last_checked": "2026-12-11T14:08:38Z",
+   "last_checked": "2026-12-11T14:12:56Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:38Z"
+   "last_ok": "2026-12-11T14:12:56Z"
   },
   "recorded-future": {
-   "last_checked": "2026-12-11T14:08:38Z",
-   "entries": 50,
+   "last_checked": "2026-12-11T14:12:56Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:38Z"
+   "last_ok": "2026-12-11T14:12:56Z"
   },
   "sentinellabs": {
-   "last_checked": "2026-12-11T14:08:38Z",
-   "entries": 10,
+   "last_checked": "2026-12-11T14:12:56Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:38Z"
+   "last_ok": "2026-12-11T14:12:56Z"
   },
   "checkpoint": {
-   "last_checked": "2026-12-11T14:08:39Z",
-   "entries": 15,
+   "last_checked": "2026-12-11T14:12:56Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:39Z"
+   "last_ok": "2026-12-11T14:12:56Z"
   },
   "securelist": {
-   "last_checked": "2026-12-11T14:08:40Z",
-   "entries": 10,
+   "last_checked": "2026-12-11T14:12:57Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:40Z"
+   "last_ok": "2026-12-11T14:12:57Z"
   },
   "symantec": {
-   "last_checked": "2026-12-11T14:08:40Z",
+   "last_checked": "2026-12-11T14:12:57Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:40Z"
+   "last_ok": "2026-12-11T14:12:57Z"
   },
   "volexity": {
-   "last_checked": "2026-12-11T14:08:41Z",
+   "last_checked": "2026-12-11T14:12:58Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:41Z"
+   "last_ok": "2026-12-11T14:12:58Z"
   },
   "proofpoint": {
-   "last_checked": "2026-12-11T14:08:41Z",
+   "last_checked": "2026-12-11T14:12:59Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:41Z"
+   "last_ok": "2026-12-11T14:12:59Z"
   },
   "sekoia": {
-   "last_checked": "2026-12-11T14:08:41Z",
+   "last_checked": "2026-12-11T14:12:59Z",
    "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:41Z"
+   "last_ok": "2026-12-11T14:12:59Z"
   },
   "trendmicro": {
-   "last_checked": "2026-12-11T14:08:42Z",
+   "last_checked": "2026-12-11T14:12:59Z",
    "entries": 12,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:42Z"
+   "last_ok": "2026-12-11T14:12:59Z"
   },
   "fortiguard": {
-   "last_checked": "2026-12-11T14:08:42Z",
-   "entries": 10,
+   "last_checked": "2026-12-11T14:13:00Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:42Z"
+   "last_ok": "2026-12-11T14:13:00Z"
   },
   "elastic": {
-   "last_checked": "2026-12-11T14:08:45Z",
+   "last_checked": "2026-12-11T14:13:03Z",
    "entries": 328,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:45Z"
+   "last_ok": "2026-12-11T14:13:03Z"
   },
   "the-record": {
-   "last_checked": "2026-12-11T14:08:45Z",
+   "last_checked": "2026-12-11T14:13:03Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-11T14:08:45Z"
+   "last_ok": "2026-12-11T14:13:03Z"
   }
  }
 }

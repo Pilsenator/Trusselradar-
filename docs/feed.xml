@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-11T14:10:40Z</updated>
+<updated>2026-12-11T14:13:18Z</updated>
 <entry>
 <title>[MIDDELS] Major African Stock Exchange Targeted in AI-Assisted Attack 19 Nov 2026 12 Min Read</title>
 <id>urn:trusselradar:item:b0150ee01dbc</id>
@@ -29,6 +29,15 @@
 <updated>2026-12-10T10:00:00Z</updated>
 <author><name>Google Threat Intelligence Group (Mandiant)</name></author>
 <summary>Google Threat Intelligence Group (Mandiant) rapporterer aktivitet knyttet til Kina: PLUME CASTLE (Kina). Relevansområder for oss: nettverksutstyr og edge, aktiv utnyttelse, sky og identitet. Det er trukket ut 19 nettverksindikatorer og 3 filhasher. Sårbarheter som nevnes: CVE-2026-56164. Aktører: PLUME CASTLE</summary>
+</entry>
+<entry>
+<title>[MIDDELS] New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign</title>
+<id>urn:trusselradar:item:ddd1c90d5303</id>
+<link href="https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"/>
+<link rel="related" href="https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"/>
+<updated>2026-12-10T06:00:00Z</updated>
+<author><name>CrowdStrike Blog</name></author>
+<summary>CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-114938, CVE-2026-142748. Aktører: VAPOR PANDA</summary>
 </entry>
 <entry>
 <title>[MIDDELS] Caspian Raven Targets Energy and Defense Across the Caucasus</title>
@@ -58,6 +67,15 @@
 <summary>Recorded Future Insikt Group omtaler statlig aktivitet knyttet til Russland og Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: nettverksutstyr og edge, aktiv utnyttelse, sky og identitet. Sårbarheter som nevnes: CVE-2020-1472, CVE-2021-21972, CVE-2021-26855, CVE-2021-34473, CVE-2021-35394, CVE-2021-42235.</summary>
 </entry>
 <entry>
+<title>[KRITISK] Cyber Brief 26-12 - November 2026</title>
+<id>urn:trusselradar:item:6818089c22e1</id>
+<link href="https://cert.europa.eu/publications/threat-intelligence/cb26-12/"/>
+<link rel="related" href="https://cert.europa.eu/publications/threat-intelligence/cb26-12/"/>
+<updated>2026-12-01T15:10:00Z</updated>
+<author><name>CERT-EU – Threat Intelligence</name></author>
+<summary>CERT-EU – Threat Intelligence omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-123890, CVE-2026-132165, CVE-2026-90436.</summary>
+</entry>
+<entry>
 <title>[KRITISK] ARMORY CASTLE Exploits vSphere</title>
 <id>urn:trusselradar:item:fd0ccfc83548</id>
 <link href="https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/"/>
@@ -76,6 +94,15 @@
 <summary>Google Threat Intelligence Group (Mandiant) rapporterer aktivitet knyttet til Russland: Star Blizzard (Russland, FSB Senter 18). Relevansområder for oss: sky og identitet, telekom-kjerne, nettverksutstyr og edge. Aktører: Star Blizzard</summary>
 </entry>
 <entry>
+<title>[HØY] A Glimpse Into The India-China Cyber Espionage Landscape</title>
+<id>urn:trusselradar:item:db23bb79b942</id>
+<link href="https://www.sekoia.com/blog/neighbors-being-neighborly-a-glimpse-into-the-india-china-cyber-espionage-landscape"/>
+<link rel="related" href="https://www.sekoia.com/blog/neighbors-being-neighborly-a-glimpse-into-the-india-china-cyber-espionage-landscape"/>
+<updated>2026-11-17T09:00:00Z</updated>
+<author><name>Sekoia TDR</name></author>
+<summary>Sekoia TDR rapporterer aktivitet knyttet til Kina: Mustang Panda (Kina, Kina-nexus). Relevansområder for oss: telekom-kjerne, kritisk infrastruktur, leverandørkjede og it-tjenester. Det er trukket ut 2 nettverksindikatorer og 0 filhasher. Aktører: Mustang Panda</summary>
+</entry>
+<entry>
 <title>[HØY] GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold</title>
 <id>urn:trusselradar:item:b5e1ece521f3</id>
 <link href="https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"/>
@@ -92,6 +119,15 @@
 <updated>2026-11-10T09:57:00Z</updated>
 <author><name>ESET Research (WeLiveSecurity)</name></author>
 <summary>ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Russland: Turla (Russland, FSB Senter 16). Relevansområder for oss: norden og europa, sky og identitet, nettverksutstyr og edge. Det er trukket ut 69 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2025-8088. Aktører: Turla</summary>
+</entry>
+<entry>
+<title>[KRITISK] Cyber Brief 26-11 - October 2026</title>
+<id>urn:trusselradar:item:db830ff79d37</id>
+<link href="https://cert.europa.eu/publications/threat-intelligence/cb26-11/"/>
+<link rel="related" href="https://cert.europa.eu/publications/threat-intelligence/cb26-11/"/>
+<updated>2026-11-06T15:00:00Z</updated>
+<author><name>CERT-EU – Threat Intelligence</name></author>
+<summary>CERT-EU – Threat Intelligence rapporterer aktivitet knyttet til Kina og Russland: Flax Typhoon (Kina, Integrity Technology Group), Star Blizzard (Russland, FSB Senter 18). Relevansområder for oss: nettverksutstyr og edge, norden og europa, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-0257, CVE-2026-104286, CVE-2026-111497, CVE-2026-21589, CVE-2026-46300, CVE-2026-76519. Aktører: Flax Typhoon, Star Blizzard</summary>
 </entry>
 <entry>
 <title>[HØY] Poisoned Source: APT29 Watering Holes Targets Mobile Devices</title>

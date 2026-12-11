@@ -1,4 +1,4 @@
-# Trusselradar – generert 2026-12-11T14:10:40Z – siste 180 dager – konfidens >= high
+# Trusselradar – generert 2026-12-11T14:13:18Z – siste 180 dager – konfidens >= high
 # Kontroller mot egen allowlist før automatisk blokkering.
 1.1.1.1
 103.147.251.5

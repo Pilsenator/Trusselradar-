@@ -1,0 +1,156 @@
+{
+ "id": "6818089c22e1",
+ "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-12/",
+ "title": "Cyber Brief 26-12 - November 2026",
+ "source_id": "cert-eu",
+ "source_name": "CERT-EU – Threat Intelligence",
+ "source_kind": "gov",
+ "source_tier": 1,
+ "published": "2026-12-01T15:10:00Z",
+ "first_seen": "2026-12-11T14:13:14Z",
+ "feed_excerpt": "Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any i",
+ "attribution": {
+  "state_score": 14.0,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [],
+  "actors": [
+   {
+    "name": "Salt Typhoon",
+    "country": "china",
+    "sponsor": "MSS-tilknyttede selskaper",
+    "telecom_focus": true,
+    "mentions": 1,
+    "matched": [
+     "Salt Typhoon"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [
+   {
+    "name": "Crystal Typhoon",
+    "country": "china",
+    "vendor": "Microsoft",
+    "mentions": 1,
+    "in_title": false
+   }
+  ],
+  "attribution_phrases": [
+   "China-linked",
+   "Russia-linked"
+  ]
+ },
+ "relevance": {
+  "score": 100,
+  "categories": {
+   "telecom_core": {
+    "label": "Telekom-kjerne",
+    "score": 10.8,
+    "keywords": [
+     "telecommunications",
+     "telecoms"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 19.2,
+    "keywords": [
+     "Azure",
+     "AWS",
+     "VMware",
+     "vCenter",
+     "data center"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 18.0,
+    "keywords": [
+     "supply chain",
+     "supply-chain",
+     "source code",
+     "GitHub",
+     "semiconductor"
+    ]
+   },
+   "critical_infra": {
+    "label": "Kritisk infrastruktur",
+    "score": 4.0,
+    "keywords": [
+     "critical infrastructure",
+     "prepositioning"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 14.0,
+    "keywords": [
+     "zero-day",
+     "zero day",
+     "remote code execution",
+     "authentication bypass",
+     "destructive"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 10.0,
+    "keywords": [
+     "Sweden",
+     "Europe",
+     "European"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [
+  {
+   "type": "cve",
+   "value": "CVE-2026-123890",
+   "confidence": "high",
+   "origin": "article",
+   "context": "rted that suspected China-linked threat actor Armory Castle exploited CVE-2026-123890, a VMware vCenter authentication-bypass since September 2026. The cam"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-132165",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ploited installer vulnerability On 25 November, Drupal confirmed that CVE-2026-132165 was being exploited on live sites since November 19, one day after pu"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-90436",
+   "confidence": "high",
+   "origin": "article",
+   "context": "On 17 November, security researchers reported active exploitation of CVE-2026-90436, a critical (CVSS 9.8) unauthenticated remote code execution vulnerab"
+  }
+ ],
+ "attachments": [],
+ "ioc_counts": {
+  "cve": 3
+ },
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "CERT-EU – Threat Intelligence omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-123890, CVE-2026-132165, CVE-2026-90436.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Verifiser eksponering og patchstatus for CVE-2026-123890, CVE-2026-132165, CVE-2026-90436.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "kritisk",
+ "priority_score": 87
+}

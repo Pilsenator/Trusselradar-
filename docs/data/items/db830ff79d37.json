@@ -1,0 +1,231 @@
+{
+ "id": "db830ff79d37",
+ "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-11/",
+ "title": "Cyber Brief 26-11 - October 2026",
+ "source_id": "cert-eu",
+ "source_name": "CERT-EU – Threat Intelligence",
+ "source_kind": "gov",
+ "source_tier": 1,
+ "published": "2026-11-06T15:00:00Z",
+ "first_seen": "2026-12-11T14:13:17Z",
+ "feed_excerpt": "Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any i",
+ "attribution": {
+  "state_score": 30.5,
+  "countries": [
+   "china",
+   "russia"
+  ],
+  "primary_actors": [
+   {
+    "name": "Flax Typhoon",
+    "country": "china",
+    "sponsor": "Integrity Technology Group",
+    "telecom_focus": true,
+    "mentions": 3,
+    "in_title": false,
+    "source": "katalog",
+    "matched": [
+     "Flax Typhoon"
+    ]
+   },
+   {
+    "name": "Star Blizzard",
+    "country": "russia",
+    "sponsor": "FSB Senter 18",
+    "telecom_focus": false,
+    "mentions": 2,
+    "in_title": false,
+    "source": "katalog",
+    "matched": [
+     "Star Blizzard"
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "name": "Flax Typhoon",
+    "country": "china",
+    "sponsor": "Integrity Technology Group",
+    "telecom_focus": true,
+    "mentions": 3,
+    "matched": [
+     "Flax Typhoon"
+    ],
+    "in_title": false,
+    "weak_only": false
+   },
+   {
+    "name": "Star Blizzard",
+    "country": "russia",
+    "sponsor": "FSB Senter 18",
+    "telecom_focus": false,
+    "mentions": 2,
+    "matched": [
+     "Star Blizzard"
+    ],
+    "in_title": false,
+    "weak_only": false
+   },
+   {
+    "name": "APT28",
+    "country": "russia",
+    "sponsor": "GRU enhet 26165",
+    "telecom_focus": false,
+    "mentions": 1,
+    "matched": [
+     "APT28"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "China-linked",
+   "Integrity Technology Group",
+   "Russia-aligned",
+   "Russia-linked"
+  ]
+ },
+ "relevance": {
+  "score": 100,
+  "categories": {
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 28.0,
+    "keywords": [
+     "firewall",
+     "VPN",
+     "SSL VPN",
+     "Fortinet",
+     "Palo Alto Networks",
+     "PAN-OS",
+     "GlobalProtect"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 2.4,
+    "keywords": [
+     "Microsoft 365"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 7.2,
+    "keywords": [
+     "supply chain",
+     "supply-chain",
+     "GitHub"
+    ]
+   },
+   "critical_infra": {
+    "label": "Kritisk infrastruktur",
+    "score": 4.8,
+    "keywords": [
+     "critical infrastructure",
+     "prepositioning"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 12.0,
+    "keywords": [
+     "zero-day",
+     "zero day",
+     "exploited in the wild",
+     "known exploited vulnerabilities",
+     "authentication bypass"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 14.0,
+    "keywords": [
+     "Denmark",
+     "NATO",
+     "Europe"
+    ]
+   }
+  },
+  "telecom_actor": true
+ },
+ "iocs": [
+  {
+   "type": "cve",
+   "value": "CVE-2026-0257",
+   "confidence": "high",
+   "origin": "article",
+   "context": "israel link Cybercrime Cybercrime groups attempted to exploit PAN-OS CVE-2026-0257 On October 20, Palo Alto Networks Unit 42 reported exploitation attem"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-104286",
+   "confidence": "high",
+   "origin": "article",
+   "context": "link Active exploitation of critical FortiMail zero-day vulnerability CVE-2026-104286 On October 1, Fortinet released an advisory for CVE-2026-104286, a cr"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-111497",
+   "confidence": "high",
+   "origin": "article",
+   "context": "for remediation. link link Known exploitation of Brotli decoder flaw CVE-2026-111497 On October 22, Imperva published a proof-of-concept demonstration of"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-21589",
+   "confidence": "high",
+   "origin": "article",
+   "context": "cific threat actor. link link Exploitation attempts against Atlassian CVE-2026-21589 after proof of concept release On October 7, BleepingComputer reporte"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-46300",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ain of PHP2Shell and a Linux kernel vulnerability it calls Fragnesia (CVE-2026-46300), enabling root access and the implantation of PHP web shells. Dream"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-76519",
+   "confidence": "high",
+   "origin": "article",
+   "context": "portunistic Cisco reported exploitation of Secure E-mail Gateway flaw CVE-2026-76519 On October 14, Cisco released an advisory for CVE-2026-76519, a criti"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-97229",
+   "confidence": "high",
+   "origin": "article",
+   "context": "d it remediated FortiMail Cloud on October 5. link CISA listed GitLab CVE-2026-97229 as known exploited On October 29, the US Cybersecurity and Infrastruc"
+  }
+ ],
+ "attachments": [],
+ "ioc_counts": {
+  "cve": 7
+ },
+ "summary": {
+  "state_nexus": "both",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "Flax Typhoon",
+   "Star Blizzard"
+  ],
+  "executive_summary": "CERT-EU – Threat Intelligence rapporterer aktivitet knyttet til Kina og Russland: Flax Typhoon (Kina, Integrity Technology Group), Star Blizzard (Russland, FSB Senter 18). Relevansområder for oss: nettverksutstyr og edge, norden og europa, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-0257, CVE-2026-104286, CVE-2026-111497, CVE-2026-21589, CVE-2026-46300, CVE-2026-76519.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Verifiser eksponering og patchstatus for CVE-2026-0257, CVE-2026-104286, CVE-2026-111497, CVE-2026-21589.",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "kritisk",
+ "priority_score": 98
+}

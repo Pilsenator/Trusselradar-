@@ -1,4 +1,4 @@
-# Trusselradar – generert 2026-12-11T14:10:40Z – siste 180 dager – konfidens >= high
+# Trusselradar – generert 2026-12-11T14:13:18Z – siste 180 dager – konfidens >= high
 # Kontroller mot egen allowlist før automatisk blokkering.
 20details.zip
 3utilities.com
@@ -105,6 +105,7 @@ teletype.in
 theowo.club
 tibet-library.shop
 tibetanmonasteries.com
+tibetpost.net
 trycloudflare.com
 tunnels.ms
 veryinappropriate.ru
