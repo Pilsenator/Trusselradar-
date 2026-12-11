@@ -1,0 +1,71 @@
+{
+ "id": "ddd1c90d5303",
+ "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+ "title": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
+ "source_id": "crowdstrike",
+ "source_name": "CrowdStrike Blog",
+ "source_kind": "vendor",
+ "source_tier": 1,
+ "published": "2026-12-10T06:00:00Z",
+ "first_seen": "2026-12-11T14:18:09Z",
+ "feed_excerpt": "",
+ "attribution": {
+  "state_score": 7.0,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [
+   {
+    "name": "VAPOR PANDA",
+    "country": "china",
+    "sponsor": "navnekonvensjon (CrowdStrike)",
+    "telecom_focus": false,
+    "mentions": 1,
+    "in_title": true,
+    "source": "navnekonvensjon",
+    "matched": [
+     "VAPOR PANDA"
+    ]
+   }
+  ],
+  "actors": [],
+  "other_actor_names": [
+   {
+    "name": "VAPOR PANDA",
+    "country": "china",
+    "vendor": "CrowdStrike",
+    "mentions": 1,
+    "in_title": true
+   }
+  ],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "VAPOR PANDA"
+  ],
+  "executive_summary": "CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina).",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "lav",
+ "priority_score": 22
+}

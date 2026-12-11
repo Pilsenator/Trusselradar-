@@ -3563,6 +3563,74 @@
    "title": "PHP2Shell Was Exploited Before the Patch",
    "score": 0.0,
    "source": "sekoia"
+  },
+  "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/": {
+   "status": "included",
+   "ts": "2026-12-11T14:18:09Z",
+   "id": "ddd1c90d5303"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:18:09Z",
+   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:18:09Z",
+   "title": "CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:18:09Z",
+   "title": "The Rise of ARTEX: How Security Leaders Must Respond",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:18:09Z",
+   "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:18:09Z",
+   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:18:09Z",
+   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:18:09Z",
+   "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:18:09Z",
+   "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:18:09Z",
+   "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
+   "score": 0.0,
+   "source": "crowdstrike"
   }
  },
  "http_cache": {
@@ -3631,8 +3699,8 @@
    "last_modified": "Thu, 10 Dec 2026 19:22:37 GMT"
   },
   "https://www.proofpoint.com/us/threat-insight-blog.xml": {
-   "etag": "\"1796998378\"",
-   "last_modified": "Fri, 11 Dec 2026 14:12:58 GMT"
+   "etag": "\"1796998237\"",
+   "last_modified": "Fri, 11 Dec 2026 14:10:37 GMT"
   },
   "https://www.sekoia.com/blog/rss.xml": {
    "etag": null,
@@ -3649,56 +3717,60 @@
   "https://therecord.media/feed/": {
    "etag": null,
    "last_modified": null
+  },
+  "https://www.crowdstrike.com/en-us/blog/feed": {
+   "etag": "\"154b-66256034a0afa-gzip\"",
+   "last_modified": "Fri, 11 Dec 2026 06:43:42 GMT"
   }
  },
  "sources": {
   "cisa": {
-   "last_checked": "2026-12-11T14:11:21Z",
+   "last_checked": "2026-12-11T14:16:16Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:11:21Z"
+   "last_ok": "2026-12-11T14:16:16Z"
   },
   "ncsc-uk": {
-   "last_checked": "2026-12-11T14:11:21Z",
+   "last_checked": "2026-12-11T14:16:16Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:11:21Z"
+   "last_ok": "2026-12-11T14:16:16Z"
   },
   "cert-fr": {
-   "last_checked": "2026-12-11T14:11:21Z",
+   "last_checked": "2026-12-11T14:16:16Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:11:21Z"
+   "last_ok": "2026-12-11T14:16:16Z"
   },
   "cert-eu": {
-   "last_checked": "2026-12-11T14:11:22Z",
+   "last_checked": "2026-12-11T14:16:16Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:11:22Z"
+   "last_ok": "2026-12-11T14:16:16Z"
   },
   "cccs": {
-   "last_checked": "2026-12-11T14:11:22Z",
+   "last_checked": "2026-12-11T14:16:17Z",
    "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-11T14:11:22Z"
+   "last_ok": "2026-12-11T14:16:17Z"
   },
   "asd-acsc": {
-   "last_checked": "2026-12-11T14:12:50Z",
+   "last_checked": "2026-12-11T14:17:44Z",
    "entries": 0,
    "last_error": "feed: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
    "ok": false
   },
   "nsm": {
-   "last_checked": "2026-12-11T14:12:52Z",
+   "last_checked": "2026-12-11T14:17:46Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:52Z"
+   "last_ok": "2026-12-11T14:17:46Z"
   },
   "google-gtig": {
-   "last_checked": "2026-12-11T14:12:55Z",
+   "last_checked": "2026-12-11T14:17:54Z",
    "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:55Z"
+   "last_ok": "2026-12-11T14:17:54Z"
   },
   "google-tag": {
    "last_checked": "2026-12-11T11:50:11Z",
@@ -3707,112 +3779,112 @@
    "ok": false
   },
   "microsoft": {
-   "last_checked": "2026-12-11T14:12:55Z",
+   "last_checked": "2026-12-11T14:17:54Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:55Z"
+   "last_ok": "2026-12-11T14:17:54Z"
   },
   "talos": {
-   "last_checked": "2026-12-11T14:12:55Z",
+   "last_checked": "2026-12-11T14:17:54Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:55Z"
+   "last_ok": "2026-12-11T14:17:54Z"
   },
   "unit42": {
-   "last_checked": "2026-12-11T14:12:55Z",
+   "last_checked": "2026-12-11T14:17:54Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:55Z"
+   "last_ok": "2026-12-11T14:17:54Z"
   },
   "eset": {
-   "last_checked": "2026-12-11T14:12:55Z",
+   "last_checked": "2026-12-11T14:17:54Z",
    "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:55Z"
+   "last_ok": "2026-12-11T14:17:54Z"
   },
   "lumen-bll": {
-   "last_checked": "2026-12-11T14:12:55Z",
+   "last_checked": "2026-12-11T14:17:54Z",
    "entries": 1,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:55Z"
+   "last_ok": "2026-12-11T14:17:54Z"
   },
   "crowdstrike": {
-   "last_checked": "2026-12-11T14:12:56Z",
+   "last_checked": "2026-12-11T14:17:54Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:56Z"
+   "last_ok": "2026-12-11T14:17:54Z"
   },
   "recorded-future": {
-   "last_checked": "2026-12-11T14:12:56Z",
+   "last_checked": "2026-12-11T14:17:54Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:56Z"
+   "last_ok": "2026-12-11T14:17:54Z"
   },
   "sentinellabs": {
-   "last_checked": "2026-12-11T14:12:56Z",
+   "last_checked": "2026-12-11T14:17:54Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:56Z"
+   "last_ok": "2026-12-11T14:17:54Z"
   },
   "checkpoint": {
-   "last_checked": "2026-12-11T14:12:56Z",
+   "last_checked": "2026-12-11T14:17:55Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:56Z"
+   "last_ok": "2026-12-11T14:17:55Z"
   },
   "securelist": {
-   "last_checked": "2026-12-11T14:12:57Z",
+   "last_checked": "2026-12-11T14:17:55Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:57Z"
+   "last_ok": "2026-12-11T14:17:55Z"
   },
   "symantec": {
-   "last_checked": "2026-12-11T14:12:57Z",
+   "last_checked": "2026-12-11T14:17:55Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:57Z"
+   "last_ok": "2026-12-11T14:17:55Z"
   },
   "volexity": {
-   "last_checked": "2026-12-11T14:12:58Z",
+   "last_checked": "2026-12-11T14:17:56Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:58Z"
+   "last_ok": "2026-12-11T14:17:56Z"
   },
   "proofpoint": {
-   "last_checked": "2026-12-11T14:12:59Z",
+   "last_checked": "2026-12-11T14:17:56Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:12:59Z"
+   "last_ok": "2026-12-11T14:17:56Z"
   },
   "sekoia": {
-   "last_checked": "2026-12-11T14:12:59Z",
-   "entries": 100,
-   "ok": true,
-   "last_ok": "2026-12-11T14:12:59Z"
-  },
-  "trendmicro": {
-   "last_checked": "2026-12-11T14:12:59Z",
-   "entries": 12,
-   "ok": true,
-   "last_ok": "2026-12-11T14:12:59Z"
-  },
-  "fortiguard": {
-   "last_checked": "2026-12-11T14:13:00Z",
+   "last_checked": "2026-12-11T14:17:56Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:13:00Z"
+   "last_ok": "2026-12-11T14:17:56Z"
+  },
+  "trendmicro": {
+   "last_checked": "2026-12-11T14:17:56Z",
+   "entries": 12,
+   "ok": true,
+   "last_ok": "2026-12-11T14:17:56Z"
+  },
+  "fortiguard": {
+   "last_checked": "2026-12-11T14:17:57Z",
+   "entries": 0,
+   "ok": true,
+   "last_ok": "2026-12-11T14:17:57Z"
   },
   "elastic": {
-   "last_checked": "2026-12-11T14:13:03Z",
+   "last_checked": "2026-12-11T14:18:00Z",
    "entries": 328,
    "ok": true,
-   "last_ok": "2026-12-11T14:13:03Z"
+   "last_ok": "2026-12-11T14:18:00Z"
   },
   "the-record": {
-   "last_checked": "2026-12-11T14:13:03Z",
+   "last_checked": "2026-12-11T14:18:00Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-11T14:13:03Z"
+   "last_ok": "2026-12-11T14:18:00Z"
   }
  }
 }
