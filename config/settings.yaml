@@ -26,6 +26,7 @@ http:
   timeout_seconds: 25
   user_agent: "Trusselradar/1.0 (+https://github.com/; threat-intel feed reader)"
   max_article_bytes: 6000000
+  max_feed_bytes: 25000000
   max_attachment_bytes: 15000000
   delay_between_requests_seconds: 1.0
 

@@ -120,7 +120,7 @@ sources:
     kind: vendor
     tier: 1
     feed: https://blog.google/threat-analysis-group/rss/
-    enabled: true
+    enabled: false   # feeden svarer 404 (des. 2026) – TAG publiserer nå via GTIG-bloggen
     rationale: >-
       Statsstøttet phishing og zero-day-utnyttelse sett fra Gmail, Chrome og Android. Lavere
       volum etter sammenslåingen med GTIG, men fortsatt primærinnsikt.

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T11:50:51Z",
+ "generated_at": "2026-12-11T11:52:00Z",
  "sources": [
   {
    "id": "cisa",
@@ -145,7 +145,7 @@
    "tier": 1,
    "feed": "https://blog.google/threat-analysis-group/rss/",
    "html": null,
-   "enabled": true,
+   "enabled": false,
    "rationale": "Statsstøttet phishing og zero-day-utnyttelse sett fra Gmail, Chrome og Android. Lavere volum etter sammenslåingen med GTIG, men fortsatt primærinnsikt.",
    "status": {
     "last_checked": "2026-12-11T11:50:11Z",

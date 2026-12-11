@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hashlib
+import html as htmllib
 import io
 import logging
 import re
@@ -64,6 +65,7 @@ class Http:
         self.timeout = h.get("timeout_seconds", 25)
         self.max_article = h.get("max_article_bytes", 6_000_000)
         self.max_attachment = h.get("max_attachment_bytes", 15_000_000)
+        self.max_feed = h.get("max_feed_bytes", 25_000_000)
         self.delay = h.get("delay_between_requests_seconds", 1.0)
         self.session = requests.Session()
         self.session.headers.update({
@@ -111,7 +113,7 @@ def fetch_feed(http: Http, src: Source, state: dict) -> list[Entry]:
         headers["If-None-Match"] = cache["etag"]
     if cache.get("last_modified"):
         headers["If-Modified-Since"] = cache["last_modified"]
-    resp = http.get(src.feed, headers=headers)
+    resp = http.get(src.feed, headers=headers, max_bytes=getattr(http, "max_feed", None))
     if resp.status_code == 304:
         log.info("%s: uendret (304)", src.id)
         return []
@@ -130,7 +132,8 @@ def fetch_feed(http: Http, src: Source, state: dict) -> list[Entry]:
             continue
         published = _iso(e.get("published_parsed") or e.get("updated_parsed")) or _iso(e.get("published") or e.get("updated"))
         summary = BeautifulSoup(e.get("summary", "") or "", "lxml").get_text(" ", strip=True)
-        out.append(Entry(src.id, link, (e.get("title") or "").strip(), published, summary[:600]))
+        title = htmllib.unescape(htmllib.unescape(e.get("title") or "")).strip()
+        out.append(Entry(src.id, link, title, published, summary[:600]))
     return out
 
 
