@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-11T14:05:16Z</updated>
+<updated>2026-12-11T14:09:11Z</updated>
 <entry>
 <title>[MIDDELS] Major African Stock Exchange Targeted in AI-Assisted Attack 19 Nov 2026 12 Min Read</title>
 <id>urn:trusselradar:item:b0150ee01dbc</id>
@@ -29,6 +29,42 @@
 <updated>2026-12-10T10:00:00Z</updated>
 <author><name>Google Threat Intelligence Group (Mandiant)</name></author>
 <summary>Google Threat Intelligence Group (Mandiant) rapporterer aktivitet knyttet til Kina: PLUME CASTLE (Kina). Relevansområder for oss: nettverksutstyr og edge, aktiv utnyttelse, sky og identitet. Det er trukket ut 19 nettverksindikatorer og 3 filhasher. Sårbarheter som nevnes: CVE-2026-56164. Aktører: PLUME CASTLE</summary>
+</entry>
+<entry>
+<title>[MIDDELS] New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign</title>
+<id>urn:trusselradar:item:ddd1c90d5303</id>
+<link href="https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"/>
+<link rel="related" href="https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"/>
+<updated>2026-12-10T06:00:00Z</updated>
+<author><name>CrowdStrike Blog</name></author>
+<summary>CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-114938, CVE-2026-142748. Aktører: VAPOR PANDA</summary>
+</entry>
+<entry>
+<title>[MIDDELS] Caspian Raven Targets Energy and Defense Across the Caucasus</title>
+<id>urn:trusselradar:item:39c517c1fc19</id>
+<link href="https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"/>
+<link rel="related" href="https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"/>
+<updated>2026-12-09T14:00:31Z</updated>
+<author><name>Check Point Research</name></author>
+<summary>Check Point Research rapporterer aktivitet knyttet til Russland: APT28 (Russland, GRU enhet 26165). Relevansområder for oss: nettverksutstyr og edge, sky og identitet, aktiv utnyttelse. Det er trukket ut 8 nettverksindikatorer og 5 filhasher. Aktører: APT28</summary>
+</entry>
+<entry>
+<title>[LAV] AI-Enabled Cybercrime: The Race to Autonomy</title>
+<id>urn:trusselradar:item:83ee99f12297</id>
+<link href="https://www.recordedfuture.com/blog/ai-enabled-cybercrime"/>
+<link rel="related" href="https://www.recordedfuture.com/blog/ai-enabled-cybercrime"/>
+<updated>2026-12-09T00:00:00Z</updated>
+<author><name>Recorded Future Insikt Group</name></author>
+<summary>Recorded Future Insikt Group omtaler statlig aktivitet knyttet til Russland og Kina. Ingen enkeltaktør står sentralt i teksten.</summary>
+</entry>
+<entry>
+<title>[HØY] November 2026 CVE Landscape</title>
+<id>urn:trusselradar:item:bd3eefd83606</id>
+<link href="https://www.recordedfuture.com/blog/november-2026-cve-landscape"/>
+<link rel="related" href="https://www.recordedfuture.com/blog/november-2026-cve-landscape"/>
+<updated>2026-12-09T00:00:00Z</updated>
+<author><name>Recorded Future Insikt Group</name></author>
+<summary>Recorded Future Insikt Group omtaler statlig aktivitet knyttet til Russland og Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: nettverksutstyr og edge, aktiv utnyttelse, sky og identitet. Sårbarheter som nevnes: CVE-2020-1472, CVE-2021-21972, CVE-2021-26855, CVE-2021-34473, CVE-2021-35394, CVE-2021-42235.</summary>
 </entry>
 <entry>
 <title>[KRITISK] ARMORY CASTLE Exploits vSphere</title>
@@ -65,6 +101,15 @@
 <updated>2026-11-10T09:57:00Z</updated>
 <author><name>ESET Research (WeLiveSecurity)</name></author>
 <summary>ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Russland: Turla (Russland, FSB Senter 16). Relevansområder for oss: norden og europa, sky og identitet, nettverksutstyr og edge. Det er trukket ut 69 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2025-8088. Aktører: Turla</summary>
+</entry>
+<entry>
+<title>[HØY] Poisoned Source: APT29 Watering Holes Targets Mobile Devices</title>
+<id>urn:trusselradar:item:0a281e08dc87</id>
+<link href="https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"/>
+<link rel="related" href="https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"/>
+<updated>2026-11-04T17:33:00Z</updated>
+<author><name>Sekoia TDR</name></author>
+<summary>Sekoia TDR rapporterer aktivitet knyttet til Russland: APT29 (Russland, SVR). Relevansområder for oss: leverandørkjede og it-tjenester, norden og europa, nettverksutstyr og edge. Det er trukket ut 25 nettverksindikatorer og 13 filhasher. Sårbarheter som nevnes: CVE-2024-27808, CVE-2024-27833, CVE-2024-27834, CVE-2025-14174, CVE-2025-24201, CVE-2025-27038. Aktører: APT29</summary>
 </entry>
 <entry>
 <title>[HØY] SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware</title>

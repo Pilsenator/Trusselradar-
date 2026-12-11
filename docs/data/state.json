@@ -3314,58 +3314,420 @@
    "status": "old",
    "ts": "2026-12-11T14:05:16Z",
    "title": "Federal Agencies Warn of Ongoing PLC Exploitation Against Critical U.S. Infrastructure"
+  },
+  "https://www.ncsc.gov.uk/blogs/industry-concern-practical-action-value-working-regulators": {
+   "status": "old",
+   "ts": "2026-12-11T14:07:03Z"
+  },
+  "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits": {
+   "status": "included",
+   "ts": "2026-12-11T14:08:46Z",
+   "id": "0a281e08dc87"
+  },
+  "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/": {
+   "status": "included",
+   "ts": "2026-12-11T14:08:46Z",
+   "id": "ddd1c90d5303"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:46Z",
+   "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:48Z",
+   "title": "How we use ML tools to detect lateral movement",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:48Z",
+   "title": "Microsoft Releases Update to Address CVE-2026-105519",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:49Z",
+   "title": "Planning for the holidays, and your next cybersecurity event",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:49Z",
+   "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:50Z",
+   "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
+   "score": 0.0,
+   "source": "checkpoint"
+  },
+  "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:50Z",
+   "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:51Z",
+   "title": "Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT",
+   "score": 0.0,
+   "source": "fortiguard"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:51Z",
+   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:51Z",
+   "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:52Z",
+   "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/": {
+   "status": "included",
+   "ts": "2026-12-11T14:08:53Z",
+   "id": "39c517c1fc19"
+  },
+  "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:53Z",
+   "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:53Z",
+   "title": "CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:54Z",
+   "title": "The Rise of ARTEX: How Security Leaders Must Respond",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:55Z",
+   "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.recordedfuture.com/blog/november-2026-cve-landscape": {
+   "status": "included",
+   "ts": "2026-12-11T14:08:55Z",
+   "id": "bd3eefd83606"
+  },
+  "https://www.recordedfuture.com/blog/ai-enabled-cybercrime": {
+   "status": "included",
+   "ts": "2026-12-11T14:08:58Z",
+   "id": "83ee99f12297"
+  },
+  "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:58Z",
+   "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:58Z",
+   "title": "ClickFix campaign targets crypto users with AI coding agent",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:58Z",
+   "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:59Z",
+   "title": "Kaspersky Security Bulletin 2026. Statistics",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:08:59Z",
+   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:00Z",
+   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:02Z",
+   "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.recordedfuture.com/blog/insikt-group-agent": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:02Z",
+   "title": "Same Playbooks, Greater Scale: Introducing the Insikt Group Agent",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:03Z",
+   "title": "Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:04Z",
+   "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:05Z",
+   "title": "7th December– Threat Intelligence Report",
+   "score": 0.0,
+   "source": "checkpoint"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:06Z",
+   "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:06Z",
+   "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
+   "score": 3.0,
+   "source": "crowdstrike"
+  },
+  "https://www.recordedfuture.com/blog/threat-intelligence-analyst": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:06Z",
+   "title": "What Is a Threat Intelligence Analyst? Skills, Salary, and Career Path",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:07Z",
+   "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+   "score": 0.0,
+   "source": "checkpoint"
+  },
+  "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:09Z",
+   "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://blog.talosintelligence.com/the-good-chocolate/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:09Z",
+   "title": "The Good Chocolate",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:09Z",
+   "title": "Cryptographic agility: part of your PQC migration",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:10Z",
+   "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:09:11Z",
+   "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
+   "score": 4.5,
+   "source": "securelist"
   }
  },
- "http_cache": {},
+ "http_cache": {
+  "https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml": {
+   "etag": "W/\"1796917202\"",
+   "last_modified": "Thu, 10 Dec 2026 15:40:02 GMT"
+  },
+  "https://cert.cyber.gouv.fr/cti/feed/": {
+   "etag": "\"e178eec881ed7b225b2af7d81122e136\"",
+   "last_modified": "Fri, 11 Dec 2026 09:59:54 GMT"
+  },
+  "https://cert.europa.eu/publications/threat-intelligence-rss": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://nsm.no/rss/nyheter-fra-nsm/": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/": {
+   "etag": "\"9b7395e51b5706158a4cf3505e290dca-gzip\"",
+   "last_modified": "Thu, 10 Dec 2026 20:37:21 GMT"
+  },
+  "https://blog.talosintelligence.com/rss/": {
+   "etag": "W/\"92613-cz0cWnU4xV2PHUDfrJvMbpe6DR4\"",
+   "last_modified": null
+  },
+  "https://unit42.paloaltonetworks.com/feed/": {
+   "etag": "\"934d1683e52d76037ca3ce2619f1c45c-gzip\"",
+   "last_modified": "Thu, 10 Dec 2026 18:07:29 GMT"
+  },
+  "https://www.welivesecurity.com/en/rss/feed/": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.crowdstrike.com/en-us/blog/feed": {
+   "etag": "\"154b-66256034a0afa-gzip\"",
+   "last_modified": "Fri, 11 Dec 2026 06:43:42 GMT"
+  },
+  "https://www.recordedfuture.com/feed": {
+   "etag": "\"819bbb396abcdae046f51911e39fa1b9\"",
+   "last_modified": "Wed, 09 Dec 2026 20:07:54 GMT"
+  },
+  "https://www.sentinelone.com/labs/feed/": {
+   "etag": "W/\"292b9ad8482e916177956b6b64775487\"",
+   "last_modified": null
+  },
+  "https://research.checkpoint.com/feed/": {
+   "etag": "W/\"a47d1d3d377bf35b240caa4c09731334\"",
+   "last_modified": "Thu, 10 Dec 2026 17:21:05 GMT"
+  },
+  "https://securelist.com/feed/": {
+   "etag": "W/\"ef5e94369ce8a06b038de88b1c87cfac\"",
+   "last_modified": "Fri, 11 Dec 2026 10:42:56 GMT"
+  },
+  "https://www.volexity.com/feed/": {
+   "etag": "\"e9c2869810bdf5ae5e086a96400be905-gzip\"",
+   "last_modified": "Thu, 10 Dec 2026 19:22:37 GMT"
+  },
+  "https://www.proofpoint.com/us/threat-insight-blog.xml": {
+   "etag": "\"1796998121\"",
+   "last_modified": "Fri, 11 Dec 2026 14:08:41 GMT"
+  },
+  "https://www.sekoia.com/blog/rss.xml": {
+   "etag": null,
+   "last_modified": "Thu, 10 Dec 2026 15:23:00 GMT"
+  },
+  "https://feeds.fortinet.com/fortinet/blog/threat-research": {
+   "etag": "\"9dc5937ef5a73ad7032e56c814be3904\"",
+   "last_modified": "Thu, 10 Dec 2026 14:06:47 GMT"
+  },
+  "https://www.elastic.co/security-labs/rss/feed.xml": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://therecord.media/feed/": {
+   "etag": null,
+   "last_modified": null
+  }
+ },
  "sources": {
   "cisa": {
-   "last_checked": "2026-12-11T14:01:11Z",
+   "last_checked": "2026-12-11T14:07:03Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:01:11Z"
+   "last_ok": "2026-12-11T14:07:03Z"
   },
   "ncsc-uk": {
-   "last_checked": "2026-12-11T14:01:11Z",
-   "entries": 0,
+   "last_checked": "2026-12-11T14:07:03Z",
+   "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-11T14:01:11Z"
+   "last_ok": "2026-12-11T14:07:03Z"
   },
   "cert-fr": {
-   "last_checked": "2026-12-11T14:01:12Z",
-   "entries": 0,
+   "last_checked": "2026-12-11T14:07:03Z",
+   "entries": 40,
    "ok": true,
-   "last_ok": "2026-12-11T14:01:12Z"
+   "last_ok": "2026-12-11T14:07:03Z"
   },
   "cert-eu": {
-   "last_checked": "2026-12-11T14:02:40Z",
-   "entries": 0,
-   "ok": false,
-   "last_ok": "2026-12-11T13:49:05Z",
-   "last_error": "feed: HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
+   "last_checked": "2026-12-11T14:07:05Z",
+   "entries": 10,
+   "ok": true,
+   "last_ok": "2026-12-11T14:07:05Z"
   },
   "cccs": {
-   "last_checked": "2026-12-11T14:02:41Z",
+   "last_checked": "2026-12-11T14:07:06Z",
    "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-11T14:02:41Z"
+   "last_ok": "2026-12-11T14:07:06Z"
   },
   "asd-acsc": {
-   "last_checked": "2026-12-11T14:04:08Z",
+   "last_checked": "2026-12-11T14:08:34Z",
    "entries": 0,
    "last_error": "feed: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
    "ok": false
   },
   "nsm": {
-   "last_checked": "2026-12-11T14:04:09Z",
+   "last_checked": "2026-12-11T14:08:34Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:09Z"
+   "last_ok": "2026-12-11T14:08:34Z"
   },
   "google-gtig": {
-   "last_checked": "2026-12-11T14:04:12Z",
+   "last_checked": "2026-12-11T14:08:37Z",
    "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:12Z"
+   "last_ok": "2026-12-11T14:08:37Z"
   },
   "google-tag": {
    "last_checked": "2026-12-11T11:50:11Z",
@@ -3374,112 +3736,112 @@
    "ok": false
   },
   "microsoft": {
-   "last_checked": "2026-12-11T14:04:12Z",
-   "entries": 0,
+   "last_checked": "2026-12-11T14:08:37Z",
+   "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:12Z"
+   "last_ok": "2026-12-11T14:08:37Z"
   },
   "talos": {
-   "last_checked": "2026-12-11T14:04:12Z",
-   "entries": 0,
+   "last_checked": "2026-12-11T14:08:37Z",
+   "entries": 15,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:12Z"
+   "last_ok": "2026-12-11T14:08:37Z"
   },
   "unit42": {
-   "last_checked": "2026-12-11T14:04:12Z",
-   "entries": 0,
+   "last_checked": "2026-12-11T14:08:37Z",
+   "entries": 15,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:12Z"
+   "last_ok": "2026-12-11T14:08:37Z"
   },
   "eset": {
-   "last_checked": "2026-12-11T14:04:12Z",
+   "last_checked": "2026-12-11T14:08:38Z",
    "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:12Z"
+   "last_ok": "2026-12-11T14:08:38Z"
   },
   "lumen-bll": {
-   "last_checked": "2026-12-11T14:04:12Z",
+   "last_checked": "2026-12-11T14:08:38Z",
    "entries": 1,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:12Z"
+   "last_ok": "2026-12-11T14:08:38Z"
   },
   "crowdstrike": {
-   "last_checked": "2026-12-11T14:04:12Z",
-   "entries": 0,
+   "last_checked": "2026-12-11T14:08:38Z",
+   "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:12Z"
+   "last_ok": "2026-12-11T14:08:38Z"
   },
   "recorded-future": {
-   "last_checked": "2026-12-11T14:04:13Z",
-   "entries": 0,
+   "last_checked": "2026-12-11T14:08:38Z",
+   "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:13Z"
+   "last_ok": "2026-12-11T14:08:38Z"
   },
   "sentinellabs": {
-   "last_checked": "2026-12-11T14:04:13Z",
-   "entries": 0,
+   "last_checked": "2026-12-11T14:08:38Z",
+   "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:13Z"
+   "last_ok": "2026-12-11T14:08:38Z"
   },
   "checkpoint": {
-   "last_checked": "2026-12-11T14:04:13Z",
-   "entries": 0,
+   "last_checked": "2026-12-11T14:08:39Z",
+   "entries": 15,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:13Z"
+   "last_ok": "2026-12-11T14:08:39Z"
   },
   "securelist": {
-   "last_checked": "2026-12-11T14:04:14Z",
-   "entries": 0,
+   "last_checked": "2026-12-11T14:08:40Z",
+   "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:14Z"
+   "last_ok": "2026-12-11T14:08:40Z"
   },
   "symantec": {
-   "last_checked": "2026-12-11T14:04:14Z",
+   "last_checked": "2026-12-11T14:08:40Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:14Z"
+   "last_ok": "2026-12-11T14:08:40Z"
   },
   "volexity": {
-   "last_checked": "2026-12-11T14:04:15Z",
+   "last_checked": "2026-12-11T14:08:41Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:15Z"
+   "last_ok": "2026-12-11T14:08:41Z"
   },
   "proofpoint": {
-   "last_checked": "2026-12-11T14:04:15Z",
+   "last_checked": "2026-12-11T14:08:41Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:15Z"
+   "last_ok": "2026-12-11T14:08:41Z"
   },
   "sekoia": {
-   "last_checked": "2026-12-11T14:04:15Z",
-   "entries": 0,
+   "last_checked": "2026-12-11T14:08:41Z",
+   "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:15Z"
+   "last_ok": "2026-12-11T14:08:41Z"
   },
   "trendmicro": {
-   "last_checked": "2026-12-11T14:04:16Z",
+   "last_checked": "2026-12-11T14:08:42Z",
    "entries": 12,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:16Z"
+   "last_ok": "2026-12-11T14:08:42Z"
   },
   "fortiguard": {
-   "last_checked": "2026-12-11T14:04:16Z",
-   "entries": 0,
+   "last_checked": "2026-12-11T14:08:42Z",
+   "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:16Z"
+   "last_ok": "2026-12-11T14:08:42Z"
   },
   "elastic": {
-   "last_checked": "2026-12-11T14:04:19Z",
+   "last_checked": "2026-12-11T14:08:45Z",
    "entries": 328,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:19Z"
+   "last_ok": "2026-12-11T14:08:45Z"
   },
   "the-record": {
-   "last_checked": "2026-12-11T14:04:19Z",
+   "last_checked": "2026-12-11T14:08:45Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-11T14:04:19Z"
+   "last_ok": "2026-12-11T14:08:45Z"
   }
  }
 }

@@ -1,17 +1,24 @@
-# Trusselradar – generert 2026-12-11T14:05:16Z – siste 180 dager – konfidens >= high
+# Trusselradar – generert 2026-12-11T14:09:11Z – siste 180 dager – konfidens >= high
 # Kontroller mot egen allowlist før automatisk blokkering.
 20details.zip
 3utilities.com
 7tnzsgp4-80.use.dev
+a.plerdy.com
 a.read
 ab3.army
 ab3army.in
 ab3army.info
 ab3army.org
+ad.starx-net.com
+ads-it-assets.com
+adsprism-stat.com
+america250.holiday
 are.com
+assets-int.com
 blog.tibetanmonasteries.com
 bore.pub
 c.statcounter.com
+cdn.adv-static.com
 cdn.cloudshare.sbs
 cdn.jazenetworks.com
 cdn.jsdelivr.net
@@ -35,6 +42,7 @@ devtunnels.ms
 doca.gov.in
 dushun.ru
 earlysilence.ru
+edge-ord.clouds-stacks.com
 ers.dev
 estaca.ru
 file.tibetanmonasteries.com
@@ -76,6 +84,7 @@ paste.ee
 pastee.dev
 psw.agent.ma
 redirectme.net
+regiontoday.com
 rentry.co
 rkers.dev
 servebeer.com
@@ -85,6 +94,7 @@ serveirc.com
 slack.com
 sogou-cdn.com
 srkwk.3742eddi.work
+static.flux-telemetry.com
 supabase.co
 suspilne.media
 sytes.net
@@ -92,6 +102,7 @@ tebi.io
 telegra.ph
 telegram.me
 teletype.in
+theowo.club
 tibet-library.shop
 tibetanmonasteries.com
 trycloudflare.com
@@ -101,6 +112,7 @@ wasabisys.com
 webhop.me
 whatsmydns.net
 workers.dev
+wpvortex-mod.com
 write.as
 www.bbc.com
 www.virusbulletin.com

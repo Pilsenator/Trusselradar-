@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--f4eb47fc-cbba-56ee-a3f3-8497fab241f0",
+ "id": "bundle--1777d5c5-6c52-54e8-83c8-5efa769d1e38",
  "objects": [
   {
    "type": "identity",
@@ -3752,6 +3752,1890 @@
   {
    "type": "intrusion-set",
    "spec_version": "2.1",
+   "id": "intrusion-set--5d42b1ff-24bc-5618-bda9-06dca11cfab6",
+   "created": "2026-12-10T06:00:00.000Z",
+   "modified": "2026-12-10T06:00:00.000Z",
+   "name": "VAPOR PANDA",
+   "description": "Attribuert til china (navnekonvensjon (CrowdStrike)).",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--93d1c17c-4847-5fc4-a5ac-a966b171ee63",
+   "created": "2026-12-10T06:00:00.000Z",
+   "modified": "2026-12-10T06:00:00.000Z",
+   "name": "CVE-2026-114938",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-114938"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--91050d80-74f5-5d4c-9071-ff3ad7008bc4",
+   "created": "2026-12-10T06:00:00.000Z",
+   "modified": "2026-12-10T06:00:00.000Z",
+   "name": "CVE-2026-142748",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-142748"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--b85105d2-8ad5-5e77-a08a-06c43950baf5",
+   "created": "2026-12-10T06:00:00.000Z",
+   "modified": "2026-12-10T06:00:00.000Z",
+   "name": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
+   "published": "2026-12-10T06:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-114938, CVE-2026-142748.",
+   "labels": [
+    "prioritet:middels",
+    "land:china"
+   ],
+   "object_refs": [
+    "intrusion-set--5d42b1ff-24bc-5618-bda9-06dca11cfab6",
+    "vulnerability--93d1c17c-4847-5fc4-a5ac-a966b171ee63",
+    "vulnerability--91050d80-74f5-5d4c-9071-ff3ad7008bc4"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "CrowdStrike Blog",
+     "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
+    }
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "APT28",
+   "aliases": [
+    "UAC0063"
+   ],
+   "description": "Attribuert til russia (GRU enhet 26165).",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a11fe679-495d-56d7-a3bf-731b06d84890",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "ipv4: 143.20.97.146",
+   "pattern": "[ipv4-addr:value = '143.20.97.146']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T14:00:31.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--d636da98-d510-50a4-8432-c5c1a5f3dad8",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--a11fe679-495d-56d7-a3bf-731b06d84890",
+   "target_ref": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5919c45f-2584-5e8e-bc2c-7a1523f945a6",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "ipv4: 145.224.109.36",
+   "pattern": "[ipv4-addr:value = '145.224.109.36']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T14:00:31.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--370846bc-1200-59cf-99fa-15f78d70aa7c",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--5919c45f-2584-5e8e-bc2c-7a1523f945a6",
+   "target_ref": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--92f40506-304b-56f4-814c-208047e8ac99",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "ipv4: 185.120.78.88",
+   "pattern": "[ipv4-addr:value = '185.120.78.88']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T14:00:31.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--ae115150-7e40-5981-ba1d-3c75b4b51668",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--92f40506-304b-56f4-814c-208047e8ac99",
+   "target_ref": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a47d17ba-ea22-5d6d-bf9e-5ad1d725221e",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "ipv4: 185.32.124.201",
+   "pattern": "[ipv4-addr:value = '185.32.124.201']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T14:00:31.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--90db6c1f-b93b-5dff-b760-fccd480dc13c",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--a47d17ba-ea22-5d6d-bf9e-5ad1d725221e",
+   "target_ref": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b8222e5b-bc19-55eb-b0df-79f4f2499bb9",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "ipv4: 45.11.181.125",
+   "pattern": "[ipv4-addr:value = '45.11.181.125']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T14:00:31.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--0a6bb948-5ab8-5419-b3da-d601d50d7a57",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--b8222e5b-bc19-55eb-b0df-79f4f2499bb9",
+   "target_ref": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1ab0354a-abca-5a8f-ab8b-d802b95b40ca",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "ipv4: 46.30.188.124",
+   "pattern": "[ipv4-addr:value = '46.30.188.124']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T14:00:31.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--75d1d7f2-fd02-5951-874f-347915b679ba",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--1ab0354a-abca-5a8f-ab8b-d802b95b40ca",
+   "target_ref": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4ec0d820-59ed-5123-80f2-0d8aa3e216cc",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "ipv4: 5.180.20.229",
+   "pattern": "[ipv4-addr:value = '5.180.20.229']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T14:00:31.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--6cf0049a-9e68-5f4e-a2d6-82110219e90e",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--4ec0d820-59ed-5123-80f2-0d8aa3e216cc",
+   "target_ref": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5e51ea5b-a47f-52f1-b185-d71acb968c1a",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "domain: regiontoday.com",
+   "pattern": "[domain-name:value = 'regiontoday.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T14:00:31.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--b86e97e5-78a0-5856-91fd-3bf8fab1fc37",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--5e51ea5b-a47f-52f1-b185-d71acb968c1a",
+   "target_ref": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--21e2c790-9921-53f8-95bc-7bbdefea1ca6",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "md5: 4cd50ab93b32ec271abf5d7248a31d8f",
+   "pattern": "[file:hashes.MD5 = '4cd50ab93b32ec271abf5d7248a31d8f']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T14:00:31.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--dde405b8-eb10-5962-a119-c37d48b9a43d",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--21e2c790-9921-53f8-95bc-7bbdefea1ca6",
+   "target_ref": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--70e93181-9f5f-5f8e-8a8b-a7212d201bf2",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "md5: 5dfa47b84bb4738e7ec7b38c9bf853bb",
+   "pattern": "[file:hashes.MD5 = '5dfa47b84bb4738e7ec7b38c9bf853bb']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T14:00:31.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--51e00682-f3e5-57b7-9794-295b21002618",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--70e93181-9f5f-5f8e-8a8b-a7212d201bf2",
+   "target_ref": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--623fde78-c66c-5deb-b06e-e475ec6472b8",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "md5: 63680900b42bf3f41f71c3a4cff80e15",
+   "pattern": "[file:hashes.MD5 = '63680900b42bf3f41f71c3a4cff80e15']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T14:00:31.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--c6c2c621-a01e-5065-bf7a-8c63fef027f4",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--623fde78-c66c-5deb-b06e-e475ec6472b8",
+   "target_ref": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0040e59a-2a89-529c-a184-09c4bcbce1b2",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "md5: aad3b435b51404eeaad3b435b51404ee",
+   "pattern": "[file:hashes.MD5 = 'aad3b435b51404eeaad3b435b51404ee']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T14:00:31.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--3f245611-e595-50b0-9a10-7fd60a4715bb",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--0040e59a-2a89-529c-a184-09c4bcbce1b2",
+   "target_ref": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4d97a45d-b68a-549d-9202-892fae7b163a",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "md5: bccf1142ac13d64ffcdc03524654dce6",
+   "pattern": "[file:hashes.MD5 = 'bccf1142ac13d64ffcdc03524654dce6']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-09T14:00:31.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--3ce4615d-833f-5459-99c3-209f5583ac11",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--4d97a45d-b68a-549d-9202-892fae7b163a",
+   "target_ref": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--c3588c72-5544-57b2-bbab-47922b4517c8",
+   "created": "2026-12-09T14:00:31.000Z",
+   "modified": "2026-12-09T14:00:31.000Z",
+   "name": "Caspian Raven Targets Energy and Defense Across the Caucasus",
+   "published": "2026-12-09T14:00:31.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Check Point Research rapporterer aktivitet knyttet til Russland: APT28 (Russland, GRU enhet 26165). Relevansområder for oss: nettverksutstyr og edge, sky og identitet, aktiv utnyttelse. Det er trukket ut 8 nettverksindikatorer og 5 filhasher.",
+   "labels": [
+    "prioritet:middels",
+    "land:russia"
+   ],
+   "object_refs": [
+    "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+    "indicator--a11fe679-495d-56d7-a3bf-731b06d84890",
+    "relationship--d636da98-d510-50a4-8432-c5c1a5f3dad8",
+    "indicator--5919c45f-2584-5e8e-bc2c-7a1523f945a6",
+    "relationship--370846bc-1200-59cf-99fa-15f78d70aa7c",
+    "indicator--92f40506-304b-56f4-814c-208047e8ac99",
+    "relationship--ae115150-7e40-5981-ba1d-3c75b4b51668",
+    "indicator--a47d17ba-ea22-5d6d-bf9e-5ad1d725221e",
+    "relationship--90db6c1f-b93b-5dff-b760-fccd480dc13c",
+    "indicator--b8222e5b-bc19-55eb-b0df-79f4f2499bb9",
+    "relationship--0a6bb948-5ab8-5419-b3da-d601d50d7a57",
+    "indicator--1ab0354a-abca-5a8f-ab8b-d802b95b40ca",
+    "relationship--75d1d7f2-fd02-5951-874f-347915b679ba",
+    "indicator--4ec0d820-59ed-5123-80f2-0d8aa3e216cc",
+    "relationship--6cf0049a-9e68-5f4e-a2d6-82110219e90e",
+    "indicator--5e51ea5b-a47f-52f1-b185-d71acb968c1a",
+    "relationship--b86e97e5-78a0-5856-91fd-3bf8fab1fc37",
+    "indicator--21e2c790-9921-53f8-95bc-7bbdefea1ca6",
+    "relationship--dde405b8-eb10-5962-a119-c37d48b9a43d",
+    "indicator--70e93181-9f5f-5f8e-8a8b-a7212d201bf2",
+    "relationship--51e00682-f3e5-57b7-9794-295b21002618",
+    "indicator--623fde78-c66c-5deb-b06e-e475ec6472b8",
+    "relationship--c6c2c621-a01e-5065-bf7a-8c63fef027f4",
+    "indicator--0040e59a-2a89-529c-a184-09c4bcbce1b2",
+    "relationship--3f245611-e595-50b0-9a10-7fd60a4715bb",
+    "indicator--4d97a45d-b68a-549d-9202-892fae7b163a",
+    "relationship--3ce4615d-833f-5459-99c3-209f5583ac11"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--4e3cf046-aff2-50ce-97e3-6a89fb200f5a",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "AI-Enabled Cybercrime: The Race to Autonomy",
+   "published": "2026-12-09T00:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Recorded Future Insikt Group omtaler statlig aktivitet knyttet til Russland og Kina. Ingen enkeltaktør står sentralt i teksten.",
+   "labels": [
+    "prioritet:lav",
+    "land:russia",
+    "land:china"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Recorded Future Insikt Group",
+     "url": "https://www.recordedfuture.com/blog/ai-enabled-cybercrime"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--0f0ae348-5cdd-57e8-b0b8-a914530943b4",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2020-1472",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2020-1472"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--7587f78f-6d5b-50d5-8e9c-a84740f89e97",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2021-21972",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2021-21972"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--29010cf4-ccc2-5d7a-8eff-cc2627a6bddb",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2021-26855",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2021-26855"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--d096cdc6-dbaa-5f82-be38-8ffc74772729",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2021-34473",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2021-34473"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--2fe7bf80-acca-507c-93f9-db904c9399aa",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2021-35394",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2021-35394"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--dee04d54-5819-5013-a500-09c672b21396",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2021-42235",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2021-42235"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--656d56cf-376b-574e-b794-0e2bf9567f82",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2023-25914",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2023-25914"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--e3cf13be-6641-5d66-b41d-d404c18c05f8",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2023-25915",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2023-25915"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--a9fc734a-aaef-5e5e-9042-fea955fe1d5a",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2023-34048",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2023-34048"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--4f163caf-5756-570a-a7f7-5244fc2040bf",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2023-4966",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2023-4966"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--6b720205-939f-580d-8072-398a3fa67612",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2024-10441",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2024-10441"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--09285dfb-762d-5278-a550-f21e0a3a5ce9",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2024-21893",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2024-21893"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--5ee67794-6b04-5982-a33e-0af8511d3720",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2024-27834",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2024-27834"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--83b60c3d-4b86-51f7-9e01-d38291ac7133",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2024-36401",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2024-36401"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--204942d2-7a20-5a00-aae2-9c7e6d78dcc6",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2025-14174",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2025-14174"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--0cae1a1a-53f0-5ccb-928f-fee1354bee8a",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2025-27038",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2025-27038"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--6f555eaf-69e6-50e9-b96c-e64077d93951",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2025-41450",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2025-41450"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--f71b4c42-21d1-5f0e-9164-294f107bbbea",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2025-42884",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2025-42884"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--73dbfa84-28fc-524d-b827-44c63a5dd109",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2025-43510",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2025-43510"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--3c5b9ee8-cd0b-58b0-a6a9-51ddaa89d3b5",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2025-43520",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2025-43520"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--2dc6f523-488a-5d9b-ae7f-8bc791687705",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2025-43529",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2025-43529"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--2c27db15-e175-57da-a6ca-6d43d5f6d483",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2025-5777",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2025-5777"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--32cf853e-f834-5d6a-aad3-c4cfdee28b3f",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-102489",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-102489"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--984a23a6-1e27-5a77-aa32-7aa54bb55686",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-102895",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-102895"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--5a79983a-b4ac-5b95-977d-a0a13e171c77",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-103406",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-103406"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--339c7d97-d609-577c-a943-d8fb9832dd72",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-107441",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-107441"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--d343e88c-e306-5fa3-91b4-fb2927d50644",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-109618",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-109618"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--42aec9aa-a2b0-5dbf-802f-1f379f374915",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-109619",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-109619"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--8fcf3e90-811e-5b2a-9a3a-9d5c7ffd9331",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-111560",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-111560"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--90aafed8-2507-592f-8a52-7cfbb007777d",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-111793",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-111793"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--ad4bb61f-0824-59db-988e-3d4eefc3e553",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-114713",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-114713"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--6f1888fb-b5b4-5764-8842-12d72f7eb193",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-115731",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-115731"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--02691db6-a41f-54b7-abb8-237055bde0e4",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-116606",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-116606"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--b66ee764-00c9-547e-b7aa-b790cf19393c",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-116779",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-116779"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--3113f8fb-1f57-5946-b838-d2c17b4f0301",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-119977",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-119977"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--807a2a79-32df-57b2-a88e-fcbec613104a",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-120422",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-120422"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--9427ae87-6344-55c7-9dcf-f7df0d126e8e",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-120705",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-120705"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--b1de222f-7128-572a-8293-77093ef2be03",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-123039",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-123039"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--a353bf99-9d7e-50e6-8f1e-c28f6b817a88",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-123158",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-123158"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--c7e5f4aa-eac9-5478-b699-abe11d458e9d",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-123218",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-123218"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--fee11953-fbfb-50ee-ba24-abab5f9bf637",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-123890",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-123890"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--91b11eab-0da1-5398-b251-26c46aecfa83",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-124194",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-124194"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--c65009fc-a258-569d-94fd-c76e8948b2a7",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-125160",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-125160"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--7d3ff4de-5a3c-5ad2-bd0b-22065ef573bd",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-125350",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-125350"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--4f98d265-d97e-53d7-9536-dda6adbfe2c6",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-125812",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-125812"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--5d9cb7ed-ff5c-5f8c-94bd-a575aad7521e",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-129243",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-129243"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--ae8227bf-7129-5b63-9392-2dac97eb5565",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-129448",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-129448"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--98d108f8-c62a-5664-8c1a-fd236789f197",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-129514",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-129514"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--05f3cada-9d08-5cfa-a9a0-9e566cc24f75",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-131914",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-131914"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--f89f5544-f647-55f2-8a45-010fccafa291",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-132165",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-132165"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--b38186c5-49a8-5e5d-bdbd-ec368a46cadd",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-132224",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-132224"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--1a6f0e38-a69b-5682-be51-845207d5f5e6",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-133275",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-133275"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--6ff1714a-5f4c-5df9-be70-eb9970d4f97b",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-133303",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-133303"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--f6917482-4b3f-5bb5-808c-0a3a4e794553",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-133311",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-133311"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--bfaaa218-bddc-5cf7-abbe-2504df20f657",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-133323",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-133323"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--831cdb76-a45b-5eb5-8283-7a7fe31eea79",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-133324",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-133324"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--470f8e5a-418e-5330-952c-2c7db1553160",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-133469",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-133469"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--3963e0da-80d9-5078-ac1b-96d2ea0d941b",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-133555",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-133555"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--6256c7b5-a34e-58f7-a958-6f07043feb05",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-133968",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-133968"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--ab6c8f41-0692-5295-9fe2-656cc900057a",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-134624",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-134624"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--0f7b3b6e-3d25-55dc-a867-2d7ef601dc86",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-136716",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-136716"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--2b5eb51f-94f0-5bb2-af61-2c4e76e4bbae",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-16232",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-16232"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--75a0cbd6-ca92-5829-a4a7-2892d9d0663a",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-19868",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-19868"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--ca250f24-a7fc-5bd9-a4c5-c76c6e6af8f5",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-20320",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-20320"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--111aeeea-3cd0-5994-88a1-e9a8b599a9d2",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-20700",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-20700"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--0ef85156-b455-5d90-a9d7-9bbf2a66ae11",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-3910",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-3910"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--21b303ba-898d-5a52-96f3-ffa379a8b305",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-40217",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-40217"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--5be34d74-91bd-576d-bee5-b3d9b74e6753",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-41089",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-41089"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--d8ce45da-149c-58ba-9160-d4e625e73b17",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-41940",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-41940"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--f56b6908-c99b-54cb-baa3-045c6ddf8a08",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-48842",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-48842"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--d1ef6551-eba3-56d7-994d-fb3c4ef7bfc4",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-49869",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-49869"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--3fc93eef-94d9-5cb7-b568-bd47dc48f460",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-5430",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-5430"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--dae23b81-b421-56d3-ab11-240de8d98fa4",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-61500",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-61500"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--e8b017e9-5c65-50fa-9606-241c8ef29714",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-72898",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-72898"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--3847d866-00e2-5463-89e9-9420aab3126a",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-76466",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-76466"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--dfdb9e19-89b0-5861-9650-be1ae7a59603",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-81648",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-81648"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--d2ec8ec8-191b-58ad-82e4-dbcedad1b525",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-82329",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-82329"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--8e36ab6c-9915-5d51-9e85-e583f83a7cbf",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-90436",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-90436"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--5379730e-b84e-568f-83d7-79b5880d4a43",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-90817",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-90817"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--05d106be-9d9d-5335-8e13-dba1c614522e",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "November 2026 CVE Landscape",
+   "published": "2026-12-09T00:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Recorded Future Insikt Group omtaler statlig aktivitet knyttet til Russland og Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: nettverksutstyr og edge, aktiv utnyttelse, sky og identitet. Sårbarheter som nevnes: CVE-2020-1472, CVE-2021-21972, CVE-2021-26855, CVE-2021-34473, CVE-2021-35394, CVE-2021-42235.",
+   "labels": [
+    "prioritet:høy",
+    "land:russia",
+    "land:china"
+   ],
+   "object_refs": [
+    "vulnerability--0f0ae348-5cdd-57e8-b0b8-a914530943b4",
+    "vulnerability--7587f78f-6d5b-50d5-8e9c-a84740f89e97",
+    "vulnerability--29010cf4-ccc2-5d7a-8eff-cc2627a6bddb",
+    "vulnerability--d096cdc6-dbaa-5f82-be38-8ffc74772729",
+    "vulnerability--2fe7bf80-acca-507c-93f9-db904c9399aa",
+    "vulnerability--dee04d54-5819-5013-a500-09c672b21396",
+    "vulnerability--656d56cf-376b-574e-b794-0e2bf9567f82",
+    "vulnerability--e3cf13be-6641-5d66-b41d-d404c18c05f8",
+    "vulnerability--a9fc734a-aaef-5e5e-9042-fea955fe1d5a",
+    "vulnerability--4f163caf-5756-570a-a7f7-5244fc2040bf",
+    "vulnerability--6b720205-939f-580d-8072-398a3fa67612",
+    "vulnerability--09285dfb-762d-5278-a550-f21e0a3a5ce9",
+    "vulnerability--5ee67794-6b04-5982-a33e-0af8511d3720",
+    "vulnerability--83b60c3d-4b86-51f7-9e01-d38291ac7133",
+    "vulnerability--204942d2-7a20-5a00-aae2-9c7e6d78dcc6",
+    "vulnerability--0cae1a1a-53f0-5ccb-928f-fee1354bee8a",
+    "vulnerability--6f555eaf-69e6-50e9-b96c-e64077d93951",
+    "vulnerability--f71b4c42-21d1-5f0e-9164-294f107bbbea",
+    "vulnerability--73dbfa84-28fc-524d-b827-44c63a5dd109",
+    "vulnerability--3c5b9ee8-cd0b-58b0-a6a9-51ddaa89d3b5",
+    "vulnerability--2dc6f523-488a-5d9b-ae7f-8bc791687705",
+    "vulnerability--2c27db15-e175-57da-a6ca-6d43d5f6d483",
+    "vulnerability--32cf853e-f834-5d6a-aad3-c4cfdee28b3f",
+    "vulnerability--984a23a6-1e27-5a77-aa32-7aa54bb55686",
+    "vulnerability--5a79983a-b4ac-5b95-977d-a0a13e171c77",
+    "vulnerability--339c7d97-d609-577c-a943-d8fb9832dd72",
+    "vulnerability--d343e88c-e306-5fa3-91b4-fb2927d50644",
+    "vulnerability--42aec9aa-a2b0-5dbf-802f-1f379f374915",
+    "vulnerability--8fcf3e90-811e-5b2a-9a3a-9d5c7ffd9331",
+    "vulnerability--90aafed8-2507-592f-8a52-7cfbb007777d",
+    "vulnerability--ad4bb61f-0824-59db-988e-3d4eefc3e553",
+    "vulnerability--93d1c17c-4847-5fc4-a5ac-a966b171ee63",
+    "vulnerability--6f1888fb-b5b4-5764-8842-12d72f7eb193",
+    "vulnerability--02691db6-a41f-54b7-abb8-237055bde0e4",
+    "vulnerability--b66ee764-00c9-547e-b7aa-b790cf19393c",
+    "vulnerability--3113f8fb-1f57-5946-b838-d2c17b4f0301",
+    "vulnerability--807a2a79-32df-57b2-a88e-fcbec613104a",
+    "vulnerability--9427ae87-6344-55c7-9dcf-f7df0d126e8e",
+    "vulnerability--b1de222f-7128-572a-8293-77093ef2be03",
+    "vulnerability--a353bf99-9d7e-50e6-8f1e-c28f6b817a88",
+    "vulnerability--c7e5f4aa-eac9-5478-b699-abe11d458e9d",
+    "vulnerability--fee11953-fbfb-50ee-ba24-abab5f9bf637",
+    "vulnerability--91b11eab-0da1-5398-b251-26c46aecfa83",
+    "vulnerability--c65009fc-a258-569d-94fd-c76e8948b2a7",
+    "vulnerability--7d3ff4de-5a3c-5ad2-bd0b-22065ef573bd",
+    "vulnerability--4f98d265-d97e-53d7-9536-dda6adbfe2c6",
+    "vulnerability--5d9cb7ed-ff5c-5f8c-94bd-a575aad7521e",
+    "vulnerability--ae8227bf-7129-5b63-9392-2dac97eb5565",
+    "vulnerability--98d108f8-c62a-5664-8c1a-fd236789f197",
+    "vulnerability--05f3cada-9d08-5cfa-a9a0-9e566cc24f75",
+    "vulnerability--f89f5544-f647-55f2-8a45-010fccafa291",
+    "vulnerability--b38186c5-49a8-5e5d-bdbd-ec368a46cadd",
+    "vulnerability--1a6f0e38-a69b-5682-be51-845207d5f5e6",
+    "vulnerability--6ff1714a-5f4c-5df9-be70-eb9970d4f97b",
+    "vulnerability--f6917482-4b3f-5bb5-808c-0a3a4e794553",
+    "vulnerability--bfaaa218-bddc-5cf7-abbe-2504df20f657",
+    "vulnerability--831cdb76-a45b-5eb5-8283-7a7fe31eea79",
+    "vulnerability--470f8e5a-418e-5330-952c-2c7db1553160",
+    "vulnerability--3963e0da-80d9-5078-ac1b-96d2ea0d941b",
+    "vulnerability--6256c7b5-a34e-58f7-a958-6f07043feb05",
+    "vulnerability--ab6c8f41-0692-5295-9fe2-656cc900057a",
+    "vulnerability--0f7b3b6e-3d25-55dc-a867-2d7ef601dc86",
+    "vulnerability--2b5eb51f-94f0-5bb2-af61-2c4e76e4bbae",
+    "vulnerability--75a0cbd6-ca92-5829-a4a7-2892d9d0663a",
+    "vulnerability--ca250f24-a7fc-5bd9-a4c5-c76c6e6af8f5",
+    "vulnerability--111aeeea-3cd0-5994-88a1-e9a8b599a9d2",
+    "vulnerability--0ef85156-b455-5d90-a9d7-9bbf2a66ae11",
+    "vulnerability--21b303ba-898d-5a52-96f3-ffa379a8b305",
+    "vulnerability--5be34d74-91bd-576d-bee5-b3d9b74e6753",
+    "vulnerability--d8ce45da-149c-58ba-9160-d4e625e73b17",
+    "vulnerability--f56b6908-c99b-54cb-baa3-045c6ddf8a08",
+    "vulnerability--d1ef6551-eba3-56d7-994d-fb3c4ef7bfc4",
+    "vulnerability--3fc93eef-94d9-5cb7-b568-bd47dc48f460",
+    "vulnerability--dae23b81-b421-56d3-ab11-240de8d98fa4",
+    "vulnerability--e8b017e9-5c65-50fa-9606-241c8ef29714",
+    "vulnerability--3847d866-00e2-5463-89e9-9420aab3126a",
+    "vulnerability--dfdb9e19-89b0-5861-9650-be1ae7a59603",
+    "vulnerability--d2ec8ec8-191b-58ad-82e4-dbcedad1b525",
+    "vulnerability--8e36ab6c-9915-5d51-9e85-e583f83a7cbf",
+    "vulnerability--5379730e-b84e-568f-83d7-79b5880d4a43"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Recorded Future Insikt Group",
+     "url": "https://www.recordedfuture.com/blog/november-2026-cve-landscape"
+    }
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
    "id": "intrusion-set--0e779e37-d057-5f31-8b66-dd5fe383d6c5",
    "created": "2026-11-19T14:00:00.000Z",
    "modified": "2026-11-19T14:00:00.000Z",
@@ -4419,21 +6303,6 @@
   {
    "type": "vulnerability",
    "spec_version": "2.1",
-   "id": "vulnerability--fee11953-fbfb-50ee-ba24-abab5f9bf637",
-   "created": "2026-11-19T14:00:00.000Z",
-   "modified": "2026-11-19T14:00:00.000Z",
-   "name": "CVE-2026-123890",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "cve",
-     "external_id": "CVE-2026-123890"
-    }
-   ]
-  },
-  {
-   "type": "vulnerability",
-   "spec_version": "2.1",
    "id": "vulnerability--a5f8e589-a17c-57e2-b560-003ffc5c623e",
    "created": "2026-11-19T14:00:00.000Z",
    "modified": "2026-11-19T14:00:00.000Z",
@@ -5039,51 +6908,6 @@
     {
      "source_name": "Google Threat Intelligence Group (Mandiant)",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
-    }
-   ]
-  },
-  {
-   "type": "vulnerability",
-   "spec_version": "2.1",
-   "id": "vulnerability--d343e88c-e306-5fa3-91b4-fb2927d50644",
-   "created": "2026-11-16T14:00:00.000Z",
-   "modified": "2026-11-16T14:00:00.000Z",
-   "name": "CVE-2026-109618",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "cve",
-     "external_id": "CVE-2026-109618"
-    }
-   ]
-  },
-  {
-   "type": "vulnerability",
-   "spec_version": "2.1",
-   "id": "vulnerability--42aec9aa-a2b0-5dbf-802f-1f379f374915",
-   "created": "2026-11-16T14:00:00.000Z",
-   "modified": "2026-11-16T14:00:00.000Z",
-   "name": "CVE-2026-109619",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "cve",
-     "external_id": "CVE-2026-109619"
-    }
-   ]
-  },
-  {
-   "type": "vulnerability",
-   "spec_version": "2.1",
-   "id": "vulnerability--21b303ba-898d-5a52-96f3-ffa379a8b305",
-   "created": "2026-11-16T14:00:00.000Z",
-   "modified": "2026-11-16T14:00:00.000Z",
-   "name": "CVE-2026-40217",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "cve",
-     "external_id": "CVE-2026-40217"
     }
    ]
   },
@@ -7641,6 +9465,1450 @@
   {
    "type": "intrusion-set",
    "spec_version": "2.1",
+   "id": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "APT29",
+   "aliases": [
+    "Cozy Bear",
+    "Midnight Blizzard",
+    "The Dukes"
+   ],
+   "description": "Attribuert til russia (SVR).",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2d209376-069b-5e40-949e-3799ef3ba227",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "ipv4: 109.104.106.107",
+   "pattern": "[ipv4-addr:value = '109.104.106.107']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--d30de903-5665-54dd-8f53-09e1d2969f76",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--2d209376-069b-5e40-949e-3799ef3ba227",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--97543c3a-e6e6-54ab-94e2-13e5de640b44",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "ipv4: 139.0.0.0",
+   "pattern": "[ipv4-addr:value = '139.0.0.0']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--f4ca5676-ec24-580b-8860-a790275405c2",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--97543c3a-e6e6-54ab-94e2-13e5de640b44",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c0a6043c-4a25-5349-abc3-fe6fd4bb3f64",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "ipv4: 188.190.17.232",
+   "pattern": "[ipv4-addr:value = '188.190.17.232']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--16e578a9-f93c-5616-b543-7cb716a83d7b",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c0a6043c-4a25-5349-abc3-fe6fd4bb3f64",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--650ab9f2-4dcd-52e7-bb3c-85dbbb00befc",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "ipv4: 192.121.46.25",
+   "pattern": "[ipv4-addr:value = '192.121.46.25']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--c61627fa-a9ef-5a51-a7e5-0f264f9ab38b",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--650ab9f2-4dcd-52e7-bb3c-85dbbb00befc",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4b90cbdf-ce16-509f-9630-842c1882e0f3",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "ipv4: 195.58.140.105",
+   "pattern": "[ipv4-addr:value = '195.58.140.105']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--613ed479-171d-5342-a55e-ce9dcfd369c5",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--4b90cbdf-ce16-509f-9630-842c1882e0f3",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1b338af0-b0dd-5dea-948e-52dad86c143e",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "ipv4: 95.133.231.28",
+   "pattern": "[ipv4-addr:value = '95.133.231.28']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--5bc6fb81-da8e-58b7-ae62-b3ba61ae78ff",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--1b338af0-b0dd-5dea-948e-52dad86c143e",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c61db5db-d543-5103-81aa-2a0615808c52",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "domain: a.plerdy.com",
+   "pattern": "[domain-name:value = 'a.plerdy.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--97d6572b-a2ce-5f39-bf98-6e9ffac8e315",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c61db5db-d543-5103-81aa-2a0615808c52",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bb89367e-3057-5c83-98aa-1e7ac4a3f023",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "domain: ad.starx-net.com",
+   "pattern": "[domain-name:value = 'ad.starx-net.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--f0c9cd27-b834-5a52-95a4-a0858a3e752b",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--bb89367e-3057-5c83-98aa-1e7ac4a3f023",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--904f91e7-38d6-58a6-ac96-32175c07c84a",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "domain: ads-it-assets.com",
+   "pattern": "[domain-name:value = 'ads-it-assets.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--04fe1aba-e54f-5d44-8493-9d1b12a53280",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--904f91e7-38d6-58a6-ac96-32175c07c84a",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--41c125e2-d4a2-53c9-be78-834624b98f72",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "domain: adsprism-stat.com",
+   "pattern": "[domain-name:value = 'adsprism-stat.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--c86187a5-81eb-5899-976f-2cc9defa099b",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--41c125e2-d4a2-53c9-be78-834624b98f72",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cafacbd8-770a-55ae-8a72-029c88bad77b",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "domain: america250.holiday",
+   "pattern": "[domain-name:value = 'america250.holiday']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--a521e60c-2068-52e6-bf38-1e764a578d1c",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--cafacbd8-770a-55ae-8a72-029c88bad77b",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--dcc4eae1-793b-5e3a-a5d3-b164442f40c4",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "domain: america250.org",
+   "pattern": "[domain-name:value = 'america250.org']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--5cece769-01bb-5860-935f-708b283eb760",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--dcc4eae1-793b-5e3a-a5d3-b164442f40c4",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--91cd0c4d-a76d-582d-bbdb-8b5e2824b2db",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "domain: assets-int.com",
+   "pattern": "[domain-name:value = 'assets-int.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--4878a61b-0939-5f00-944d-0e169473eb8b",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--91cd0c4d-a76d-582d-bbdb-8b5e2824b2db",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4e4cef55-cd34-5fd8-9ba3-b824fe9a7b77",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "domain: cdn.adv-static.com",
+   "pattern": "[domain-name:value = 'cdn.adv-static.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--57308dca-1d1a-5cf6-bac6-7b944dcc1e89",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--4e4cef55-cd34-5fd8-9ba3-b824fe9a7b77",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b39d47b3-94a6-5db6-b957-7a2ae6055ad4",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "domain: com.android.chrome",
+   "pattern": "[domain-name:value = 'com.android.chrome']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--23b0211a-4e7b-53d2-95de-433c70873686",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--b39d47b3-94a6-5db6-b957-7a2ae6055ad4",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ab164588-4297-592d-af63-7174b3a706d0",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "domain: edge-ord.clouds-stacks.com",
+   "pattern": "[domain-name:value = 'edge-ord.clouds-stacks.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--5d1cf581-24b3-5062-a5d6-c8de19d97818",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--ab164588-4297-592d-af63-7174b3a706d0",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--62dcaa73-0326-58e9-8d53-d384deddf356",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "domain: static.flux-telemetry.com",
+   "pattern": "[domain-name:value = 'static.flux-telemetry.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--660d6d81-e290-5b3f-9fe9-aaa17c4fa351",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--62dcaa73-0326-58e9-8d53-d384deddf356",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b7db978e-a4ba-522d-8ba9-f61c7597492b",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "domain: theowo.club",
+   "pattern": "[domain-name:value = 'theowo.club']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--08496c3c-5b7b-5846-bfaa-e52eb59914db",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--b7db978e-a4ba-522d-8ba9-f61c7597492b",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--45b39a95-2595-577b-aaa0-48bbe21a9937",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "domain: wpvortex-mod.com",
+   "pattern": "[domain-name:value = 'wpvortex-mod.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--7f4dbc3a-a268-57fb-b770-3960632a7557",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--45b39a95-2595-577b-aaa0-48bbe21a9937",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2c72ab45-b55f-52d6-8ee0-7ea207377199",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "url: https://a.plerdy.com/public/js/click/main.js",
+   "pattern": "[url:value = 'https://a.plerdy.com/public/js/click/main.js']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--f8eaabc2-2eed-5068-95f5-69a590b77cdb",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--2c72ab45-b55f-52d6-8ee0-7ea207377199",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d74c271c-0800-5626-9b12-50357de0bc0e",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "url: https://ad.starx-net.com/api/",
+   "pattern": "[url:value = 'https://ad.starx-net.com/api/']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--1c41aa94-fa1e-5bf8-a7ef-7514440fb793",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--d74c271c-0800-5626-9b12-50357de0bc0e",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7528e02a-c236-5e18-941d-c9519af73ad8",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "url: https://ad.starx-net.com:8881/telemetry/v12",
+   "pattern": "[url:value = 'https://ad.starx-net.com:8881/telemetry/v12']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--4078a6df-1ca3-5c87-9353-715b78be8dc2",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--7528e02a-c236-5e18-941d-c9519af73ad8",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0d89949e-4e2d-5ccc-b33b-3cd977c98f10",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "url: https://edge-ord.clouds-stacks.com/module/5b4c8fea5cbcee273e8d830f52-temfp.js",
+   "pattern": "[url:value = 'https://edge-ord.clouds-stacks.com/module/5b4c8fea5cbcee273e8d830f52-temfp.js']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--28dd8483-e864-5ef2-9656-7fa008b08d86",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--0d89949e-4e2d-5ccc-b33b-3cd977c98f10",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--479ff61c-62b4-516f-a5cd-efd0cf9cf7d0",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "url: https://static.flux-telemetry.com/api/uGmlx2pmMHU1jq7wZU2QWgeC28vbXalf/v1",
+   "pattern": "[url:value = 'https://static.flux-telemetry.com/api/uGmlx2pmMHU1jq7wZU2QWgeC28vbXalf/v1']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--0e2256f4-f691-50a9-bdf8-80553d85fdb3",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--479ff61c-62b4-516f-a5cd-efd0cf9cf7d0",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--10f64f8d-211e-5d29-8e64-59ac077b2a8a",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "url: https://static.flux-telemetry.com/module/5b4c8fea5cbcee273e8d830f52-temfp.js",
+   "pattern": "[url:value = 'https://static.flux-telemetry.com/module/5b4c8fea5cbcee273e8d830f52-temfp.js']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--4fbb26bd-7363-5ad7-ba12-2963f54f0697",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--10f64f8d-211e-5d29-8e64-59ac077b2a8a",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a5f2be60-0724-5d54-a735-0656ed99a831",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "sha256: 06c17b31d36838f3d29044784aa047d5c2d9174d3356c1211cf25f9df677445f",
+   "pattern": "[file:hashes.'SHA-256' = '06c17b31d36838f3d29044784aa047d5c2d9174d3356c1211cf25f9df677445f']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--fd51a208-f8f3-50cb-a7c7-c8ed61663ae6",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--a5f2be60-0724-5d54-a735-0656ed99a831",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--aff98cbf-0fa0-5499-a427-2c76bfa41682",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "sha256: 183d62d682aea8018491c8559544e8d6a9ab0e1abd05ecbb6c97daa4f438d2b8",
+   "pattern": "[file:hashes.'SHA-256' = '183d62d682aea8018491c8559544e8d6a9ab0e1abd05ecbb6c97daa4f438d2b8']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--3887305d-b65c-5d15-abea-6f4a0c358bd3",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--aff98cbf-0fa0-5499-a427-2c76bfa41682",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--85d5bc10-5716-52e6-a399-df166c2f15d4",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "sha256: 29d283ebd08d0cd3b2e6f4a67718d3d6e7a6be01d0613d716bce218dba57a928",
+   "pattern": "[file:hashes.'SHA-256' = '29d283ebd08d0cd3b2e6f4a67718d3d6e7a6be01d0613d716bce218dba57a928']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--eb6c7c40-50a3-5e1b-9b10-46f80548e963",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--85d5bc10-5716-52e6-a399-df166c2f15d4",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c5cef0a0-e624-504b-b862-f16179f44934",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "sha256: 2ffb35e3f9e55286a930fb887e73764a913166648135fe0ca7551736d97d7bfa",
+   "pattern": "[file:hashes.'SHA-256' = '2ffb35e3f9e55286a930fb887e73764a913166648135fe0ca7551736d97d7bfa']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--506d7dc0-8efb-5494-b2b7-3f944bef7c28",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c5cef0a0-e624-504b-b862-f16179f44934",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--94e11453-5153-5de2-ba76-90fc2aaa3c0a",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "sha256: 35c0cd19a7334b544c193e392bcd9a8f1d1f43cf6b61be5bf1d9e35537aff2ef",
+   "pattern": "[file:hashes.'SHA-256' = '35c0cd19a7334b544c193e392bcd9a8f1d1f43cf6b61be5bf1d9e35537aff2ef']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--ff474943-11e8-55e5-8272-b16120112b26",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--94e11453-5153-5de2-ba76-90fc2aaa3c0a",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--045f5128-6aab-52e5-a8d5-32383d179203",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "sha256: 387a7fb768db1350a9788d9704e7a72abe07152734e0ff026af72b417e36268c",
+   "pattern": "[file:hashes.'SHA-256' = '387a7fb768db1350a9788d9704e7a72abe07152734e0ff026af72b417e36268c']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--ecad213f-c4df-5474-af54-339097e03c33",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--045f5128-6aab-52e5-a8d5-32383d179203",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8184cebc-f3ab-5602-a7eb-353e19fdeeea",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "sha256: 41e6fd33a30d36dabff9ea408d9766a6583edcc107968f6dc1499f2586381967",
+   "pattern": "[file:hashes.'SHA-256' = '41e6fd33a30d36dabff9ea408d9766a6583edcc107968f6dc1499f2586381967']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--cfbad95b-2bf4-5d11-8d1c-6f5ef125f3a8",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--8184cebc-f3ab-5602-a7eb-353e19fdeeea",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c07d8a1d-e360-5c93-a89f-ffa24ba988d9",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "sha256: 621112712ec515e8791129c62feda8fff6654a0116882401609503cacc08054a",
+   "pattern": "[file:hashes.'SHA-256' = '621112712ec515e8791129c62feda8fff6654a0116882401609503cacc08054a']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--915e30e8-d983-5874-a53d-c88805cc8c02",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c07d8a1d-e360-5c93-a89f-ffa24ba988d9",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--05354c0b-e04b-5bcd-a8b4-1f7a3dd150a7",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "sha256: 69b6cb327a4d5da99399718f6a66f84de69f89425b0a31f2dcee0682f811596f",
+   "pattern": "[file:hashes.'SHA-256' = '69b6cb327a4d5da99399718f6a66f84de69f89425b0a31f2dcee0682f811596f']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--a3ac8163-5c05-5f22-9ef3-55959a4354a7",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--05354c0b-e04b-5bcd-a8b4-1f7a3dd150a7",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0e9b86fa-c4ee-5d73-9af3-db11218b1fa9",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "sha256: a7d2493df00565c21587b0cad2a9fe7ca1e5590acf796da6e499be0ffde44cc3",
+   "pattern": "[file:hashes.'SHA-256' = 'a7d2493df00565c21587b0cad2a9fe7ca1e5590acf796da6e499be0ffde44cc3']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--1c894e79-eed4-5cbd-a913-03ef4497cc00",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--0e9b86fa-c4ee-5d73-9af3-db11218b1fa9",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--456c2ffe-f17e-57f3-8840-aa4ff6c9a03b",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "sha256: ae3241d96cc2d99538c7aff60f382cc8dac13859bcbea3ee84992d24d22a8108",
+   "pattern": "[file:hashes.'SHA-256' = 'ae3241d96cc2d99538c7aff60f382cc8dac13859bcbea3ee84992d24d22a8108']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--039d23a5-8a76-5ebc-8dc1-e7f2dfac6491",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--456c2ffe-f17e-57f3-8840-aa4ff6c9a03b",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--645116cb-1132-5630-bf53-25901f59e98b",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "sha256: bee3e014e3df87ddce0250b0985b87f6868a427a7b650a74b7ffedb9d57f3088",
+   "pattern": "[file:hashes.'SHA-256' = 'bee3e014e3df87ddce0250b0985b87f6868a427a7b650a74b7ffedb9d57f3088']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--0ceb3277-f3b9-594d-91b5-ac06bbefde77",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--645116cb-1132-5630-bf53-25901f59e98b",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8e81140b-8cc4-5d37-b098-ed7889028a72",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "sha256: c170fda024183645c0aa681149304e50506509c3498bb6b9a5f5ced6aa73e5fa",
+   "pattern": "[file:hashes.'SHA-256' = 'c170fda024183645c0aa681149304e50506509c3498bb6b9a5f5ced6aa73e5fa']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-04T17:33:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--4ac8c232-b8fb-5e39-aa50-d3a3b896385e",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--8e81140b-8cc4-5d37-b098-ed7889028a72",
+   "target_ref": "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--9380bb13-09e0-57d1-b35a-3456666c322d",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "CVE-2024-27808",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2024-27808"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--c48aa7fa-d44d-5caf-8750-ab0236c5a2bd",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "CVE-2024-27833",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2024-27833"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--3bded0a5-faf3-529a-825e-fc326749aff2",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "CVE-2025-24201",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2025-24201"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--26a575a3-7092-5453-82b0-44c8d35cff14",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "CVE-2025-31277",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2025-31277"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--cce89343-7584-5cf6-8038-5738d472efd7",
+   "created": "2026-11-04T17:33:00.000Z",
+   "modified": "2026-11-04T17:33:00.000Z",
+   "name": "Poisoned Source: APT29 Watering Holes Targets Mobile Devices",
+   "published": "2026-11-04T17:33:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Sekoia TDR rapporterer aktivitet knyttet til Russland: APT29 (Russland, SVR). Relevansområder for oss: leverandørkjede og it-tjenester, norden og europa, nettverksutstyr og edge. Det er trukket ut 25 nettverksindikatorer og 13 filhasher. Sårbarheter som nevnes: CVE-2024-27808, CVE-2024-27833, CVE-2024-27834, CVE-2025-14174, CVE-2025-24201, CVE-2025-27038.",
+   "labels": [
+    "prioritet:høy",
+    "land:russia"
+   ],
+   "object_refs": [
+    "intrusion-set--b566f24d-0ba5-5ebd-a182-4f72c3374e5c",
+    "indicator--2d209376-069b-5e40-949e-3799ef3ba227",
+    "relationship--d30de903-5665-54dd-8f53-09e1d2969f76",
+    "indicator--97543c3a-e6e6-54ab-94e2-13e5de640b44",
+    "relationship--f4ca5676-ec24-580b-8860-a790275405c2",
+    "indicator--c0a6043c-4a25-5349-abc3-fe6fd4bb3f64",
+    "relationship--16e578a9-f93c-5616-b543-7cb716a83d7b",
+    "indicator--650ab9f2-4dcd-52e7-bb3c-85dbbb00befc",
+    "relationship--c61627fa-a9ef-5a51-a7e5-0f264f9ab38b",
+    "indicator--4b90cbdf-ce16-509f-9630-842c1882e0f3",
+    "relationship--613ed479-171d-5342-a55e-ce9dcfd369c5",
+    "indicator--1b338af0-b0dd-5dea-948e-52dad86c143e",
+    "relationship--5bc6fb81-da8e-58b7-ae62-b3ba61ae78ff",
+    "indicator--c61db5db-d543-5103-81aa-2a0615808c52",
+    "relationship--97d6572b-a2ce-5f39-bf98-6e9ffac8e315",
+    "indicator--bb89367e-3057-5c83-98aa-1e7ac4a3f023",
+    "relationship--f0c9cd27-b834-5a52-95a4-a0858a3e752b",
+    "indicator--904f91e7-38d6-58a6-ac96-32175c07c84a",
+    "relationship--04fe1aba-e54f-5d44-8493-9d1b12a53280",
+    "indicator--41c125e2-d4a2-53c9-be78-834624b98f72",
+    "relationship--c86187a5-81eb-5899-976f-2cc9defa099b",
+    "indicator--cafacbd8-770a-55ae-8a72-029c88bad77b",
+    "relationship--a521e60c-2068-52e6-bf38-1e764a578d1c",
+    "indicator--dcc4eae1-793b-5e3a-a5d3-b164442f40c4",
+    "relationship--5cece769-01bb-5860-935f-708b283eb760",
+    "indicator--91cd0c4d-a76d-582d-bbdb-8b5e2824b2db",
+    "relationship--4878a61b-0939-5f00-944d-0e169473eb8b",
+    "indicator--4e4cef55-cd34-5fd8-9ba3-b824fe9a7b77",
+    "relationship--57308dca-1d1a-5cf6-bac6-7b944dcc1e89",
+    "indicator--b39d47b3-94a6-5db6-b957-7a2ae6055ad4",
+    "relationship--23b0211a-4e7b-53d2-95de-433c70873686",
+    "indicator--ab164588-4297-592d-af63-7174b3a706d0",
+    "relationship--5d1cf581-24b3-5062-a5d6-c8de19d97818",
+    "indicator--62dcaa73-0326-58e9-8d53-d384deddf356",
+    "relationship--660d6d81-e290-5b3f-9fe9-aaa17c4fa351",
+    "indicator--b7db978e-a4ba-522d-8ba9-f61c7597492b",
+    "relationship--08496c3c-5b7b-5846-bfaa-e52eb59914db",
+    "indicator--45b39a95-2595-577b-aaa0-48bbe21a9937",
+    "relationship--7f4dbc3a-a268-57fb-b770-3960632a7557",
+    "indicator--2c72ab45-b55f-52d6-8ee0-7ea207377199",
+    "relationship--f8eaabc2-2eed-5068-95f5-69a590b77cdb",
+    "indicator--d74c271c-0800-5626-9b12-50357de0bc0e",
+    "relationship--1c41aa94-fa1e-5bf8-a7ef-7514440fb793",
+    "indicator--7528e02a-c236-5e18-941d-c9519af73ad8",
+    "relationship--4078a6df-1ca3-5c87-9353-715b78be8dc2",
+    "indicator--0d89949e-4e2d-5ccc-b33b-3cd977c98f10",
+    "relationship--28dd8483-e864-5ef2-9656-7fa008b08d86",
+    "indicator--479ff61c-62b4-516f-a5cd-efd0cf9cf7d0",
+    "relationship--0e2256f4-f691-50a9-bdf8-80553d85fdb3",
+    "indicator--10f64f8d-211e-5d29-8e64-59ac077b2a8a",
+    "relationship--4fbb26bd-7363-5ad7-ba12-2963f54f0697",
+    "indicator--a5f2be60-0724-5d54-a735-0656ed99a831",
+    "relationship--fd51a208-f8f3-50cb-a7c7-c8ed61663ae6",
+    "indicator--aff98cbf-0fa0-5499-a427-2c76bfa41682",
+    "relationship--3887305d-b65c-5d15-abea-6f4a0c358bd3",
+    "indicator--85d5bc10-5716-52e6-a399-df166c2f15d4",
+    "relationship--eb6c7c40-50a3-5e1b-9b10-46f80548e963",
+    "indicator--c5cef0a0-e624-504b-b862-f16179f44934",
+    "relationship--506d7dc0-8efb-5494-b2b7-3f944bef7c28",
+    "indicator--94e11453-5153-5de2-ba76-90fc2aaa3c0a",
+    "relationship--ff474943-11e8-55e5-8272-b16120112b26",
+    "indicator--045f5128-6aab-52e5-a8d5-32383d179203",
+    "relationship--ecad213f-c4df-5474-af54-339097e03c33",
+    "indicator--8184cebc-f3ab-5602-a7eb-353e19fdeeea",
+    "relationship--cfbad95b-2bf4-5d11-8d1c-6f5ef125f3a8",
+    "indicator--c07d8a1d-e360-5c93-a89f-ffa24ba988d9",
+    "relationship--915e30e8-d983-5874-a53d-c88805cc8c02",
+    "indicator--05354c0b-e04b-5bcd-a8b4-1f7a3dd150a7",
+    "relationship--a3ac8163-5c05-5f22-9ef3-55959a4354a7",
+    "indicator--0e9b86fa-c4ee-5d73-9af3-db11218b1fa9",
+    "relationship--1c894e79-eed4-5cbd-a913-03ef4497cc00",
+    "indicator--456c2ffe-f17e-57f3-8840-aa4ff6c9a03b",
+    "relationship--039d23a5-8a76-5ebc-8dc1-e7f2dfac6491",
+    "indicator--645116cb-1132-5630-bf53-25901f59e98b",
+    "relationship--0ceb3277-f3b9-594d-91b5-ac06bbefde77",
+    "indicator--8e81140b-8cc4-5d37-b098-ed7889028a72",
+    "relationship--4ac8c232-b8fb-5e39-aa50-d3a3b896385e",
+    "vulnerability--9380bb13-09e0-57d1-b35a-3456666c322d",
+    "vulnerability--c48aa7fa-d44d-5caf-8750-ab0236c5a2bd",
+    "vulnerability--5ee67794-6b04-5982-a33e-0af8511d3720",
+    "vulnerability--204942d2-7a20-5a00-aae2-9c7e6d78dcc6",
+    "vulnerability--3bded0a5-faf3-529a-825e-fc326749aff2",
+    "vulnerability--0cae1a1a-53f0-5ccb-928f-fee1354bee8a",
+    "vulnerability--26a575a3-7092-5453-82b0-44c8d35cff14",
+    "vulnerability--73dbfa84-28fc-524d-b827-44c63a5dd109",
+    "vulnerability--3c5b9ee8-cd0b-58b0-a6a9-51ddaa89d3b5",
+    "vulnerability--2dc6f523-488a-5d9b-ae7f-8bc791687705",
+    "vulnerability--111aeeea-3cd0-5994-88a1-e9a8b599a9d2",
+    "vulnerability--0ef85156-b455-5d90-a9d7-9bbf2a66ae11"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"
+    }
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
    "id": "intrusion-set--91ff2c27-4982-5f8d-b104-d9b0ba09b895",
    "created": "2026-11-04T09:55:00.000Z",
    "modified": "2026-11-04T09:55:00.000Z",
@@ -8046,21 +11314,6 @@
    "source_ref": "indicator--4607bf7e-e099-5242-a8b5-6041248e29e6",
    "target_ref": "intrusion-set--91ff2c27-4982-5f8d-b104-d9b0ba09b895",
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-  },
-  {
-   "type": "vulnerability",
-   "spec_version": "2.1",
-   "id": "vulnerability--807a2a79-32df-57b2-a88e-fcbec613104a",
-   "created": "2026-11-04T09:55:00.000Z",
-   "modified": "2026-11-04T09:55:00.000Z",
-   "name": "CVE-2026-120422",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "cve",
-     "external_id": "CVE-2026-120422"
-    }
-   ]
   },
   {
    "type": "report",

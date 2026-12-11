@@ -1,0 +1,679 @@
+{
+ "id": "bd3eefd83606",
+ "url": "https://www.recordedfuture.com/blog/november-2026-cve-landscape",
+ "title": "November 2026 CVE Landscape",
+ "source_id": "recorded-future",
+ "source_name": "Recorded Future Insikt Group",
+ "source_kind": "vendor",
+ "source_tier": 2,
+ "published": "2026-12-09T00:00:00Z",
+ "first_seen": "2026-12-11T14:08:55Z",
+ "feed_excerpt": "In November 2026, Insikt Group® identified 85 high-impact vulnerabilities that should be prioritized for remediation, 62 of which had a Very Critical Recorded Future Risk Score. This represents a 4% increase from last month.",
+ "attribution": {
+  "state_score": 6.0,
+  "countries": [
+   "russia",
+   "china"
+  ],
+  "primary_actors": [],
+  "actors": [
+   {
+    "name": "APT29",
+    "country": "russia",
+    "sponsor": "SVR",
+    "telecom_focus": false,
+    "mentions": 1,
+    "matched": [
+     "APT29"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [
+   {
+    "name": "ARMORY CASTLE",
+    "country": "china",
+    "vendor": "Google GTIG",
+    "mentions": 1,
+    "in_title": false
+   }
+  ],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 83,
+  "categories": {
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 25.2,
+    "keywords": [
+     "firewall",
+     "Juniper",
+     "Ivanti",
+     "Connect Secure",
+     "Citrix",
+     "NetScaler",
+     "SonicWall"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 16.8,
+    "keywords": [
+     "Exchange Server",
+     "VMware",
+     "ESXi",
+     "vCenter"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 18.0,
+    "keywords": [
+     "zero-day",
+     "zero day",
+     "actively exploited",
+     "KEV",
+     "remote code execution",
+     "authentication bypass",
+     "wiper"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "Europe"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [
+  {
+   "type": "cve",
+   "value": "CVE-2020-1472",
+   "confidence": "high",
+   "origin": "article",
+   "context": "fore testing. # Vulnerability Risk Score Vendor/Product KEV RCE PoC 1 CVE-2020-1472 99 Microsoft Windows Server ✓ 2 CVE-2021-26855 99 Microsoft Exchange"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2021-21972",
+   "confidence": "high",
+   "origin": "article",
+   "context": "CVE-2026-3910 89 Google Chrome ✓ ✓ 63 CVE-2026-72898 89 Metabase ✓ 64 CVE-2021-21972 79 VMware vCenter Server ✓ ✓ 65 CVE-2021-34473 79 Microsoft Exchange"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2021-26855",
+   "confidence": "high",
+   "origin": "article",
+   "context": "r/Product KEV RCE PoC 1 CVE-2020-1472 99 Microsoft Windows Server ✓ 2 CVE-2021-26855 99 Microsoft Exchange Server ✓ ✓ 3 CVE-2023-25914 99 Danfoss AK-SM 80"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2021-34473",
+   "confidence": "high",
+   "origin": "article",
+   "context": "72898 89 Metabase ✓ 64 CVE-2021-21972 79 VMware vCenter Server ✓ ✓ 65 CVE-2021-34473 79 Microsoft Exchange Server ✓ ✓ 66 CVE-2021-35394 79 Realtek Jungle"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2021-35394",
+   "confidence": "high",
+   "origin": "article",
+   "context": "nter Server ✓ ✓ 65 CVE-2021-34473 79 Microsoft Exchange Server ✓ ✓ 66 CVE-2021-35394 79 Realtek Jungle SDK ✓ 67 CVE-2021-42235 79 osTicket 68 CVE-2023-340"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2021-42235",
+   "confidence": "high",
+   "origin": "article",
+   "context": "soft Exchange Server ✓ ✓ 66 CVE-2021-35394 79 Realtek Jungle SDK ✓ 67 CVE-2021-42235 79 osTicket 68 CVE-2023-34048 79 VMware vCenter Server ✓ 69 CVE-2023-"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2023-25914",
+   "confidence": "high",
+   "origin": "article",
+   "context": "Windows Server ✓ 2 CVE-2021-26855 99 Microsoft Exchange Server ✓ ✓ 3 CVE-2023-25914 99 Danfoss AK-SM 800A ✓ 4 CVE-2023-25915 99 Danfoss AK-SM 800A ✓ ✓ 5"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2023-25915",
+   "confidence": "high",
+   "origin": "article",
+   "context": "rosoft Exchange Server ✓ ✓ 3 CVE-2023-25914 99 Danfoss AK-SM 800A ✓ 4 CVE-2023-25915 99 Danfoss AK-SM 800A ✓ ✓ 5 CVE-2024-10441 99 Synology DiskStation Ma"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2023-34048",
+   "confidence": "high",
+   "origin": "article",
+   "context": "E-2021-35394 79 Realtek Jungle SDK ✓ 67 CVE-2021-42235 79 osTicket 68 CVE-2023-34048 79 VMware vCenter Server ✓ 69 CVE-2023-4966 79 Citrix NetScaler ✓ 70"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2023-4966",
+   "confidence": "high",
+   "origin": "article",
+   "context": "021-42235 79 osTicket 68 CVE-2023-34048 79 VMware vCenter Server ✓ 69 CVE-2023-4966 79 Citrix NetScaler ✓ 70 CVE-2024-21893 79 Ivanti Connect Secure ✓ 71"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2024-10441",
+   "confidence": "high",
+   "origin": "article",
+   "context": "99 Danfoss AK-SM 800A ✓ 4 CVE-2023-25915 99 Danfoss AK-SM 800A ✓ ✓ 5 CVE-2024-10441 99 Synology DiskStation Manager ✓ ✓ ✓ 6 CVE-2024-27834 99 Apple WebKi"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2024-21893",
+   "confidence": "high",
+   "origin": "article",
+   "context": "79 VMware vCenter Server ✓ 69 CVE-2023-4966 79 Citrix NetScaler ✓ 70 CVE-2024-21893 79 Ivanti Connect Secure ✓ 71 CVE-2024-36401 79 GeoServer ✓ ✓ 72 CVE-"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2024-27834",
+   "confidence": "high",
+   "origin": "article",
+   "context": "-SM 800A ✓ ✓ 5 CVE-2024-10441 99 Synology DiskStation Manager ✓ ✓ ✓ 6 CVE-2024-27834 99 Apple WebKit ✓ 7 CVE-2025-41450 99 Danfoss AK-SM 800A ✓ ✓ 8 CVE-20"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2024-36401",
+   "confidence": "high",
+   "origin": "article",
+   "context": "79 Citrix NetScaler ✓ 70 CVE-2024-21893 79 Ivanti Connect Secure ✓ 71 CVE-2024-36401 79 GeoServer ✓ ✓ 72 CVE-2026-107441 79 Zyxel GS1900 ✓ 73 CVE-2026-120"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-14174",
+   "confidence": "high",
+   "origin": "article",
+   "context": "-2026-90436 99 Apache Axis ✓ ✓ ✓ 52 CVE-2026-90817 99 REDCap ✓ ✓ ✓ 53 CVE-2025-14174 89 Apple WebKit ✓ 54 CVE-2025-27038 89 Qualcomm Snapdragon (Adreno) 5"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-27038",
+   "confidence": "high",
+   "origin": "article",
+   "context": "CVE-2026-90817 99 REDCap ✓ ✓ ✓ 53 CVE-2025-14174 89 Apple WebKit ✓ 54 CVE-2025-27038 89 Qualcomm Snapdragon (Adreno) 55 CVE-2025-43510 89 Apple iOS / iPad"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-41450",
+   "confidence": "high",
+   "origin": "article",
+   "context": "nology DiskStation Manager ✓ ✓ ✓ 6 CVE-2024-27834 99 Apple WebKit ✓ 7 CVE-2025-41450 99 Danfoss AK-SM 800A ✓ ✓ 8 CVE-2025-42884 99 SAP NetWeaver Enterpris"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-42884",
+   "confidence": "high",
+   "origin": "article",
+   "context": "-27834 99 Apple WebKit ✓ 7 CVE-2025-41450 99 Danfoss AK-SM 800A ✓ ✓ 8 CVE-2025-42884 99 SAP NetWeaver Enterprise Portal ✓ 9 CVE-2026-102895 99 GPUStack ✓"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-43510",
+   "confidence": "high",
+   "origin": "article",
+   "context": "9 Apple WebKit ✓ 54 CVE-2025-27038 89 Qualcomm Snapdragon (Adreno) 55 CVE-2025-43510 89 Apple iOS / iPadOS ✓ 56 CVE-2025-43520 89 Apple iOS / iPadOS ✓ 57"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-43520",
+   "confidence": "high",
+   "origin": "article",
+   "context": "comm Snapdragon (Adreno) 55 CVE-2025-43510 89 Apple iOS / iPadOS ✓ 56 CVE-2025-43520 89 Apple iOS / iPadOS ✓ 57 CVE-2025-43529 89 Apple WebKit ✓ ✓ 58 CVE-"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-43529",
+   "confidence": "high",
+   "origin": "article",
+   "context": "89 Apple iOS / iPadOS ✓ 56 CVE-2025-43520 89 Apple iOS / iPadOS ✓ 57 CVE-2025-43529 89 Apple WebKit ✓ ✓ 58 CVE-2025-5777 89 Citrix NetScaler ✓ 59 CVE-202"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-5777",
+   "confidence": "high",
+   "origin": "article",
+   "context": "3520 89 Apple iOS / iPadOS ✓ 57 CVE-2025-43529 89 Apple WebKit ✓ ✓ 58 CVE-2025-5777 89 Citrix NetScaler ✓ 59 CVE-2026-129514 89 Hex package registry ✓ 60"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-102489",
+   "confidence": "high",
+   "origin": "article",
+   "context": "nd CVE-2026-82329 (JFrog Artifactory), all featured in September, and CVE-2026-102489 (Zammad), featured in October. These templates and additional recomme"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-102895",
+   "confidence": "high",
+   "origin": "article",
+   "context": "K-SM 800A ✓ ✓ 8 CVE-2025-42884 99 SAP NetWeaver Enterprise Portal ✓ 9 CVE-2026-102895 99 GPUStack ✓ ✓ ✓ 10 CVE-2026-103406 99 Juniper Session Smart Conduct"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-103406",
+   "confidence": "high",
+   "origin": "article",
+   "context": "NetWeaver Enterprise Portal ✓ 9 CVE-2026-102895 99 GPUStack ✓ ✓ ✓ 10 CVE-2026-103406 99 Juniper Session Smart Conductor ✓ ✓ 11 CVE-2026-109618 99 PHP ✓ ✓"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-107441",
+   "confidence": "high",
+   "origin": "article",
+   "context": "1893 79 Ivanti Connect Secure ✓ 71 CVE-2024-36401 79 GeoServer ✓ ✓ 72 CVE-2026-107441 79 Zyxel GS1900 ✓ 73 CVE-2026-120422 79 Sogou Input Method ✓ 74 CVE-2"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-109618",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ck ✓ ✓ ✓ 10 CVE-2026-103406 99 Juniper Session Smart Conductor ✓ ✓ 11 CVE-2026-109618 99 PHP ✓ ✓ 12 CVE-2026-109619 99 PHP ✓ ✓ 13 CVE-2026-111560 99 Barrac"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-109619",
+   "confidence": "high",
+   "origin": "article",
+   "context": "Juniper Session Smart Conductor ✓ ✓ 11 CVE-2026-109618 99 PHP ✓ ✓ 12 CVE-2026-109619 99 PHP ✓ ✓ 13 CVE-2026-111560 99 Barracuda appliances ✓ ✓ ✓ 14 CVE-20"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-111560",
+   "confidence": "high",
+   "origin": "article",
+   "context": "or ✓ ✓ 11 CVE-2026-109618 99 PHP ✓ ✓ 12 CVE-2026-109619 99 PHP ✓ ✓ 13 CVE-2026-111560 99 Barracuda appliances ✓ ✓ ✓ 14 CVE-2026-111793 99 Openwave Webtop M"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-111793",
+   "confidence": "high",
+   "origin": "article",
+   "context": "109619 99 PHP ✓ ✓ 13 CVE-2026-111560 99 Barracuda appliances ✓ ✓ ✓ 14 CVE-2026-111793 99 Openwave Webtop Media Transcoder ✓ 15 CVE-2026-114713 99 UnrealIRC"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-114713",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ces ✓ ✓ ✓ 14 CVE-2026-111793 99 Openwave Webtop Media Transcoder ✓ 15 CVE-2026-114713 99 UnrealIRCd ✓ ✓ ✓ 16 CVE-2026-114938 99 OpenJDK / Oracle Java SE ✓"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-114938",
+   "confidence": "high",
+   "origin": "article",
+   "context": "pplications and servers with nineteen. November reporting highlighted CVE-2026-114938 (OpenJDK / Oracle Java SE), known as Java4Shell. Researchers demonstr"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-115731",
+   "confidence": "high",
+   "origin": "article",
+   "context": "UnrealIRCd ✓ ✓ ✓ 16 CVE-2026-114938 99 OpenJDK / Oracle Java SE ✓ 17 CVE-2026-115731 99 Perforce Puppet Enterprise ✓ ✓ 18 CVE-2026-116606 99 Barracuda Ema"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-116606",
+   "confidence": "high",
+   "origin": "article",
+   "context": "cle Java SE ✓ 17 CVE-2026-115731 99 Perforce Puppet Enterprise ✓ ✓ 18 CVE-2026-116606 99 Barracuda Email Security Gateway ✓ ✓ 19 CVE-2026-116779 99 SignalW"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-116779",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ise ✓ ✓ 18 CVE-2026-116606 99 Barracuda Email Security Gateway ✓ ✓ 19 CVE-2026-116779 99 SignalWire FreeSWITCH ✓ ✓ ✓ 20 CVE-2026-119977 99 WordPress ✓ ✓ ✓"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-119977",
+   "confidence": "high",
+   "origin": "article",
+   "context": "rity Gateway ✓ ✓ 19 CVE-2026-116779 99 SignalWire FreeSWITCH ✓ ✓ ✓ 20 CVE-2026-119977 99 WordPress ✓ ✓ ✓ 21 CVE-2026-120705 99 GeoServer ✓ ✓ 22 CVE-2026-12"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-120422",
+   "confidence": "high",
+   "origin": "article",
+   "context": "E-2024-36401 79 GeoServer ✓ ✓ 72 CVE-2026-107441 79 Zyxel GS1900 ✓ 73 CVE-2026-120422 79 Sogou Input Method ✓ 74 CVE-2026-125812 79 WP Rocket ✓ 75 CVE-2026"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-120705",
+   "confidence": "high",
+   "origin": "article",
+   "context": "SignalWire FreeSWITCH ✓ ✓ ✓ 20 CVE-2026-119977 99 WordPress ✓ ✓ ✓ 21 CVE-2026-120705 99 GeoServer ✓ ✓ 22 CVE-2026-123039 99 Check Point Gaia OS ✓ ✓ ✓ 23 C"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-123039",
+   "confidence": "high",
+   "origin": "article",
+   "context": "2026-119977 99 WordPress ✓ ✓ ✓ 21 CVE-2026-120705 99 GeoServer ✓ ✓ 22 CVE-2026-123039 99 Check Point Gaia OS ✓ ✓ ✓ 23 CVE-2026-123158 99 OpenSSH ✓ ✓ 24 CVE"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-123158",
+   "confidence": "high",
+   "origin": "article",
+   "context": "5 99 GeoServer ✓ ✓ 22 CVE-2026-123039 99 Check Point Gaia OS ✓ ✓ ✓ 23 CVE-2026-123158 99 OpenSSH ✓ ✓ 24 CVE-2026-123218 99 IBM Aspera Faspex ✓ 25 CVE-2026-"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-123218",
+   "confidence": "high",
+   "origin": "article",
+   "context": "039 99 Check Point Gaia OS ✓ ✓ ✓ 23 CVE-2026-123158 99 OpenSSH ✓ ✓ 24 CVE-2026-123218 99 IBM Aspera Faspex ✓ 25 CVE-2026-123890 99 VMware vCenter Server ✓"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-123890",
+   "confidence": "high",
+   "origin": "article",
+   "context": "26-123158 99 OpenSSH ✓ ✓ 24 CVE-2026-123218 99 IBM Aspera Faspex ✓ 25 CVE-2026-123890 99 VMware vCenter Server ✓ ✓ 26 CVE-2026-124194 99 Microsoft Outlook"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-124194",
+   "confidence": "high",
+   "origin": "article",
+   "context": "BM Aspera Faspex ✓ 25 CVE-2026-123890 99 VMware vCenter Server ✓ ✓ 26 CVE-2026-124194 99 Microsoft Outlook ✓ 27 CVE-2026-125160 99 TYPO3 CMS ✓ 28 CVE-2026-"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-125160",
+   "confidence": "high",
+   "origin": "article",
+   "context": "Mware vCenter Server ✓ ✓ 26 CVE-2026-124194 99 Microsoft Outlook ✓ 27 CVE-2026-125160 99 TYPO3 CMS ✓ 28 CVE-2026-125350 99 Google Chrome ✓ ✓ ✓ 29 CVE-2026-"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-125350",
+   "confidence": "high",
+   "origin": "article",
+   "context": "26-124194 99 Microsoft Outlook ✓ 27 CVE-2026-125160 99 TYPO3 CMS ✓ 28 CVE-2026-125350 99 Google Chrome ✓ ✓ ✓ 29 CVE-2026-129243 99 GeoServer ✓ ✓ 30 CVE-202"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-125812",
+   "confidence": "high",
+   "origin": "article",
+   "context": "07441 79 Zyxel GS1900 ✓ 73 CVE-2026-120422 79 Sogou Input Method ✓ 74 CVE-2026-125812 79 WP Rocket ✓ 75 CVE-2026-133555 77 DBConnection ✓ Table 1: List of"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-129243",
+   "confidence": "high",
+   "origin": "article",
+   "context": "26-125160 99 TYPO3 CMS ✓ 28 CVE-2026-125350 99 Google Chrome ✓ ✓ ✓ 29 CVE-2026-129243 99 GeoServer ✓ ✓ 30 CVE-2026-129448 99 Apache Roller ✓ ✓ ✓ 31 CVE-202"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-129448",
+   "confidence": "high",
+   "origin": "article",
+   "context": "-125350 99 Google Chrome ✓ ✓ ✓ 29 CVE-2026-129243 99 GeoServer ✓ ✓ 30 CVE-2026-129448 99 Apache Roller ✓ ✓ ✓ 31 CVE-2026-131914 99 Idunno.AntiCsrf ✓ ✓ ✓ 32"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-129514",
+   "confidence": "high",
+   "origin": "article",
+   "context": "5-43529 89 Apple WebKit ✓ ✓ 58 CVE-2025-5777 89 Citrix NetScaler ✓ 59 CVE-2026-129514 89 Hex package registry ✓ 60 CVE-2026-16232 89 Check Point SmartConso"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-131914",
+   "confidence": "high",
+   "origin": "article",
+   "context": "-129243 99 GeoServer ✓ ✓ 30 CVE-2026-129448 99 Apache Roller ✓ ✓ ✓ 31 CVE-2026-131914 99 Idunno.AntiCsrf ✓ ✓ ✓ 32 CVE-2026-132165 99 Drupal ✓ ✓ 33 CVE-2026"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-132165",
+   "confidence": "high",
+   "origin": "article",
+   "context": "99 Apache Roller ✓ ✓ ✓ 31 CVE-2026-131914 99 Idunno.AntiCsrf ✓ ✓ ✓ 32 CVE-2026-132165 99 Drupal ✓ ✓ 33 CVE-2026-132224 99 Optimizely Web Experimentation ✓"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-132224",
+   "confidence": "high",
+   "origin": "article",
+   "context": "6-131914 99 Idunno.AntiCsrf ✓ ✓ ✓ 32 CVE-2026-132165 99 Drupal ✓ ✓ 33 CVE-2026-132224 99 Optimizely Web Experimentation ✓ 34 CVE-2026-133275 99 Mitel MiCol"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-133275",
+   "confidence": "high",
+   "origin": "article",
+   "context": "Drupal ✓ ✓ 33 CVE-2026-132224 99 Optimizely Web Experimentation ✓ 34 CVE-2026-133275 99 Mitel MiCollab ✓ 35 CVE-2026-133303 99 Mitel MiCollab ✓ ✓ 36 CVE-2"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-133303",
+   "confidence": "high",
+   "origin": "article",
+   "context": "izely Web Experimentation ✓ 34 CVE-2026-133275 99 Mitel MiCollab ✓ 35 CVE-2026-133303 99 Mitel MiCollab ✓ ✓ 36 CVE-2026-133311 99 Mitel MiCollab ✓ 37 CVE-2"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-133311",
+   "confidence": "high",
+   "origin": "article",
+   "context": "33275 99 Mitel MiCollab ✓ 35 CVE-2026-133303 99 Mitel MiCollab ✓ ✓ 36 CVE-2026-133311 99 Mitel MiCollab ✓ 37 CVE-2026-133323 99 Mitel MiCollab ✓ ✓ 38 CVE-2"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-133323",
+   "confidence": "high",
+   "origin": "article",
+   "context": "33303 99 Mitel MiCollab ✓ ✓ 36 CVE-2026-133311 99 Mitel MiCollab ✓ 37 CVE-2026-133323 99 Mitel MiCollab ✓ ✓ 38 CVE-2026-133324 99 Mitel MiCollab ✓ 39 CVE-2"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-133324",
+   "confidence": "high",
+   "origin": "article",
+   "context": "33311 99 Mitel MiCollab ✓ 37 CVE-2026-133323 99 Mitel MiCollab ✓ ✓ 38 CVE-2026-133324 99 Mitel MiCollab ✓ 39 CVE-2026-133469 99 Xen Orchestra ✓ 40 CVE-2026"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-133469",
+   "confidence": "high",
+   "origin": "article",
+   "context": "33323 99 Mitel MiCollab ✓ ✓ 38 CVE-2026-133324 99 Mitel MiCollab ✓ 39 CVE-2026-133469 99 Xen Orchestra ✓ 40 CVE-2026-133968 99 MONAI Label ✓ ✓ ✓ 41 CVE-202"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-133555",
+   "confidence": "high",
+   "origin": "article",
+   "context": "6-120422 79 Sogou Input Method ✓ 74 CVE-2026-125812 79 WP Rocket ✓ 75 CVE-2026-133555 77 DBConnection ✓ Table 1: List of vulnerabilities that were actively"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-133968",
+   "confidence": "high",
+   "origin": "article",
+   "context": "g also documented Cairn agents discovering and exploiting a zero-day, CVE-2026-133968 (MONAI Label), on a university server. The KeyHunter operation used A"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-134624",
+   "confidence": "high",
+   "origin": "article",
+   "context": "-133469 99 Xen Orchestra ✓ 40 CVE-2026-133968 99 MONAI Label ✓ ✓ ✓ 41 CVE-2026-134624 99 N-able Mail Assure ✓ 42 CVE-2026-136716 99 Drupal ✓ 43 CVE-2026-19"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-136716",
+   "confidence": "high",
+   "origin": "article",
+   "context": "68 99 MONAI Label ✓ ✓ ✓ 41 CVE-2026-134624 99 N-able Mail Assure ✓ 42 CVE-2026-136716 99 Drupal ✓ 43 CVE-2026-19868 99 SonicWall SonicOS SSL-VPN ✓ 44 CVE-2"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-16232",
+   "confidence": "high",
+   "origin": "article",
+   "context": "89 Citrix NetScaler ✓ 59 CVE-2026-129514 89 Hex package registry ✓ 60 CVE-2026-16232 89 Check Point SmartConsole ✓ 61 CVE-2026-20700 89 Apple iOS / iPadOS"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-19868",
+   "confidence": "high",
+   "origin": "article",
+   "context": "2026-134624 99 N-able Mail Assure ✓ 42 CVE-2026-136716 99 Drupal ✓ 43 CVE-2026-19868 99 SonicWall SonicOS SSL-VPN ✓ 44 CVE-2026-20320 99 Cisco BroadWorks"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-20320",
+   "confidence": "high",
+   "origin": "article",
+   "context": "36716 99 Drupal ✓ 43 CVE-2026-19868 99 SonicWall SonicOS SSL-VPN ✓ 44 CVE-2026-20320 99 Cisco BroadWorks ✓ 45 CVE-2026-40217 99 LiteLLM ✓ ✓ ✓ 46 CVE-2026-"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-20700",
+   "confidence": "high",
+   "origin": "article",
+   "context": "package registry ✓ 60 CVE-2026-16232 89 Check Point SmartConsole ✓ 61 CVE-2026-20700 89 Apple iOS / iPadOS ✓ ✓ 62 CVE-2026-3910 89 Google Chrome ✓ ✓ 63 CV"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-3910",
+   "confidence": "high",
+   "origin": "article",
+   "context": "k Point SmartConsole ✓ 61 CVE-2026-20700 89 Apple iOS / iPadOS ✓ ✓ 62 CVE-2026-3910 89 Google Chrome ✓ ✓ 63 CVE-2026-72898 89 Metabase ✓ 64 CVE-2021-2197"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-40217",
+   "confidence": "high",
+   "origin": "article",
+   "context": "onicWall SonicOS SSL-VPN ✓ 44 CVE-2026-20320 99 Cisco BroadWorks ✓ 45 CVE-2026-40217 99 LiteLLM ✓ ✓ ✓ 46 CVE-2026-41089 99 Microsoft Windows Server ✓ ✓ 47"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-41089",
+   "confidence": "high",
+   "origin": "article",
+   "context": "026-20320 99 Cisco BroadWorks ✓ 45 CVE-2026-40217 99 LiteLLM ✓ ✓ ✓ 46 CVE-2026-41089 99 Microsoft Windows Server ✓ ✓ 47 CVE-2026-41940 99 cPanel ✓ 48 CVE-"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-41940",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ts to harvest exposed credentials and separately attempted to exploit CVE-2026-41940 (cPanel). Insikt Group created Nuclei templates to detect CVE-2026-48"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-48842",
+   "confidence": "high",
+   "origin": "article",
+   "context": "-2026-41940 (cPanel). Insikt Group created Nuclei templates to detect CVE-2026-48842 (Roundcube Webmail), CVE-2026-49869 (Kestra), CVE-2026-5430 (WSO2 API"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-49869",
+   "confidence": "high",
+   "origin": "article",
+   "context": "reated Nuclei templates to detect CVE-2026-48842 (Roundcube Webmail), CVE-2026-49869 (Kestra), CVE-2026-5430 (WSO2 API Manager), and CVE-2026-82329 (JFrog"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-5430",
+   "confidence": "high",
+   "origin": "article",
+   "context": "o detect CVE-2026-48842 (Roundcube Webmail), CVE-2026-49869 (Kestra), CVE-2026-5430 (WSO2 API Manager), and CVE-2026-82329 (JFrog Artifactory), all featu"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-61500",
+   "confidence": "high",
+   "origin": "article",
+   "context": "1089 99 Microsoft Windows Server ✓ ✓ 47 CVE-2026-41940 99 cPanel ✓ 48 CVE-2026-61500 99 Rejetto HFS ✓ ✓ ✓ 49 CVE-2026-76466 99 Cisco Expressway ✓ ✓ ✓ 50 C"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-72898",
+   "confidence": "high",
+   "origin": "article",
+   "context": "00 89 Apple iOS / iPadOS ✓ ✓ 62 CVE-2026-3910 89 Google Chrome ✓ ✓ 63 CVE-2026-72898 89 Metabase ✓ 64 CVE-2021-21972 79 VMware vCenter Server ✓ ✓ 65 CVE-2"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-76466",
+   "confidence": "high",
+   "origin": "article",
+   "context": "CVE-2026-41940 99 cPanel ✓ 48 CVE-2026-61500 99 Rejetto HFS ✓ ✓ ✓ 49 CVE-2026-76466 99 Cisco Expressway ✓ ✓ ✓ 50 CVE-2026-81648 99 CryptoPayment Gateway"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-81648",
+   "confidence": "high",
+   "origin": "article",
+   "context": "0 99 Rejetto HFS ✓ ✓ ✓ 49 CVE-2026-76466 99 Cisco Expressway ✓ ✓ ✓ 50 CVE-2026-81648 99 CryptoPayment Gateway ✓ 51 CVE-2026-90436 99 Apache Axis ✓ ✓ ✓ 52"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-82329",
+   "confidence": "high",
+   "origin": "article",
+   "context": "mail), CVE-2026-49869 (Kestra), CVE-2026-5430 (WSO2 API Manager), and CVE-2026-82329 (JFrog Artifactory), all featured in September, and CVE-2026-102489 ("
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-90436",
+   "confidence": "high",
+   "origin": "article",
+   "context": "isco Expressway ✓ ✓ ✓ 50 CVE-2026-81648 99 CryptoPayment Gateway ✓ 51 CVE-2026-90436 99 Apache Axis ✓ ✓ ✓ 52 CVE-2026-90817 99 REDCap ✓ ✓ ✓ 53 CVE-2025-14"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-90817",
+   "confidence": "high",
+   "origin": "article",
+   "context": "99 CryptoPayment Gateway ✓ 51 CVE-2026-90436 99 Apache Axis ✓ ✓ ✓ 52 CVE-2026-90817 99 REDCap ✓ ✓ ✓ 53 CVE-2025-14174 89 Apple WebKit ✓ 54 CVE-2025-27038"
+  }
+ ],
+ "attachments": [],
+ "ioc_counts": {
+  "cve": 80
+ },
+ "summary": {
+  "state_nexus": "both",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "Recorded Future Insikt Group omtaler statlig aktivitet knyttet til Russland og Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: nettverksutstyr og edge, aktiv utnyttelse, sky og identitet. Sårbarheter som nevnes: CVE-2020-1472, CVE-2021-21972, CVE-2021-26855, CVE-2021-34473, CVE-2021-35394, CVE-2021-42235.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Verifiser eksponering og patchstatus for CVE-2020-1472, CVE-2021-21972, CVE-2021-26855, CVE-2021-34473.",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 66
+}

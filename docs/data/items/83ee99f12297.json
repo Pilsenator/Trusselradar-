@@ -1,0 +1,75 @@
+{
+ "id": "83ee99f12297",
+ "url": "https://www.recordedfuture.com/blog/ai-enabled-cybercrime",
+ "title": "AI-Enabled Cybercrime: The Race to Autonomy",
+ "source_id": "recorded-future",
+ "source_name": "Recorded Future Insikt Group",
+ "source_kind": "vendor",
+ "source_tier": 2,
+ "published": "2026-12-09T00:00:00Z",
+ "first_seen": "2026-12-11T14:08:58Z",
+ "feed_excerpt": "Most criminal AI is still deception, but AI that runs the attack is growing fast and getting cheaper. Recorded Future explains what it looks like and what to do.",
+ "attribution": {
+  "state_score": 6.0,
+  "countries": [
+   "russia",
+   "china"
+  ],
+  "primary_actors": [],
+  "actors": [
+   {
+    "name": "APT28",
+    "country": "russia",
+    "sponsor": "GRU enhet 26165",
+    "telecom_focus": false,
+    "mentions": 1,
+    "matched": [
+     "APT28"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [
+   {
+    "name": "VAPOR PANDA",
+    "country": "china",
+    "vendor": "CrowdStrike",
+    "mentions": 1,
+    "in_title": false
+   }
+  ],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [
+  {
+   "url": "https://assets.anthropic.com/m/ec212e6566a0d47/original/Disrupting-the-first-reported-AI-orchestrated-cyber-espionage-campaign.pdf",
+   "iocs": 0
+  }
+ ],
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "both",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "Recorded Future Insikt Group omtaler statlig aktivitet knyttet til Russland og Kina. Ingen enkeltaktør står sentralt i teksten.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "lav",
+ "priority_score": 16
+}

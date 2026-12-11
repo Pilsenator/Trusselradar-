@@ -1,0 +1,220 @@
+{
+ "id": "39c517c1fc19",
+ "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/",
+ "title": "Caspian Raven Targets Energy and Defense Across the Caucasus",
+ "source_id": "checkpoint",
+ "source_name": "Check Point Research",
+ "source_kind": "vendor",
+ "source_tier": 2,
+ "published": "2026-12-09T14:00:31Z",
+ "first_seen": "2026-12-11T14:08:53Z",
+ "feed_excerpt": "Key Notes Introduction Check Point Research first identified Caspian Raven in October 2026 while tracking the use of tunneling techniques, including SSH tunnels established with PuTTY’s Plink utility. The investigation revealed that the actor targeted high-profile defense and ene",
+ "attribution": {
+  "state_score": 7.5,
+  "countries": [
+   "russia"
+  ],
+  "primary_actors": [
+   {
+    "name": "APT28",
+    "country": "russia",
+    "sponsor": "GRU enhet 26165",
+    "telecom_focus": false,
+    "mentions": 4,
+    "in_title": false,
+    "source": "katalog",
+    "matched": [
+     "APT28",
+     "UAC0063"
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "name": "APT28",
+    "country": "russia",
+    "sponsor": "GRU enhet 26165",
+    "telecom_focus": false,
+    "mentions": 4,
+    "matched": [
+     "APT28",
+     "UAC0063"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 48,
+  "categories": {
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 28.0,
+    "keywords": [
+     "edge devices",
+     "firewall",
+     "firewalls",
+     "VPN",
+     "SSL VPN",
+     "Fortinet",
+     "FortiGate"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 3.6,
+    "keywords": [
+     "Microsoft 365"
+    ]
+   },
+   "critical_infra": {
+    "label": "Kritisk infrastruktur",
+    "score": 1.6,
+    "keywords": [
+     "energy sector"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 3.0,
+    "keywords": [
+     "authentication bypass"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [
+  {
+   "type": "ipv4",
+   "value": "143.20.97.146",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "station. IOCs 5.180.20.229 45.11.181.125 185.32.124.201 185.120.78.88 143.20.97.146 145.224.109.36 - Starlink Bulgaria (benign) 46.30.188.124 regiontoday"
+  },
+  {
+   "type": "ipv4",
+   "value": "145.224.109.36",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "5.180.20.229 45.11.181.125 185.32.124.201 185.120.78.88 143.20.97.146 145.224.109.36 - Starlink Bulgaria (benign) 46.30.188.124 regiontoday.com - c2 5dfa4"
+  },
+  {
+   "type": "ipv4",
+   "value": "185.120.78.88",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "the same workstation. IOCs 5.180.20.229 45.11.181.125 185.32.124.201 185.120.78.88 143.20.97.146 145.224.109.36 - Starlink Bulgaria (benign) 46.30.188.1"
+  },
+  {
+   "type": "ipv4",
+   "value": "185.32.124.201",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "dows service on the same workstation. IOCs 5.180.20.229 45.11.181.125 185.32.124.201 185.120.78.88 143.20.97.146 145.224.109.36 - Starlink Bulgaria (benig"
+  },
+  {
+   "type": "ipv4",
+   "value": "45.11.181.125",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ing On August 26, 2026, we observed a Servinga-hosted VPS in Romania (45.11.181.125) probing an IP camera in Kyiv, Ukraine, for an authentication bypass"
+  },
+  {
+   "type": "ipv4",
+   "value": "46.30.188.124",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "5.120.78.88 143.20.97.146 145.224.109.36 - Starlink Bulgaria (benign) 46.30.188.124 regiontoday.com - c2 5dfa47b84bb4738e7ec7b38c9bf853bb - maldoc 4cd50a"
+  },
+  {
+   "type": "ipv4",
+   "value": "5.180.20.229",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "xe -ssh -P 443 -pw <redacted> -batch -hostkey SHA256:<redacted> kfasd@5.180.20.229 -R 10001:127.0.0.1:8080 > C:\\ProgramData\\temp\\vklkycnz.txt 2>&1 & tim"
+  },
+  {
+   "type": "domain",
+   "value": "regiontoday.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "acro builds a list of 96 hostnames resembling news outlets, including regiontoday.com . It then tries the hosts in sequence for roughly one minute. Each HT"
+  },
+  {
+   "type": "md5",
+   "value": "4cd50ab93b32ec271abf5d7248a31d8f",
+   "confidence": "high",
+   "origin": "article",
+   "context": ". In this incident the downloader was identified as download.py (MD5: 4cd50ab93b32ec271abf5d7248a31d8f), a Python script built on the exchangelib library that authenticates"
+  },
+  {
+   "type": "md5",
+   "value": "5dfa47b84bb4738e7ec7b38c9bf853bb",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ishing email carried a Word document with an embedded VBA macro (MD5: 5dfa47b84bb4738e7ec7b38c9bf853bb ). Forensic artifacts from affected hosts showed that they were runni"
+  },
+  {
+   "type": "md5",
+   "value": "63680900b42bf3f41f71c3a4cff80e15",
+   "confidence": "high",
+   "origin": "article",
+   "context": "7b38c9bf853bb - maldoc 4cd50ab93b32ec271abf5d7248a31d8f - download.py 63680900b42bf3f41f71c3a4cff80e15 - c:\\programdata\\plink.exe (benign) bccf1142ac13d64ffcdc03524654dce6"
+  },
+  {
+   "type": "md5",
+   "value": "aad3b435b51404eeaad3b435b51404ee",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "thentication credentials = Credentials( username=smtp_crd, password=f'aad3b435b51404eeaad3b435b51404ee:{pas}' ) config = Configuration(server=SERVER, credentials=credential"
+  },
+  {
+   "type": "md5",
+   "value": "bccf1142ac13d64ffcdc03524654dce6",
+   "confidence": "high",
+   "origin": "article",
+   "context": "63680900b42bf3f41f71c3a4cff80e15 - c:\\programdata\\plink.exe (benign) bccf1142ac13d64ffcdc03524654dce6 - cloudflared-windows-amd64.msi (benign) GO UP BACK TO ALL POSTS BLOG"
+  }
+ ],
+ "attachments": [],
+ "ioc_counts": {
+  "ipv4": 7,
+  "domain": 1,
+  "md5": 5
+ },
+ "summary": {
+  "state_nexus": "russia",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "APT28"
+  ],
+  "executive_summary": "Check Point Research rapporterer aktivitet knyttet til Russland: APT28 (Russland, GRU enhet 26165). Relevansområder for oss: nettverksutstyr og edge, sky og identitet, aktiv utnyttelse. Det er trukket ut 8 nettverksindikatorer og 5 filhasher.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Søk etter filhashene i EDR og legg dem inn i blokkeringslister.",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 48
+}
