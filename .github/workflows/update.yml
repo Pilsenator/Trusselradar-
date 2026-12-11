@@ -1,0 +1,84 @@
+name: Oppdater trusselradar
+
+on:
+  schedule:
+    - cron: "23 */3 * * *"        # hver tredje time (UTC)
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Maks antall artikler å behandle (tom = standard fra settings.yaml)"
+        required: false
+        default: ""
+      source:
+        description: "Kun denne kilde-id-en (tom = alle)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trusselradar-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installer avhengigheter
+        run: pip install -r requirements.txt
+
+      - name: Hent, analyser og eksporter
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NOTIFY_WEBHOOK_URL: ${{ secrets.NOTIFY_WEBHOOK_URL }}
+          TRUSSELRADAR_MODEL: ${{ vars.TRUSSELRADAR_MODEL }}
+          TRUSSELRADAR_SITE_URL: ${{ vars.TRUSSELRADAR_SITE_URL }}
+          INPUT_LIMIT: ${{ inputs.limit }}
+          INPUT_SOURCE: ${{ inputs.source }}
+        run: |
+          args=()
+          if [ -n "$INPUT_LIMIT" ]; then args+=(--limit "$INPUT_LIMIT"); fi
+          if [ -n "$INPUT_SOURCE" ]; then args+=(--source "$INPUT_SOURCE"); fi
+          python -m trusselradar run "${args[@]}"
+
+      - name: Lagre endringer
+        run: |
+          git config user.name "trusselradar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then
+            echo "Ingen endringer."
+            exit 0
+          fi
+          git commit -m "data: oppdatering $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase --autostash
+          git push
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deployment
+        uses: actions/deploy-pages@v4

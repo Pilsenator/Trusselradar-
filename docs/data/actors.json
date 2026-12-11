@@ -1,0 +1,270 @@
+{
+ "actors": [
+  {
+   "name": "APT28",
+   "country": "russia",
+   "sponsor": "GRU enhet 26165",
+   "telecom_focus": false,
+   "note": "Spionasje mot myndigheter, forsvar og logistikk, og utnyttelse av routere og e-postservere. Norske myndigheter knyttet e-postangrepet mot Stortinget (2020) til aktøren."
+  },
+  {
+   "name": "APT44 / Sandworm",
+   "country": "russia",
+   "sponsor": "GRU enhet 74455",
+   "telecom_focus": true,
+   "note": "Destruktive angrep mot telekom og energi (bl.a. Kyivstar 2023). Høyeste relevans for operatører."
+  },
+  {
+   "name": "Cadet Blizzard / Unit 29155",
+   "country": "russia",
+   "sponsor": "GRU enhet 29155",
+   "telecom_focus": false,
+   "note": "Sabotasje, wiper-angrep og hack-and-leak."
+  },
+  {
+   "name": "APT29",
+   "country": "russia",
+   "sponsor": "SVR",
+   "telecom_focus": false,
+   "note": "Leverandørkjede- og skyangrep mot teknologiselskaper (SolarWinds, Microsoft 2024, TeamCity)."
+  },
+  {
+   "name": "Turla",
+   "country": "russia",
+   "sponsor": "FSB Senter 16",
+   "telecom_focus": true,
+   "note": "Avansert spionasje. Har kapret satellitt-internettforbindelser og andre aktørers infrastruktur."
+  },
+  {
+   "name": "Berserk Bear / Static Tundra",
+   "country": "russia",
+   "sponsor": "FSB Senter 16",
+   "telecom_focus": true,
+   "note": "Kartlegger nettverksutstyr og kritisk infrastruktur (Cisco Smart Install, CVE-2018-0171)."
+  },
+  {
+   "name": "Gamaredon",
+   "country": "russia",
+   "sponsor": "FSB",
+   "telecom_focus": false,
+   "note": "Høyvolum spionasje mot Ukraina."
+  },
+  {
+   "name": "Star Blizzard",
+   "country": "russia",
+   "sponsor": "FSB Senter 18",
+   "telecom_focus": false,
+   "note": "Målrettet phishing mot politikere, forskere og NGO-er."
+  },
+  {
+   "name": "Void Blizzard",
+   "country": "russia",
+   "sponsor": "Russisk stat (antatt)",
+   "telecom_focus": false,
+   "note": "Skybasert spionasje via stjålne credentials (Microsoft og nederlandske etterretningstjenester, 2025)."
+  },
+  {
+   "name": "RomCom",
+   "country": "russia",
+   "sponsor": "Kriminell/statlig hybrid",
+   "telecom_focus": false,
+   "note": "Kombinerer kriminalitet og spionasje som tjener russiske interesser."
+  },
+  {
+   "name": "Curly COMrades",
+   "country": "russia",
+   "sponsor": "Russland-vennlig (antatt statsnær)",
+   "telecom_focus": false,
+   "note": "Spionasje mot Georgia og Moldova (Bitdefender, 2025)."
+  },
+  {
+   "name": "Salt Typhoon",
+   "country": "china",
+   "sponsor": "MSS-tilknyttede selskaper",
+   "telecom_focus": true,
+   "note": "Den mest alvorlige kjente kampanjen mot telekomoperatører globalt (kjernenett, lovlig avlytting, Cisco IOS XE)."
+  },
+  {
+   "name": "LightBasin / Liminal Panda",
+   "country": "china",
+   "sponsor": "Kina-nexus (antatt statlig)",
+   "telecom_focus": true,
+   "note": "Spesialist på telekomkjerne (SS7, GTP, Diameter, eDNS) og roaming-infrastruktur."
+  },
+  {
+   "name": "Granite Typhoon / GALLIUM",
+   "country": "china",
+   "sponsor": "Kina-nexus",
+   "telecom_focus": true,
+   "note": "Langvarig spionasje mot telekomoperatører (Operation Soft Cell)."
+  },
+  {
+   "name": "UNC3886",
+   "country": "china",
+   "sponsor": "Kina-nexus",
+   "telecom_focus": true,
+   "note": "Utnytter Juniper-routere, Fortinet og VMware ESXi med høy operasjonell sikkerhet."
+  },
+  {
+   "name": "Volt Typhoon",
+   "country": "china",
+   "sponsor": "PLA (antatt)",
+   "telecom_focus": true,
+   "note": "Forhåndsplassering i kritisk infrastruktur og telekom via SOHO-routere og edge-enheter."
+  },
+  {
+   "name": "Flax Typhoon",
+   "country": "china",
+   "sponsor": "Integrity Technology Group",
+   "telecom_focus": true,
+   "note": "Driver store IoT- og router-botnett (Raptor Train). Mål inkluderer telekom og IT."
+  },
+  {
+   "name": "Weaver Ant",
+   "country": "china",
+   "sponsor": "Kina-nexus",
+   "telecom_focus": true,
+   "note": "Flerårig skjult tilstedeværelse hos en asiatisk teleoperatør (Sygnia, 2025)."
+  },
+  {
+   "name": "Velvet Ant",
+   "country": "china",
+   "sponsor": "Kina-nexus",
+   "telecom_focus": true,
+   "note": "Zero-day i Cisco NX-OS og vedvarende tilgang via eldre nettverksutstyr."
+  },
+  {
+   "name": "StormBamboo / Evasive Panda",
+   "country": "china",
+   "sponsor": "Kina-nexus",
+   "telecom_focus": true,
+   "note": "Kompromitterte en ISP for å forgifte DNS-svar for programvareoppdateringer."
+  },
+  {
+   "name": "RedNovember",
+   "country": "china",
+   "sponsor": "Kina-nexus",
+   "telecom_focus": true,
+   "note": "Bred utnyttelse av edge-enheter (VPN, brannmurer) globalt."
+  },
+  {
+   "name": "APT41",
+   "country": "china",
+   "sponsor": "MSS-kontraktør",
+   "telecom_focus": true,
+   "note": "Spionasje og kriminalitet. Rammer telekom, programvare og spillindustri, inkludert leverandørkjedeangrep."
+  },
+  {
+   "name": "APT40",
+   "country": "china",
+   "sponsor": "MSS Hainan",
+   "telecom_focus": false,
+   "note": "Rask utnyttelse av nye sårbarheter i eksponerte tjenester (felles advisory fra ASD, 2024)."
+  },
+  {
+   "name": "APT31",
+   "country": "china",
+   "sponsor": "MSS Hubei",
+   "telecom_focus": false,
+   "note": "Finland knyttet aktøren til innbruddet i det finske parlamentet (2020–21). Sanksjonert av USA og Storbritannia (2024)."
+  },
+  {
+   "name": "APT27",
+   "country": "china",
+   "sponsor": "MSS-kontraktør",
+   "telecom_focus": false,
+   "note": "Utnyttelse av SharePoint (ToolShell 2025) og Exchange."
+  },
+  {
+   "name": "Silk Typhoon",
+   "country": "china",
+   "sponsor": "MSS-kontraktør",
+   "telecom_focus": false,
+   "note": "Angriper IT-leverandører og skytjenester for å nå kundemiljøer."
+  },
+  {
+   "name": "UNC5221",
+   "country": "china",
+   "sponsor": "Kina-nexus",
+   "telecom_focus": true,
+   "note": "Zero-day-utnyttelse av Ivanti Connect Secure. BRICKSTORM-bakdør mot teknologi- og SaaS-leverandører."
+  },
+  {
+   "name": "UNC5174",
+   "country": "china",
+   "sponsor": "MSS-kontraktør",
+   "telecom_focus": false,
+   "note": "Initial access-megler som utnytter F5, ConnectWise og SAP."
+  },
+  {
+   "name": "UNC4841",
+   "country": "china",
+   "sponsor": "Kina-nexus",
+   "telecom_focus": false,
+   "note": "Utnyttet Barracuda ESG (CVE-2023-2868) globalt."
+  },
+  {
+   "name": "Storm-0558",
+   "country": "china",
+   "sponsor": "Kina-nexus",
+   "telecom_focus": false,
+   "note": "Forfalsket MSA-signeringsnøkkel for tilgang til e-post i Exchange Online."
+  },
+  {
+   "name": "Storm-2603",
+   "country": "china",
+   "sponsor": "Kina-basert",
+   "telecom_focus": false,
+   "note": "SharePoint ToolShell-utnyttelse og løsepengevirus (2025)."
+  },
+  {
+   "name": "APT10",
+   "country": "china",
+   "sponsor": "MSS Tianjin",
+   "telecom_focus": false,
+   "note": "Angrep via managed service providers (Cloud Hopper). Høy relevans for IT-leverandører."
+  },
+  {
+   "name": "APT15",
+   "country": "china",
+   "sponsor": "Kina-nexus",
+   "telecom_focus": false,
+   "note": "Diplomatisk spionasje. Overlapper med ShadowPad-klynger."
+  },
+  {
+   "name": "Mustang Panda",
+   "country": "china",
+   "sponsor": "Kina-nexus",
+   "telecom_focus": false,
+   "note": "Høyvolum spionasje mot myndigheter i Europa og Asia. PlugX og USB-spredning."
+  },
+  {
+   "name": "Charcoal Typhoon / Earth Lusca",
+   "country": "china",
+   "sponsor": "i-Soon/MSS-kontraktør",
+   "telecom_focus": false,
+   "note": "Aliaser overlapper delvis. Knyttet til i-Soon-lekkasjen."
+  },
+  {
+   "name": "Lotus Blossom",
+   "country": "china",
+   "sponsor": "Kina-nexus",
+   "telecom_focus": false,
+   "note": "Langvarig spionasje i Sørøst-Asia. Har rammet en sertifikatutsteder."
+  },
+  {
+   "name": "ToddyCat",
+   "country": "china",
+   "sponsor": "Kinesisktalende (Kaspersky)",
+   "telecom_focus": true,
+   "note": "Rammer myndigheter og telekom i Europa og Asia."
+  },
+  {
+   "name": "Naikon",
+   "country": "china",
+   "sponsor": "PLA (antatt)",
+   "telecom_focus": false,
+   "note": "Regional militær og diplomatisk spionasje."
+  }
+ ]
+}

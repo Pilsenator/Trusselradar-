@@ -1,0 +1,357 @@
+# Aktørkatalog for russiske og kinesiske statlige og statsnære aktører.
+#
+# Aliaser fra ulike leverandører er samlet under ett kanonisk navn. Alias-overlapp mellom
+# leverandører er sjelden 1:1. Grupperingen er en praktisk tilnærming for filtrering og
+# skal ikke leses som en presis attribusjonsmodell.
+#
+# Matching:
+#   - Aliaser matches med ordgrenser og uten hensyn til store/små bokstaver,
+#     unntatt aliaser skrevet med bare STORE bokstaver (f.eks. Microsofts gamle
+#     grunnstoffnavn som IRIDIUM), som matches nøyaktig for å unngå falske treff.
+#   - weak_aliases teller lavt (vekt 1) fordi ordene kan ha andre betydninger.
+#   - telecom_focus: true gir ekstra telekom-relevans når aktøren nevnes.
+
+countries:
+  russia: { label: Russland, code: RU }
+  china: { label: Kina, code: CN }
+
+# Leverandørenes navnekonvensjoner fanger også nye aktørnavn automatisk.
+naming_conventions:
+  - { pattern: '\b[A-Z][a-z]+ Typhoon\b', country: china, vendor: Microsoft }
+  - { pattern: '\b(?!Activision\b)[A-Z][a-z]+ Blizzard\b(?! Entertainment)', country: russia, vendor: Microsoft }
+  - { pattern: '\b[A-Z]{3,} PANDA\b', country: china, vendor: CrowdStrike }
+  - { pattern: '\b[A-Z]{3,} BEAR\b', country: russia, vendor: CrowdStrike }
+  - { pattern: '\b[A-Z][a-z]+ Taurus\b', country: china, vendor: Unit 42 }
+  - { pattern: '\b[A-Z][a-z]+ Ursa\b', country: russia, vendor: Unit 42 }
+
+# Generelle attribusjonsfraser (engelsk og norsk). Vekt 2 per treff.
+generic_phrases:
+  russia:
+    - Russian state-sponsored
+    - Russian state sponsored
+    - Russia-nexus
+    - Russia-linked
+    - Russia-aligned
+    - Russian-backed
+    - Russian intelligence
+    - Russian military intelligence
+    - Russian government-backed
+    - GRU
+    - Unit 26165
+    - Unit 74455
+    - Unit 29155
+    - SVR
+    - Foreign Intelligence Service of the Russian Federation
+    - FSB
+    - Center 16
+    - Centre 16
+    - Center 18
+    - russisk statlig
+    - russiske statlige
+    - russisk etterretning
+    - russisk militær etterretning
+  china:
+    - Chinese state-sponsored
+    - Chinese state sponsored
+    - PRC state-sponsored
+    - PRC-sponsored
+    - PRC-linked
+    - PRC-nexus
+    - China-nexus
+    - China nexus
+    - China-linked
+    - China-aligned
+    - China-based threat actor
+    - Chinese government-backed
+    - Chinese espionage
+    - Chinese cyber espionage
+    - Chinese APT
+    - Ministry of State Security
+    - MSS-linked
+    - MSS-affiliated
+    - MSS contractor
+    - Ministry of Public Security
+    - People's Liberation Army
+    - PLA Unit
+    - Sichuan Juxinhe
+    - Beijing Huanyu Tianqiong
+    - Sichuan Zhixin Ruijie
+    - Integrity Technology Group
+    - i-Soon
+    - Anxun
+    - kinesisk statlig
+    - kinesiske statlige
+    - kinesisk etterretning
+
+actors:
+  # ============================================================ RUSSLAND
+  - name: APT28
+    country: russia
+    sponsor: GRU enhet 26165
+    telecom_focus: false
+    aliases: [APT28, Fancy Bear, Forest Blizzard, STRONTIUM, Sofacy, Sednit, Pawn Storm, BlueDelta, Fighting Ursa, TA422, ITG05, UAC-0001, Frozenlake, UAC-0063]
+    note: Spionasje mot myndigheter, forsvar og logistikk, og utnyttelse av routere og e-postservere. Norske myndigheter knyttet e-postangrepet mot Stortinget (2020) til aktøren.
+
+  - name: APT44 / Sandworm
+    country: russia
+    sponsor: GRU enhet 74455
+    telecom_focus: true
+    aliases: [APT44, Sandworm, Sandworm Team, Seashell Blizzard, IRIDIUM, Voodoo Bear, ELECTRUM, TeleBots, UAC-0002, UAC-0133, Frozenbarents, BadPilot, Cyber Army of Russia Reborn]
+    note: Destruktive angrep mot telekom og energi (bl.a. Kyivstar 2023). Høyeste relevans for operatører.
+
+  - name: Cadet Blizzard / Unit 29155
+    country: russia
+    sponsor: GRU enhet 29155
+    telecom_focus: false
+    aliases: [Cadet Blizzard, DEV-0586, Ember Bear, UAC-0056, Bleeding Bear, Frozenvista, WhisperGate]
+    note: Sabotasje, wiper-angrep og hack-and-leak.
+
+  - name: APT29
+    country: russia
+    sponsor: SVR
+    telecom_focus: false
+    aliases: [APT29, Cozy Bear, Midnight Blizzard, NOBELIUM, The Dukes, UNC2452, Dark Halo, StellarParticle, BlueBravo, Cloaked Ursa, UNC3524, ICECAP]
+    note: Leverandørkjede- og skyangrep mot teknologiselskaper (SolarWinds, Microsoft 2024, TeamCity).
+
+  - name: Turla
+    country: russia
+    sponsor: FSB Senter 16
+    telecom_focus: true
+    aliases: [Turla, Secret Blizzard, KRYPTON, Venomous Bear, Uroburos, Waterbug, Iron Hunter, Pensive Ursa]
+    note: Avansert spionasje. Har kapret satellitt-internettforbindelser og andre aktørers infrastruktur.
+
+  - name: Berserk Bear / Static Tundra
+    country: russia
+    sponsor: FSB Senter 16
+    telecom_focus: true
+    aliases: [Berserk Bear, Energetic Bear, Dragonfly 2.0, TEMP.Isotope, Ghost Blizzard, BROMINE, Crouching Yeti, Static Tundra]
+    weak_aliases: [Dragonfly]
+    note: Kartlegger nettverksutstyr og kritisk infrastruktur (Cisco Smart Install, CVE-2018-0171).
+
+  - name: Gamaredon
+    country: russia
+    sponsor: FSB
+    telecom_focus: false
+    aliases: [Gamaredon, Aqua Blizzard, ACTINIUM, Primitive Bear, Shuckworm, Trident Ursa, UAC-0010]
+    weak_aliases: [Armageddon]
+    note: Høyvolum spionasje mot Ukraina.
+
+  - name: Star Blizzard
+    country: russia
+    sponsor: FSB Senter 18
+    telecom_focus: false
+    aliases: [Star Blizzard, SEABORGIUM, COLDRIVER, Callisto Group, TA446, BlueCharlie, UNC4057]
+    weak_aliases: [Callisto]
+    note: Målrettet phishing mot politikere, forskere og NGO-er.
+
+  - name: Void Blizzard
+    country: russia
+    sponsor: Russisk stat (antatt)
+    telecom_focus: false
+    aliases: [Void Blizzard, Laundry Bear]
+    note: Skybasert spionasje via stjålne credentials (Microsoft og nederlandske etterretningstjenester, 2025).
+
+  - name: RomCom
+    country: russia
+    sponsor: Kriminell/statlig hybrid
+    telecom_focus: false
+    aliases: [RomCom, Storm-0978, UNC2596, Tropical Scorpius, Void Rabisu]
+    note: Kombinerer kriminalitet og spionasje som tjener russiske interesser.
+
+  - name: Curly COMrades
+    country: russia
+    sponsor: Russland-vennlig (antatt statsnær)
+    telecom_focus: false
+    aliases: [Curly COMrades]
+    note: Spionasje mot Georgia og Moldova (Bitdefender, 2025).
+
+  # ================================================================ KINA
+  - name: Salt Typhoon
+    country: china
+    sponsor: MSS-tilknyttede selskaper
+    telecom_focus: true
+    aliases: [Salt Typhoon, GhostEmperor, FamousSparrow, Earth Estries, UNC2286, RedMike, OPERATOR PANDA, Operator Panda, UNC5807, Demodex, GhostSpider, JumbledPath, SnappyBee, Masol RAT]
+    note: Den mest alvorlige kjente kampanjen mot telekomoperatører globalt (kjernenett, lovlig avlytting, Cisco IOS XE).
+
+  - name: LightBasin / Liminal Panda
+    country: china
+    sponsor: Kina-nexus (antatt statlig)
+    telecom_focus: true
+    aliases: [LightBasin, UNC1945, Liminal Panda, LIMINAL PANDA]
+    note: Spesialist på telekomkjerne (SS7, GTP, Diameter, eDNS) og roaming-infrastruktur.
+
+  - name: Granite Typhoon / GALLIUM
+    country: china
+    sponsor: Kina-nexus
+    telecom_focus: true
+    aliases: [Granite Typhoon, GALLIUM, Alloy Taurus, Soft Cell, PingPull]
+    note: Langvarig spionasje mot telekomoperatører (Operation Soft Cell).
+
+  - name: UNC3886
+    country: china
+    sponsor: Kina-nexus
+    telecom_focus: true
+    aliases: [UNC3886, Fire Ant]
+    note: Utnytter Juniper-routere, Fortinet og VMware ESXi med høy operasjonell sikkerhet.
+
+  - name: Volt Typhoon
+    country: china
+    sponsor: PLA (antatt)
+    telecom_focus: true
+    aliases: [Volt Typhoon, VANGUARD PANDA, Vanguard Panda, Bronze Silhouette, Insidious Taurus, DEV-0391, UNC3236, Voltzite, KV-botnet, Silent Train, UAT-11473]
+    note: Forhåndsplassering i kritisk infrastruktur og telekom via SOHO-routere og edge-enheter.
+
+  - name: Flax Typhoon
+    country: china
+    sponsor: Integrity Technology Group
+    telecom_focus: true
+    aliases: [Flax Typhoon, Ethereal Panda, ETHEREAL PANDA, RedJuliett, Raptor Train]
+    note: Driver store IoT- og router-botnett (Raptor Train). Mål inkluderer telekom og IT.
+
+  - name: Weaver Ant
+    country: china
+    sponsor: Kina-nexus
+    telecom_focus: true
+    aliases: [Weaver Ant]
+    note: Flerårig skjult tilstedeværelse hos en asiatisk teleoperatør (Sygnia, 2025).
+
+  - name: Velvet Ant
+    country: china
+    sponsor: Kina-nexus
+    telecom_focus: true
+    aliases: [Velvet Ant]
+    note: Zero-day i Cisco NX-OS og vedvarende tilgang via eldre nettverksutstyr.
+
+  - name: StormBamboo / Evasive Panda
+    country: china
+    sponsor: Kina-nexus
+    telecom_focus: true
+    aliases: [StormBamboo, Storm Bamboo, Evasive Panda, Daggerfly, Bronze Highland]
+    note: Kompromitterte en ISP for å forgifte DNS-svar for programvareoppdateringer.
+
+  - name: RedNovember
+    country: china
+    sponsor: Kina-nexus
+    telecom_focus: true
+    aliases: [RedNovember, TAG-100]
+    note: Bred utnyttelse av edge-enheter (VPN, brannmurer) globalt.
+
+  - name: APT41
+    country: china
+    sponsor: MSS-kontraktør
+    telecom_focus: true
+    aliases: [APT41, Brass Typhoon, BARIUM, Wicked Panda, WICKED PANDA, Winnti, Double Dragon, Earth Baku, Bronze Atlas, Blackfly, RedGolf]
+    note: Spionasje og kriminalitet. Rammer telekom, programvare og spillindustri, inkludert leverandørkjedeangrep.
+
+  - name: APT40
+    country: china
+    sponsor: MSS Hainan
+    telecom_focus: false
+    aliases: [APT40, Gingham Typhoon, GADOLINIUM, Kryptonite Panda, Leviathan, TEMP.Periscope, Bronze Mohawk]
+    note: Rask utnyttelse av nye sårbarheter i eksponerte tjenester (felles advisory fra ASD, 2024).
+
+  - name: APT31
+    country: china
+    sponsor: MSS Hubei
+    telecom_focus: false
+    aliases: [APT31, Violet Typhoon, ZIRCONIUM, Judgment Panda, Bronze Vinewood]
+    note: Finland knyttet aktøren til innbruddet i det finske parlamentet (2020–21). Sanksjonert av USA og Storbritannia (2024).
+
+  - name: APT27
+    country: china
+    sponsor: MSS-kontraktør
+    telecom_focus: false
+    aliases: [APT27, Linen Typhoon, Emissary Panda, LuckyMouse, Iron Tiger, Bronze Union, TG-3390]
+    note: Utnyttelse av SharePoint (ToolShell 2025) og Exchange.
+
+  - name: Silk Typhoon
+    country: china
+    sponsor: MSS-kontraktør
+    telecom_focus: false
+    aliases: [Silk Typhoon, HAFNIUM, Murky Panda, MURKY PANDA]
+    note: Angriper IT-leverandører og skytjenester for å nå kundemiljøer.
+
+  - name: UNC5221
+    country: china
+    sponsor: Kina-nexus
+    telecom_focus: true
+    aliases: [UNC5221, BRICKSTORM]
+    note: Zero-day-utnyttelse av Ivanti Connect Secure. BRICKSTORM-bakdør mot teknologi- og SaaS-leverandører.
+
+  - name: UNC5174
+    country: china
+    sponsor: MSS-kontraktør
+    telecom_focus: false
+    aliases: [UNC5174, Uteus]
+    note: Initial access-megler som utnytter F5, ConnectWise og SAP.
+
+  - name: UNC4841
+    country: china
+    sponsor: Kina-nexus
+    telecom_focus: false
+    aliases: [UNC4841]
+    note: Utnyttet Barracuda ESG (CVE-2023-2868) globalt.
+
+  - name: Storm-0558
+    country: china
+    sponsor: Kina-nexus
+    telecom_focus: false
+    aliases: [Storm-0558]
+    note: Forfalsket MSA-signeringsnøkkel for tilgang til e-post i Exchange Online.
+
+  - name: Storm-2603
+    country: china
+    sponsor: Kina-basert
+    telecom_focus: false
+    aliases: [Storm-2603]
+    note: SharePoint ToolShell-utnyttelse og løsepengevirus (2025).
+
+  - name: APT10
+    country: china
+    sponsor: MSS Tianjin
+    telecom_focus: false
+    aliases: [APT10, Stone Panda, MenuPass, POTASSIUM, Bronze Riverside, Earth Tengshe, MirrorFace, Earth Kasha]
+    weak_aliases: [Cicada]
+    note: Angrep via managed service providers (Cloud Hopper). Høy relevans for IT-leverandører.
+
+  - name: APT15
+    country: china
+    sponsor: Kina-nexus
+    telecom_focus: false
+    aliases: [APT15, Nylon Typhoon, NICKEL, Ke3chang, Vixen Panda, Playful Taurus, Royal APT, PurpleHaze]
+    note: Diplomatisk spionasje. Overlapper med ShadowPad-klynger.
+
+  - name: Mustang Panda
+    country: china
+    sponsor: Kina-nexus
+    telecom_focus: false
+    aliases: [Mustang Panda, Twill Typhoon, Stately Taurus, RedDelta, Bronze President, Earth Preta, TA416, HoneyMyte, Camaro Dragon, UNC6384]
+    note: Høyvolum spionasje mot myndigheter i Europa og Asia. PlugX og USB-spredning.
+
+  - name: Charcoal Typhoon / Earth Lusca
+    country: china
+    sponsor: i-Soon/MSS-kontraktør
+    telecom_focus: false
+    aliases: [Charcoal Typhoon, CHROMIUM, ControlX, Aquatic Panda, RedHotel, Earth Lusca, TAG-22, Fishmonger]
+    note: Aliaser overlapper delvis. Knyttet til i-Soon-lekkasjen.
+
+  - name: Lotus Blossom
+    country: china
+    sponsor: Kina-nexus
+    telecom_focus: false
+    aliases: [Lotus Blossom, Billbug, Spring Dragon, Thrip]
+    note: Langvarig spionasje i Sørøst-Asia. Har rammet en sertifikatutsteder.
+
+  - name: ToddyCat
+    country: china
+    sponsor: Kinesisktalende (Kaspersky)
+    telecom_focus: true
+    aliases: [ToddyCat]
+    note: Rammer myndigheter og telekom i Europa og Asia.
+
+  - name: Naikon
+    country: china
+    sponsor: PLA (antatt)
+    telecom_focus: false
+    aliases: [Naikon, APT30, Override Panda]
+    note: Regional militær og diplomatisk spionasje.

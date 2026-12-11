@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Test Lab | Salt Typhoon targets carrier edge routers</title>
+  <meta property="og:title" content="Salt Typhoon targets carrier edge routers in Europe">
+  <meta property="article:published_time" content="2026-12-09T10:00:00+00:00">
+</head>
+<body>
+<header class="site-header"><nav><a href="https://twitter.com/testlab">Twitter</a> <a href="/blog">Blog</a></nav></header>
+<main>
+<article>
+  <h1>Salt Typhoon targets carrier edge routers in Europe</h1>
+  <p>This is a synthetic test article. Our team observed Salt Typhoon, a PRC state-sponsored actor also
+  tracked as Earth Estries and GhostEmperor, compromising Cisco IOS XE devices at two European telecommunications
+  providers. Salt Typhoon abused CVE-2023-20198 and CVE-2023-20273 for initial access and later deployed
+  the JumbledPath utility to capture traffic from lawful intercept interfaces.</p>
+  <p>The operators used GRE tunnels and modified ACLs. Further details are on
+  <a href="https://attack.mitre.org/techniques/T1090/">MITRE ATT&amp;CK</a> (T1090.003, T1556). See also
+  https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-239a for background.</p>
+  <p>Admins often use System.Net.WebClient and libc.so in examples; files like update.zip are not domains here.
+  Version 1.0.0.1 of the tool was found, alongside internal host 10.20.30.40 and 192.168.1.1.</p>
+  <p>Contact the researchers at research@testlab.example for questions.</p>
+  <p>A GitHub commit https://github.com/testlab/tools/commit/0123456789abcdef0123456789abcdef01234567 contains our parser.</p>
+
+  <h2>Indicators of Compromise</h2>
+  <table>
+    <tr><th>Type</th><th>Value</th></tr>
+    <tr><td>IPv4</td><td>45.61.135[.]10</td></tr>
+    <tr><td>IPv4</td><td>185.220.101.4</td></tr>
+    <tr><td>IPv6</td><td>2a01:4f8:c17:b8f::2</td></tr>
+    <tr><td>Domain</td><td>cisco-update[.]net</td></tr>
+    <tr><td>Domain</td><td>telemetry-gw.top</td></tr>
+    <tr><td>URL</td><td>hxxps://cisco-update[.]net/ios/upd.bin</td></tr>
+    <tr><td>Domain (abused service)</td><td>d3a1b2c3.cloudfront[.]net</td></tr>
+    <tr><td>Payload SHA256</td><td>9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08</td></tr>
+    <tr><td>Payload MD5</td><td>5d41402abc4b2a76b9719d911017c592</td></tr>
+    <tr><td>Payload SHA1</td><td>aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d</td></tr>
+    <tr><td>Email</td><td>noc-support[@]telecom-alerts[.]com</td></tr>
+  </table>
+  <p><a href="https://github.com/testlab/iocs/blob/main/2026/salt-typhoon-iocs.csv">Download IOCs (CSV)</a></p>
+</article>
+</main>
+<aside class="related-posts"><a href="https://example.org/other">Unrelated post about evil-sidebar.com</a></aside>
+<footer class="site-footer">© Test Lab · privacy@testlab.example · www.testlab.example</footer>
+</body>
+</html>

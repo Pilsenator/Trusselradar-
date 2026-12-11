@@ -1,0 +1,208 @@
+# Relevans for en stor teknologi- og telekomvirksomhet.
+# Hver kategori har en vekt. Et nøkkelord gir kategoriens vekt første gang det
+# treffer, og halv vekt for opptil tre ekstra treff. Summen normaliseres til 0–100.
+# Matching skjer uten hensyn til store/små bokstaver og med ordgrenser.
+
+categories:
+  telecom_core:
+    label: Telekom-kjerne
+    weight: 9
+    keywords:
+      - telecommunications
+      - telecom
+      - telecoms
+      - telco
+      - telcos
+      - mobile network operator
+      - network operator
+      - internet service provider
+      - ISP
+      - ISPs
+      - carrier
+      - carriers
+      - backbone
+      - 5G core
+      - 5G
+      - LTE
+      - 4G
+      - GSM
+      - SS7
+      - Diameter
+      - GTP
+      - GPRS
+      - SIGTRAN
+      - roaming
+      - IMSI
+      - SIM card
+      - eSIM
+      - HLR
+      - HSS
+      - UDM
+      - MME
+      - SGSN
+      - signalling
+      - signaling
+      - lawful intercept
+      - lawful interception
+      - CALEA
+      - call detail records
+      - CDR
+      - subscriber data
+      - VoIP
+      - IMS
+      - SIP
+      - submarine cable
+      - undersea cable
+      - satellite
+      - teleoperatør
+      - telekom
+      - mobiloperatør
+      - kjernenett
+
+  network_infrastructure:
+    label: Nettverksutstyr og edge
+    weight: 7
+    keywords:
+      - router
+      - routers
+      - edge device
+      - edge devices
+      - network device
+      - network devices
+      - networking equipment
+      - firewall
+      - firewalls
+      - VPN
+      - SSL VPN
+      - Cisco IOS
+      - IOS XE
+      - IOS XR
+      - NX-OS
+      - Cisco ASA
+      - Juniper
+      - Junos
+      - Fortinet
+      - FortiGate
+      - FortiOS
+      - Ivanti
+      - Connect Secure
+      - Palo Alto Networks
+      - PAN-OS
+      - GlobalProtect
+      - Citrix
+      - NetScaler
+      - F5 BIG-IP
+      - BIG-IP
+      - Versa
+      - SonicWall
+      - Huawei
+      - ZTE
+      - Ericsson
+      - Nokia
+      - SOHO
+      - BGP
+      - DNS hijacking
+      - DNS poisoning
+      - ORB network
+      - operational relay box
+      - load balancer
+
+  cloud_identity:
+    label: Sky og identitet
+    weight: 6
+    keywords:
+      - Microsoft 365
+      - Office 365
+      - Entra ID
+      - Azure AD
+      - Azure
+      - AWS
+      - Google Cloud
+      - Kubernetes
+      - SaaS
+      - OAuth
+      - token theft
+      - identity provider
+      - Okta
+      - single sign-on
+      - SSO
+      - Exchange Online
+      - Exchange Server
+      - SharePoint
+      - Active Directory
+      - VMware
+      - ESXi
+      - vCenter
+      - hypervisor
+      - data center
+      - datasenter
+
+  supply_chain:
+    label: Leverandørkjede og IT-tjenester
+    weight: 6
+    keywords:
+      - supply chain
+      - supply-chain
+      - managed service provider
+      - MSP
+      - MSPs
+      - IT service provider
+      - software update
+      - code signing
+      - source code
+      - CI/CD
+      - GitHub
+      - open source package
+      - technology companies
+      - technology sector
+      - tech sector
+      - semiconductor
+      - leverandørkjede
+
+  critical_infra:
+    label: Kritisk infrastruktur
+    weight: 4
+    keywords:
+      - critical infrastructure
+      - pre-positioning
+      - prepositioning
+      - energy sector
+      - power grid
+      - water utilities
+      - transportation
+      - kritisk infrastruktur
+
+  exploitation:
+    label: Aktiv utnyttelse
+    weight: 5
+    keywords:
+      - zero-day
+      - 0-day
+      - zero day
+      - actively exploited
+      - exploited in the wild
+      - known exploited vulnerabilities
+      - KEV
+      - remote code execution
+      - authentication bypass
+      - wiper
+      - destructive
+      - sabotage
+
+  nordic_europe:
+    label: Norden og Europa
+    weight: 5
+    keywords:
+      - Norway
+      - Norwegian
+      - Norge
+      - norske
+      - Nordic
+      - Scandinavia
+      - Sweden
+      - Denmark
+      - Finland
+      - NATO
+      - European Union
+      - Europe
+      - European

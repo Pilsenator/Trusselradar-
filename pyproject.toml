@@ -1,0 +1,30 @@
+[project]
+name = "trusselradar"
+version = "1.0.0"
+description = "Løpende oversikt over russiske og kinesiske statlige cyberaktører – IOC-uttrekk og executive summaries"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "requests>=2.31",
+  "feedparser>=6.0",
+  "beautifulsoup4>=4.12",
+  "lxml>=5.0",
+  "PyYAML>=6.0",
+  "tldextract>=5.1",
+  "pypdf>=4.0",
+  "python-dateutil>=2.9",
+  "anthropic>=0.40",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+trusselradar = "trusselradar.__main__:main"
+
+[tool.setuptools]
+packages = ["trusselradar"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

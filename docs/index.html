@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'self'">
+<meta name="referrer" content="no-referrer">
+<title>Trusselradar – russiske og kinesiske statlige cyberaktører</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Trusselradar" href="feed.xml">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"></span>
+      <div>
+        <h1>Trusselradar</h1>
+        <p class="sub">Russiske og kinesiske statlige cyberaktører · teknologi og telekom</p>
+      </div>
+    </div>
+    <div class="top-meta">
+      <span id="updated">Laster …</span>
+      <a href="feed.xml">Atom-feed</a>
+      <a href="data/exports/stix2-bundle.json" download>STIX 2.1</a>
+      <a href="data/exports/iocs.csv" download>IOC-er (CSV)</a>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="items" aria-selected="true">Saker</button>
+    <button role="tab" data-tab="iocs" aria-selected="false">IOC-er</button>
+    <button role="tab" data-tab="sources" aria-selected="false">Kilder</button>
+    <button role="tab" data-tab="about" aria-selected="false">Metode</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ======================= SAKER ======================= -->
+  <section id="tab-items" class="tab">
+    <div class="kpis" id="kpis"></div>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Søk i tittel, aktør, CVE, sammendrag …" aria-label="Søk">
+      <select id="f-country" aria-label="Land"><option value="">Alle land</option><option value="russia">Russland</option><option value="china">Kina</option></select>
+      <select id="f-priority" aria-label="Prioritet"><option value="">Alle prioriteter</option><option value="kritisk">Kritisk</option><option value="høy">Høy og over</option><option value="middels">Middels og over</option></select>
+      <select id="f-source" aria-label="Kilde"><option value="">Alle kilder</option></select>
+      <select id="f-actor" aria-label="Aktør"><option value="">Alle aktører</option></select>
+      <select id="f-days" aria-label="Periode"><option value="7">Siste 7 dager</option><option value="30" selected>Siste 30 dager</option><option value="90">Siste 90 dager</option><option value="0">Hele perioden</option></select>
+    </div>
+    <div class="split">
+      <div class="list" id="list" aria-live="polite"></div>
+      <aside class="detail" id="detail"><div class="empty">Velg en sak for detaljer, IOC-er og anbefalte tiltak.</div></aside>
+    </div>
+  </section>
+
+  <!-- ======================= IOC-ER ======================= -->
+  <section id="tab-iocs" class="tab" hidden>
+    <div class="panel">
+      <h2>Indikatorer (IOC-er)</h2>
+      <p class="muted">Alle indikatorer fra sakene i eksportvinduet. <strong>Høy konfidens</strong> betyr at verdien var
+        defanget av forfatteren, sto i en IOC-seksjon eller kom fra et IOC-vedlegg. <strong>Middels</strong> betyr at den ble funnet
+        i brødteksten og bør kontrolleres før blokkering.</p>
+      <div class="downloads" id="downloads"></div>
+      <div class="filters">
+        <input id="iq" type="search" placeholder="Søk etter verdi, aktør, kilde …" aria-label="Søk i IOC-er">
+        <select id="i-type" aria-label="Type"><option value="">Alle typer</option></select>
+        <select id="i-conf" aria-label="Konfidens"><option value="">Alle konfidensnivåer</option><option value="high">Høy</option><option value="medium">Middels</option></select>
+        <select id="i-country" aria-label="Land"><option value="">Alle land</option><option value="russia">Russland</option><option value="china">Kina</option></select>
+        <button id="i-copy" class="btn">Kopier filtrerte verdier</button>
+      </div>
+      <div class="table-wrap"><table class="ioc-table" id="ioc-table"><thead><tr>
+        <th>Type</th><th>Verdi</th><th>Konfidens</th><th>Aktør</th><th>Kilde</th><th>Dato</th></tr></thead><tbody></tbody></table></div>
+      <p class="muted" id="ioc-count"></p>
+    </div>
+  </section>
+
+  <!-- ======================= KILDER ======================= -->
+  <section id="tab-sources" class="tab" hidden>
+    <div class="panel">
+      <h2>Kilder</h2>
+      <p class="muted">Kildene er valgt etter tre kriterier: primær innsikt (egne hendelser, telemetri eller nettverkssynlighet),
+        dokumentert treffsikkerhet i attribusjon av russiske og kinesiske aktører, og relevans for teknologi og telekom.
+        Nivå 1 er offisielle myndighetskilder og leverandører med unik synlighet. Nivå 2 er sterke, men smalere primærkilder.
+        Nivå 3 er journalistikk som brukes til tidlig varsling. Den fullstendige begrunnelsen står i <code>KILDER.md</code> i repoet.</p>
+      <div id="sources-list" class="sources"></div>
+    </div>
+  </section>
+
+  <!-- ======================= METODE ======================= -->
+  <section id="tab-about" class="tab" hidden>
+    <div class="panel prose">
+      <h2>Slik fungerer Trusselradar</h2>
+      <ol>
+        <li><strong>Innsamling.</strong> Kildene i <code>config/sources.yaml</code> sjekkes automatisk hver tredje time via RSS/Atom.
+          Kilder uten RSS hentes fra listesiden.</li>
+        <li><strong>Attribusjonsfilter.</strong> Hver artikkel hentes i sin helhet og sjekkes mot en katalog med over 35 russiske og kinesiske
+          aktører og deres aliaser hos ulike leverandører. I tillegg brukes leverandørenes navnekonvensjoner (Typhoon/Blizzard, PANDA/BEAR, Taurus/Ursa)
+          og attribusjonsfraser (f.eks. «PRC state-sponsored», «GRU»). Saker under terskelverdien forkastes.</li>
+        <li><strong>Relevans.</strong> Hver sak scores for telekom-kjerne, nettverksutstyr og edge, sky og identitet, leverandørkjede,
+          kritisk infrastruktur, aktiv utnyttelse og nordisk relevans. Aktører med kjent telekomfokus gir ekstra vekt.</li>
+        <li><strong>IOC-uttrekk.</strong> Verdier gjøres om fra defanget form, valideres og filtreres mot allowlister. Lenkede IOC-filer
+          (GitHub, CSV, STIX, PDF) hentes også.</li>
+        <li><strong>Executive summary.</strong> Med API-nøkkel skriver Claude et norsk sammendrag med relevansvurdering og tiltak,
+          bekrefter eller avkrefter attribusjonen og markerer sannsynlige falske positiver. Uten nøkkel lages et regelbasert sammendrag
+          fra metadata.</li>
+        <li><strong>Prioritet.</strong> Sammensatt score: relevans (50 %), attribusjonsstyrke (25 %), kildenivå (15 %), pluss tillegg
+          for aktiv utnyttelse og mange IOC-er med høy konfidens.</li>
+      </ol>
+      <h3>Begrensninger</h3>
+      <ul>
+        <li>Attribusjonen er kildens egen. Trusselradar gjengir og sorterer den, men verifiserer den ikke selvstendig.</li>
+        <li>IOC-er fra åpne kilder har kort levetid og kan være delt infrastruktur (VPS-er, kompromitterte routere).
+          Kontroller mot egen allowlist før automatisk blokkering.</li>
+        <li>Fulltekst fra kildene lagres ikke. Les alltid primærkilden før beslutninger.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer class="foot">Alt innhold er fra åpne kilder (TLP:CLEAR). Attribusjon og IOC-er tilhører de oppgitte kildene.</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

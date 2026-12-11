@@ -1,0 +1,15 @@
+{
+ "type": "bundle",
+ "id": "bundle--c234314f-3b9a-53ea-971b-000a2839c62d",
+ "objects": [
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "created": "2026-01-01T00:00:00.000Z",
+   "modified": "2026-01-01T00:00:00.000Z",
+   "name": "Trusselradar (automatisk OSINT-innsamling)",
+   "identity_class": "system"
+  }
+ ]
+}

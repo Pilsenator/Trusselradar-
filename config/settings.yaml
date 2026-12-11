@@ -1,0 +1,181 @@
+# Generelle innstillinger for Trusselradar.
+
+# Hvor genererte data skrives (under docs/ slik at GitHub Pages publiserer dem).
+data_dir: docs/data
+site_dir: docs
+
+# Ignorer artikler eldre enn dette (dager) – hindrer at første kjøring henter hele arkiver.
+max_age_days: 45
+
+# Maks antall nye artikler som behandles fullt (henting + IOC + oppsummering) per kjøring.
+# Begrenser kjøretid og LLM-kostnad. Resten tas i neste kjøring.
+max_new_items_per_run: 40
+
+# Terskel for at en artikkel regnes som knyttet til russisk/kinesisk statlig aktør.
+# Ett spesifikt aktørnavn nevnt 3+ ganger, eller én gang i tittelen, er nok.
+state_score_threshold: 5
+
+# Prioritet (sammensatt score 0–100 → nivå)
+priority_thresholds:
+  kritisk: 72
+  høy: 52
+  middels: 32
+
+# HTTP
+http:
+  timeout_seconds: 25
+  user_agent: "Trusselradar/1.0 (+https://github.com/; threat-intel feed reader)"
+  max_article_bytes: 6000000
+  max_attachment_bytes: 15000000
+  delay_between_requests_seconds: 1.0
+
+# Følg lenker til IOC-vedlegg (GitHub-repoer, CSV/TXT/JSON/STIX og PDF-rapporter)
+follow_ioc_links: true
+max_ioc_links_per_article: 6
+
+# Executive summary via Claude (Anthropic API). Settes ANTHROPIC_API_KEY som secret,
+# brukes LLM. Ellers lages en regelbasert norsk oppsummering fra metadata.
+llm:
+  enabled: true
+  model: claude-sonnet-5-5         # kan overstyres med miljøvariabelen TRUSSELRADAR_MODEL
+  max_input_chars: 24000
+  max_output_tokens: 1800
+  language: norsk bokmål
+  # La modellen markere sannsynlige falske positive IOC-er (legitime domener, eksempler).
+  # Modellen kan kun fjerne kandidater, aldri legge til nye.
+  review_iocs: true
+  # Vurderer modellen at saken IKKE gjelder russisk/kinesisk statlig aktør, skjules den.
+  allow_llm_exclusion: true
+
+# Eksport
+exports:
+  window_days: 180           # IOC-eksporter (CSV, STIX, blokklister) dekker denne perioden
+  blocklist_min_confidence: high
+  atom_feed_items: 60
+
+# Varsling (Slack/Teams-kompatibel webhook i NOTIFY_WEBHOOK_URL)
+notify:
+  priorities: [kritisk, høy]
+
+# Domener som ikke regnes som IOC-er når de står «ufarliggjort» (ikke defanged) i teksten.
+# Defangede verdier (f.eks. evil[.]com) beholdes alltid, fordi forfatteren da har merket
+# dem som indikatorer. Kildens eget domene legges til automatisk.
+#
+# domain_allowlist: domenet OG alle subdomener ignoreres (leverandører, myndigheter).
+domain_allowlist:
+  - microsoft.com
+  - windows.com
+  - windowsupdate.com
+  - office365.com
+  - withgoogle.com
+  - blog.google
+  - mitre.org
+  - attack.mitre.org
+  - nist.gov
+  - nvd.nist.gov
+  - cve.org
+  - first.org
+  - oasis-open.org
+  - w3.org
+  - schema.org
+  - cisa.gov
+  - us-cert.gov
+  - nsa.gov
+  - fbi.gov
+  - ic3.gov
+  - justice.gov
+  - treasury.gov
+  - state.gov
+  - ncsc.gov.uk
+  - gov.uk
+  - cyber.gov.au
+  - cyber.gc.ca
+  - cert.europa.eu
+  - europa.eu
+  - cyber.gouv.fr
+  - ssi.gouv.fr
+  - nsm.no
+  - virustotal.com
+  - abuse.ch
+  - shodan.io
+  - censys.io
+  - urlscan.io
+  - wikipedia.org
+  - bleepingcomputer.com
+  - therecord.media
+  - reuters.com
+  - cisco.com
+  - talosintelligence.com
+  - paloaltonetworks.com
+  - fortinet.com
+  - fortiguard.com
+  - ivanti.com
+  - juniper.net
+  - citrix.com
+  - f5.com
+  - vmware.com
+  - broadcom.com
+  - security.com
+  - mandiant.com
+  - crowdstrike.com
+  - recordedfuture.com
+  - sentinelone.com
+  - checkpoint.com
+  - kaspersky.com
+  - securelist.com
+  - eset.com
+  - welivesecurity.com
+  - volexity.com
+  - proofpoint.com
+  - sekoia.io
+  - sekoia.com
+  - trendmicro.com
+  - elastic.co
+  - lumen.com
+  - symantec.com
+  - example.com
+  - example.org
+  - example.net
+  - localhost
+
+# exact_allowlist: kun selve domenet (og www.) ignoreres. Subdomener beholdes, fordi
+# plattformene ofte misbrukes (f.eks. xyz.cloudfront.net, abc.azurewebsites.net).
+exact_allowlist:
+  - office.com
+  - live.com
+  - azure.com
+  - google.com
+  - googleapis.com
+  - gstatic.com
+  - youtube.com
+  - goo.gl
+  - apple.com
+  - icloud.com
+  - amazon.com
+  - amazonaws.com
+  - cloudflare.com
+  - akamai.com
+  - github.com
+  - githubusercontent.com
+  - gitlab.com
+  - twitter.com
+  - x.com
+  - linkedin.com
+  - facebook.com
+  - instagram.com
+  - t.me
+  - telegram.org
+  - reddit.com
+  - medium.com
+  - feedburner.com
+  - wordpress.com
+  - wp.com
+  - gravatar.com
+  - doubleclick.net
+  - hubspot.com
+  - hsforms.com
+  - addtoany.com
+  - jsdelivr.net
+  - cloudfront.net
+  - openai.com
+  - anthropic.com
