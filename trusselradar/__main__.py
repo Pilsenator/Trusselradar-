@@ -125,6 +125,10 @@ def cmd_requeue(cfg, args) -> int:
     for it in chosen:
         p.store.delete_item(it["id"])
         p.store.state["seen"].pop(F.canonical_url(it["url"]), None)
+        # Without this, a 304 Not Modified from the feed would hide the article from the next run
+        src = cfg.source(it["source_id"])
+        if src and src.feed:
+            p.store.state["http_cache"].pop(src.feed, None)
     p.store.save_state()
     export_all(cfg, p.store)
     print(f"{len(chosen)} sak(er) hentes og analyseres på nytt ved neste kjøring.")

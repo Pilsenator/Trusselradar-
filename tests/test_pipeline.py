@@ -113,3 +113,18 @@ def test_full_run(env):
 def test_canonical_url_strips_tracking():
     assert F.canonical_url("https://A.example/x?utm_source=rss&id=3#frag") == "https://a.example/x?id=3"
     assert F.item_id("https://a.example/x?utm_medium=y") == F.item_id("https://a.example/x")
+
+
+def test_requeue_clears_feed_cache(env):
+    from trusselradar.__main__ import cmd_requeue
+    import types
+    cfg, http = env
+    cfg.settings["max_age_days"] = 5000
+    p = Pipeline(cfg, http=http)
+    p.run()
+    p.store.state["http_cache"]["https://testlab.example/feed"] = {"etag": "x"}
+    p.store.save_state()
+    cmd_requeue(cfg, types.SimpleNamespace(all=True, item_ids=[]))
+    st = Store(cfg.data_dir).state
+    assert "https://testlab.example/feed" not in st["http_cache"]
+    assert not any(v["status"] == "included" for v in st["seen"].values())
