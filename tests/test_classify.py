@@ -53,3 +53,12 @@ def test_relevance_and_priority():
     assert level in ("kritisk", "høy")
     low, _ = priority(CFG.settings, state_score=5, relevance_score=5, tier=3, iocs_high=0, exploitation=False)
     assert low == "lav"
+
+
+def test_gtig_2026_naming():
+    title = "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit"
+    body = "PLUME CASTLE targeted edge appliances. PLUME CASTLE then moved to Windows hosts."
+    a = attribute(M, title, body)
+    assert a.score >= TH and a.countries == ["china"]
+    b = attribute(M, "COLD RELIC: A Case Study", "COLD RELIC phishing. COLD RELIC again.")
+    assert b.actors[0]["name"] == "Star Blizzard" and b.countries == ["russia"]

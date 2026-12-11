@@ -7,6 +7,7 @@
     python -m trusselradar export              # bygg eksporter og dashboard-data på nytt
     python -m trusselradar digest --days 7     # Markdown-sammendrag for ledelsen
     python -m trusselradar remove ITEM_ID      # fjern en sak (f.eks. falsk positiv)
+    python -m trusselradar reset-excluded      # vurder forkastede saker på nytt etter katalogendringer
 """
 from __future__ import annotations
 
@@ -103,6 +104,18 @@ def cmd_remove(cfg, args) -> int:
     return 0
 
 
+def cmd_reset_excluded(cfg, args) -> int:
+    p = Pipeline(cfg)
+    seen = p.store.state["seen"]
+    statuses = {"excluded"} | ({"excluded_by_llm"} if args.include_llm else set())
+    keys = [k for k, v in seen.items() if v.get("status") in statuses]
+    for k in keys:
+        del seen[k]
+    p.store.save_state()
+    print(f"{len(keys)} forkastede artikler vurderes på nytt ved neste kjøring.")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="trusselradar", description="Trusselradar – RU/CN statlige cyberaktører")
     ap.add_argument("-v", "--verbose", action="store_true")
@@ -139,6 +152,10 @@ def main(argv: list[str] | None = None) -> int:
     rm = sub.add_parser("remove", help="fjern en sak")
     rm.add_argument("item_id")
     rm.set_defaults(func=cmd_remove)
+
+    rx = sub.add_parser("reset-excluded", help="vurder forkastede artikler på nytt (etter endringer i aktørkatalogen)")
+    rx.add_argument("--include-llm", action="store_true", help="ta også med saker LLM-en forkastet")
+    rx.set_defaults(func=cmd_reset_excluded)
 
     args = ap.parse_args(argv)
     _setup_logging(args.verbose)

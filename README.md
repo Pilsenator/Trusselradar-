@@ -44,7 +44,7 @@ flowchart LR
    - **Aktørkatalogen:** kanoniske navn og alle kjente aliaser, for eksempel at *Salt Typhoon* = *Earth
      Estries* = *GhostEmperor* = *OPERATOR PANDA* = *RedMike*.
    - **Navnekonvensjoner** som fanger nye aktørnavn automatisk: Microsoft *Typhoon/Blizzard*,
-     CrowdStrike *PANDA/BEAR* og Unit 42 *Taurus/Ursa*.
+     CrowdStrike *PANDA/BEAR*, Unit 42 *Taurus/Ursa* og Google GTIG *CASTLE/RELIC*.
    - **Attribusjonsfraser** som «PRC state-sponsored», «China-nexus», «GRU», «Unit 74455» og «russisk statlig».
 
    Treff vektes (flere omtaler og treff i tittelen teller mer). Saker under terskelen forkastes, slik at
@@ -112,6 +112,7 @@ python -m http.server -d docs 8000    # åpne http://localhost:8000
 | `python -m trusselradar validate-sources` | Sjekker at alle kilder svarer og viser nyeste dato |
 | `python -m trusselradar digest --days 7 --out uke.md` | Markdown-sammendrag for ledergruppen |
 | `python -m trusselradar remove <id>` | Fjerner en sak (f.eks. falsk positiv). Den blir ikke hentet inn igjen |
+| `python -m trusselradar reset-excluded` | Vurderer forkastede artikler på nytt etter endringer i aktørkatalogen |
 | `python -m trusselradar export` | Bygger eksporter og dashboard-data på nytt |
 | `python -m pytest` | Kjører testene (uten nettverk) |
 

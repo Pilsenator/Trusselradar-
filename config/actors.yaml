@@ -23,6 +23,10 @@ naming_conventions:
   - { pattern: '\b[A-Z]{3,} BEAR\b', country: russia, vendor: CrowdStrike }
   - { pattern: '\b[A-Z][a-z]+ Taurus\b', country: china, vendor: Unit 42 }
   - { pattern: '\b[A-Z][a-z]+ Ursa\b', country: russia, vendor: Unit 42 }
+  # Google Threat Intelligence Group (fra 2026): andre ord angir opphav.
+  # CASTLE = Kina, RELIC = Russland (ION = Iran, NEPTUNE = Nord-Korea, COMET = kriminell)
+  - { pattern: '\b[A-Z]{3,} CASTLE\b', country: china, vendor: Google GTIG }
+  - { pattern: '\b[A-Z]{3,} RELIC\b', country: russia, vendor: Google GTIG }
 
 # Generelle attribusjonsfraser (engelsk og norsk). Vekt 2 per treff.
 generic_phrases:
@@ -89,14 +93,14 @@ actors:
     country: russia
     sponsor: GRU enhet 26165
     telecom_focus: false
-    aliases: [APT28, Fancy Bear, Forest Blizzard, STRONTIUM, Sofacy, Sednit, Pawn Storm, BlueDelta, Fighting Ursa, TA422, ITG05, UAC-0001, Frozenlake, UAC-0063]
+    aliases: [APT28, Fancy Bear, Forest Blizzard, STRONTIUM, Sofacy, Sednit, Pawn Storm, BlueDelta, Fighting Ursa, TA422, ITG05, UAC-0001, Frozenlake, UAC-0063, LAKE RELIC]
     note: Spionasje mot myndigheter, forsvar og logistikk, og utnyttelse av routere og e-postservere. Norske myndigheter knyttet e-postangrepet mot Stortinget (2020) til aktøren.
 
   - name: APT44 / Sandworm
     country: russia
     sponsor: GRU enhet 74455
     telecom_focus: true
-    aliases: [APT44, Sandworm, Sandworm Team, Seashell Blizzard, IRIDIUM, Voodoo Bear, ELECTRUM, TeleBots, UAC-0002, UAC-0133, Frozenbarents, BadPilot, Cyber Army of Russia Reborn]
+    aliases: [APT44, Sandworm, Sandworm Team, Seashell Blizzard, IRIDIUM, Voodoo Bear, ELECTRUM, TeleBots, UAC-0002, UAC-0133, Frozenbarents, BadPilot, Cyber Army of Russia Reborn, SANDWORM RELIC]
     note: Destruktive angrep mot telekom og energi (bl.a. Kyivstar 2023). Høyeste relevans for operatører.
 
   - name: Cadet Blizzard / Unit 29155
@@ -110,14 +114,14 @@ actors:
     country: russia
     sponsor: SVR
     telecom_focus: false
-    aliases: [APT29, Cozy Bear, Midnight Blizzard, NOBELIUM, The Dukes, UNC2452, Dark Halo, StellarParticle, BlueBravo, Cloaked Ursa, UNC3524, ICECAP]
+    aliases: [APT29, Cozy Bear, Midnight Blizzard, NOBELIUM, The Dukes, UNC2452, Dark Halo, StellarParticle, BlueBravo, Cloaked Ursa, UNC3524, ICECAP, ICE RELIC]
     note: Leverandørkjede- og skyangrep mot teknologiselskaper (SolarWinds, Microsoft 2024, TeamCity).
 
   - name: Turla
     country: russia
     sponsor: FSB Senter 16
     telecom_focus: true
-    aliases: [Turla, Secret Blizzard, KRYPTON, Venomous Bear, Uroburos, Waterbug, Iron Hunter, Pensive Ursa]
+    aliases: [Turla, Secret Blizzard, KRYPTON, Venomous Bear, Uroburos, Waterbug, Iron Hunter, Pensive Ursa, TURLA RELIC]
     note: Avansert spionasje. Har kapret satellitt-internettforbindelser og andre aktørers infrastruktur.
 
   - name: Berserk Bear / Static Tundra
@@ -140,7 +144,7 @@ actors:
     country: russia
     sponsor: FSB Senter 18
     telecom_focus: false
-    aliases: [Star Blizzard, SEABORGIUM, COLDRIVER, Callisto Group, TA446, BlueCharlie, UNC4057]
+    aliases: [Star Blizzard, SEABORGIUM, COLDRIVER, Callisto Group, TA446, BlueCharlie, UNC4057, COLD RELIC]
     weak_aliases: [Callisto]
     note: Målrettet phishing mot politikere, forskere og NGO-er.
 
@@ -240,28 +244,28 @@ actors:
     country: china
     sponsor: MSS-kontraktør
     telecom_focus: true
-    aliases: [APT41, Brass Typhoon, BARIUM, Wicked Panda, WICKED PANDA, Winnti, Double Dragon, Earth Baku, Bronze Atlas, Blackfly, RedGolf]
+    aliases: [APT41, Brass Typhoon, BARIUM, Wicked Panda, WICKED PANDA, Winnti, Double Dragon, Earth Baku, Bronze Atlas, Blackfly, RedGolf, SPIRE CASTLE]
     note: Spionasje og kriminalitet. Rammer telekom, programvare og spillindustri, inkludert leverandørkjedeangrep.
 
   - name: APT40
     country: china
     sponsor: MSS Hainan
     telecom_focus: false
-    aliases: [APT40, Gingham Typhoon, GADOLINIUM, Kryptonite Panda, Leviathan, TEMP.Periscope, Bronze Mohawk]
+    aliases: [APT40, Gingham Typhoon, GADOLINIUM, Kryptonite Panda, Leviathan, TEMP.Periscope, Bronze Mohawk, ISLAND CASTLE]
     note: Rask utnyttelse av nye sårbarheter i eksponerte tjenester (felles advisory fra ASD, 2024).
 
   - name: APT31
     country: china
     sponsor: MSS Hubei
     telecom_focus: false
-    aliases: [APT31, Violet Typhoon, ZIRCONIUM, Judgment Panda, Bronze Vinewood]
+    aliases: [APT31, Violet Typhoon, ZIRCONIUM, Judgment Panda, Bronze Vinewood, TIDE CASTLE]
     note: Finland knyttet aktøren til innbruddet i det finske parlamentet (2020–21). Sanksjonert av USA og Storbritannia (2024).
 
   - name: APT27
     country: china
     sponsor: MSS-kontraktør
     telecom_focus: false
-    aliases: [APT27, Linen Typhoon, Emissary Panda, LuckyMouse, Iron Tiger, Bronze Union, TG-3390]
+    aliases: [APT27, Linen Typhoon, Emissary Panda, LuckyMouse, Iron Tiger, Bronze Union, TG-3390, SHORE CASTLE]
     note: Utnyttelse av SharePoint (ToolShell 2025) og Exchange.
 
   - name: Silk Typhoon
@@ -318,7 +322,7 @@ actors:
     country: china
     sponsor: Kina-nexus
     telecom_focus: false
-    aliases: [APT15, Nylon Typhoon, NICKEL, Ke3chang, Vixen Panda, Playful Taurus, Royal APT, PurpleHaze]
+    aliases: [APT15, Nylon Typhoon, NICKEL, Ke3chang, Vixen Panda, Playful Taurus, Royal APT, PurpleHaze, RIVER CASTLE]
     note: Diplomatisk spionasje. Overlapper med ShadowPad-klynger.
 
   - name: Mustang Panda
@@ -353,5 +357,5 @@ actors:
     country: china
     sponsor: PLA (antatt)
     telecom_focus: false
-    aliases: [Naikon, APT30, Override Panda]
+    aliases: [Naikon, APT30, Override Panda, NAIKON CASTLE, ISTHMUS CASTLE]
     note: Regional militær og diplomatisk spionasje.

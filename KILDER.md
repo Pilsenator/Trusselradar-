@@ -107,9 +107,12 @@ sammen via aliaskatalogen i [`config/actors.yaml`](config/actors.yaml).
   Juniper-routere og VMware ESXi, UNC5221 på Ivanti) og på **APT44/Sandworm**, som har angrepet telekom i
   Ukraina.
 - **Styrker:** Funnene kommer ofte fra faktiske innbrudd, er detaljerte og har IOC-er og YARA-regler.
-- **Begrensninger:** Bruker mange midlertidige klyngenavn (UNCxxxx) og egne kodenavn som ikke alltid
-  sier hvilket land aktøren tilhører. Filteret bruker derfor også fraser som «China-nexus», som GTIG
-  bruker konsekvent. Bloggen på `cloud.google.com` har feeden sin på `cloudblog.withgoogle.com`.
+- **Navnesystem:** GTIG gikk i 2026 over til tostavede navn der det andre ordet angir opphav:
+  **CASTLE = Kina, RELIC = Russland** (ION = Iran, NEPTUNE = Nord-Korea, COMET = kriminell). For eksempel
+  er APT28 = LAKE RELIC, APT44 = SANDWORM RELIC og APT41 = SPIRE CASTLE. Trusselradar fanger dette
+  automatisk, også for nye navn som PLUME CASTLE.
+- **Begrensninger:** Bruker fortsatt midlertidige klyngenavn (UNCxxxx) som ikke sier hvilket land
+  aktøren tilhører. Filteret bruker derfor også fraser som «China-nexus», som GTIG bruker konsekvent. Bloggen på `cloud.google.com` har feeden sin på `cloudblog.withgoogle.com`.
 
 ### Google Threat Analysis Group (TAG)
 - **Hvorfor:** Statsstøttet phishing og zero-day-utnyttelse sett fra Gmail, Chrome og Android, med
