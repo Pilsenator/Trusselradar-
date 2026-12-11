@@ -36,7 +36,7 @@ Publisert: {published}
 URL: {url}
 
 Automatisk forhåndsklassifisering (kan være feil):
-- Aktører: {actors}
+- Hovedaktør(er): {actors}
 - Land: {countries}
 - Relevanskategorier: {categories}
 
@@ -95,7 +95,7 @@ def llm_summary(cfg, *, item: dict, text: str, ioc_candidates: list[dict]) -> di
     prompt = USER_TEMPLATE.format(
         source=item["source_name"], tier=item["source_tier"], kind=item["source_kind"],
         title=item["title"], published=item.get("published") or "ukjent", url=item["url"],
-        actors=", ".join(a["name"] for a in item["attribution"]["actors"]) or "ingen katalogtreff",
+        actors=", ".join(a["name"] for a in item["attribution"].get("primary_actors", [])) or "ingen tydelig hovedaktør",
         countries=", ".join(item["attribution"]["countries"]) or "uklart",
         categories=", ".join(v["label"] for v in item["relevance"]["categories"].values()) or "ingen",
         ioc_candidates=cand_txt,
@@ -132,10 +132,12 @@ def rule_summary(item: dict) -> dict[str, Any]:
     """Deterministic Norwegian summary built from extracted metadata only."""
     attr = item["attribution"]
     rel = item["relevance"]
-    actors = [a for a in attr["actors"] if a["mentions"] >= 2 or a["in_title"]] or attr["actors"][:2]
-    actor_txt = ", ".join(f"{a['name']} ({COUNTRY_NO.get(a['country'], a['country'])}, {a['sponsor']})" for a in actors[:3])
-    if not actor_txt and attr.get("other_actor_names"):
-        actor_txt = ", ".join(f"{u['name']} ({COUNTRY_NO.get(u['country'], '')})" for u in attr["other_actor_names"][:3])
+    primary = attr.get("primary_actors", [])
+    actor_txt = ", ".join(
+        f"{a['name']} ({COUNTRY_NO.get(a['country'], a['country'])}"
+        + (f", {a['sponsor']}" if a.get("source") == "katalog" and a.get("sponsor") else "") + ")"
+        for a in primary[:3]
+    )
     country_txt = " og ".join(COUNTRY_NO.get(c, c) for c in attr["countries"]) or "uklart land"
     counts = item.get("ioc_counts", {})
     net = sum(counts.get(t, 0) for t in ("ipv4", "ipv6", "domain", "url", "email"))
@@ -146,7 +148,8 @@ def rule_summary(item: dict) -> dict[str, Any]:
     if actor_txt:
         parts = [f"{item['source_name']} rapporterer aktivitet knyttet til {country_txt}: {actor_txt}."]
     else:
-        parts = [f"{item['source_name']} omtaler statlig aktivitet knyttet til {country_txt}."]
+        parts = [f"{item['source_name']} omtaler statlig aktivitet knyttet til {country_txt}. "
+                 "Ingen enkeltaktør står sentralt i teksten."]
     if cats:
         parts.append(f"Relevansområder for oss: {', '.join(cats).lower()}.")
     if net or hashes:
@@ -168,7 +171,7 @@ def rule_summary(item: dict) -> dict[str, Any]:
     return {
         "state_nexus": "both" if len(attr["countries"]) > 1 else (attr["countries"][0] if attr["countries"] else "unclear"),
         "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
-        "actors": [a["name"] for a in actors],
+        "actors": [a["name"] for a in primary],
         "executive_summary": " ".join(parts),
         "key_points": [],
         "targeted_sectors": [],
@@ -178,4 +181,16 @@ def rule_summary(item: dict) -> dict[str, Any]:
         "confidence": "lav",
         "benign_iocs": [],
         "generated_by": "regelbasert",
+    }
+
+
+def safe_summary(item: dict, problems: list[str]) -> dict[str, Any]:
+    """Minimal text used if a rule-based summary fails the consistency checks."""
+    countries = " og ".join(COUNTRY_NO.get(c, c) for c in item["attribution"]["countries"]) or "uklart land"
+    return rule_summary(item) | {
+        "executive_summary": f"{item['source_name']} omtaler statlig aktivitet knyttet til {countries}. "
+                             "Les primærkilden for aktør og detaljer.",
+        "actors": [],
+        "generated_by": "regelbasert",
+        "fallback_reason": problems,
     }

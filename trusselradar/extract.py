@@ -133,12 +133,40 @@ def html_to_article(html: str, base_url: str) -> Article:
         if href.startswith(("http://", "https://")):
             links.append((href, a.get_text(" ", strip=True)[:200]))
 
+    _strip_link_lists(root)
+
     # Keep block structure so that headings ("Indicators of compromise") stay on own lines.
     for br in root.find_all("br"):
         br.replace_with("\n")
     text = root.get_text("\n", strip=True)
     text = re.sub(r"\n{3,}", "\n\n", text)
     return Article(title=title, text=text, links=links, published=published)
+
+
+_IOC_LIKE_RE = re.compile(r"\[\.\]|\(\.\)|hxxp|\b[a-fA-F0-9]{32,}\b|\b\d{1,3}(?:\.\d{1,3}){3}\b")
+
+
+def _strip_link_lists(root) -> None:
+    """Remove link-dense blocks inside the article (\"latest posts\", \"related reading\",
+    tag clouds). Such page-template content otherwise leaks actor names and CVEs from *other*
+    articles into this one. Blocks that look like IOC tables (hashes, IPs, defanged values)
+    are kept even if every value is hyperlinked.
+    """
+    for el in reversed(root.find_all(["ul", "ol", "div", "section", "table", "p"])):
+        if el is root or el.parent is None:
+            continue
+        anchors = el.find_all("a")
+        if len(anchors) < 3:
+            continue
+        text = el.get_text(" ", strip=True)
+        if not text or len(text) > 4000:
+            continue
+        link_chars = sum(len(a.get_text(" ", strip=True)) for a in anchors)
+        if link_chars / len(text) < 0.55:
+            continue
+        if _IOC_LIKE_RE.search(text):
+            continue
+        el.decompose()
 
 
 def find_ioc_links(article: Article, max_links: int = 6) -> list[str]:

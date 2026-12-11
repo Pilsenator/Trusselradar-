@@ -1232,46 +1232,6 @@
    "status": "old",
    "ts": "2026-12-11T11:50:18Z"
   },
-  "https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/": {
-   "status": "included",
-   "ts": "2026-12-11T11:50:19Z",
-   "id": "d967a6322b9c"
-  },
-  "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/": {
-   "status": "included",
-   "ts": "2026-12-11T11:50:26Z",
-   "id": "a731319ae302"
-  },
-  "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits": {
-   "status": "included",
-   "ts": "2026-12-11T11:50:27Z",
-   "id": "0a281e08dc87"
-  },
-  "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/": {
-   "status": "included",
-   "ts": "2026-12-11T11:50:27Z",
-   "id": "ddd1c90d5303"
-  },
-  "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/": {
-   "status": "included",
-   "ts": "2026-12-11T11:50:28Z",
-   "id": "f2cd3341b495"
-  },
-  "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/": {
-   "status": "included",
-   "ts": "2026-12-11T11:50:29Z",
-   "id": "fd0ccfc83548"
-  },
-  "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/": {
-   "status": "included",
-   "ts": "2026-12-11T11:50:32Z",
-   "id": "9327bd5edc12"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/": {
-   "status": "included",
-   "ts": "2026-12-11T11:50:46Z",
-   "id": "896552123e66"
-  },
   "https://www.elastic.co/security-labs/blog/windows-endpoint-security-platform-wesp": {
    "status": "old",
    "ts": "2026-12-11T13:44:42Z"
@@ -2504,11 +2464,6 @@
    "status": "old",
    "ts": "2026-12-11T13:44:42Z"
   },
-  "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/": {
-   "status": "included",
-   "ts": "2026-12-11T13:44:44Z",
-   "id": "70cdbce553f2"
-  },
   "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519": {
    "status": "excluded",
    "ts": "2026-12-11T13:44:44Z",
@@ -2991,11 +2946,6 @@
    "title": "[Control systems] Codesys security advisory (AV26-1216)",
    "score": 0.0,
    "source": "cccs"
-  },
-  "https://cert.europa.eu/publications/threat-intelligence/cb26-12/": {
-   "status": "included",
-   "ts": "2026-12-11T13:51:08Z",
-   "id": "6818089c22e1"
   },
   "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights": {
    "status": "excluded",

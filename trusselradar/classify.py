@@ -54,11 +54,13 @@ class Attribution:
     unknown_names: list[dict]  # convention matches not in catalog [{name, country, vendor}]
     phrases: list[str]
     telecom_actor: bool = False
+    primary: list[dict] = field(default_factory=list)
 
     def to_dict(self) -> dict:
         return {
             "state_score": round(self.score, 1),
             "countries": self.countries,
+            "primary_actors": self.primary,
             "actors": self.actors,
             "other_actor_names": self.unknown_names,
             "attribution_phrases": self.phrases,
@@ -98,7 +100,8 @@ def attribute(m: Matcher, title: str, text: str) -> Attribution:
             s = min(s, 2)  # weak aliases alone can never pass the threshold
         score += s
         country_score[rec["country"]] = country_score.get(rec["country"], 0) + s
-        actors_out.append({k: v for k, v in rec.items() if not k.startswith("_")} | {"in_title": rec["_title"]})
+        actors_out.append({k: v for k, v in rec.items() if not k.startswith("_")}
+                          | {"in_title": rec["_title"], "weak_only": not rec["_strong"]})
 
     known_names = {a["name"].lower() for a in actors_out}
     alias_names = {al.lower() for a in m.actors for al in a.get("aliases", [])}
@@ -125,21 +128,72 @@ def attribute(m: Matcher, title: str, text: str) -> Attribution:
             country_score[country] = country_score.get(country, 0) + s
             phrases_found.append(_pretty(rx))
 
-    countries = []
-    if country_score:
-        top = max(country_score.values())
-        # Include a second country only if it is substantial (≥40% of the top)
-        countries = sorted([c for c, v in country_score.items() if v >= max(3, top * 0.4)],
-                           key=lambda c: -country_score[c])
+    unknown_list = sorted(unknown.values(), key=lambda u: -u["mentions"])
+    for u in unknown_list:
+        u["in_title"] = u["name"] in title
     actors_out.sort(key=lambda a: (-int(a["in_title"]), -a["mentions"]))
+    primary = select_primary_actors(actors_out, unknown_list)
+    countries = countries_for(primary, country_score)
     return Attribution(
         score=score,
         countries=countries,
         actors=actors_out,
-        unknown_names=sorted(unknown.values(), key=lambda u: -u["mentions"]),
+        unknown_names=unknown_list,
         phrases=sorted(set(phrases_found)),
-        telecom_actor=any(a["telecom_focus"] for a in actors_out if a["mentions"] >= 2 or a["in_title"]),
+        telecom_actor=any(p["telecom_focus"] for p in primary),
+        primary=primary,
     )
+
+
+# --------------------------------------------------------------------------- primary actors
+# ONE definition of "the actor(s) this item is about", used by every consumer (summary,
+# dashboard, STIX, Atom, notifications, digest). An actor mentioned in passing is never
+# presented as the subject of an item.
+PRIMARY_MIN_MENTIONS = 2
+PRIMARY_MIN_SHARE = 0.2  # of the most-mentioned actor
+
+
+def select_primary_actors(catalog: list[dict], convention: list[dict]) -> list[dict]:
+    """Merge catalogue and naming-convention hits and keep only the actors the text is about.
+
+    An actor is primary if it is named in the title, or if it is mentioned at least twice AND
+    at least 20 % as often as the most-mentioned actor. Weak-alias-only hits never qualify.
+    """
+    cands = []
+    for a in catalog:
+        cands.append({
+            "name": a["name"], "country": a["country"], "sponsor": a.get("sponsor", ""),
+            "telecom_focus": bool(a.get("telecom_focus")), "mentions": int(a.get("mentions", 0)),
+            "in_title": bool(a.get("in_title")), "source": "katalog", "_strong": not a.get("weak_only"),
+            "matched": list(dict.fromkeys(a.get("matched", []))),
+        })
+    for u in convention:
+        cands.append({
+            "name": u["name"], "country": u["country"], "sponsor": f"navnekonvensjon ({u.get('vendor', '')})",
+            "telecom_focus": False, "mentions": int(u.get("mentions", 0)),
+            "in_title": bool(u.get("in_title")), "source": "navnekonvensjon", "_strong": True,
+            "matched": [u["name"]],
+        })
+    if not cands:
+        return []
+    top = max(c["mentions"] for c in cands)
+    keep = [
+        c for c in cands
+        if c["_strong"] and (c["in_title"] or (c["mentions"] >= PRIMARY_MIN_MENTIONS and c["mentions"] >= top * PRIMARY_MIN_SHARE))
+    ]
+    keep.sort(key=lambda c: (-int(c["in_title"]), -c["mentions"]))
+    return [{k: v for k, v in c.items() if not k.startswith("_")} for c in keep]
+
+
+def countries_for(primary: list[dict], country_score: dict[str, float]) -> list[str]:
+    """Countries of an item. With primary actors, their countries ARE the item's countries
+    (consistency by construction). Without, fall back to the weighted phrase/mention score."""
+    if primary:
+        return list(dict.fromkeys(p["country"] for p in primary))
+    if not country_score:
+        return []
+    top = max(country_score.values())
+    return sorted([c for c, v in country_score.items() if v >= max(3, top * 0.4)], key=lambda c: -country_score[c])
 
 
 def _pretty(rx: re.Pattern) -> str:

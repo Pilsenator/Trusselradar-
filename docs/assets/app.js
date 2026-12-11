@@ -83,7 +83,7 @@
       if (src && it.source_id !== src) return false;
       if (actor && !it.actors.includes(actor)) return false;
       if (q) {
-        const hay = [it.title, it.source_name, it.executive_summary, ...it.actors, ...it.other_actor_names, ...it.cves].join(" ").toLowerCase();
+        const hay = [it.title, it.source_name, it.executive_summary, ...it.actors, ...it.cves].join(" ").toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -119,12 +119,12 @@
       class: `card p-${it.priority}${state.selected === it.id ? " sel" : ""}`, tabindex: "0", "data-id": it.id,
       onclick: () => select(it.id), onkeydown: (e) => { if (e.key === "Enter") select(it.id); },
     },
-      h("div", { class: "meta" }, pill(it.priority), ...it.countries.map(cc), h("span", {}, fmtDate(when(it))), "·",
+      h("div", { class: "meta" }, pill(it.priority), ...it.countries.map(cc),
+        it.quality_warnings ? h("span", { class: "warn", title: "Kvalitetsavvik – se detaljer" }, "⚠ kontroller") : null,
+        h("span", {}, fmtDate(when(it))), "·",
         h("span", {}, it.source_name), h("span", { class: "tier" }, TIER_NAME[it.source_tier] || "")),
       h("h3", {}, it.title),
-      it.actors.length || it.other_actor_names.length
-        ? h("div", {}, ...it.actors.map((a) => h("span", { class: "chip" }, a)), ...it.other_actor_names.filter((n) => !it.actors.includes(n)).map((a) => h("span", { class: "chip new", title: "Navn utenfor katalogen (fanget av navnekonvensjon)" }, a)))
-        : null,
+      it.actors.length ? h("div", {}, ...it.actors.map((a) => h("span", { class: "chip" }, a))) : null,
       h("p", { class: "sum" }, it.executive_summary),
       h("div", { class: "foot-row" },
         h("span", { title: "Relevans for teknologi og telekom" }, "Relevans ", h("span", { class: "bar" }, h("i", { style: `width:${it.relevance_score}%` })), " ", it.relevance_score),
@@ -179,13 +179,25 @@
       out.push(h("ul", {}, s.recommended_actions.map((p) => h("li", {}, p))));
     }
 
-    out.push(h("h4", {}, "Attribusjon"));
-    const actors = (a.actors || []).filter((x) => x.mentions >= 2 || x.in_title);
-    if (actors.length) {
-      out.push(h("ul", {}, actors.map((x) => h("li", {}, h("strong", {}, x.name), ` – ${COUNTRY_NAME[x.country] || x.country}, ${x.sponsor}. `,
-        h("span", { class: "muted" }, `${x.mentions} omtaler; treff: ${[...new Set(x.matched)].join(", ")}`)))));
+    if ((it.quality_warnings || []).length) {
+      out.push(h("div", { class: "warnbox" }, h("strong", {}, "Kvalitetsavvik – kontroller mot primærkilden"),
+        h("ul", {}, it.quality_warnings.map((w) => h("li", {}, w)))));
     }
-    if ((a.other_actor_names || []).length) out.push(h("div", { class: "note" }, "Andre aktørnavn (navnekonvensjon): " + a.other_actor_names.map((u) => `${u.name} (${u.vendor})`).join(", ")));
+    out.push(h("h4", {}, "Attribusjon"));
+    const primary = a.primary_actors || [];
+    if (primary.length) {
+      out.push(h("div", { class: "note" }, "Hovedaktør(er) – navngitt i tittelen eller sentralt i teksten:"));
+      out.push(h("ul", {}, primary.map((x) => h("li", {}, h("strong", {}, x.name),
+        ` – ${COUNTRY_NAME[x.country] || x.country}${x.sponsor ? ", " + x.sponsor : ""}. `,
+        h("span", { class: "muted" }, `${x.mentions} omtaler${x.in_title ? ", i tittelen" : ""}${x.matched && x.matched.length > 1 ? "; også kalt " + x.matched.filter((m) => m !== x.name).join(", ") : ""}`)))));
+    } else {
+      out.push(h("div", { class: "note" }, "Ingen enkeltaktør står sentralt i teksten. Landtilknytningen bygger på attribusjonsfraser."));
+    }
+    const pnames = new Set(primary.map((x) => x.name));
+    const passing = [...(a.actors || []).map((x) => ({ n: x.name, c: x.country, m: x.mentions })),
+      ...(a.other_actor_names || []).map((u) => ({ n: u.name, c: u.country, m: u.mentions }))].filter((x) => !pnames.has(x.n));
+    if (passing.length) out.push(h("div", { class: "note" }, "Nevnt i forbifarten (ikke hovedaktør): " +
+      passing.map((x) => `${x.n} (${COUNTRY[x.c] || x.c}, ${x.m}×)`).join(", ")));
     if ((a.attribution_phrases || []).length) out.push(h("div", { class: "note" }, "Attribusjonsfraser: " + a.attribution_phrases.join(", ")));
     if (s.state_nexus_rationale) out.push(h("div", { class: "note" }, "Vurdering: " + s.state_nexus_rationale));
 

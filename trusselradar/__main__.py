@@ -8,6 +8,8 @@
     python -m trusselradar digest --days 7     # Markdown-sammendrag for ledelsen
     python -m trusselradar remove ITEM_ID      # fjern en sak (f.eks. falsk positiv)
     python -m trusselradar reset-excluded      # vurder forkastede saker på nytt etter katalogendringer
+    python -m trusselradar rebuild             # utled hovedaktører/sammendrag på nytt + kvalitetskontroll
+    python -m trusselradar requeue --all       # hent og analyser alle saker på nytt
 """
 from __future__ import annotations
 
@@ -104,6 +106,31 @@ def cmd_remove(cfg, args) -> int:
     return 0
 
 
+def cmd_rebuild(cfg, args) -> int:
+    from .pipeline import rebuild_items
+    p = Pipeline(cfg)
+    stats = rebuild_items(p.store, p.matcher)
+    export_all(cfg, p.store)
+    print(json.dumps({"rebuild": stats}, ensure_ascii=False))
+    for it in p.store.iter_items():
+        for w in it.get("quality_warnings", []):
+            print(f"  ⚠ {it['id']} {it['title'][:60]}: {w}")
+    return 0
+
+
+def cmd_requeue(cfg, args) -> int:
+    p = Pipeline(cfg)
+    items = list(p.store.iter_items())
+    chosen = items if args.all else [i for i in items if i["id"] in set(args.item_ids)]
+    for it in chosen:
+        p.store.delete_item(it["id"])
+        p.store.state["seen"].pop(F.canonical_url(it["url"]), None)
+    p.store.save_state()
+    export_all(cfg, p.store)
+    print(f"{len(chosen)} sak(er) hentes og analyseres på nytt ved neste kjøring.")
+    return 0
+
+
 def cmd_reset_excluded(cfg, args) -> int:
     p = Pipeline(cfg)
     seen = p.store.state["seen"]
@@ -152,6 +179,14 @@ def main(argv: list[str] | None = None) -> int:
     rm = sub.add_parser("remove", help="fjern en sak")
     rm.add_argument("item_id")
     rm.set_defaults(func=cmd_remove)
+
+    rb = sub.add_parser("rebuild", help="utled hovedaktører og sammendrag på nytt for lagrede saker, og kjør kvalitetskontroll")
+    rb.set_defaults(func=cmd_rebuild)
+
+    rq = sub.add_parser("requeue", help="hent og analyser saker på nytt (f.eks. etter forbedret tekstuttrekk)")
+    rq.add_argument("item_ids", nargs="*")
+    rq.add_argument("--all", action="store_true")
+    rq.set_defaults(func=cmd_requeue)
 
     rx = sub.add_parser("reset-excluded", help="vurder forkastede artikler på nytt (etter endringer i aktørkatalogen)")
     rx.add_argument("--include-llm", action="store_true", help="ta også med saker LLM-en forkastet")

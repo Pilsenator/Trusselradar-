@@ -7,11 +7,12 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 from . import fetch as F
-from .classify import attribute, build_matcher, priority, relevance
+from .classify import attribute, build_matcher, countries_for, priority, relevance, select_primary_actors
 from .config import Config, Source
 from .extract import extract_iocs, find_ioc_links, html_to_article, merge_iocs, registered_domain
 from .store import Store, now_iso, parse_iso
-from .summarize import llm_available, llm_summary, rule_summary
+from .quality import check_item
+from .summarize import llm_available, llm_summary, rule_summary, safe_summary
 
 log = logging.getLogger(__name__)
 MAX_IOCS_PER_ITEM = 3000
@@ -114,6 +115,9 @@ class Pipeline:
                     except Exception as exc:  # noqa: BLE001
                         attachments.append({"url": link, "error": str(exc)[:200]})
         ioc_dicts = [i.to_dict() for i in iocs][:MAX_IOCS_PER_ITEM]
+        leaked = self._template_leakage(src.id, entry.url, ioc_dicts)
+        if leaked:
+            ioc_dicts = [i for i in ioc_dicts if (i["value"], i.get("context")) not in leaked]
 
         item = {
             "id": F.item_id(entry.url),
@@ -167,6 +171,12 @@ class Pipeline:
         )
         item["priority"], item["priority_score"] = level, score
 
+        finalize_quality(item, self.matcher)
+        if leaked:
+            item.setdefault("quality_warnings", []).append(
+                f"Fjernet {len(leaked)} IOC-er som står med identisk kontekst i andre artikler fra samme kilde "
+                "(sannsynlig sidemal, f.eks. «siste innlegg»).")
+
         old = self.store.load_item(item["id"])
         if old:
             item["first_seen"] = old.get("first_seen", item["first_seen"])
@@ -175,6 +185,19 @@ class Pipeline:
         self.new_items.append(item)
         log.info("  ✔ [%s %d] %s – %d IOC-er", level, score, title, len(item["iocs"]))
         return item
+
+    def _template_leakage(self, source_id: str, url: str, iocs: list[dict]) -> set[tuple[str, str]]:
+        """(value, context) pairs that also occur in another stored item from the same source.
+        Identical surrounding text across different articles means page-template content."""
+        mine = {(i["value"], i.get("context")) for i in iocs if i.get("context")}
+        if not mine:
+            return set()
+        shared: set[tuple[str, str]] = set()
+        for other in self.store.iter_items():
+            if other["source_id"] != source_id or other["url"] == url:
+                continue
+            shared |= mine & {(i["value"], i.get("context")) for i in other.get("iocs", [])}
+        return shared
 
     def run(self, *, only: list[str] | None = None, limit: int | None = None) -> dict:
         limit = limit or int(self.cfg.setting("max_new_items_per_run", default=40))
@@ -194,3 +217,40 @@ class Pipeline:
         self.store.prune_seen()
         self.store.save_state()
         return dict(stats)
+
+
+def finalize_quality(item: dict, matcher) -> None:
+    """Run consistency checks. A failing rule-based summary is never published as-is."""
+    problems = check_item(item, matcher)
+    if problems and item["summary"].get("generated_by") == "regelbasert":
+        log.error("  KVALITETSFEIL i regelbasert sammendrag (%s): %s", item["id"], problems)
+        item["summary"] = safe_summary(item, problems)
+        problems = check_item(item, matcher) + [f"Erstattet sammendrag: {p}" for p in problems]
+    if problems:
+        item["quality_warnings"] = problems
+    else:
+        item.pop("quality_warnings", None)
+
+
+def rebuild_items(store: Store, matcher) -> dict:
+    """Re-derive primary actors, countries and rule-based summaries for stored items.
+
+    Uses only stored attribution counts (full text is never stored), so it is safe to run at
+    any time, e.g. after changes to the attribution logic or the actor catalogue.
+    """
+    stats = Counter()
+    for item in list(store.iter_items()):
+        attr = item["attribution"]
+        for u in attr.get("other_actor_names", []):
+            u.setdefault("in_title", u["name"] in item["title"])
+        primary = select_primary_actors(attr.get("actors", []), attr.get("other_actor_names", []))
+        attr["primary_actors"] = primary
+        if primary:
+            attr["countries"] = countries_for(primary, {})
+        item["relevance"]["telecom_actor"] = any(p["telecom_focus"] for p in primary)
+        if item.get("summary", {}).get("generated_by") == "regelbasert":
+            item["summary"] = rule_summary(item)
+        finalize_quality(item, matcher)
+        stats["warnings" if item.get("quality_warnings") else "ok"] += 1
+        store.save_item(item)
+    return dict(stats)

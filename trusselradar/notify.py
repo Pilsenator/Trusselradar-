@@ -20,7 +20,7 @@ def notify(cfg, items: list[dict]) -> int:
         if it["priority"] not in wanted:
             continue
         countries = "/".join(COUNTRY_NO.get(c, c) for c in it["attribution"]["countries"])
-        actors = ", ".join(a["name"] for a in it["attribution"]["actors"][:3])
+        actors = ", ".join(a["name"] for a in it["attribution"].get("primary_actors", [])[:3])
         counts = it.get("ioc_counts", {})
         text = (
             f"*[{it['priority'].upper()}]* {it['title']}\n"

@@ -113,6 +113,8 @@ python -m http.server -d docs 8000    # åpne http://localhost:8000
 | `python -m trusselradar digest --days 7 --out uke.md` | Markdown-sammendrag for ledergruppen |
 | `python -m trusselradar remove <id>` | Fjerner en sak (f.eks. falsk positiv). Den blir ikke hentet inn igjen |
 | `python -m trusselradar reset-excluded` | Vurderer forkastede artikler på nytt etter endringer i aktørkatalogen |
+| `python -m trusselradar rebuild` | Utleder hovedaktører og sammendrag på nytt for lagrede saker, og kjører kvalitetskontrollen |
+| `python -m trusselradar requeue --all` | Henter og analyserer alle saker på nytt (f.eks. etter forbedret tekstuttrekk) |
 | `python -m trusselradar export` | Bygger eksporter og dashboard-data på nytt |
 | `python -m pytest` | Kjører testene (uten nettverk) |
 
@@ -160,6 +162,25 @@ IOC-er fra åpne kilder er nyttige, men har mye støy. Trusselradar bruker flere
 > deretter til blokkering.
 
 ---
+
+## Kvalitetssikring av attribusjon
+
+Disse reglene gjelder for alle saker (se også [HENDELSESLOGG.md](HENDELSESLOGG.md)):
+
+1. **Én definisjon av hovedaktør.** En aktør er hovedaktør bare hvis den står i tittelen, eller er nevnt
+   minst to ganger og minst 20 % så ofte som den mest omtalte aktøren. Sammendrag, aktør-etiketter,
+   STIX, Atom-feed, varsler, CSV og ukesammendrag bruker alle denne ene listen. Aktører som bare er nevnt
+   i forbifarten, vises separat i detaljvisningen som «nevnt i forbifarten».
+2. **Land følger hovedaktøren.** Har saken hovedaktører, er sakens land per definisjon deres land. Det er
+   altså konstruksjonsmessig umulig å skrive «knyttet til Kina» om en russisk hovedaktør.
+3. **Kvalitetsport før lagring.** Hver sak sjekkes før den lagres og publiseres. Nevner et regelbasert
+   sammendrag en aktør eller et land som ikke stemmer med attribusjonen, blir sammendraget erstattet med en
+   nøytral tekst, og saken merkes med «⚠ kontroller». Er en LLM-vurdering uenig med attribusjonen, merkes saken også.
+4. **Sidemal-innhold fjernes.** Lenketette blokker inne i artikkelen («siste innlegg», «relatert lesning»)
+   fjernes før analysen. IOC-tabeller beholdes, selv om verdiene er lenket. IOC-er med identisk kontekst i
+   flere artikler fra samme kilde fjernes og flagges.
+5. **Testene stopper publisering av feil.** `tests/test_consistency.py` har regresjonstester for kjente feil
+   og en test som sjekker alle publiserte saker i `docs/data`. Arbeidsflyten «Tester» feiler hvis noe er inkonsistent.
 
 ## Tilpasning
 

@@ -100,7 +100,9 @@ main { max-width: 1440px; margin: 0 auto; padding: 20px 24px 40px; }
 .cc.russia { color: var(--ru); background: var(--ru-bg); }
 .cc.china { color: var(--cn); background: var(--cn-bg); }
 .chip { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--ink-2); margin: 2px 4px 2px 0; }
-.chip.new { border-style: dashed; }
+.warn { font-size: 11px; font-weight: 650; color: var(--kritisk); }
+.warnbox { border: 1px solid var(--kritisk); background: var(--kritisk-bg); border-radius: 6px; padding: 10px 12px; margin: 12px 0; font-size: 13px; }
+.warnbox ul { margin: 6px 0 0; }
 .tier { font-size: 11px; color: var(--muted); border: 1px solid var(--line-2); border-radius: 4px; padding: 0 5px; }
 
 .bar { width: 64px; height: 6px; border-radius: 3px; background: var(--lav-bg); position: relative; overflow: hidden; display: inline-block; vertical-align: middle; }

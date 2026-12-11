@@ -34,9 +34,8 @@ def _compact(item: dict) -> dict:
         "published": item.get("published"),
         "first_seen": item.get("first_seen"),
         "countries": item["attribution"]["countries"],
-        "actors": sorted({*(a["name"] for a in item["attribution"]["actors"] if a["mentions"] >= 2 or a["in_title"]),
-                          *(s.get("actors") or [])}),
-        "other_actor_names": [u["name"] for u in item["attribution"].get("other_actor_names", [])][:5],
+        "actors": primary_names(item),
+        "quality_warnings": len(item.get("quality_warnings", [])),
         "priority": item["priority"],
         "priority_score": item["priority_score"],
         "relevance_score": item["relevance"]["score"],
@@ -46,6 +45,14 @@ def _compact(item: dict) -> dict:
         "ioc_counts": item.get("ioc_counts", {}),
         "cves": [i["value"] for i in item.get("iocs", []) if i["type"] == "cve"][:12],
     }
+
+
+def primary_actors(item: dict) -> list[dict]:
+    return item["attribution"].get("primary_actors", [])
+
+
+def primary_names(item: dict) -> list[str]:
+    return [a["name"] for a in primary_actors(item)]
 
 
 def _window(items: list[dict], days: int) -> list[dict]:
@@ -89,9 +96,7 @@ def stix_bundle(items: list[dict]) -> dict:
         ts = _stix_ts(item.get("published") or item.get("first_seen"))
         refs: list[str] = []
         sets = []
-        for a in item["attribution"]["actors"]:
-            if a["mentions"] < 2 and not a["in_title"]:
-                continue
+        for a in primary_actors(item):
             sid = _sid("intrusion-set", a["name"])
             objects.setdefault(sid, {
                 "type": "intrusion-set", "spec_version": "2.1", "id": sid, "created": ts, "modified": ts,
@@ -164,7 +169,7 @@ def atom_feed(items: list[dict], site_url: str) -> str:
         title = f"[{it['priority'].upper()}] {it['title']}"
         link = f"{site_url.rstrip('/')}/#item={it['id']}" if site_url else it["url"]
         summary = it.get("summary", {}).get("executive_summary", "")
-        actors = ", ".join(a["name"] for a in it["attribution"]["actors"][:4])
+        actors = ", ".join(primary_names(it)[:4])
         out += [
             "<entry>",
             f"<title>{escape(title)}</title>",
@@ -211,7 +216,7 @@ def export_all(cfg: Config, store: Store) -> dict:
     min_conf = cfg.setting("exports", "blocklist_min_confidence", default="high")
     block: dict[str, set[str]] = {t: set() for t in BLOCKLIST_TYPES + ["cve"]}
     for it in recent:
-        actors = ";".join(a["name"] for a in it["attribution"]["actors"] if a["mentions"] >= 2 or a["in_title"])
+        actors = ";".join(primary_names(it))
         for ioc in it.get("iocs", []):
             w.writerow([ioc["type"], ioc["value"], ioc["confidence"], int(bool(ioc.get("defanged"))), ioc.get("origin", ""),
                         it["id"], it.get("published") or "", it["priority"], ";".join(it["attribution"]["countries"]),
@@ -239,7 +244,7 @@ def digest_markdown(cfg: Config, store: Store, days: int = 7) -> str:
     lines = [f"# Trusselradar – sammendrag siste {days} dager", "", f"_Generert {now_iso()}. {len(items)} saker._", ""]
     for it in items:
         s = it.get("summary", {})
-        actors = ", ".join(sorted({a["name"] for a in it["attribution"]["actors"] if a["mentions"] >= 2 or a["in_title"]}))
+        actors = ", ".join(primary_names(it))
         lines += [
             f"## [{it['priority'].upper()}] {it['title']}",
             f"*{it['source_name']} · {(it.get('published') or '')[:10]} · {', '.join(it['attribution']['countries'])}"
