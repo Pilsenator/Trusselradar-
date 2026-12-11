@@ -1,0 +1,396 @@
+{
+ "id": "9327bd5edc12",
+ "url": "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/",
+ "title": "Gorbag: Orcs at the border harvesting intelligence from Ukraine",
+ "source_id": "eset",
+ "source_name": "ESET Research (WeLiveSecurity)",
+ "source_kind": "vendor",
+ "source_tier": 1,
+ "published": "2026-11-03T09:50:00Z",
+ "first_seen": "2026-12-11T11:50:32Z",
+ "feed_excerpt": "ESET researchers uncover Gorbag, a Russia-aligned group using simple infostealers to harvest data from Ukrainian organizations near the front line",
+ "attribution": {
+  "state_score": 13.0,
+  "countries": [
+   "russia"
+  ],
+  "actors": [
+   {
+    "name": "RomCom",
+    "country": "russia",
+    "sponsor": "Kriminell/statlig hybrid",
+    "telecom_focus": false,
+    "mentions": 1,
+    "matched": [
+     "RomCom"
+    ],
+    "in_title": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "FSB",
+   "GRU",
+   "Russia-aligned"
+  ]
+ },
+ "relevance": {
+  "score": 21,
+  "categories": {
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 4.2,
+    "keywords": [
+     "VPN"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 3.6,
+    "keywords": [
+     "GitHub"
+    ]
+   },
+   "critical_infra": {
+    "label": "Kritisk infrastruktur",
+    "score": 4.0,
+    "keywords": [
+     "critical infrastructure",
+     "transportation"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 2.0,
+    "keywords": [
+     "zero day"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "Europe"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [
+  {
+   "type": "ipv4",
+   "value": "89.44.9.186",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "us RAR archive. Network IP Domain Hosting provider First seen Details 89.44.9.186 N/A M247 Europe SRL 2025-03-28 Prime ReverseShell C&C server. 142.111"
+  },
+  {
+   "type": "domain",
+   "value": "checkmarx.com",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "cip.gov.ua",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "core.telegram.org",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "intent.press",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "mipb.ikn.army.mil",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "psw.agent.ma",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ction Description C17369B4B49113D07F08 0DF832E218156FB0940F N/A Win64/PSW.Agent.MA Spearphishing email. A5E0A82BF6CC302A20D9 17235643B748F73FCC27 Window"
+  },
+  {
+   "type": "domain",
+   "value": "suspilne.media",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "www.bbc.com",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "www.virusbulletin.com",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "url",
+   "value": "https://checkmarx.com/zero‑post/bypassing‑claude‑code‑how‑easy‑is‑it‑to‑trick‑an‑ai‑security‑",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "url",
+   "value": "https://cip.gov.ua/services/cm/api/attachment/download?id=60068",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "url",
+   "value": "https://core.telegram.org/bots/api#senddocument",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "url",
+   "value": "https://intent.press/en/news/anti‑corruption/2025/more‑than‑a‑million‑",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "url",
+   "value": "https://mipb.ikn.army.mil/media/dyupcft0/2023‑04‑se2‑cohen_bda_6th‑draft.pdf",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "url",
+   "value": "https://suspilne.media/972237‑court‑trials‑absentia‑ukraine‑prosecutes‑russian‑occupiers‑war‑crimes/",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "url",
+   "value": "https://www.bbc.com/news/articles/cp8ylx534j0o",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "sha256",
+   "value": "583754e5e682ea83d58fbf76ea5c82ea0f2ab5db06e9e52343c4d52f35f0a4a6",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "sha256",
+   "value": "9ce0f41d6e575aca81d290b3d0b89b011da4f9b87276b27d1c7de81695d4c927",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "sha256",
+   "value": "bc77054ea7d262fcccde9d6f1df122c1b700b0699679217d1b15ea6570ec3f2c",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-8088",
+   "confidence": "high",
+   "origin": "article",
+   "context": "yStealer. In early 2026, Gorbag updated its compromise chain to abuse CVE-2025-8088 , a WinRAR path traversal vulnerability discovered and reported by ES"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1005",
+   "confidence": "high",
+   "origin": "article",
+   "context": "on Discovery BeautyStealer collects history from browsers. Collection T1005 Data from Local System Gorbag collects data from the compromised comp"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1027.009",
+   "confidence": "high",
+   "origin": "article",
+   "context": "le Deletion BeautyStealer removes its tracks after data exfiltration. T1027.009 Obfuscated Files or Information: Embedded Payloads BeautyStealer stor"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1048.001",
+   "confidence": "high",
+   "origin": "article",
+   "context": "rvice BeautyStealer used Telegram for data exfiltration. Exfiltration T1048.001 Exfiltration Over Alternative Protocol: Exfiltration Over Symmetric E"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1059",
+   "confidence": "high",
+   "origin": "article",
+   "context": "usly compromised email addresses to compromise new targets. Execution T1059 Command and Scripting Interpreter Gorbag uses PowerShell for archive"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1070.004",
+   "confidence": "high",
+   "origin": "article",
+   "context": "tence, Gorbag drops a LNK file in the Windows Startup folder. Stealth T1070.004 Indicator Removal: File Deletion BeautyStealer removes its tracks aft"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1071.001",
+   "confidence": "high",
+   "origin": "article",
+   "context": "archives the collected data before exfiltration. Command and Control T1071.001 Application Layer Protocol: Web Protocols Prime ReverseShell uses HTT"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1199",
+   "confidence": "high",
+   "origin": "article",
+   "context": "Gorbag sends spearphishing emails, each with a malicious attachment. T1199 Trusted Relationship Gorbag used previously compromised email address"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1203",
+   "confidence": "high",
+   "origin": "article",
+   "context": "eter Gorbag uses PowerShell for archive creation and a reverse shell. T1203 Exploitation for Client Execution Gorbag exploits the vulnerability C"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1204.002",
+   "confidence": "high",
+   "origin": "article",
+   "context": "the vulnerability CVE‑2025‑8088 as the initial vector of compromise. T1204.002 User Execution: Malicious File Gorbag lures victims into opening weap"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1217",
+   "confidence": "high",
+   "origin": "article",
+   "context": "b Session Cookie BeautyStealer steals cookies from multiple browsers. T1217 Browser Information Discovery BeautyStealer collects history from bro"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1539",
+   "confidence": "high",
+   "origin": "article",
+   "context": "b Browsers BeautyStealer harvests credentials from multiple browsers. T1539 Steal Web Session Cookie BeautyStealer steals cookies from multiple b"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1547.001",
+   "confidence": "high",
+   "origin": "article",
+   "context": "les and activating macros, which triggers code execution. Persistence T1547.001 Boot or Logon Autostart Execution: Registry Run Keys / Startup Folder"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1555.003",
+   "confidence": "high",
+   "origin": "article",
+   "context": "oded form in a range of cells in the lure document. Credential Access T1555.003 Credentials from Password Stores: Credentials from Web Browsers Beaut"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1560",
+   "confidence": "high",
+   "origin": "article",
+   "context": "from Local System Gorbag collects data from the compromised computer. T1560 Archive Collected Data: Archive via Utility Gorbag archives the colle"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1566.001",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ity CVE‑2025‑8088 as the initial vector of compromise. Initial Access T1566.001 Phishing: Spearphishing Attachment Gorbag sends spearphishing emails,"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1567",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ols Prime ReverseShell uses HTTPS to communicate with its C&C server. T1567 Exfiltration Over Web Service BeautyStealer used Telegram for data ex"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1583",
+   "confidence": "high",
+   "origin": "article",
+   "context": "TRE ATT&CK framework. Tactic ID Name Description Resource Development T1583 Acquire Infrastructure Gorbag acquires servers for Prime ReverseShell"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1586.002",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ure Gorbag acquires servers for Prime ReverseShell and BeautyStealer. T1586.002 Compromise Accounts: Email Accounts Gorbag compromises email accounts"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1587.001",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ounts Gorbag compromises email accounts to send spearphishing emails. T1587.001 Develop Capabilities: Malware Gorbag develops BeautyStealer. T1588.00"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1588.001",
+   "confidence": "high",
+   "origin": "article",
+   "context": "1587.001 Develop Capabilities: Malware Gorbag develops BeautyStealer. T1588.001 Obtain Capabilities: Malware Gorbag acquired Prime ReverseShell. T158"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1588.005",
+   "confidence": "high",
+   "origin": "article",
+   "context": ".001 Obtain Capabilities: Malware Gorbag acquired Prime ReverseShell. T1588.005 Obtain Capabilities: Exploits Gorbag exploits the vulnerability CVE‑2"
+  }
+ ],
+ "attachments": [
+  {
+   "url": "https://virusbulletin.com/uploads/pdf/conference/vb2026/papers/Gorbag-Orcs-at-the-border.pdf",
+   "iocs": 18
+  }
+ ],
+ "ioc_counts": {
+  "ipv4": 1,
+  "domain": 9,
+  "url": 7,
+  "sha256": 3,
+  "cve": 1,
+  "mitre_attack": 21
+ },
+ "summary": {
+  "state_nexus": "russia",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "RomCom"
+  ],
+  "executive_summary": "ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Russland: RomCom (Russland, Kriminell/statlig hybrid). Relevansområder for oss: nettverksutstyr og edge, kritisk infrastruktur, leverandørkjede og it-tjenester. Det er trukket ut 17 nettverksindikatorer og 3 filhasher. Sårbarheter som nevnes: CVE-2025-8088.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Verifiser eksponering og patchstatus for CVE-2025-8088.",
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Søk etter filhashene i EDR og legg dem inn i blokkeringslister.",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 52
+}

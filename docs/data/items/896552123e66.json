@@ -1,0 +1,93 @@
+{
+ "id": "896552123e66",
+ "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
+ "title": "CrowdStrike&rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+ "source_id": "crowdstrike",
+ "source_name": "CrowdStrike Blog",
+ "source_kind": "vendor",
+ "source_tier": 1,
+ "published": "2026-12-10T06:00:00Z",
+ "first_seen": "2026-12-11T11:50:46Z",
+ "feed_excerpt": "",
+ "attribution": {
+  "state_score": 6.0,
+  "countries": [
+   "china"
+  ],
+  "actors": [],
+  "other_actor_names": [
+   {
+    "name": "VAPOR PANDA",
+    "country": "china",
+    "vendor": "CrowdStrike",
+    "mentions": 3
+   }
+  ],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 26,
+  "categories": {
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 15.6,
+    "keywords": [
+     "Microsoft 365",
+     "AWS",
+     "Kubernetes",
+     "SaaS",
+     "token theft",
+     "VMware"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 4.0,
+    "keywords": [
+     "zero-day",
+     "zero day"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [
+  {
+   "type": "cve",
+   "value": "CVE-2026-114938",
+   "confidence": "high",
+   "origin": "article",
+   "context": "and Protect with the CrowdStrike Falcon Platform 11/19/26 Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity 11/19/2"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-142748",
+   "confidence": "high",
+   "origin": "article",
+   "context": "n 12/10/26 CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally 12/09/26 LLM-Assisted Campaign Against Apereo CAS"
+  }
+ ],
+ "attachments": [],
+ "ioc_counts": {
+  "cve": 2
+ },
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-114938, CVE-2026-142748.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Verifiser eksponering og patchstatus for CVE-2026-114938, CVE-2026-142748.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 42
+}

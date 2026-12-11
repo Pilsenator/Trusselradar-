@@ -1,2 +1,23 @@
-# Trusselradar – generert 2026-12-11T09:18:32Z – siste 180 dager – konfidens >= high
+# Trusselradar – generert 2026-12-11T11:50:51Z – siste 180 dager – konfidens >= high
 # Kontroller mot egen allowlist før automatisk blokkering.
+https://%s/ui/saml/websso/sso
+https://a.plerdy.com/public/js/click/main.js
+https://ad.starx-net.com/api/
+https://ad.starx-net.com:8881/telemetry/v12
+https://blog.tibetanmonasteries.com:443
+https://cdn.cloudshare.sbs/?dsfds=15559
+https://cdn.cloudshare.sbs/cdn/adjust_static_windows.js
+https://checkmarx.com/zero‑post/bypassing‑claude‑code‑how‑easy‑is‑it‑to‑trick‑an‑ai‑security‑
+https://cip.gov.ua/services/cm/api/attachment/download?id=60068
+https://core.telegram.org/bots/api#senddocument
+https://doca.gov.in/Reimbursement%20Plan.zip
+https://edge-ord.clouds-stacks.com/module/5b4c8fea5cbcee273e8d830f52-temfp.js
+https://hr.aiimsraipur.edu.in/Information%20on%20the%20deceased.tar.gz
+https://intent.press/en/news/anti‑corruption/2025/more‑than‑a‑million‑
+https://mipb.ikn.army.mil/media/dyupcft0/2023‑04‑se2‑cohen_bda_6th‑draft.pdf
+https://slack.com/api/conversations.history
+https://slack.com/api/files.completeUploadExternal
+https://slack.com/api/files.getUploadURLExternal
+https://static.flux-telemetry.com/module/5b4c8fea5cbcee273e8d830f52-temfp.js
+https://suspilne.media/972237‑court‑trials‑absentia‑ukraine‑prosecutes‑russian‑occupiers‑war‑crimes/
+https://www.bbc.com/news/articles/cp8ylx534j0o

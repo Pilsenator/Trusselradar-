@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T09:18:32Z",
+ "generated_at": "2026-12-11T11:50:51Z",
  "sources": [
   {
    "id": "cisa",
@@ -11,7 +11,12 @@
    "html": "https://www.cisa.gov/news-events/cybersecurity-advisories",
    "enabled": true,
    "rationale": "Offisielle, ofte multinasjonale advisories med formell attribusjon (f.eks. Salt Typhoon, Volt Typhoon, APT28/GRU 26165). Inneholder IOC-er, STIX-filer og mitigeringer, og er den mest autoritative kilden for statlig attribusjon.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:48:38Z",
+    "entries": 10,
+    "ok": true,
+    "last_ok": "2026-12-11T11:48:38Z"
+   }
   },
   {
    "id": "ncsc-uk",
@@ -23,7 +28,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Britisk attribusjon av GRU-, SVR-, FSB- og MSS-operasjoner, malware-analyser (MAR) med IOC-er, og en lang historikk med telekomfokus (Telecommunications Security Act).",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:48:38Z",
+    "entries": 20,
+    "ok": true,
+    "last_ok": "2026-12-11T11:48:38Z"
+   }
   },
   {
    "id": "cert-fr",
@@ -35,7 +45,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Grundige CTI-rapporter om APT28, APT31, Sandworm og kinesiske aktører, med IOC-vedlegg. Gir et europeisk, uavhengig perspektiv.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:48:38Z",
+    "entries": 40,
+    "ok": true,
+    "last_ok": "2026-12-11T11:48:38Z"
+   }
   },
   {
    "id": "cert-eu",
@@ -47,7 +62,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Trusselbilde og månedlige analyser rettet mot europeiske virksomheter, med vekt på statlige aktører som rammer EU.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:48:39Z",
+    "entries": 10,
+    "ok": true,
+    "last_ok": "2026-12-11T11:48:39Z"
+   }
   },
   {
    "id": "cccs",
@@ -59,7 +79,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Five Eyes-partner og medforfatter av mange felles advisories om kinesiske og russiske aktører. Feeden har også mye patch-støy, som filteret luker bort.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:48:40Z",
+    "entries": 50,
+    "ok": true,
+    "last_ok": "2026-12-11T11:48:40Z"
+   }
   },
   {
    "id": "asd-acsc",
@@ -71,7 +96,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Leder flere felles advisories om kinesiske aktører (APT40, «PRC MSS tradecraft»). Viktig for Indo-Stillehavsperspektivet. Merk: nettstedet blokkerer enkelte automatiske klienter.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:07Z",
+    "entries": 0,
+    "last_error": "feed: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
+    "ok": false
+   }
   },
   {
    "id": "nsm",
@@ -83,7 +113,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Nasjonal kontekst: cyberrisikonivå, varsler og attribusjonsuttalelser som gjelder norske virksomheter. Lavt volum, men høy betydning for norsk telekom og teknologi.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:08Z",
+    "entries": 10,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:08Z"
+   }
   },
   {
    "id": "google-gtig",
@@ -95,7 +130,12 @@
    "html": "https://cloud.google.com/blog/topics/threat-intelligence",
    "enabled": true,
    "rationale": "Innsikt fra hendelseshåndtering (Mandiant IR) og Googles egne systemer. Ledende på kinesisk spionasje mot nettverksutstyr og edge-enheter (UNC3886, UNC5221) og på APT44/Sandworm.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:11Z",
+    "entries": 20,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:11Z"
+   }
   },
   {
    "id": "google-tag",
@@ -107,7 +147,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Statsstøttet phishing og zero-day-utnyttelse sett fra Gmail, Chrome og Android. Lavere volum etter sammenslåingen med GTIG, men fortsatt primærinnsikt.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:11Z",
+    "entries": 0,
+    "last_error": "feed: 404 Client Error: Not Found for url: https://blog.google/threat-analysis-group/rss/",
+    "ok": false
+   }
   },
   {
    "id": "microsoft",
@@ -119,7 +164,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Unik innsikt fra identitet, sky og e-post (Entra ID, M365, Azure). Den viktigste kilden for Midnight Blizzard, Forest Blizzard og Typhoon-familien. Navnekonvensjonen (Blizzard = Russland, Typhoon = Kina) gjør automatisk landklassifisering presis.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:12Z",
+    "entries": 10,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:12Z"
+   }
   },
   {
    "id": "talos",
@@ -131,7 +181,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Avgjørende for telekom: Cisco-utstyr dominerer operatørnett. Talos har publisert primæranalyser av Salt Typhoon og Static Tundra (FSB), og har koblet egne funn til Volt Typhoons Silent Train-nettverk. Legger IOC-er på GitHub.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:12Z",
+    "entries": 15,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:12Z"
+   }
   },
   {
    "id": "unit42",
@@ -143,7 +198,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Bred telemetri fra brannmurer og XDR. Mye dekning av kinesiske aktører mot telekom og myndigheter i Asia (Alloy Taurus, Stately Taurus) og russiske aktører (Fighting Ursa).",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:12Z",
+    "entries": 15,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:12Z"
+   }
   },
   {
    "id": "eset",
@@ -155,7 +215,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Den sterkeste leverandøren på russiske aktører i Ukraina og Europa (Sandworm, Gamaredon, Turla). Publiserer IOC-er systematisk på GitHub. Feeden har også forbrukerinnhold, som filtreres bort.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:12Z",
+    "entries": 100,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:12Z"
+   }
   },
   {
    "id": "lumen-bll",
@@ -167,7 +232,12 @@
    "html": "https://www.lumen.com/blog-and-news/en-us/home",
    "enabled": true,
    "rationale": "Den eneste kilden på listen med full backbone-synlighet som Tier-1-operatør. Avdekket KV-botnet, Raptor Train (Flax Typhoon) og Silent Train (Volt Typhoon). Har ingen RSS, så listesiden skrapes.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:12Z",
+    "entries": 1,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:12Z"
+   }
   },
   {
    "id": "crowdstrike",
@@ -179,7 +249,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Sentral aktørsporing (PANDA = Kina, BEAR = Russland). Har beskrevet telekomspesialister som Liminal Panda. Mye markedsinnhold, som filtreres bort.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:13Z",
+    "entries": 10,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:13Z"
+   }
   },
   {
    "id": "recorded-future",
@@ -191,7 +266,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Infrastrukturkartlegging i stor skala (RedMike/Salt Typhoon mot Cisco-utstyr, BlueDelta). Feeden har mye produkt- og markedsinnhold.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:13Z",
+    "entries": 50,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:13Z"
+   }
   },
   {
    "id": "sentinellabs",
@@ -203,7 +283,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Dyptgående analyser av kinesiske APT-er og deres kontraktører (PurpleHaze, ShadowPad, i-Soon) og angrep på sikkerhetsleverandører.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:13Z",
+    "entries": 10,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:13Z"
+   }
   },
   {
    "id": "checkpoint",
@@ -215,7 +300,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Grundige tekniske analyser av kinesiske aktører (Camaro Dragon, router-implantater) og russiske kampanjer. Inkluderer som regel IOC-er.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:13Z",
+    "entries": 15,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:13Z"
+   }
   },
   {
    "id": "securelist",
@@ -227,7 +317,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Teknisk sterk på kinesiske og andre asiatiske APT-er. Kaspersky er underlagt russisk jurisdiksjon og omtaler sjelden russiske statsaktører, så kilden brukes primært for kinesiske aktører. Se KILDER.md for vurdering.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:15Z",
+    "entries": 10,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:15Z"
+   }
   },
   {
    "id": "symantec",
@@ -239,7 +334,12 @@
    "html": "https://www.security.com/threat-intelligence",
    "enabled": true,
    "rationale": "Langvarig sporing av kinesisk spionasje mot telekomoperatører i Asia og Europa. Har ingen RSS, så listesiden skrapes.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:15Z",
+    "entries": 5,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:15Z"
+   }
   },
   {
    "id": "volexity",
@@ -251,7 +351,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Lavt volum og svært høy kvalitet. Oppdaget Ivanti-zero-days (UNC5221), StormBamboo-DNS-forgiftning hos ISP og APT28s «Nearest Neighbor»-angrep via Wi-Fi. Legger IOC-er på GitHub.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:16Z",
+    "entries": 10,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:16Z"
+   }
   },
   {
    "id": "proofpoint",
@@ -263,7 +368,12 @@
    "html": null,
    "enabled": true,
    "rationale": "E-postsynlighet i stor skala og sporing av statlige phishingkampanjer (TA422/APT28, TA416/Mustang Panda).",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:17Z",
+    "entries": 10,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:17Z"
+   }
   },
   {
    "id": "sekoia",
@@ -275,7 +385,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Europeisk CTI-leverandør med god dekning av russiske og kinesiske aktører, inkludert kompromitterte routere og ORB-nettverk.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:18Z",
+    "entries": 100,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:18Z"
+   }
   },
   {
    "id": "trendmicro",
@@ -287,7 +402,12 @@
    "html": "https://www.trendmicro.com/en_us/research.html",
    "enabled": true,
    "rationale": "Sporer Earth Estries (Salt Typhoon-overlapp) og andre kinesiske aktører mot telekom. Har ingen stabil RSS, så listesiden skrapes.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:18Z",
+    "entries": 12,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:18Z"
+   }
   },
   {
    "id": "fortiguard",
@@ -299,7 +419,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Relevant fordi FortiGate-enheter ofte er mål for statlige aktører (UNC3886, Volt Typhoon). Gir leverandørens eget perspektiv på utnyttelse.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:18Z",
+    "entries": 10,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:18Z"
+   }
   },
   {
    "id": "elastic",
@@ -311,7 +436,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Tekniske malwareanalyser med deteksjonsregler, inkludert kinesiske aktører.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:18Z",
+    "entries": 0,
+    "last_error": "feed: respons større enn 6000000 byte: https://www.elastic.co/security-labs/rss/feed.xml",
+    "ok": false
+   }
   },
   {
    "id": "the-record",
@@ -323,7 +453,12 @@
    "html": null,
    "enabled": true,
    "rationale": "Fagjournalistikk for tidlig varsling om offentlige attribusjoner, sanksjoner og tiltaler før primærrapporten er sporbar. Merkes som sekundærkilde og prioriteres lavere.",
-   "status": {}
+   "status": {
+    "last_checked": "2026-12-11T11:50:18Z",
+    "entries": 5,
+    "ok": true,
+    "last_ok": "2026-12-11T11:50:18Z"
+   }
   }
  ]
 }

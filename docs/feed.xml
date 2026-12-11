@@ -2,5 +2,77 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-11T09:18:32Z</updated>
+<updated>2026-12-11T11:50:51Z</updated>
+<entry>
+<title>[HØY] StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing</title>
+<id>urn:trusselradar:item:d967a6322b9c</id>
+<link href="https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/"/>
+<link rel="related" href="https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/"/>
+<updated>2026-12-10T17:49:55Z</updated>
+<author><name>Volexity</name></author>
+<summary>Volexity rapporterer aktivitet knyttet til Kina: StormBamboo / Evasive Panda (Kina, Kina-nexus). Relevansområder for oss: nettverksutstyr og edge, telekom-kjerne, leverandørkjede og it-tjenester. Det er trukket ut 25 nettverksindikatorer og 27 filhasher. Aktører: StormBamboo / Evasive Panda</summary>
+</entry>
+<entry>
+<title>[MIDDELS] CrowdStrike&amp;rsquo;s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security</title>
+<id>urn:trusselradar:item:896552123e66</id>
+<link href="https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/"/>
+<link rel="related" href="https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/"/>
+<updated>2026-12-10T06:00:00Z</updated>
+<author><name>CrowdStrike Blog</name></author>
+<summary>CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-114938, CVE-2026-142748.</summary>
+</entry>
+<entry>
+<title>[MIDDELS] New Details Emerge on VAPOR PANDA&amp;rsquo;s Ongoing Global ARTEX Campaign</title>
+<id>urn:trusselradar:item:ddd1c90d5303</id>
+<link href="https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"/>
+<link rel="related" href="https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"/>
+<updated>2026-12-10T06:00:00Z</updated>
+<author><name>CrowdStrike Blog</name></author>
+<summary>CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-114938, CVE-2026-142748.</summary>
+</entry>
+<entry>
+<title>[KRITISK] ARMORY CASTLE Exploits vSphere</title>
+<id>urn:trusselradar:item:fd0ccfc83548</id>
+<link href="https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/"/>
+<link rel="related" href="https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/"/>
+<updated>2026-11-19T14:00:00Z</updated>
+<author><name>Google Threat Intelligence Group (Mandiant)</name></author>
+<summary>Google Threat Intelligence Group (Mandiant) rapporterer aktivitet knyttet til Kina: UNC5221 (Kina, Kina-nexus). Relevansområder for oss: sky og identitet, aktiv utnyttelse, nettverksutstyr og edge. Det er trukket ut 18 nettverksindikatorer og 1 filhasher. Sårbarheter som nevnes: CVE-2025-22457, CVE-2026-102764, CVE-2026-123890, CVE-2026-59309. Aktører: UNC5221</summary>
+</entry>
+<entry>
+<title>[HØY] COLD RELIC: A Case Study in Impersonation and Compromise</title>
+<id>urn:trusselradar:item:f2cd3341b495</id>
+<link href="https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/"/>
+<link rel="related" href="https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/"/>
+<updated>2026-11-17T14:00:00Z</updated>
+<author><name>Google Threat Intelligence Group (Mandiant)</name></author>
+<summary>Google Threat Intelligence Group (Mandiant) rapporterer aktivitet knyttet til Russland: Star Blizzard (Russland, FSB Senter 18). Relevansområder for oss: sky og identitet, telekom-kjerne, nettverksutstyr og edge. Aktører: Star Blizzard</summary>
+</entry>
+<entry>
+<title>[KRITISK] Exchange for breakfast: Turla’s Cereal tricks are not for kids</title>
+<id>urn:trusselradar:item:a731319ae302</id>
+<link href="https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"/>
+<link rel="related" href="https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"/>
+<updated>2026-11-10T09:57:00Z</updated>
+<author><name>ESET Research (WeLiveSecurity)</name></author>
+<summary>ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Russland: Turla (Russland, FSB Senter 16), Gamaredon (Russland, FSB). Relevansområder for oss: norden og europa, sky og identitet, nettverksutstyr og edge. Det er trukket ut 69 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2025-8088. Aktører: Turla, Gamaredon</summary>
+</entry>
+<entry>
+<title>[HØY] Poisoned Source: APT29 Watering Holes Targets Mobile Devices</title>
+<id>urn:trusselradar:item:0a281e08dc87</id>
+<link href="https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"/>
+<link rel="related" href="https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"/>
+<updated>2026-11-04T17:33:00Z</updated>
+<author><name>Sekoia TDR</name></author>
+<summary>Sekoia TDR rapporterer aktivitet knyttet til Russland: APT29 (Russland, SVR). Relevansområder for oss: leverandørkjede og it-tjenester, norden og europa, nettverksutstyr og edge. Det er trukket ut 25 nettverksindikatorer og 13 filhasher. Sårbarheter som nevnes: CVE-2024-27808, CVE-2024-27833, CVE-2024-27834, CVE-2025-14174, CVE-2025-24201, CVE-2025-27038. Aktører: APT29</summary>
+</entry>
+<entry>
+<title>[HØY] Gorbag: Orcs at the border harvesting intelligence from Ukraine</title>
+<id>urn:trusselradar:item:9327bd5edc12</id>
+<link href="https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/"/>
+<link rel="related" href="https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/"/>
+<updated>2026-11-03T09:50:00Z</updated>
+<author><name>ESET Research (WeLiveSecurity)</name></author>
+<summary>ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Russland: RomCom (Russland, Kriminell/statlig hybrid). Relevansområder for oss: nettverksutstyr og edge, kritisk infrastruktur, leverandørkjede og it-tjenester. Det er trukket ut 17 nettverksindikatorer og 3 filhasher. Sårbarheter som nevnes: CVE-2025-8088. Aktører: RomCom</summary>
+</entry>
 </feed>

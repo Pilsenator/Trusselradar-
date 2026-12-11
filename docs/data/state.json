@@ -1,0 +1,1750 @@
+{
+ "seen": {
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-281a": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-237a": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-231a": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-222a": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-204a": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-194a": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-113a": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.ncsc.gov.uk/blogs/introducing-new-ai-chapter-ncsc-research-problem-book": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.ncsc.gov.uk/blogs/post-quantum-updates-to-our-tls-guidance": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.ncsc.gov.uk/guidance/using-tls-to-protect-data": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.ncsc.gov.uk/blogs/help-ncsc-understand-how-organisations-approach-external-attack-surface-risk": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.ncsc.gov.uk/news/china-linked-actors-called-out-by-uk-and-international-partners-for-targeting-sensitive-data": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2023-CTI-005/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2023-CTI-006/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2023-CTI-007/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2023-CTI-008/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2023-CTI-009/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2023-CTI-010/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-001/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-002/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-003/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-004/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-005/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-006/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-007/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-008/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-009/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-010/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2024-CTI-011/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-001/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-002/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-004/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-003/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-005/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-007/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-006/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-008/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-009/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-010/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-011/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-012/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2025-CTI-013/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-001/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-002/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-003/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-004/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-005/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-006/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-007/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-008/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:38Z"
+  },
+  "https://cert.europa.eu/publications/threat-intelligence/cb26-10/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:39Z"
+  },
+  "https://cert.europa.eu/publications/threat-intelligence/cb26-09/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:39Z"
+  },
+  "https://cert.europa.eu/publications/threat-intelligence/cb26-08/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:39Z"
+  },
+  "https://cert.europa.eu/publications/threat-intelligence/cb26-07/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:39Z"
+  },
+  "https://cert.europa.eu/publications/threat-intelligence/cb26-06/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:39Z"
+  },
+  "https://cert.europa.eu/publications/threat-intelligence/cb26-05/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:39Z"
+  },
+  "https://cert.europa.eu/publications/threat-intelligence/tlr2025/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:39Z"
+  },
+  "https://cert.europa.eu/publications/threat-intelligence/cyber-threat-intelligence-framework/": {
+   "status": "old",
+   "ts": "2026-12-11T11:48:39Z"
+  },
+  "https://nsm.no/aktuelt/nsm-hever-det-nasjonale-cyberrisikonivaet-til-hoyt": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:08Z"
+  },
+  "https://nsm.no/aktuelt/tiltak-mot-tjenestenektangrep": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:08Z"
+  },
+  "https://nsm.no/aktuelt/tjenestenektangrep-er-forstyrrende-ikke-farlig": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:08Z"
+  },
+  "https://nsm.no/aktuelt/posisjonsnotat-om-kvantenokkeldistribusjon": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:08Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-beyondtrust/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:11Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/investigating-ephemeral-supply-chain-tampering/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:11Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/vulnerability-discovery-and-exploitation-trends-in-the-ai-era/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:11Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/defending-against-active-exploitation-of-citrix-netscaler-adc-and-gateway-appliances/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:11Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-renewed-mass-exploitation-campaign-targeting-oracle-peoplesoft/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:11Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/hardening-code-pipelines-and-ci-cd-infrastructure/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:11Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:11Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/financially-motivated-threat-actor-breeze-comet-targets-brazil/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:11Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/distinct-clusters-target-individuals-of-interest-to-russia/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:11Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/staying-ahead-of-adversarial-ai-through-agentic-source-code-review/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:11Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:11Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/mitigation-guidance-for-supply-chain-compromise/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:11Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/updated-cyber-threat-actor-naming-system/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:11Z"
+  },
+  "https://www.welivesecurity.com/en/videos/php2shell-what-know-two-critical-php-flaws/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/social-media/is-ad-scam-how-tell-before-click/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/cybersecurity/inbox-flooded-signup-messages-email-bombing/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/scams/medicare-open-enrollment-season-scams/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/how-to/what-to-do-when-a-data-breach-notice-tells-you-almost-nothing/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/matchboil-new-tricks-same-old-evil-intentions/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/social-media/brand-deal-scam-targeting-youtube-creators/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/quest-simplicity-why-smbs-want-advanced-protection-without-complexity/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-september-2026/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/scams/timeshare-exit-scams-fake-buyers-recovery-scams/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/devil-email-wearing-new-mask/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/mobile-security/is-new-vibe-coded-app-safe-5-questions-ask-first/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/scams/been-told-pay-bitcoin-atm-read-first/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/kids-online/looking-for-free-robux-heres-whats-real-whats-scam/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/smb-cybersecurity-squeeze-ai-agents-work-old-attacks-overdrive/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/privacy/nudify-apps-fake-nude-you/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/beware-sparrowock-backdoor-bites-commands-catch/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/cyberthreats-moving-faster-smbs-readiness-must-accelerate/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/guardbreaker-derailing-ai-assisted-malware-analysis-code-comment/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/cybersecurity/safe-word-what-why-need-one/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/how-to/ive-been-deepfaked-what-do/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-august-2026/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/privacy/ai-powered-osint-why-everyone-viable-target-fraud/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/qr-code-phishing-slip-past-corporate-security-measures/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/black-hat-usa-2026-vulnerability-discovery-decline-ai-era/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/black-hat-usa-2026-hugging-face-hack-human-responsibility/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/black-hat-usa-2026-ai-racing-cybersecurity-controls/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/kids-online/ai-tutors-safe-kids/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-july-2026/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/cybersecurity/beyond-screenshot-why-verify-you-see/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/forgotten-uefi-shims-undermining-secure-boot/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/eset-threat-report-h1-2026/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/cyber-readiness-smbs-getting-basics-right/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-june-2026/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/cybersecurity/inside-inbox-cybercriminals-want-break-email-account/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/smb-cyber-readiness-road-resilience-starts-here/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/gamaredon-2025-leveraging-tunnels-workers-dead-drops-new-alliances/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/eset-takes-part-operation-endgame-disrupt-amadey-stealc/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/killing-me-gently-inside-gentlemens-edr-killer-framework/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/critical-infrastructure/protecting-legacy-ot-systems-modern-threats/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/fishmongers-arsenal-upgraded-sprysocks-windows/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/cybercrime/eviltokens-phishing-doesnt-steal-password/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/oceanlotus-external-espionage-domestic-targeting/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/smb-cyber-readiness-what-makes-breaks-it/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/cybercriminals-auditors-never-hired/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/kids-online/lessons-life-childrens-data-long-term-identity-risk/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-may-2026/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q4-2025-q1-2026/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/privacy/what-consider-asking-ai-chatbot-health-advice/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/malware/btmob-stealthy-rat-burrowing-deep-android-devices/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/cybersecurity/foul-play-fake-fifa-world-cup-websites-tickets/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/webworm-new-burrowing-techniques/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/cybersecurity/quest-greater-tech-independence/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/scams/geopolitical-turmoil-gift-scammers-how-stay-safe/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/frostyneighbor-fresh-mischief-digital-shenanigans/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/privacy/eyes-wide-open-mitigate-security-privacy-risks-smart-glasses/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/fake-call-logs-real-payments-how-callphantom-tricks-android-users/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/cybersecurity/fixing-password-problem-as-easy-as-123456/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/rigged-game-scarcruft-compromises-gaming-platform-supply-chain-attack/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-april-2026/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/ransomware/calm-ransom-what-you-see-is-not-all-there-is/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/gopherwhisper-burrow-full-malware/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/new-ngate-variant-hides-in-a-trojanized-nfc-payment-app/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/ransomware/what-ransom-note-doesnt-say/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/scams/data-breach-alert-might-be-trap/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/supply-chain-dependencies-have-you-checked-your-blind-spot/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/scams/recovery-scammers-hit-when-down-avoid-second-strike/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/breakout-time-accelerates-prevention-first-cybersecurity-center-stage/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/cybersecurity/digital-assets-death-managing-risks-your-loved-ones-digital-estate/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-march-2026/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/videos/rsac-2026-wrap-up-week-security-tony-anscombe/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/cunning-predator-how-silver-fox-preys-japanese-firms-tax-season/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/virtual-machines-virtually-everywhere-real-security-gaps/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/cloud-workload-security-mind-gaps/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/cybersecurity/move-fast-save-things-quick-guide-recovering-hacked-account/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/edr-killers-explained-beyond-the-drivers/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/privacy/face-value-what-takes-fool-facial-recognition/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/cyber-fallout-iran-war-what-have-radar/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/sednit-reloaded-back-trenches/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/what-cybersecurity-actually-does-for-your-business/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/how-smbs-use-threat-research-mdr-build-defensive-edge/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/protecting-education-how-mdr-can-tip-balance-favor-schools/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-february-2026/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/mobile-security/mobile-app-permissions-still-matter-more-think/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/faking-it-phone-how-tell-voice-call-ai/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/eset-research/promptspy-ushers-in-era-android-threats-using-genai/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.welivesecurity.com/en/scams/poshmark-safe-buy-sell-scammed/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:12Z"
+  },
+  "https://www.recordedfuture.com/blog/japan-cyber-crisis-warnings": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/php2shell-vulnerability-exploitation": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/tag-217-artex-south-korean-banks": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/working-in-boston": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/research/russia-restrictive-info-environment": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/tag193-regional-espionage-operations": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/september-2026-cve-landscape": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/malware-indicators-of-compromise": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/ai-infrastructure-indicator-lists": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/research/japan-cyber-defense-strategy": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/autonomous-defense-platform": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/ai-social-engineering": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/mcp-intelligence-layer": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/ransomware-threat-intelligence": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/russia-new-generation-warfare": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/your-logo-is-the-lure": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/agent-running-ai": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/forrester-wave-external-threat-intelligence-2026": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/new-rules-machine-speed-defense": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/research/tajin-group-gurantee-marketplace": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/proactive-threat-intelligence": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/intelligible-world-agents": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/unified-brand-identity-monitoring": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/august-2026-cve-landscape": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/automated-signature-creation": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/research/h1-2026-malware-vulnerability-trends": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.recordedfuture.com/blog/agentic-soc-real-defense": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.sentinelone.com/labs/dont-call-us-well-call-your-apis-tradertraitor-backdoors-resurface-on-victim-with-no-crypto-ties/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.sentinelone.com/labs/agents-at-large-tracing-illicit-openai-agent-activity-on-hugging-face/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.sentinelone.com/labs/the-model-is-the-malware-what-four-agentic-intrusions-tell-defenders/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:13Z"
+  },
+  "https://www.volexity.com/blog/2026/10/16/mind-the-patch-gap-part-3-analysis-with-volexity-volcano-threat-intel-and-mcp/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:16Z"
+  },
+  "https://www.volexity.com/blog/2026/10/13/a-series-of-unauthenticated-events-chained-exploitation-of-ivanti-connect-secure-zero-days/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:16Z"
+  },
+  "https://www.volexity.com/blog/2026/09/21/mind-the-patch-gap-part-2-fake-websites-used-to-deploy-chrome-windows-0-day-exploits/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:16Z"
+  },
+  "https://www.volexity.com/blog/2026/09/09/mind-the-patch-gap-multiple-chinese-threat-actors-chain-0-day-exploits-in-chrome-windows/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:16Z"
+  },
+  "https://www.volexity.com/blog/2026/07/17/proxying-to-compromise-sonicwall-secure-mobile-access-0-day-exploitation/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:16Z"
+  },
+  "https://www.volexity.com/blog/2026/06/04/verdantbamboo-just-another-brickstorm-in-the-firewall/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:16Z"
+  },
+  "https://www.volexity.com/blog/2025/12/04/dangerous-invitations-russian-threat-actor-spoofs-european-security-events-in-targeted-phishing-attacks/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:16Z"
+  },
+  "https://www.volexity.com/blog/2025/10/08/apt-meets-gpt-targeted-operations-with-untamed-llms/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:16Z"
+  },
+  "https://www.volexity.com/blog/2025/08/11/go-get-em-updates-to-volexity-golang-tooling/": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:16Z"
+  },
+  "https://www.proofpoint.com/us/blog/threat-insight/disruption-targets-major-chinese-language-phishing-kits-japanese-focus": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:17Z"
+  },
+  "https://www.proofpoint.com/us/blog/threat-insight/hallucinating-credibility-china-aligned-ta419-impersonates-its-way-us-ai-policy": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:17Z"
+  },
+  "https://www.proofpoint.com/us/blog/threat-insight/edu-account-takeover-job-scam-abuse-west-african-fraud-actors-target": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:17Z"
+  },
+  "https://www.proofpoint.com/us/blog/threat-insight/Spraying-in-the-Andes-TeamFiltration-Returns": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:17Z"
+  },
+  "https://www.proofpoint.com/us/blog/threat-insight/once-bluemoon-multiple-state-aligned-threat-actors-rapidly-adopt-novel-exploit": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:17Z"
+  },
+  "https://www.proofpoint.com/us/blog/threat-insight/carry-compromise-ta4922-packs-packclient": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:17Z"
+  },
+  "https://www.proofpoint.com/us/blog/threat-insight/cleaning-out-inboxes-ta488-comes-outlook-another-half-click-exploit": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:17Z"
+  },
+  "https://www.proofpoint.com/us/blog/threat-insight/notes-underground-adversarial-prompt-injection": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:17Z"
+  },
+  "https://www.sekoia.com/blog/self-hosted-soc-platform-principles": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/isoc-ai-agents-and-the-changing-role-of-the-analyst": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/from-mobile-threat-detection-to-autonomous-investigation-connecting-zimperium-with-sekoia": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/best-cybersecurity-platforms-for-modern-security-teams": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/best-soc-platforms-for-modern-security-teams": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/a-honeypots-tale-deconstructing-an-attack-on-genai-infrastructure": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/isoc-when-the-soc-stops-being-a-stack-of-tools": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/with-sekoia-intelligence-we-gave-you-half-the-picture-heres-the-other-half": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/ai-moves-faster-but-humans-are-setting-the-course": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/sekoia-is-now-ens-alta-certified-what-it-means-for-security-in-spain": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/the-era-of-super-intelligence-is-also-the-era-of-super-intelligent-threats": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/gotta-breach-em-all-the-journey-of-shinyhunters": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/exvicy-a-copycat-of-the-errtraffic-malware-distribution-framework": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/soc-platform-evaluation-checklist-for-mssps-4-questions-to-ask": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/ai-in-the-soc-what-europes-new-framework-means-for-trust-and-tech-autonomy": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/why-multi-tenant-socs-need-multi-level-agents": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/beyond-lazarus-organization-of-dprk-cyber-capabilities": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/ai-soc-agents-are-only-as-good-as-the-context-they-can-see": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/ai-transparency-in-cybersecurity-how-sekoia-handles-customer-data": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/what-you-need-to-know-before-putting-ai-agents-in-your-production-soc": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/every-detection-needs-a-next-step-why-runbooks-solve-the-investigation-problem": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/ai-soc-integrations-6-capabilities-worth-connecting": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/the-best-of-cloud-built-safely-inside-your-own-perimeter": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/dont-eat-the-chocopocs-how-vulnerability-researchers-were-repeatedly-targeted-by-trojanised-exploits": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/sold-to-the-highest-bidder-the-escalation-of-adint-from-geolocation-tracking-to-intrusion-vector": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/sekoias-new-identity-designed-for-clarity": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/unveiling-errtraffic-inside-a-growing-clickfix-malware-distribution-framework": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/apt28-an-evolution-of-tradecraft": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/fsbs-matryoshka-3-3-gamaredons-gifts-that-keeps-unpacking-gammasteel": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/fsbs-matryoshka-2-3-gamaredons-gifts-that-keeps-unpacking-gammaload": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/fsbs-matryoshka-1-3-gamaredons-gifts-that-keeps-unpacking-gammaphish-and-gammaworm": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/strategic-autonomy-where-you-get-to-choose": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/apt28-to-repythonnet-automating-net-malware-analysis": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/eviltokens-an-ai-augmented-phishing-as-a-service-for-automating-bec-fraud-part-2": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/meet-sekoia-reveal-turn-fragmented-asset-data-into-unified-soc-context": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/new-widespread-eviltokens-kit-device-code-phishing-as-a-service-part-1": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/silver-fox-the-only-tax-audit-where-the-fine-print-installs-malware": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/ueba-in-the-real-world-catching-intrusions-that-dont-look-like-intrusions": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/shadow-it-the-initial-access-you-didnt-log": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/sekoia-achieves-soc2-compliance": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/oysterloader-unmasked-the-multi-stage-evasion-loader": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/meet-iclickfix-a-widespread-wordpress-targeting-framework-using-the-clickfix-tactic": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/leveraging-landlock-telemetry-for-linux-detection-engineering": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/advent-of-configuration-extraction-part-4-turning-capa-into-a-configuration-extractor-for-tinyshell-variant": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/sekoia-io-strengthens-collective-cyber-defense-at-nato-ccdcoes-crossed-swords-2025-exercise": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/advent-of-configuration-extraction-part-3-mapping-got-plt-and-disassembling-the-snowlight-loader": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/mandating-security-by-design-sekoias-blueprint-for-the-eu-cyber-resilience-act": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/advent-of-configuration-extraction-part-2-unwrapping-quasarrats-configuration": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/ngo-reporters-without-borders-targeted-by-calisto-in-recent-campaign": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/advent-of-configuration-extraction-part-1-pipeline-overview-first-steps-with-kaiji-configuration-unboxing": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/phishing-campaigns-i-paid-twice-targeting-booking-com-hotels-and-customers": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/transparenttribe-targets-indian-military-organisations-with-deskrat": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/userauthenticationmethod-microsoft-365-decode": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/inside-sekoia-io-hackathon-2025": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/polaredge-backdoor-qnap-cve-2023-20118-analysis": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/silent-smishing-the-hidden-abuse-of-cellular-router-apis": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/apt28-operation-phantom-net-voxel": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/predators-for-hire-a-global-overview-of-commercial-surveillance-vendors": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/global-analysis-of-adversary-in-the-middle-phishing-threats": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/navigating-dora-compliance-with-sekoia": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/the-sharp-taste-of-mimolette-analyzing-mimos-latest-campaign-targeting-craft-cms": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/vicioustrap-infiltrate-control-lure-turning-edge-devices-into-honeypots-en-masse": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/detecting-multi-stage-infection-chains-madness": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/interlock-ransomware-evolving-under-the-radar": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/agentic-ai-in-soc-operations": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/clickfake-interview-campaign-by-lazarus": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/clearfakes-new-widespread-variant-increased-web3-exploitation-for-malware-delivery": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/detection-engineering-at-scale-one-step-closer-part-three": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/polaredge-unveiling-an-uncovered-iot-botnet": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/cyber-threats-impacting-the-financial-sector-in-2024-focus-on-the-main-actors": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/sekoia-io-achieves-iso-27001-compliance": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/ratatouille-cooking-up-chaos-in-the-i2p-kitchen": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/detection-engineering-at-scale-one-step-closer-part-two": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/targeted-supply-chain-attack-against-chrome-browser-extensions": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/transition-from-ibm-qradar-to-sekoia-for-a-modern-rewarding-experience": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/sneaky-2fa-exposing-a-new-aitm-phishing-as-a-service": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/double-tap-campaign-russia-nexus-apt-possibly-related-to-apt28-conducts-cyber-espionage-on-central-asia-and-kazakhstan-diplomatic-relations": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/plugx-worm-disinfection-campaign-feedbacks": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/happy-yara-christmas": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/detection-engineering-at-scale-one-step-closer-part-one": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/the-story-behind-sekoia-io-custom-integrations": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/blocklist-in-sekoia": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/ransomware-driven-data-exfiltration-techniques-and-implications": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/helldown-ransomware-an-overview-of-this-emerging-threat": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/a-three-beats-waltz-the-ecosystem-behind-chinese-state-sponsored-cyber-threats": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/clickfix-tactic-revenge-of-detection": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/clickfix-tactic-the-phantom-meet": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/mastering-soc-complexity-optimizing-access-management-with-sekoia-defend": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.sekoia.com/blog/mamba-2fa-a-new-contender-in-the-aitm-phishing-ecosystem": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://feeds.fortinet.com/~/971007764/0/fortinet/blog/threat-research~ClingSTUN-Linux-Backdoor-Abuses-Public-STUN-Infrastructure": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://feeds.fortinet.com/~/969841961/0/fortinet/blog/threat-research~Uncovering-a-SectopRAT-Variant-Embedded-in-Legitimate-Software": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://feeds.fortinet.com/~/968920310/0/fortinet/blog/threat-research~Casbaneiro-A-Banking-Trojan-with-Distributed-DataReceiving-Servers": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://feeds.fortinet.com/~/968521970/0/fortinet/blog/threat-research~Someone-Else-Is-Using-Your-AI": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://feeds.fortinet.com/~/967797734/0/fortinet/blog/threat-research~MultiFunctional-Linux-Botnet-EvoooBot": {
+   "status": "old",
+   "ts": "2026-12-11T11:50:18Z"
+  },
+  "https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/": {
+   "status": "included",
+   "ts": "2026-12-11T11:50:19Z",
+   "id": "d967a6322b9c"
+  },
+  "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/": {
+   "status": "included",
+   "ts": "2026-12-11T11:50:26Z",
+   "id": "a731319ae302"
+  },
+  "https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits": {
+   "status": "included",
+   "ts": "2026-12-11T11:50:27Z",
+   "id": "0a281e08dc87"
+  },
+  "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/": {
+   "status": "included",
+   "ts": "2026-12-11T11:50:27Z",
+   "id": "ddd1c90d5303"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/": {
+   "status": "included",
+   "ts": "2026-12-11T11:50:28Z",
+   "id": "f2cd3341b495"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:28Z",
+   "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/": {
+   "status": "included",
+   "ts": "2026-12-11T11:50:29Z",
+   "id": "fd0ccfc83548"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:30Z",
+   "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+   "score": 4.0,
+   "source": "google-gtig"
+  },
+  "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/": {
+   "status": "included",
+   "ts": "2026-12-11T11:50:32Z",
+   "id": "9327bd5edc12"
+  },
+  "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:33Z",
+   "title": "How we use ML tools to detect lateral movement",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:33Z",
+   "title": "Microsoft Releases Update to Address CVE-2026-105519",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:34Z",
+   "title": "AL26-031 - Vulnerability impacting Microsoft Internet Information Services (IIS) - CVE-2026-105519",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://therecord.media/cyberattack-hits-czech-interior-ministry": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:34Z",
+   "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
+   "score": 2.0,
+   "source": "the-record"
+  },
+  "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:35Z",
+   "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:36Z",
+   "title": "Microsoft security advisory (AV26-1260)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:37Z",
+   "title": "SolarWinds security advisory (AV26-1259)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:37Z",
+   "title": "Planning for the holidays, and your next cybersecurity event",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://therecord.media/national-cyber-director-trump": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:37Z",
+   "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:37Z",
+   "title": "Fortinet security advisory (AV26-1256) – Update 1",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:38Z",
+   "title": "Palo Alto Networks security advisory (AV26-1253) – Update 1",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:40Z",
+   "title": "JetBrains security advisory (AV26-1224) – Update 2",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:40Z",
+   "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:40Z",
+   "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:40Z",
+   "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
+   "score": 0.0,
+   "source": "checkpoint"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:41Z",
+   "title": "Atlassian security advisory (AV26-1258)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:42Z",
+   "title": "Citrix security advisory (AV26-1257)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:43Z",
+   "title": "Apache security advisory (AV26-1255)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:44Z",
+   "title": "GitLab security advisory (AV26-1254)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://therecord.media/nestle-data-breach-two-groups-claim-hack": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:44Z",
+   "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://www.sekoia.com/blog/artex-and-the-rise-of-autonomous-attacks-what-i-saw-and-what-we-should-do": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:44Z",
+   "title": "ARTEX and Agentic Attacks: What Defenders Must Change",
+   "score": 3.0,
+   "source": "sekoia"
+  },
+  "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:45Z",
+   "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:46Z",
+   "title": "Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT",
+   "score": 0.0,
+   "source": "fortiguard"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/": {
+   "status": "included",
+   "ts": "2026-12-11T11:50:46Z",
+   "id": "896552123e66"
+  },
+  "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:46Z",
+   "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:46Z",
+   "title": "Grafana security advisory (AV26-1252)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:47Z",
+   "title": "Fortra security advisory (AV26-1251)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:48Z",
+   "title": "Cisco security advisory (AV26-1250)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:49Z",
+   "title": "F5 security advisory (AV26-1249)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:50Z",
+   "title": "Adobe security advisory (AV26-1248)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247": {
+   "status": "excluded",
+   "ts": "2026-12-11T11:50:51Z",
+   "title": "Erlang security advisory (AV26-1247)",
+   "score": 0.0,
+   "source": "cccs"
+  }
+ },
+ "http_cache": {
+  "https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml": {
+   "etag": "W/\"1796917202\"",
+   "last_modified": "Thu, 10 Dec 2026 15:40:02 GMT"
+  },
+  "https://cert.cyber.gouv.fr/cti/feed/": {
+   "etag": "\"e178eec881ed7b225b2af7d81122e136\"",
+   "last_modified": "Fri, 11 Dec 2026 09:59:54 GMT"
+  },
+  "https://cert.europa.eu/publications/threat-intelligence-rss": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://nsm.no/rss/nyheter-fra-nsm/": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/": {
+   "etag": "\"9b7395e51b5706158a4cf3505e290dca-gzip\"",
+   "last_modified": "Thu, 10 Dec 2026 20:37:21 GMT"
+  },
+  "https://blog.talosintelligence.com/rss/": {
+   "etag": "W/\"92613-cz0cWnU4xV2PHUDfrJvMbpe6DR4\"",
+   "last_modified": null
+  },
+  "https://unit42.paloaltonetworks.com/feed/": {
+   "etag": "\"934d1683e52d76037ca3ce2619f1c45c-gzip\"",
+   "last_modified": "Thu, 10 Dec 2026 18:07:29 GMT"
+  },
+  "https://www.welivesecurity.com/en/rss/feed/": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.crowdstrike.com/en-us/blog/feed": {
+   "etag": "\"154b-6625826f42055-gzip\"",
+   "last_modified": "Fri, 11 Dec 2026 09:16:50 GMT"
+  },
+  "https://www.recordedfuture.com/feed": {
+   "etag": "\"819bbb396abcdae046f51911e39fa1b9\"",
+   "last_modified": "Wed, 09 Dec 2026 20:07:54 GMT"
+  },
+  "https://www.sentinelone.com/labs/feed/": {
+   "etag": "W/\"292b9ad8482e916177956b6b64775487\"",
+   "last_modified": null
+  },
+  "https://research.checkpoint.com/feed/": {
+   "etag": "W/\"a47d1d3d377bf35b240caa4c09731334\"",
+   "last_modified": "Thu, 10 Dec 2026 17:21:05 GMT"
+  },
+  "https://securelist.com/feed/": {
+   "etag": "W/\"ef5e94369ce8a06b038de88b1c87cfac\"",
+   "last_modified": "Fri, 11 Dec 2026 10:42:56 GMT"
+  },
+  "https://www.volexity.com/feed/": {
+   "etag": "\"e9c2869810bdf5ae5e086a96400be905-gzip\"",
+   "last_modified": "Thu, 10 Dec 2026 19:22:37 GMT"
+  },
+  "https://www.proofpoint.com/us/threat-insight-blog.xml": {
+   "etag": "\"1796988607\"",
+   "last_modified": "Fri, 11 Dec 2026 11:30:07 GMT"
+  },
+  "https://www.sekoia.com/blog/rss.xml": {
+   "etag": null,
+   "last_modified": "Thu, 10 Dec 2026 15:21:05 GMT"
+  },
+  "https://feeds.fortinet.com/fortinet/blog/threat-research": {
+   "etag": "\"9dc5937ef5a73ad7032e56c814be3904\"",
+   "last_modified": "Thu, 10 Dec 2026 14:06:47 GMT"
+  },
+  "https://therecord.media/feed/": {
+   "etag": null,
+   "last_modified": null
+  }
+ },
+ "sources": {
+  "cisa": {
+   "last_checked": "2026-12-11T11:48:38Z",
+   "entries": 10,
+   "ok": true,
+   "last_ok": "2026-12-11T11:48:38Z"
+  },
+  "ncsc-uk": {
+   "last_checked": "2026-12-11T11:48:38Z",
+   "entries": 20,
+   "ok": true,
+   "last_ok": "2026-12-11T11:48:38Z"
+  },
+  "cert-fr": {
+   "last_checked": "2026-12-11T11:48:38Z",
+   "entries": 40,
+   "ok": true,
+   "last_ok": "2026-12-11T11:48:38Z"
+  },
+  "cert-eu": {
+   "last_checked": "2026-12-11T11:48:39Z",
+   "entries": 10,
+   "ok": true,
+   "last_ok": "2026-12-11T11:48:39Z"
+  },
+  "cccs": {
+   "last_checked": "2026-12-11T11:48:40Z",
+   "entries": 50,
+   "ok": true,
+   "last_ok": "2026-12-11T11:48:40Z"
+  },
+  "asd-acsc": {
+   "last_checked": "2026-12-11T11:50:07Z",
+   "entries": 0,
+   "last_error": "feed: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
+   "ok": false
+  },
+  "nsm": {
+   "last_checked": "2026-12-11T11:50:08Z",
+   "entries": 10,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:08Z"
+  },
+  "google-gtig": {
+   "last_checked": "2026-12-11T11:50:11Z",
+   "entries": 20,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:11Z"
+  },
+  "google-tag": {
+   "last_checked": "2026-12-11T11:50:11Z",
+   "entries": 0,
+   "last_error": "feed: 404 Client Error: Not Found for url: https://blog.google/threat-analysis-group/rss/",
+   "ok": false
+  },
+  "microsoft": {
+   "last_checked": "2026-12-11T11:50:12Z",
+   "entries": 10,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:12Z"
+  },
+  "talos": {
+   "last_checked": "2026-12-11T11:50:12Z",
+   "entries": 15,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:12Z"
+  },
+  "unit42": {
+   "last_checked": "2026-12-11T11:50:12Z",
+   "entries": 15,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:12Z"
+  },
+  "eset": {
+   "last_checked": "2026-12-11T11:50:12Z",
+   "entries": 100,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:12Z"
+  },
+  "lumen-bll": {
+   "last_checked": "2026-12-11T11:50:12Z",
+   "entries": 1,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:12Z"
+  },
+  "crowdstrike": {
+   "last_checked": "2026-12-11T11:50:13Z",
+   "entries": 10,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:13Z"
+  },
+  "recorded-future": {
+   "last_checked": "2026-12-11T11:50:13Z",
+   "entries": 50,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:13Z"
+  },
+  "sentinellabs": {
+   "last_checked": "2026-12-11T11:50:13Z",
+   "entries": 10,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:13Z"
+  },
+  "checkpoint": {
+   "last_checked": "2026-12-11T11:50:13Z",
+   "entries": 15,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:13Z"
+  },
+  "securelist": {
+   "last_checked": "2026-12-11T11:50:15Z",
+   "entries": 10,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:15Z"
+  },
+  "symantec": {
+   "last_checked": "2026-12-11T11:50:15Z",
+   "entries": 5,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:15Z"
+  },
+  "volexity": {
+   "last_checked": "2026-12-11T11:50:16Z",
+   "entries": 10,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:16Z"
+  },
+  "proofpoint": {
+   "last_checked": "2026-12-11T11:50:17Z",
+   "entries": 10,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:17Z"
+  },
+  "sekoia": {
+   "last_checked": "2026-12-11T11:50:18Z",
+   "entries": 100,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:18Z"
+  },
+  "trendmicro": {
+   "last_checked": "2026-12-11T11:50:18Z",
+   "entries": 12,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:18Z"
+  },
+  "fortiguard": {
+   "last_checked": "2026-12-11T11:50:18Z",
+   "entries": 10,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:18Z"
+  },
+  "elastic": {
+   "last_checked": "2026-12-11T11:50:18Z",
+   "entries": 0,
+   "last_error": "feed: respons større enn 6000000 byte: https://www.elastic.co/security-labs/rss/feed.xml",
+   "ok": false
+  },
+  "the-record": {
+   "last_checked": "2026-12-11T11:50:18Z",
+   "entries": 5,
+   "ok": true,
+   "last_ok": "2026-12-11T11:50:18Z"
+  }
+ }
+}
