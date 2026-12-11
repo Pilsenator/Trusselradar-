@@ -1,0 +1,297 @@
+{
+ "id": "a9c6a0863b5f",
+ "url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/",
+ "title": "SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware",
+ "source_id": "eset",
+ "source_name": "ESET Research (WeLiveSecurity)",
+ "source_kind": "vendor",
+ "source_tier": 1,
+ "published": "2026-11-04T09:55:00Z",
+ "first_seen": "2026-12-11T14:04:49Z",
+ "feed_excerpt": "ESET Research analyzes a DNS hijacking operation abusing insecure HTTP communications in Windows versions of Sogou Input Method",
+ "attribution": {
+  "state_score": 12.5,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [
+   {
+    "name": "Mustang Panda",
+    "country": "china",
+    "sponsor": "Kina-nexus",
+    "telecom_focus": false,
+    "mentions": 4,
+    "in_title": false,
+    "source": "katalog",
+    "matched": [
+     "Mustang Panda",
+     "Twill Typhoon"
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "name": "Mustang Panda",
+    "country": "china",
+    "sponsor": "Kina-nexus",
+    "telecom_focus": false,
+    "mentions": 4,
+    "matched": [
+     "Mustang Panda",
+     "Twill Typhoon"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "China-aligned"
+  ]
+ },
+ "relevance": {
+  "score": 53,
+  "categories": {
+   "telecom_core": {
+    "label": "Telekom-kjerne",
+    "score": 3.6,
+    "keywords": [
+     "ISP"
+    ]
+   },
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 14.0,
+    "keywords": [
+     "routers",
+     "Fortinet",
+     "DNS hijacking"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 10.8,
+    "keywords": [
+     "supply chain",
+     "supply-chain",
+     "software update",
+     "GitHub"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 4.0,
+    "keywords": [
+     "remote code execution",
+     "destructive"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 7.0,
+    "keywords": [
+     "Denmark",
+     "Europe"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [
+  {
+   "type": "ipv4",
+   "value": "47.237.122.175",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "r who resolved it to one of their staging servers – 47.239.250.102 or 47.237.122.175 – both of which served the attacker-controlled domain sogou-cdn.com ."
+  },
+  {
+   "type": "ipv4",
+   "value": "47.239.250.102",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "led by the attacker who resolved it to one of their staging servers – 47.239.250.102 or 47.237.122.175 – both of which served the attacker-controlled doma"
+  },
+  {
+   "type": "domain",
+   "value": "config.pinyin.sogou.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ism, SGTool.exe , one of its components, sends an HTTP request to the config.pinyin.sogou.com/api/brandScd/getBrandScd.php endpoint to retrieve a configuration for"
+  },
+  {
+   "type": "domain",
+   "value": "g-cdn.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "HK 2026‑08‑08 DarkVigil bootstrap server. 47.236.254.159 dev.soft-pn g-cdn.com Alibaba (US) Technology Co., Ltd. 2026‑06‑07 Hijacking domain and sta"
+  },
+  {
+   "type": "domain",
+   "value": "gfun.top",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "etwork IP Domain Hosting provider First seen Details N/A blog.wangmen gfun.top N/A 2026‑07‑08 DarkVigil bootstrap domain. N/A update.msspr oxy.net N"
+  },
+  {
+   "type": "domain",
+   "value": "n.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "26‑06‑07 Hijacking domain and staging server. 47.237.122.175 sogou-cd n.com Alibaba (US) Technology Co., Ltd. 2026‑07‑21 Hijacking domain and sta"
+  },
+  {
+   "type": "domain",
+   "value": "n.top",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "sspr oxy.net N/A 2026‑08‑06 DarkVigil bootstrap server. N/A img.fusfu n.top N/A 2026‑08‑06 DarkVigil bootstrap server. 47.86.15.162 N/A ALIBABA C"
+  },
+  {
+   "type": "domain",
+   "value": "oxy.net",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "gfun.top N/A 2026‑07‑08 DarkVigil bootstrap domain. N/A update.msspr oxy.net N/A 2026‑08‑06 DarkVigil bootstrap server. N/A img.fusfu n.top N/A 20"
+  },
+  {
+   "type": "domain",
+   "value": "sogou-cdn.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "47.237.122.175 – both of which served the attacker-controlled domain sogou-cdn.com . Subsequently, HTTP requests to the getBrandScd.php endpoint were di"
+  },
+  {
+   "type": "domain",
+   "value": "tawk.to",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "uding Sogou Input Method, QuickFox, QingTalk, MiYunChat, SoftCam, and tawk.to, to deploy DarkVigil implants. This approach has enabled SlippyNunchu"
+  },
+  {
+   "type": "sha1",
+   "value": "79188c8de2378b437d39e867475c5b4714a0d7c9",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "d signed Adobe Licensing WF Helper, renamed to biz_helper.exe (SHA‑1: 79188C8DE2378B437D39E867475C5B4714A0D7C9 ), and the DarkVigil implant libcef.dll . The attacker modified the m"
+  },
+  {
+   "type": "sha1",
+   "value": "f4e0b9a3b3fa449dfc77a596b44b4560b4d05a57",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "certificate for Tencent Technology (Shenzhen) Company Limited (SHA‑1: F4E0B9A3B3FA449DFC77A596B44B4560B4D05A57 ). By contrast, our analysis of SGTool.exe revealed 20 request endpoi"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-120422",
+   "confidence": "high",
+   "origin": "article",
+   "context": "n 16.10. 2026-11-02: ESET CNA issued a CVE ID for the vulnerability ( CVE-2026-120422 ). 2026‑11‑04: ESET Research published the blogpost. Key points of th"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1036.005",
+   "confidence": "high",
+   "origin": "article",
+   "context": "used a legitimate Adobe component to side-load the DarkVigil implant. T1036.005 Masquerading: Match Legitimate Resource Name or Location SlippyNunchu"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1041",
+   "confidence": "high",
+   "origin": "article",
+   "context": "s encrypted messages to communicate with its C&C server. Exfiltration T1041 Exfiltration Over C2 Channel DarkVigil can use DMTP to exfiltrate dat"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1071.001",
+   "confidence": "high",
+   "origin": "article",
+   "context": ".pinyin.sogou.com was controlled by the attacker. Command and Control T1071.001 Application Layer Protocol: Web Protocols DarkVigil uses HTTP to conn"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1105",
+   "confidence": "high",
+   "origin": "article",
+   "context": "Web Protocols DarkVigil uses HTTP to connect to its bootstrap server. T1105 Ingress Tool Transfer The malicious configuration instructs a Sogou I"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1112",
+   "confidence": "high",
+   "origin": "article",
+   "context": "te Adobe binary as a Sogou Input Method component. Defense Impairment T1112 Modify Registry SlippyNunchucks stored plugins’ compressed binaries i"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1557",
+   "confidence": "high",
+   "origin": "article",
+   "context": "red plugins’ compressed binaries in a registry key. Credential Access T1557 Adversary-in-the-Middle The DNS resolution of config.pinyin.sogou.com"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1573",
+   "confidence": "high",
+   "origin": "article",
+   "context": "Vigil. DarkVigil can download additional plugins from the C&C server. T1573 Encrypted Channel DarkVigil uses encrypted messages to communicate wi"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1574.001",
+   "confidence": "high",
+   "origin": "article",
+   "context": "Sogou Input Method’s network communication via DNS hijacking. Stealth T1574.001 Hijack Execution Flow: DLL SlippyNunchucks abused a legitimate Adobe"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1659",
+   "confidence": "high",
+   "origin": "article",
+   "context": "the MITRE ATT&CK framework. Tactic ID Name Description Initial Access T1659 Content Injection SlippyNunchucks injected a malicious configuration"
+  }
+ ],
+ "attachments": [],
+ "ioc_counts": {
+  "ipv4": 2,
+  "domain": 8,
+  "sha1": 2,
+  "cve": 1,
+  "mitre_attack": 9
+ },
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "Mustang Panda"
+  ],
+  "executive_summary": "ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Kina: Mustang Panda (Kina, Kina-nexus). Relevansområder for oss: nettverksutstyr og edge, leverandørkjede og it-tjenester, norden og europa. Det er trukket ut 10 nettverksindikatorer og 2 filhasher. Sårbarheter som nevnes: CVE-2026-120422.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Verifiser eksponering og patchstatus for CVE-2026-120422.",
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Søk etter filhashene i EDR og legg dem inn i blokkeringslister.",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 60
+}

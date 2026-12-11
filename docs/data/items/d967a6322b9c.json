@@ -1,0 +1,502 @@
+{
+ "id": "d967a6322b9c",
+ "url": "https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/",
+ "title": "StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing",
+ "source_id": "volexity",
+ "source_name": "Volexity",
+ "source_kind": "vendor",
+ "source_tier": 2,
+ "published": "2026-12-10T17:49:55Z",
+ "first_seen": "2026-12-11T14:04:20Z",
+ "feed_excerpt": "In early September 2026, Volexity observed a Chinese threat actor it tracks as StormBamboo exploiting a recent, deadly natural disaster to conduct multiple targeted spear-phishing campaigns. One week after the […] The post StormBamboo Exploits a Disaster in Nepal for Targeted Spe",
+ "attribution": {
+  "state_score": 16.0,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [
+   {
+    "name": "StormBamboo / Evasive Panda",
+    "country": "china",
+    "sponsor": "Kina-nexus",
+    "telecom_focus": true,
+    "mentions": 54,
+    "in_title": true,
+    "source": "katalog",
+    "matched": [
+     "StormBamboo"
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "name": "StormBamboo / Evasive Panda",
+    "country": "china",
+    "sponsor": "Kina-nexus",
+    "telecom_focus": true,
+    "mentions": 54,
+    "matched": [
+     "StormBamboo"
+    ],
+    "in_title": true,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "Chinese espionage"
+  ]
+ },
+ "relevance": {
+  "score": 52,
+  "categories": {
+   "telecom_core": {
+    "label": "Telekom-kjerne",
+    "score": 9.0,
+    "keywords": [
+     "telecommunications",
+     "ISP"
+    ]
+   },
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 9.8,
+    "keywords": [
+     "edge devices",
+     "VPN"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 2.4,
+    "keywords": [
+     "GitHub"
+    ]
+   }
+  },
+  "telecom_actor": true
+ },
+ "iocs": [
+  {
+   "type": "ipv4",
+   "value": "13.215.177.53",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "iant of NIMPLANT , an open-source C2 implant, with a C2 IP address of 13.215.177.53 . The NIMPLANT project describes itself as a light first-stage C2 imp"
+  },
+  {
+   "type": "ipv4",
+   "value": "38.180.190.94",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "erwise, it performs the following functions: Downloads shellcode from 38.180.190.94:55662 . XOR-decodes (key 0x99 ) this file to yield VSHELL. The legiti"
+  },
+  {
+   "type": "ipv4",
+   "value": "92.38.178.53",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "sembles the C2 IP address fragments at runtime, which in this case is 92.38.178.53 . Then it makes a GET request to the C2 with the arguments ?a=w64&h=9"
+  },
+  {
+   "type": "domain",
+   "value": "20details.zip",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "pur. edu.in/upload/AIIMS_Raipur.zip vizagcitypolice. gov.in/file/Case%20Details.zip During these campaigns, StormBamboo used the following email senders"
+  },
+  {
+   "type": "domain",
+   "value": "blog.tibetanmonasteries.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "configured to download Donut -packed shellcode containing SLIVER from blog.tibetanmonasteries.com/?_=21763 . StormBamboo has used this domain since at least early Augu"
+  },
+  {
+   "type": "domain",
+   "value": "cdn.cloudshare.sbs",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ory. The HEADACHE samples detailed below download this shellcode from https://cdn.cloudshare.sbs/?dsfds=15559 . Volexity has observed x86 and x64 HEADACHE variants. The details of"
+  },
+  {
+   "type": "domain",
+   "value": "cdn.jazenetworks.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "pearing in phishing emails: oorja.bsnl.in/tmp/Billing Information.zip cdn.jazenetworks.com/Billing Information.zip cdn.jazenetworks.com/Application Form.zip aii"
+  },
+  {
+   "type": "domain",
+   "value": "doca.gov.in",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ample distributed from compromised Indian government infrastructure ( https://doca.gov.in/Reimbursement%20Plan.zip ) are shown below: Name(s) Application Form.exe / Itinerary.exe / Rei"
+  },
+  {
+   "type": "domain",
+   "value": "file.tibetanmonasteries.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ounts, webmail accounts impersonating OHHDL StormBamboo sent links to file.tibetanmonasteries.com , which masquerades as a source of documents on Tibet. StormBamboo wa"
+  },
+  {
+   "type": "domain",
+   "value": "hr.aiimsraipur.edu.in",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "rnational entities. The emails contained the following malicious URL: https://hr.aiimsraipur.edu.in/Information%20on%20the%20deceased.tar.gz StormBamboo has used this compromised domain in other phishing campai"
+  },
+  {
+   "type": "domain",
+   "value": "lantern.it.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "2026, Volexity identified a StormBamboo-controlled website hosted at lantern.it.com masquerading as the website for the legitimate Lantern VPN software."
+  },
+  {
+   "type": "domain",
+   "value": "oorja.bsnl.in",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "mised websites, with the following URLs appearing in phishing emails: oorja.bsnl.in/tmp/Billing Information.zip cdn.jazenetworks.com/Billing Information."
+  },
+  {
+   "type": "domain",
+   "value": "tibet-library.shop",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "do the following, using files hosted on a malicious external domain, tibet-library.shop : Trick visitors into downloading two malicious files, Dilemma.rar an"
+  },
+  {
+   "type": "domain",
+   "value": "tibetanmonasteries.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "e dalailamait@proton.me b1788@tpech.gov.tw The appearance of the fake tibetanmonasteries.com webpage (referenced in the July 24 – September 2 campaign) is shown b"
+  },
+  {
+   "type": "domain",
+   "value": "update.info",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "Loader binary updat.dat XOR-encoded ( 0x55 key) Inno Setup installer update.info XOR-encoded ( 5950445 key) VSHELL stager in shellcode format msvcp90."
+  },
+  {
+   "type": "url",
+   "value": "https://blog.tibetanmonasteries.com:443",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "w: Setting Value Mode Beacon Transport Sliver HTTP(S), using HTTPS C2 https://blog.tibetanmonasteries.com:443 Beacon interval 60 seconds Beacon jitter 30 seconds Architecture Wind"
+  },
+  {
+   "type": "url",
+   "value": "https://cdn.cloudshare.sbs/?dsfds=15559",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ory. The HEADACHE samples detailed below download this shellcode from https://cdn.cloudshare.sbs/?dsfds=15559 . Volexity has observed x86 and x64 HEADACHE variants. The details of"
+  },
+  {
+   "type": "url",
+   "value": "https://cdn.cloudshare.sbs/cdn/adjust_static_windows.js",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "aaeb08d8b This sample was configured to use the following C2 address: https://cdn.cloudshare.sbs/cdn/adjust_static_windows.js VSHELL and NIMPLANT In June 2026, Volexity observed a fake VPN websit"
+  },
+  {
+   "type": "url",
+   "value": "https://doca.gov.in/Reimbursement%20Plan.zip",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ample distributed from compromised Indian government infrastructure ( https://doca.gov.in/Reimbursement%20Plan.zip ) are shown below: Name(s) Application Form.exe / Itinerary.exe / Rei"
+  },
+  {
+   "type": "url",
+   "value": "https://hr.aiimsraipur.edu.in/Information%20on%20the%20deceased.tar.gz",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "rnational entities. The emails contained the following malicious URL: https://hr.aiimsraipur.edu.in/Information%20on%20the%20deceased.tar.gz StormBamboo has used this compromised domain in other phishing campai"
+  },
+  {
+   "type": "email",
+   "value": "abhishek.gaurav@echelonedge.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ng email senders to distribute phishing emails: itdalailama@proton.me abhishek.gaurav@echelonedge.com dalailamasoffice@proton.me dalailamait@proton.me b1788@tpech.gov.tw T"
+  },
+  {
+   "type": "email",
+   "value": "b1788@tpech.gov.tw",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "urav@echelonedge.com dalailamasoffice@proton.me dalailamait@proton.me b1788@tpech.gov.tw The appearance of the fake tibetanmonasteries.com webpage (referenced"
+  },
+  {
+   "type": "email",
+   "value": "dalailamait@proton.me",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "@proton.me abhishek.gaurav@echelonedge.com dalailamasoffice@proton.me dalailamait@proton.me b1788@tpech.gov.tw The appearance of the fake tibetanmonasteries.com"
+  },
+  {
+   "type": "email",
+   "value": "dalailamasoffice@proton.me",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "hishing emails: itdalailama@proton.me abhishek.gaurav@echelonedge.com dalailamasoffice@proton.me dalailamait@proton.me b1788@tpech.gov.tw The appearance of the fake t"
+  },
+  {
+   "type": "email",
+   "value": "itdalailama@proton.me",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "amboo used the following email senders to distribute phishing emails: itdalailama@proton.me abhishek.gaurav@echelonedge.com dalailamasoffice@proton.me dalailamai"
+  },
+  {
+   "type": "md5",
+   "value": "19ea5364f93abf924b7193b47d6aeab9",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "r.exe Size 836.0KB (856064 Bytes) File Type PE Windows executable MD5 19ea5364f93abf924b7193b47d6aeab9 SHA1 839a4e5840c474696d0be87591e711d536fa6439 SHA256 c6c58005c9c4652a"
+  },
+  {
+   "type": "md5",
+   "value": "446d87924e7c55dfd0aaa345e53310f5",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "簡歷-徐懿慶.docx Size 2.2MB (2283499 Bytes) File Type MS Word Document MD5 446d87924e7c55dfd0aaa345e53310f5 SHA1 6d98ba97e4e7c5d692f3b119e2d91c9197dd9344 SHA256 ea8eb3af368d307f"
+  },
+  {
+   "type": "md5",
+   "value": "527f8d825bb8baf5af50d31f7d6dd554",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "s) N/A Size 31.8MB (33315175 Bytes) File Type Unknown binary data MD5 527f8d825bb8baf5af50d31f7d6dd554 SHA1 44c4a8fd5aba7208a96f271eaf0395913a9292f3 SHA256 d1616108289cdee7"
+  },
+  {
+   "type": "md5",
+   "value": "7461dfe31435219fbd77f8fd48c77acc",
+   "confidence": "medium",
+   "origin": "article",
+   "context": ".pdf.lnk Size 1.2KB (1216 Bytes) File Type Windows Shortcut (LNK) MD5 7461dfe31435219fbd77f8fd48c77acc SHA1 d89459b81e7a527adf4481186f458bdbb9c62363 SHA256 7c0f47ba44685b6e"
+  },
+  {
+   "type": "md5",
+   "value": "a7c5c10693c62d95d09b54ee15fba60d",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "an.exe Size 3.8MB (3937792 Bytes) File Type PE Windows executable MD5 a7c5c10693c62d95d09b54ee15fba60d SHA1 22462a410dedacf3480722b3a2a402a84f840abe SHA256 8d6e11a67e154dbb"
+  },
+  {
+   "type": "md5",
+   "value": "c5dca6a90a67e354a08d3513e599cf22",
+   "confidence": "medium",
+   "origin": "article",
+   "context": ".mp4.lnk Size 2.0KB (2092 Bytes) File Type Windows Shortcut (LNK) MD5 c5dca6a90a67e354a08d3513e599cf22 SHA1 417d3ade068b2169aace847d2db7eda0e899dece SHA256 7e097d848add5103"
+  },
+  {
+   "type": "md5",
+   "value": "ea37e4ffd0a378fdc71fdb31060a4079",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "the deceased.exe Size 353.0KB (361472 Bytes) File Type Win64 EXE MD5 ea37e4ffd0a378fdc71fdb31060a4079 SHA1 6ca87f739c2b3e1e0d42022b67c68c43fb280fba SHA256 380b87f8d7e45773"
+  },
+  {
+   "type": "md5",
+   "value": "fe3f262852a5ccf775b17e9228e1de1c",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "e: Name(s) N/A Size 35.0MB (36720244 Bytes) File Type binary data MD5 fe3f262852a5ccf775b17e9228e1de1c SHA1 e9457f5f80060fdeb15498d5ed2c17872f49d063 SHA256 5add737bf1ccfb3c"
+  },
+  {
+   "type": "md5",
+   "value": "fe9bf179788c68233c48824ebde0bbc0",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "tar.gz Size 124.8KB (127803 Bytes) File Type gzip compressed data MD5 fe9bf179788c68233c48824ebde0bbc0 SHA1 18a39e27cced8027069fccbb9695f1755bfdfcf1 SHA256 2de6314cfcee03ad"
+  },
+  {
+   "type": "sha1",
+   "value": "18a39e27cced8027069fccbb9695f1755bfdfcf1",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "e Type gzip compressed data MD5 fe9bf179788c68233c48824ebde0bbc0 SHA1 18a39e27cced8027069fccbb9695f1755bfdfcf1 SHA256 2de6314cfcee03adadda4ccf2dbda18b8770e679019a84018dcb3daaa726df"
+  },
+  {
+   "type": "sha1",
+   "value": "22462a410dedacf3480722b3a2a402a84f840abe",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "Type PE Windows executable MD5 a7c5c10693c62d95d09b54ee15fba60d SHA1 22462a410dedacf3480722b3a2a402a84f840abe SHA256 8d6e11a67e154dbb6cb726879856094b150b01e8eb55bf5bd8bdd3a2b01ed7"
+  },
+  {
+   "type": "sha1",
+   "value": "417d3ade068b2169aace847d2db7eda0e899dece",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "Type Windows Shortcut (LNK) MD5 c5dca6a90a67e354a08d3513e599cf22 SHA1 417d3ade068b2169aace847d2db7eda0e899dece SHA256 7e097d848add51031d75a66ea1ce70e213e1d57fefdd3a9bfcfacbc4c6e8b2"
+  },
+  {
+   "type": "sha1",
+   "value": "44c4a8fd5aba7208a96f271eaf0395913a9292f3",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "le Type Unknown binary data MD5 527f8d825bb8baf5af50d31f7d6dd554 SHA1 44c4a8fd5aba7208a96f271eaf0395913a9292f3 SHA256 d1616108289cdee7aa306f2eec5c3d443a277d793abd16776c539f9aaeb08d"
+  },
+  {
+   "type": "sha1",
+   "value": "6ca87f739c2b3e1e0d42022b67c68c43fb280fba",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "Bytes) File Type Win64 EXE MD5 ea37e4ffd0a378fdc71fdb31060a4079 SHA1 6ca87f739c2b3e1e0d42022b67c68c43fb280fba SHA256 380b87f8d7e457734b55b2d855355eb720b143e5ae489d64fa40ee15a177a4"
+  },
+  {
+   "type": "sha1",
+   "value": "6d98ba97e4e7c5d692f3b119e2d91c9197dd9344",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "File Type MS Word Document MD5 446d87924e7c55dfd0aaa345e53310f5 SHA1 6d98ba97e4e7c5d692f3b119e2d91c9197dd9344 SHA256 ea8eb3af368d307f6ec0a73d39f833f4f1c72ec9daf65a704e91c18517e983"
+  },
+  {
+   "type": "sha1",
+   "value": "839a4e5840c474696d0be87591e711d536fa6439",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "Type PE Windows executable MD5 19ea5364f93abf924b7193b47d6aeab9 SHA1 839a4e5840c474696d0be87591e711d536fa6439 SHA256 c6c58005c9c4652a56de670c1239c919e58c759e26245ba86a044a5e9f5f91"
+  },
+  {
+   "type": "sha1",
+   "value": "d89459b81e7a527adf4481186f458bdbb9c62363",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "Type Windows Shortcut (LNK) MD5 7461dfe31435219fbd77f8fd48c77acc SHA1 d89459b81e7a527adf4481186f458bdbb9c62363 SHA256 7c0f47ba44685b6e2e11844726ca4587f2e19e5e658b858ed3ea1434bb68b9"
+  },
+  {
+   "type": "sha1",
+   "value": "e9457f5f80060fdeb15498d5ed2c17872f49d063",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "ytes) File Type binary data MD5 fe3f262852a5ccf775b17e9228e1de1c SHA1 e9457f5f80060fdeb15498d5ed2c17872f49d063 SHA256 5add737bf1ccfb3c2c44b866fdf00804edf831d3ba6e95e1e0d75993d597d8"
+  },
+  {
+   "type": "sha256",
+   "value": "2de6314cfcee03adadda4ccf2dbda18b8770e679019a84018dcb3daaa726df7e",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "3c48824ebde0bbc0 SHA1 18a39e27cced8027069fccbb9695f1755bfdfcf1 SHA256 2de6314cfcee03adadda4ccf2dbda18b8770e679019a84018dcb3daaa726df7e Name(s) Information on the deceased.exe Size 353.0KB (361472 Bytes) F"
+  },
+  {
+   "type": "sha256",
+   "value": "380b87f8d7e457734b55b2d855355eb720b143e5ae489d64fa40ee15a177a47f",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "c71fdb31060a4079 SHA1 6ca87f739c2b3e1e0d42022b67c68c43fb280fba SHA256 380b87f8d7e457734b55b2d855355eb720b143e5ae489d64fa40ee15a177a47f Volexity believes that StormBamboo chose to distribute HEADACHE in a"
+  },
+  {
+   "type": "sha256",
+   "value": "5add737bf1ccfb3c2c44b866fdf00804edf831d3ba6e95e1e0d75993d597d897",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "75b17e9228e1de1c SHA1 e9457f5f80060fdeb15498d5ed2c17872f49d063 SHA256 5add737bf1ccfb3c2c44b866fdf00804edf831d3ba6e95e1e0d75993d597d897 This SLIVER sample was configured to use blog.tibetanmonasteries.com:"
+  },
+  {
+   "type": "sha256",
+   "value": "7c0f47ba44685b6e2e11844726ca4587f2e19e5e658b858ed3ea1434bb68b92e",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "bd77f8fd48c77acc SHA1 d89459b81e7a527adf4481186f458bdbb9c62363 SHA256 7c0f47ba44685b6e2e11844726ca4587f2e19e5e658b858ed3ea1434bb68b92e VirusTotal First Submitted N/A This second infection chain is nearly"
+  },
+  {
+   "type": "sha256",
+   "value": "7e097d848add51031d75a66ea1ce70e213e1d57fefdd3a9bfcfacbc4c6e8b2ad",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "a08d3513e599cf22 SHA1 417d3ade068b2169aace847d2db7eda0e899dece SHA256 7e097d848add51031d75a66ea1ce70e213e1d57fefdd3a9bfcfacbc4c6e8b2ad VirusTotal First Submitted N/A The name of this LNK file is in Tibeta"
+  },
+  {
+   "type": "sha256",
+   "value": "8d6e11a67e154dbb6cb726879856094b150b01e8eb55bf5bd8bdd3a2b01ed703",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "d09b54ee15fba60d SHA1 22462a410dedacf3480722b3a2a402a84f840abe SHA256 8d6e11a67e154dbb6cb726879856094b150b01e8eb55bf5bd8bdd3a2b01ed703 The second variant was compiled for x64 systems. It was notably small"
+  },
+  {
+   "type": "sha256",
+   "value": "c6c58005c9c4652a56de670c1239c919e58c759e26245ba86a044a5e9f5f911f",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "4b7193b47d6aeab9 SHA1 839a4e5840c474696d0be87591e711d536fa6439 SHA256 c6c58005c9c4652a56de670c1239c919e58c759e26245ba86a044a5e9f5f911f SLIVER 2026 marks the first time Volexity has observed StormBamboo us"
+  },
+  {
+   "type": "sha256",
+   "value": "d1616108289cdee7aa306f2eec5c3d443a277d793abd16776c539f9aaeb08d8b",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "af50d31f7d6dd554 SHA1 44c4a8fd5aba7208a96f271eaf0395913a9292f3 SHA256 d1616108289cdee7aa306f2eec5c3d443a277d793abd16776c539f9aaeb08d8b This sample was configured to use the following C2 address: https://c"
+  },
+  {
+   "type": "sha256",
+   "value": "ea8eb3af368d307f6ec0a73d39f833f4f1c72ec9daf65a704e91c18517e98334",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "d0aaa345e53310f5 SHA1 6d98ba97e4e7c5d692f3b119e2d91c9197dd9344 SHA256 ea8eb3af368d307f6ec0a73d39f833f4f1c72ec9daf65a704e91c18517e98334 The name of this document (translated to English using Google Transla"
+  }
+ ],
+ "attachments": [],
+ "ioc_counts": {
+  "ipv4": 3,
+  "domain": 12,
+  "url": 5,
+  "email": 5,
+  "md5": 9,
+  "sha1": 9,
+  "sha256": 9
+ },
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "StormBamboo / Evasive Panda"
+  ],
+  "executive_summary": "Volexity rapporterer aktivitet knyttet til Kina: StormBamboo / Evasive Panda (Kina, Kina-nexus). Relevansområder for oss: nettverksutstyr og edge, telekom-kjerne, leverandørkjede og it-tjenester. Det er trukket ut 25 nettverksindikatorer og 27 filhasher.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Søk etter filhashene i EDR og legg dem inn i blokkeringslister.",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 58
+}

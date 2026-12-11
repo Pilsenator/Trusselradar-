@@ -3009,6 +3009,311 @@
    "title": "My IoT devices are no longer supported – is my smart home safe?",
    "score": 0.0,
    "source": "eset"
+  },
+  "https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/": {
+   "status": "included",
+   "ts": "2026-12-11T14:04:20Z",
+   "id": "d967a6322b9c"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/": {
+   "status": "included",
+   "ts": "2026-12-11T14:04:21Z",
+   "id": "70cdbce553f2"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/": {
+   "status": "included",
+   "ts": "2026-12-11T14:04:26Z",
+   "id": "fd0ccfc83548"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/": {
+   "status": "included",
+   "ts": "2026-12-11T14:04:30Z",
+   "id": "f2cd3341b495"
+  },
+  "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/": {
+   "status": "included",
+   "ts": "2026-12-11T14:04:35Z",
+   "id": "a731319ae302"
+  },
+  "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/": {
+   "status": "included",
+   "ts": "2026-12-11T14:04:36Z",
+   "id": "9327bd5edc12"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1261": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:37Z",
+   "title": "MongoDB security advisory (AV26-1261)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:37Z",
+   "title": "Who was that trying to phone me just now? How one-ring phone scams work",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.elastic.co/security-labs/threat-command/we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:38Z",
+   "title": "We caught the agent-framework PyPI compromise six minutes after it published",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/": {
+   "status": "included",
+   "ts": "2026-12-11T14:04:43Z",
+   "id": "b5e1ece521f3"
+  },
+  "https://www.welivesecurity.com/en/privacy/is-it-safe-upload-passport-id-online/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:44Z",
+   "title": "Is it safe to upload my passport or ID online?",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:44Z",
+   "title": "Inside the loop: Five AI attack frameworks that never ask permission",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.elastic.co/security-labs/threat-command/cyberstrikeai-aws-cloudtrail-intrusion": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:45Z",
+   "title": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.welivesecurity.com/en/cybersecurity/gta-vi-isnt-out-yet-scams-full-swing/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:46Z",
+   "title": "GTA VI isn’t out yet – and the scams are already in full swing",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.elastic.co/security-labs/threat-command/sansar-linux-cryptomining-malware": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:46Z",
+   "title": "0% GPU utilization: How SANSAR hides Linux cryptomining",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.proofpoint.com/us/blog/threat-insight/BluePhishing-Initial-Access-via-Third-Party-Agent-Blueprint-Consent": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:47Z",
+   "title": "BluePhishing: Initial Access via Third-Party Agent Blueprint Consent",
+   "score": 0.0,
+   "source": "proofpoint"
+  },
+  "https://nsm.no/aktuelt/reiseopplysninger-kompromittert-hos-spansk-leverandor": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:48Z",
+   "title": "Reiseopplysninger kompromittert hos spansk leverandør",
+   "score": 0.0,
+   "source": "nsm"
+  },
+  "https://www.elastic.co/security-labs/blog/ai-agent-session-monitoring-embedding-models": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:49Z",
+   "title": "Modernising threat hunting: Using Semantic Search to Find Risky AI Agent Behavior",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/": {
+   "status": "included",
+   "ts": "2026-12-11T14:04:49Z",
+   "id": "a9c6a0863b5f"
+  },
+  "https://nsm.no/aktuelt/norske-dagligvarebutikker-er-godt-sikret-mot-digitale-angrep-pa-kjoleanlegg": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:51Z",
+   "title": "Norske dagligvarebutikker er godt sikret mot digitale angrep på kjøleanlegg",
+   "score": 0.0,
+   "source": "nsm"
+  },
+  "https://www.elastic.co/security-labs/reports/threats-etc-report-november-2026-trouble-with-trust": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:51Z",
+   "title": "When trust becomes the payload: Inside the threats, etc quarterly report",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://nsm.no/aktuelt/nsm-er-nytt-medlem-i-digital-norway": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:52Z",
+   "title": "NSM er nytt medlem i Digital Norway",
+   "score": 0.0,
+   "source": "nsm"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:52Z",
+   "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources",
+   "score": 0.0,
+   "source": "google-gtig"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:54Z",
+   "title": "Shutting the Door on the XCPE Botnet",
+   "score": 0.0,
+   "source": "google-gtig"
+  },
+  "https://www.welivesecurity.com/en/business-security/when-confusion-reigns-trusted-vendors-guide-smb-customers/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:54Z",
+   "title": "When confusion reigns, trusted vendors must guide their SMB customers",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-october-2026/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:55Z",
+   "title": "This month in security with Tony Anscombe – October 2026 edition",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:55Z",
+   "title": "ARTEX and Friends: Enter Agentic Offensive Frameworks",
+   "score": 3.0,
+   "source": "google-gtig"
+  },
+  "https://nsm.no/aktuelt/ber-befolkningen-forberede-seg-pa-cyberangrep": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:57Z",
+   "title": "Ber befolkningen forberede seg på cyberangrep",
+   "score": 0.0,
+   "source": "nsm"
+  },
+  "https://www.welivesecurity.com/en/malware/amatera-how-prolific-infostealer-works-spreads/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:57Z",
+   "title": "Amatera: How the prolific infostealer works and spreads",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:04:58Z",
+   "title": "Lessons from cybersecurity Black Week",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/": {
+   "status": "included",
+   "ts": "2026-12-11T14:05:01Z",
+   "id": "4400201e3866"
+  },
+  "https://www.lumen.com/blog/en-us/defender-impact-artex-ai-pentest-dec26": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:05:01Z",
+   "title": "https://www.lumen.com/blog/en-us/defender-impact-artex-ai-pentest-dec26",
+   "score": 0.0,
+   "source": "lumen-bll"
+  },
+  "https://www.security.com/threat-intelligence/emperador-ransomware-pivots-affiliate": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:05:01Z",
+   "title": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company Threat Intelligence 9 Dec 2026 12 Min Read",
+   "score": 0.0,
+   "source": "symantec"
+  },
+  "https://www.security.com/threat-intelligence/nemesiis-iis2bleed-iis-vulnerabilities": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:05:02Z",
+   "title": "NemesIIS and IIS2Bleed: Critical Microsoft IIS Flaws Put Web Servers at Risk 9 Dec 2026 11 Min Read",
+   "score": 0.0,
+   "source": "symantec"
+  },
+  "https://www.security.com/threat-intelligence/african-stock-exchange-ai-assisted-attack": {
+   "status": "included",
+   "ts": "2026-12-11T14:05:03Z",
+   "id": "b0150ee01dbc"
+  },
+  "https://www.security.com/threat-intelligence/java4shell-cve2026114938-patch-now": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:05:04Z",
+   "title": "Java4Shell: Critical OpenJDK Flaw Allows Unauthenticated Remote Code Execution 18 Nov 2026 5 Min Read",
+   "score": 0.0,
+   "source": "symantec"
+  },
+  "https://www.security.com/threat-intelligence/power-management-software-attack-vector": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:05:05Z",
+   "title": "Behind the Power Outage: Unmasking a New Intrusion Vector in Enterprise Infrastructure Tools 18 Nov 2026 12 Min Read",
+   "score": 0.0,
+   "source": "symantec"
+  },
+  "https://www.trendmicro.com/en_us/research/26/g/kratos-takedown.html": {
+   "status": "old",
+   "ts": "2026-12-11T14:05:05Z",
+   "title": "Law Enforcement Takes Down Kratos/Sneaky2FA Phishing Service, With an Assist From TrendAI™"
+  },
+  "https://www.trendmicro.com/en_us/research/26/g/making-sense-of-the-vulnpocalypse.html": {
+   "status": "old",
+   "ts": "2026-12-11T14:05:06Z",
+   "title": "Volume Is Not Risk: Making Sense of the 'Vulnpocalypse'"
+  },
+  "https://www.trendmicro.com/en_us/research/26/g/device-code-phishing.html": {
+   "status": "old",
+   "ts": "2026-12-11T14:05:07Z",
+   "title": "Device Code Phishing: Turning a Convenience Feature Into an MFA Bypass"
+  },
+  "https://www.trendmicro.com/en_us/research/26/g/actor-behind-patriot-bait-used-ai-to-deploy-c2-botnet.html": {
+   "status": "old",
+   "ts": "2026-12-11T14:05:08Z",
+   "title": "Six Minutes to Compromise: How ‘Patriot Bait’ Actor Used AI to Build and Deploy a C&C Botnet"
+  },
+  "https://www.trendmicro.com/en_us/research/26/l/ai-at-the-terrible-twos--why-data-ownership-will-define-the-next.html": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:05:09Z",
+   "title": "AI at the Terrible Twos: Why Data Ownership Will Define the Next Era of Cybersecurity",
+   "score": 0.0,
+   "source": "trendmicro"
+  },
+  "https://www.trendmicro.com/en_us/research/26/i/safely-securing-ai-agents.html": {
+   "status": "old",
+   "ts": "2026-12-11T14:05:10Z",
+   "title": "Safely Securing AI Agents"
+  },
+  "https://www.trendmicro.com/en_us/research/26/g/open-secure-ai-alliance.html": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:05:12Z",
+   "title": "Why the Open Secure AI Alliance Matters: Open Frontier Models, Open Deployment Flexibility | TrendAI (US)",
+   "score": 0.0,
+   "source": "trendmicro"
+  },
+  "https://www.trendmicro.com/en_us/research/26/g/tracking-fake-sites-in-the-2026-world-cup-scam-wave.html": {
+   "status": "old",
+   "ts": "2026-12-11T14:05:12Z",
+   "title": "Tracking Over 35,000 Fake Sites in the 2026 World Cup Scam Wave"
+  },
+  "https://www.trendmicro.com/en_us/research/26/g/autonomous-ransomware.html": {
+   "status": "old",
+   "ts": "2026-12-11T14:05:13Z",
+   "title": "The Signs Were There: What the First Autonomous Ransomware Case Confirms"
+  },
+  "https://www.trendmicro.com/en_us/research/26/g/tech-support-scams-targeting-japan.html": {
+   "status": "old",
+   "ts": "2026-12-11T14:05:14Z",
+   "title": "13M+ Emails Sent in Tech Support Scam Targeting Users, Organizations in Japan"
+  },
+  "https://www.trendmicro.com/en_us/research/26/g/inside-the-openai-hugging-face-incident.html": {
+   "status": "excluded",
+   "ts": "2026-12-11T14:05:16Z",
+   "title": "Inside the OpenAI â Hugging Face Incident: The AI Breach With No Human Attacker Behind It | TrendAI (US)",
+   "score": 0.0,
+   "source": "trendmicro"
+  },
+  "https://www.trendmicro.com/en_us/research/26/g/plc-exploitation.html": {
+   "status": "old",
+   "ts": "2026-12-11T14:05:16Z",
+   "title": "Federal Agencies Warn of Ongoing PLC Exploitation Against Critical U.S. Infrastructure"
   }
  },
  "http_cache": {
@@ -3081,8 +3386,8 @@
    "last_modified": "Thu, 10 Dec 2026 19:22:37 GMT"
   },
   "https://www.proofpoint.com/us/threat-insight-blog.xml": {
-   "etag": "\"1796996132\"",
-   "last_modified": "Fri, 11 Dec 2026 13:35:32 GMT"
+   "etag": "\"1796997855\"",
+   "last_modified": "Fri, 11 Dec 2026 14:04:15 GMT"
   },
   "https://www.sekoia.com/blog/rss.xml": {
    "etag": null,
@@ -3103,52 +3408,53 @@
  },
  "sources": {
   "cisa": {
-   "last_checked": "2026-12-11T13:49:04Z",
+   "last_checked": "2026-12-11T14:01:11Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T13:49:04Z"
+   "last_ok": "2026-12-11T14:01:11Z"
   },
   "ncsc-uk": {
-   "last_checked": "2026-12-11T13:49:04Z",
+   "last_checked": "2026-12-11T14:01:11Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:49:04Z"
+   "last_ok": "2026-12-11T14:01:11Z"
   },
   "cert-fr": {
-   "last_checked": "2026-12-11T13:49:04Z",
+   "last_checked": "2026-12-11T14:01:12Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:49:04Z"
+   "last_ok": "2026-12-11T14:01:12Z"
   },
   "cert-eu": {
-   "last_checked": "2026-12-11T13:49:05Z",
-   "entries": 10,
-   "ok": true,
-   "last_ok": "2026-12-11T13:49:05Z"
+   "last_checked": "2026-12-11T14:02:40Z",
+   "entries": 0,
+   "ok": false,
+   "last_ok": "2026-12-11T13:49:05Z",
+   "last_error": "feed: HTTPSConnectionPool(host='cert.europa.eu', port=443): Read timed out. (read timeout=25)"
   },
   "cccs": {
-   "last_checked": "2026-12-11T13:49:06Z",
+   "last_checked": "2026-12-11T14:02:41Z",
    "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-11T13:49:06Z"
+   "last_ok": "2026-12-11T14:02:41Z"
   },
   "asd-acsc": {
-   "last_checked": "2026-12-11T13:50:33Z",
+   "last_checked": "2026-12-11T14:04:08Z",
    "entries": 0,
    "last_error": "feed: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
    "ok": false
   },
   "nsm": {
-   "last_checked": "2026-12-11T13:50:34Z",
+   "last_checked": "2026-12-11T14:04:09Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:34Z"
+   "last_ok": "2026-12-11T14:04:09Z"
   },
   "google-gtig": {
-   "last_checked": "2026-12-11T13:50:36Z",
+   "last_checked": "2026-12-11T14:04:12Z",
    "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:36Z"
+   "last_ok": "2026-12-11T14:04:12Z"
   },
   "google-tag": {
    "last_checked": "2026-12-11T11:50:11Z",
@@ -3157,112 +3463,112 @@
    "ok": false
   },
   "microsoft": {
-   "last_checked": "2026-12-11T13:50:37Z",
+   "last_checked": "2026-12-11T14:04:12Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:37Z"
+   "last_ok": "2026-12-11T14:04:12Z"
   },
   "talos": {
-   "last_checked": "2026-12-11T13:50:37Z",
+   "last_checked": "2026-12-11T14:04:12Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:37Z"
+   "last_ok": "2026-12-11T14:04:12Z"
   },
   "unit42": {
-   "last_checked": "2026-12-11T13:50:37Z",
+   "last_checked": "2026-12-11T14:04:12Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:37Z"
+   "last_ok": "2026-12-11T14:04:12Z"
   },
   "eset": {
-   "last_checked": "2026-12-11T13:50:37Z",
+   "last_checked": "2026-12-11T14:04:12Z",
    "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:37Z"
+   "last_ok": "2026-12-11T14:04:12Z"
   },
   "lumen-bll": {
-   "last_checked": "2026-12-11T13:50:37Z",
+   "last_checked": "2026-12-11T14:04:12Z",
    "entries": 1,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:37Z"
+   "last_ok": "2026-12-11T14:04:12Z"
   },
   "crowdstrike": {
-   "last_checked": "2026-12-11T13:50:37Z",
+   "last_checked": "2026-12-11T14:04:12Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:37Z"
+   "last_ok": "2026-12-11T14:04:12Z"
   },
   "recorded-future": {
-   "last_checked": "2026-12-11T13:50:37Z",
+   "last_checked": "2026-12-11T14:04:13Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:37Z"
+   "last_ok": "2026-12-11T14:04:13Z"
   },
   "sentinellabs": {
-   "last_checked": "2026-12-11T13:50:38Z",
+   "last_checked": "2026-12-11T14:04:13Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:38Z"
+   "last_ok": "2026-12-11T14:04:13Z"
   },
   "checkpoint": {
-   "last_checked": "2026-12-11T13:50:38Z",
+   "last_checked": "2026-12-11T14:04:13Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:38Z"
+   "last_ok": "2026-12-11T14:04:13Z"
   },
   "securelist": {
-   "last_checked": "2026-12-11T13:50:38Z",
+   "last_checked": "2026-12-11T14:04:14Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:38Z"
+   "last_ok": "2026-12-11T14:04:14Z"
   },
   "symantec": {
-   "last_checked": "2026-12-11T13:50:39Z",
+   "last_checked": "2026-12-11T14:04:14Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:39Z"
+   "last_ok": "2026-12-11T14:04:14Z"
   },
   "volexity": {
-   "last_checked": "2026-12-11T13:50:39Z",
+   "last_checked": "2026-12-11T14:04:15Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:39Z"
+   "last_ok": "2026-12-11T14:04:15Z"
   },
   "proofpoint": {
-   "last_checked": "2026-12-11T13:50:39Z",
+   "last_checked": "2026-12-11T14:04:15Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:39Z"
+   "last_ok": "2026-12-11T14:04:15Z"
   },
   "sekoia": {
-   "last_checked": "2026-12-11T13:50:40Z",
-   "entries": 100,
-   "ok": true,
-   "last_ok": "2026-12-11T13:50:40Z"
-  },
-  "trendmicro": {
-   "last_checked": "2026-12-11T13:50:40Z",
-   "entries": 12,
-   "ok": true,
-   "last_ok": "2026-12-11T13:50:40Z"
-  },
-  "fortiguard": {
-   "last_checked": "2026-12-11T13:50:40Z",
+   "last_checked": "2026-12-11T14:04:15Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:40Z"
+   "last_ok": "2026-12-11T14:04:15Z"
+  },
+  "trendmicro": {
+   "last_checked": "2026-12-11T14:04:16Z",
+   "entries": 12,
+   "ok": true,
+   "last_ok": "2026-12-11T14:04:16Z"
+  },
+  "fortiguard": {
+   "last_checked": "2026-12-11T14:04:16Z",
+   "entries": 0,
+   "ok": true,
+   "last_ok": "2026-12-11T14:04:16Z"
   },
   "elastic": {
-   "last_checked": "2026-12-11T13:50:43Z",
+   "last_checked": "2026-12-11T14:04:19Z",
    "entries": 328,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:43Z"
+   "last_ok": "2026-12-11T14:04:19Z"
   },
   "the-record": {
-   "last_checked": "2026-12-11T13:50:43Z",
+   "last_checked": "2026-12-11T14:04:19Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-11T13:50:43Z"
+   "last_ok": "2026-12-11T14:04:19Z"
   }
  }
 }

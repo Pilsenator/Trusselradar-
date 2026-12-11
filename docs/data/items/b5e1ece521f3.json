@@ -1,0 +1,278 @@
+{
+ "id": "b5e1ece521f3",
+ "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/",
+ "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
+ "source_id": "google-gtig",
+ "source_name": "Google Threat Intelligence Group (Mandiant)",
+ "source_kind": "vendor",
+ "source_tier": 1,
+ "published": "2026-11-16T14:00:00Z",
+ "first_seen": "2026-12-11T14:04:43Z",
+ "feed_excerpt": "Written by: Aurora Blum, Kelli Vanderlee, Jess Xia, David Mainor Executive Summary As threat actors increasingly move beyond basic prompting to deploying autonomous multi-agent frameworks , automated vulnerability exploitation pipelines, and alternative monetization schemes like ",
+ "attribution": {
+  "state_score": 8.0,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [
+   {
+    "name": "LEAKY CASTLE",
+    "country": "china",
+    "vendor": "Google GTIG",
+    "mentions": 1,
+    "in_title": false
+   }
+  ],
+  "attribution_phrases": [
+   "PRC-nexus"
+  ]
+ },
+ "relevance": {
+  "score": 41,
+  "categories": {
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 2.4,
+    "keywords": [
+     "Google Cloud"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 12.0,
+    "keywords": [
+     "supply chain",
+     "source code",
+     "GitHub"
+    ]
+   },
+   "critical_infra": {
+    "label": "Kritisk infrastruktur",
+    "score": 1.6,
+    "keywords": [
+     "transportation"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 12.0,
+    "keywords": [
+     "zero-day",
+     "zero day",
+     "remote code execution",
+     "authentication bypass"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 3.0,
+    "keywords": [
+     "Europe"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [
+  {
+   "type": "ipv4",
+   "value": "3.2.1.1",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.2.1.2",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.2.1.3",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.2.2.1",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.2.2.2",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.3.1.1",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.3.1.2",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.3.2.1",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.3.2.2",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.3.2.3",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.4.2.1",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.4.2.2",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.4.2.3",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.4.2.4",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.4.3.1",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.4.3.2",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.4.3.3",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.4.3.4",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.4.3.5",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.4.5.6",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "3.4.5.7",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "cwe-bench.com",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-109618",
+   "confidence": "high",
+   "origin": "article",
+   "context": "hold to domain administrator within minutes. The PHP vulnerabilities (CVE-2026-109618 and CVE-2026-109619) also highlight several of these trends. They wer"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-109619",
+   "confidence": "high",
+   "origin": "article",
+   "context": "istrator within minutes. The PHP vulnerabilities (CVE-2026-109618 and CVE-2026-109619) also highlight several of these trends. They were discovered using L"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-40217",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ve policies to service roles. We also observed a threat actor exploit CVE-2026-40217, a sandbox escape in LiteLLM that allows an attacker to elevate limit"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-81578",
+   "confidence": "high",
+   "origin": "article",
+   "context": "en chained together, allow for unauthenticated remote code execution: CVE-2026-81578, an authentication bypass flaw; and CVE-2026-82078, an unsafe dynamic"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-82078",
+   "confidence": "high",
+   "origin": "article",
+   "context": "te code execution: CVE-2026-81578, an authentication bypass flaw; and CVE-2026-82078, an unsafe dynamic class loading vulnerability. Using LLMs, security"
+  }
+ ],
+ "attachments": [
+  {
+   "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf",
+   "iocs": 22
+  }
+ ],
+ "ioc_counts": {
+  "ipv4": 21,
+  "domain": 1,
+  "cve": 5
+ },
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "Google Threat Intelligence Group (Mandiant) omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, aktiv utnyttelse, norden og europa. Det er trukket ut 22 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2026-109618, CVE-2026-109619, CVE-2026-40217, CVE-2026-81578, CVE-2026-82078.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Verifiser eksponering og patchstatus for CVE-2026-109618, CVE-2026-109619, CVE-2026-40217, CVE-2026-81578.",
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 58
+}
