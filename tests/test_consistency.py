@@ -127,3 +127,36 @@ def test_attack_timeline_in_article_is_kept():
             "<li>2026-11-09: exfiltration of subscriber data</li></ul></article></body></html>")
     art = html_to_article(html, "https://x.example/t")
     assert "lateral movement to HSS" in art.text
+
+
+def test_shared_template_lines_are_removed_across_articles(tmp_path, monkeypatch):
+    """Two articles from one source share a 'recent posts' block that no HTML rule catches.
+    The shared lines must not drive attribution or IOC extraction in either article."""
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    template = ("<p>Recent: New Details Emerge on VAPOR PANDA Global ARTEX Campaign Today</p>"
+                "<p>Recent: VAPOR PANDA Targets Cloud Tenants Across Several Regions</p>"
+                "<p>Recent: Java4Shell (CVE-2026-114938) Detection and Response Guidance</p>")
+    pages = {
+        "a": "<p>Synthetic. This post covers our new identity product launch and partner integrations.</p>",
+        "b": "<p>Synthetic. Research on prompt safety in large language models and agent guardrails.</p>",
+    }
+
+    class Http:
+        max_attachment = 10**7
+
+        def get(self, url, **kw):
+            if url.endswith("/feed"):
+                items = "".join(f"<item><title>Post {k} about something</title><link>https://v.example/{k}</link>"
+                                "<pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate></item>" for k in pages)
+                return FakeResp(url, f"<?xml version='1.0'?><rss version='2.0'><channel><title>x</title>{items}</channel></rss>",
+                                "application/rss+xml")
+            k = url.rsplit("/", 1)[-1]
+            return FakeResp(url, f"<html><body><article><h1>Post {k}</h1>{pages[k]}{template}</article></body></html>")
+
+    cfg = load_config(root=tmp_path)
+    cfg.settings["max_age_days"] = 5000
+    cfg.sources = [Source(id="v", name="Vendor", org="V", kind="vendor", tier=1, feed="https://v.example/feed")]
+    (tmp_path / "docs").mkdir()
+    p = Pipeline(cfg, http=Http())
+    stats = p.run()
+    assert stats.get("included", 0) == 0, "template mentions of VAPOR PANDA must not attribute unrelated posts"

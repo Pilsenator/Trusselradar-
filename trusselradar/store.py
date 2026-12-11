@@ -52,6 +52,9 @@ class Store:
         self.state.setdefault("seen", {})
         self.state.setdefault("http_cache", {})
         self.state.setdefault("sources", {})
+        self.state.pop("boilerplate", None)
+        self.boilerplate_path = self.dir / "boilerplate.json"
+        self.boilerplate: dict[str, Any] = read_json(self.boilerplate_path, {}) or {}
 
     # ---- seen URLs
     def is_seen(self, canon: str) -> bool:
@@ -76,6 +79,7 @@ class Store:
 
     def save_state(self) -> None:
         write_json(self.state_path, self.state)
+        write_json(self.boilerplate_path, self.boilerplate, compact=True)
 
     # ---- items
     def save_item(self, item: dict) -> None:

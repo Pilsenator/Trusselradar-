@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-11T14:13:18Z</updated>
+<updated>2026-12-11T14:15:36Z</updated>
 <entry>
 <title>[MIDDELS] Major African Stock Exchange Targeted in AI-Assisted Attack 19 Nov 2026 12 Min Read</title>
 <id>urn:trusselradar:item:b0150ee01dbc</id>
@@ -29,15 +29,6 @@
 <updated>2026-12-10T10:00:00Z</updated>
 <author><name>Google Threat Intelligence Group (Mandiant)</name></author>
 <summary>Google Threat Intelligence Group (Mandiant) rapporterer aktivitet knyttet til Kina: PLUME CASTLE (Kina). Relevansområder for oss: nettverksutstyr og edge, aktiv utnyttelse, sky og identitet. Det er trukket ut 19 nettverksindikatorer og 3 filhasher. Sårbarheter som nevnes: CVE-2026-56164. Aktører: PLUME CASTLE</summary>
-</entry>
-<entry>
-<title>[MIDDELS] New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign</title>
-<id>urn:trusselradar:item:ddd1c90d5303</id>
-<link href="https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"/>
-<link rel="related" href="https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"/>
-<updated>2026-12-10T06:00:00Z</updated>
-<author><name>CrowdStrike Blog</name></author>
-<summary>CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-114938, CVE-2026-142748. Aktører: VAPOR PANDA</summary>
 </entry>
 <entry>
 <title>[MIDDELS] Caspian Raven Targets Energy and Defense Across the Caucasus</title>

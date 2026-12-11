@@ -32,7 +32,11 @@ brukeren i dashboardet samme dag.
 - Sakens land utledes fra hovedaktørene, slik at de per konstruksjon er konsistente.
 - Kvalitetsport (`quality.py`) før lagring. Feil sammendrag erstattes med nøytral tekst og saken merkes
   synlig i dashboardet.
-- Lenketette blokker fjernes fra artikkelteksten, og IOC-er som lekker fra sidemalen fjernes og flagges.
+- Sidemal-innhold fjernes i tre lag: lenketette blokker, daterte «siste innlegg»-blokker, og tekstlinjer som
+  går igjen i flere artikler fra samme kilde. Det siste laget ble lagt til etter at de to første ikke fanget
+  CrowdStrikes mal ved ny kjøring.
+- `requeue` nullstiller nå også feed-cachen. Første forsøk på ny analyse hentet ikke sakene, fordi feeden
+  svarte «uendret».
 - Regresjonstester for alle fire tilfellene, og en test som kjører kvalitetsporten på alle publiserte data.
 - Alle saker er hentet og analysert på nytt med rettet logikk (`requeue --all`).
 

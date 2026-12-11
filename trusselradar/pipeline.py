@@ -6,6 +6,7 @@ import re
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 
+from . import boilerplate
 from . import fetch as F
 from .classify import attribute, build_matcher, countries_for, priority, relevance, select_primary_actors
 from .config import Config, Source
@@ -67,17 +68,25 @@ class Pipeline:
         return [(e, s) for e, s, _ in cands]
 
     # ------------------------------------------------------------------ processing
-    def process(self, entry: F.Entry, src: Source, *, force: bool = False) -> dict | None:
-        canon = F.canonical_url(entry.url)
+    def fetch_article(self, entry: F.Entry) -> dict:
         resp = self.http.get(entry.url)
         resp.raise_for_status()
         ctype = resp.headers.get("Content-Type", "").lower()
         if "pdf" in ctype or entry.url.lower().endswith(".pdf"):
             text = F.fetch_text_attachment(self.http, entry.url)
-            art_title, art_links, art_pub = entry.title, [], None
-        else:
-            art = html_to_article(resp.text, resp.url)
-            text, art_title, art_links, art_pub = art.text, art.title, art.links, art.published
+            return {"text": text, "title": entry.title, "links": [], "published": None, "final_url": entry.url}
+        art = html_to_article(resp.text, resp.url)
+        return {"text": art.text, "title": art.title, "links": art.links, "published": art.published,
+                "final_url": resp.url}
+
+    def process(self, entry: F.Entry, src: Source, *, force: bool = False, fetched: dict | None = None) -> dict | None:
+        canon = F.canonical_url(entry.url)
+        fetched = fetched or self.fetch_article(entry)
+        iid = F.item_id(entry.url)
+        boilerplate.register(self.store.boilerplate, src.id, iid, fetched["text"])
+        text, removed_lines = boilerplate.strip(self.store.boilerplate, src.id, iid, fetched["text"])
+        art_title, art_links, art_pub = fetched["title"], fetched["links"], fetched["published"]
+        final_url = fetched["final_url"]
         # Listing pages often give generic anchor text ("Read more"); prefer the page title then
         title = entry.title if len(entry.title or "") >= 15 else (art_title or entry.title or entry.url)
         title = title.strip()
@@ -98,7 +107,7 @@ class Pipeline:
         # IOCs
         iocs, attachments = [], []
         if src.extract_iocs:
-            allow_sub = self.allow_sub | {registered_domain(entry.url), registered_domain(resp.url)}
+            allow_sub = self.allow_sub | {registered_domain(entry.url), registered_domain(final_url)}
             if src.feed:
                 allow_sub.add(registered_domain(src.feed))
             iocs = extract_iocs(text, allow_sub=allow_sub, allow_exact=self.allow_exact)
@@ -204,10 +213,23 @@ class Pipeline:
         cands = self.discover(only)
         log.info("%d nye kandidater, behandler inntil %d (LLM: %s)", len(cands), limit, "på" if self.use_llm else "av")
         stats = Counter()
+        # Phase 1: fetch all articles and register their lines, so that page-template lines shared
+        # between articles from the same source are known before any article is analysed.
+        fetched: list[tuple[F.Entry, Source, dict]] = []
         for entry, src in cands[:limit]:
+            try:
+                doc = self.fetch_article(entry)
+                boilerplate.register(self.store.boilerplate, src.id, F.item_id(entry.url), doc["text"])
+                fetched.append((entry, src, doc))
+            except Exception as exc:  # noqa: BLE001
+                stats["errors"] += 1
+                log.warning("  feil ved henting av %s: %s", entry.url, exc)
+                self.store.mark_seen(F.canonical_url(entry.url), "error", error=str(exc)[:200])
+        # Phase 2: analyse
+        for entry, src, doc in fetched:
             log.info("→ %s: %s", src.id, entry.title or entry.url)
             try:
-                res = self.process(entry, src)
+                res = self.process(entry, src, fetched=doc)
                 stats["included" if res else "skipped"] += 1
             except Exception as exc:  # noqa: BLE001
                 stats["errors"] += 1

@@ -176,9 +176,10 @@ Disse reglene gjelder for alle saker (se også [HENDELSESLOGG.md](HENDELSESLOGG.
 3. **Kvalitetsport før lagring.** Hver sak sjekkes før den lagres og publiseres. Nevner et regelbasert
    sammendrag en aktør eller et land som ikke stemmer med attribusjonen, blir sammendraget erstattet med en
    nøytral tekst, og saken merkes med «⚠ kontroller». Er en LLM-vurdering uenig med attribusjonen, merkes saken også.
-4. **Sidemal-innhold fjernes.** Lenketette blokker inne i artikkelen («siste innlegg», «relatert lesning»)
-   fjernes før analysen. IOC-tabeller beholdes, selv om verdiene er lenket. IOC-er med identisk kontekst i
-   flere artikler fra samme kilde fjernes og flagges.
+4. **Sidemal-innhold fjernes.** Lenketette og daterte blokker inne i artikkelen («siste innlegg»,
+   «relatert lesning») fjernes før analysen. I tillegg fjernes tekstlinjer som går igjen i flere artikler fra
+   samme kilde (`boilerplate.py`). Det fanger maler uansett hvordan HTML-en er bygget. IOC-tabeller og
+   IOC-linjer (hasher, IP-er, defangede verdier) beholdes alltid.
 5. **Testene stopper publisering av feil.** `tests/test_consistency.py` har regresjonstester for kjente feil
    og en test som sjekker alle publiserte saker i `docs/data`. Arbeidsflyten «Tester» feiler hvis noe er inkonsistent.
 

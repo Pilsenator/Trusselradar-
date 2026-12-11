@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--b2d4e13e-e5c5-5874-8862-cc798e876fd4",
+ "id": "bundle--8c203295-4228-5379-8404-ba9090a3282f",
  "objects": [
   {
    "type": "identity",
@@ -3752,75 +3752,6 @@
   {
    "type": "intrusion-set",
    "spec_version": "2.1",
-   "id": "intrusion-set--5d42b1ff-24bc-5618-bda9-06dca11cfab6",
-   "created": "2026-12-10T06:00:00.000Z",
-   "modified": "2026-12-10T06:00:00.000Z",
-   "name": "VAPOR PANDA",
-   "description": "Attribuert til china (navnekonvensjon (CrowdStrike)).",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-  },
-  {
-   "type": "vulnerability",
-   "spec_version": "2.1",
-   "id": "vulnerability--93d1c17c-4847-5fc4-a5ac-a966b171ee63",
-   "created": "2026-12-10T06:00:00.000Z",
-   "modified": "2026-12-10T06:00:00.000Z",
-   "name": "CVE-2026-114938",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "cve",
-     "external_id": "CVE-2026-114938"
-    }
-   ]
-  },
-  {
-   "type": "vulnerability",
-   "spec_version": "2.1",
-   "id": "vulnerability--91050d80-74f5-5d4c-9071-ff3ad7008bc4",
-   "created": "2026-12-10T06:00:00.000Z",
-   "modified": "2026-12-10T06:00:00.000Z",
-   "name": "CVE-2026-142748",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "cve",
-     "external_id": "CVE-2026-142748"
-    }
-   ]
-  },
-  {
-   "type": "report",
-   "spec_version": "2.1",
-   "id": "report--b85105d2-8ad5-5e77-a08a-06c43950baf5",
-   "created": "2026-12-10T06:00:00.000Z",
-   "modified": "2026-12-10T06:00:00.000Z",
-   "name": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
-   "published": "2026-12-10T06:00:00.000Z",
-   "report_types": [
-    "threat-report"
-   ],
-   "description": "CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-114938, CVE-2026-142748.",
-   "labels": [
-    "prioritet:middels",
-    "land:china"
-   ],
-   "object_refs": [
-    "intrusion-set--5d42b1ff-24bc-5618-bda9-06dca11cfab6",
-    "vulnerability--93d1c17c-4847-5fc4-a5ac-a966b171ee63",
-    "vulnerability--91050d80-74f5-5d4c-9071-ff3ad7008bc4"
-   ],
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "CrowdStrike Blog",
-     "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
-    }
-   ]
-  },
-  {
-   "type": "intrusion-set",
-   "spec_version": "2.1",
    "id": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
    "created": "2026-12-09T14:00:31.000Z",
    "modified": "2026-12-09T14:00:31.000Z",
@@ -4803,6 +4734,21 @@
     {
      "source_name": "cve",
      "external_id": "CVE-2026-114713"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--93d1c17c-4847-5fc4-a5ac-a966b171ee63",
+   "created": "2026-12-09T00:00:00.000Z",
+   "modified": "2026-12-09T00:00:00.000Z",
+   "name": "CVE-2026-114938",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-114938"
     }
    ]
   },

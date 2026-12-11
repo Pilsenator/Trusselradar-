@@ -3521,74 +3521,6 @@
    "score": 4.5,
    "source": "securelist"
   },
-  "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/": {
-   "status": "included",
-   "ts": "2026-12-11T14:13:04Z",
-   "id": "ddd1c90d5303"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:13:05Z",
-   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
-   "score": 3.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:13:06Z",
-   "title": "CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026",
-   "score": 3.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:13:06Z",
-   "title": "The Rise of ARTEX: How Security Leaders Must Respond",
-   "score": 3.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:13:07Z",
-   "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
-   "score": 3.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:13:09Z",
-   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
-   "score": 3.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:13:10Z",
-   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
-   "score": 3.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:13:11Z",
-   "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
-   "score": 3.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:13:12Z",
-   "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
-   "score": 3.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:13:13Z",
-   "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
-   "score": 3.0,
-   "source": "crowdstrike"
-  },
   "https://cert.europa.eu/publications/threat-intelligence/cb26-12/": {
    "status": "included",
    "ts": "2026-12-11T14:13:14Z",
@@ -3717,10 +3649,6 @@
   "https://therecord.media/feed/": {
    "etag": null,
    "last_modified": null
-  },
-  "https://www.crowdstrike.com/en-us/blog/feed": {
-   "etag": "\"154b-66256034a0afa-gzip\"",
-   "last_modified": "Fri, 11 Dec 2026 06:43:42 GMT"
   }
  },
  "sources": {
