@@ -57,11 +57,18 @@ jobs:
           git add docs
           if git diff --cached --quiet; then
             echo "Ingen endringer."
-            exit 0
+          else
+            git commit -m "data: oppdatering $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase --autostash
+            git push
           fi
-          git commit -m "data: oppdatering $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase --autostash
-          git push
+
+      # Last opp nettstedet fra den ferdige arbeidskopien. Publiseringen skjer i en
+      # egen jobb (GitHubs standardoppsett), slik at opplastingen er registrert før
+      # deploy-steget leter etter den.
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
 
   deploy:
     needs: update
@@ -73,12 +80,5 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref_name }}
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: docs
       - id: deployment
         uses: actions/deploy-pages@v4
