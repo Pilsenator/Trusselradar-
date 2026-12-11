@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-11T13:41:23Z</updated>
+<updated>2026-12-11T13:45:12Z</updated>
 <entry>
 <title>[HØY] StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing</title>
 <id>urn:trusselradar:item:d967a6322b9c</id>
@@ -11,6 +11,15 @@
 <updated>2026-12-10T17:49:55Z</updated>
 <author><name>Volexity</name></author>
 <summary>Volexity rapporterer aktivitet knyttet til Kina: StormBamboo / Evasive Panda (Kina, Kina-nexus). Relevansområder for oss: nettverksutstyr og edge, telekom-kjerne, leverandørkjede og it-tjenester. Det er trukket ut 25 nettverksindikatorer og 27 filhasher. Aktører: StormBamboo / Evasive Panda</summary>
+</entry>
+<entry>
+<title>[KRITISK] From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework</title>
+<id>urn:trusselradar:item:70cdbce553f2</id>
+<link href="https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"/>
+<link rel="related" href="https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"/>
+<updated>2026-12-10T10:00:00Z</updated>
+<author><name>Google Threat Intelligence Group (Mandiant)</name></author>
+<summary>Google Threat Intelligence Group (Mandiant) rapporterer aktivitet knyttet til Kina: Star Blizzard (Russland, FSB Senter 18). Relevansområder for oss: nettverksutstyr og edge, aktiv utnyttelse, sky og identitet. Det er trukket ut 19 nettverksindikatorer og 3 filhasher. Sårbarheter som nevnes: CVE-2026-56164. Aktører: Star Blizzard</summary>
 </entry>
 <entry>
 <title>[MIDDELS] CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security</title>

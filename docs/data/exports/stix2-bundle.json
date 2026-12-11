@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--d0863bd5-f190-5128-91bf-04da20858600",
+ "id": "bundle--48149983-81cb-5178-91ee-33e81eee4a65",
  "objects": [
   {
    "type": "identity",
@@ -1868,6 +1868,554 @@
     {
      "source_name": "Volexity",
      "url": "https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1a69f22d-796d-564e-9d50-02005592fef5",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 104.175.8.179",
+   "pattern": "[ipv4-addr:value = '104.175.8.179']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0404ba21-da72-5a01-966d-4c6913f28199",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 104.190.218.248",
+   "pattern": "[ipv4-addr:value = '104.190.218.248']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--956cfb41-bb62-5d0a-89a2-7f8c2c84ac24",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 104.195.140.74",
+   "pattern": "[ipv4-addr:value = '104.195.140.74']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1c6109b0-27ea-543a-a86b-a5db6be7883b",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 104.33.27.217",
+   "pattern": "[ipv4-addr:value = '104.33.27.217']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c98b530a-cfef-5ba0-a940-2349ec169b62",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 104.34.182.166",
+   "pattern": "[ipv4-addr:value = '104.34.182.166']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--20ceb228-38cd-5f44-a5bf-307f54f1ad22",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 108.204.95.81",
+   "pattern": "[ipv4-addr:value = '108.204.95.81']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a92293a5-4923-5857-beb4-cdb6b979cd63",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 134.215.20.85",
+   "pattern": "[ipv4-addr:value = '134.215.20.85']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4115dde6-2341-576a-8c6d-ade1d853a451",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 136.25.55.216",
+   "pattern": "[ipv4-addr:value = '136.25.55.216']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fa292d58-2aee-55d6-bc35-91203529b0bd",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 136.30.3.71",
+   "pattern": "[ipv4-addr:value = '136.30.3.71']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2550f849-bfe6-548e-8847-a24d2be0aacc",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 141.134.17.224",
+   "pattern": "[ipv4-addr:value = '141.134.17.224']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--dfdf5c10-64ca-5831-bc2f-d187224a8683",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 142.196.99.19",
+   "pattern": "[ipv4-addr:value = '142.196.99.19']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cccb4f3b-0899-5938-80ef-5479b1706c63",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 149.75.160.10",
+   "pattern": "[ipv4-addr:value = '149.75.160.10']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b2464ce3-bc41-51c8-87ff-1a6800d2ad71",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 162.221.31.13",
+   "pattern": "[ipv4-addr:value = '162.221.31.13']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bc66091d-9c64-5613-bbfc-782ef7a8e8a5",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 2.249.119.198",
+   "pattern": "[ipv4-addr:value = '2.249.119.198']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9944affd-3206-5271-999b-a8892b718b8f",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 204.57.248.246",
+   "pattern": "[ipv4-addr:value = '204.57.248.246']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ecd90b7b-60c1-56e9-8ca3-ac0efe1672c0",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 24.113.137.50",
+   "pattern": "[ipv4-addr:value = '24.113.137.50']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0cdf3fd3-3950-5716-b938-3da45098dbe3",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 50.246.30.1",
+   "pattern": "[ipv4-addr:value = '50.246.30.1']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d5d4fae5-0b14-55e3-8bcd-ccdae541538b",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "ipv4: 76.132.44.17",
+   "pattern": "[ipv4-addr:value = '76.132.44.17']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--965288de-0057-5a24-b8b2-b8396fe544ff",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "domain: coldstart.core.ice",
+   "pattern": "[domain-name:value = 'coldstart.core.ice']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--77acbe2a-1116-5a2c-a677-da83d6ff7b37",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "md5: 0000011308110611081620004001006f",
+   "pattern": "[file:hashes.MD5 = '0000011308110611081620004001006f']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--51dee474-97db-56d9-88a3-c9d3ef9d0bb0",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "md5: 00000a13061204110520000200001106",
+   "pattern": "[file:hashes.MD5 = '00000a13061204110520000200001106']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--56094112-8233-566e-a6e6-e0f41faccb8d",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "md5: a21318110a061f0d9a201c010000147e",
+   "pattern": "[file:hashes.MD5 = 'a21318110a061f0d9a201c010000147e']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--4bf008fa-3014-57ad-bf2e-9eff5adb1cd5",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "CVE-2026-56164",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-56164"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--0aa9bee2-cd20-5801-b050-50984a3f3d29",
+   "created": "2026-12-10T10:00:00.000Z",
+   "modified": "2026-12-10T10:00:00.000Z",
+   "name": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+   "published": "2026-12-10T10:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Google Threat Intelligence Group (Mandiant) rapporterer aktivitet knyttet til Kina: Star Blizzard (Russland, FSB Senter 18). Relevansområder for oss: nettverksutstyr og edge, aktiv utnyttelse, sky og identitet. Det er trukket ut 19 nettverksindikatorer og 3 filhasher. Sårbarheter som nevnes: CVE-2026-56164.",
+   "labels": [
+    "prioritet:kritisk",
+    "land:china"
+   ],
+   "object_refs": [
+    "indicator--1a69f22d-796d-564e-9d50-02005592fef5",
+    "indicator--0404ba21-da72-5a01-966d-4c6913f28199",
+    "indicator--956cfb41-bb62-5d0a-89a2-7f8c2c84ac24",
+    "indicator--1c6109b0-27ea-543a-a86b-a5db6be7883b",
+    "indicator--c98b530a-cfef-5ba0-a940-2349ec169b62",
+    "indicator--20ceb228-38cd-5f44-a5bf-307f54f1ad22",
+    "indicator--a92293a5-4923-5857-beb4-cdb6b979cd63",
+    "indicator--4115dde6-2341-576a-8c6d-ade1d853a451",
+    "indicator--fa292d58-2aee-55d6-bc35-91203529b0bd",
+    "indicator--2550f849-bfe6-548e-8847-a24d2be0aacc",
+    "indicator--dfdf5c10-64ca-5831-bc2f-d187224a8683",
+    "indicator--cccb4f3b-0899-5938-80ef-5479b1706c63",
+    "indicator--b2464ce3-bc41-51c8-87ff-1a6800d2ad71",
+    "indicator--bc66091d-9c64-5613-bbfc-782ef7a8e8a5",
+    "indicator--9944affd-3206-5271-999b-a8892b718b8f",
+    "indicator--ecd90b7b-60c1-56e9-8ca3-ac0efe1672c0",
+    "indicator--0cdf3fd3-3950-5716-b938-3da45098dbe3",
+    "indicator--d5d4fae5-0b14-55e3-8bcd-ccdae541538b",
+    "indicator--965288de-0057-5a24-b8b2-b8396fe544ff",
+    "indicator--77acbe2a-1116-5a2c-a677-da83d6ff7b37",
+    "indicator--51dee474-97db-56d9-88a3-c9d3ef9d0bb0",
+    "indicator--56094112-8233-566e-a6e6-e0f41faccb8d",
+    "vulnerability--4bf008fa-3014-57ad-bf2e-9eff5adb1cd5"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Google Threat Intelligence Group (Mandiant)",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
     }
    ]
   },
