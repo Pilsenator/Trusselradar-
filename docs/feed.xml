@@ -2,7 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-11T14:18:09Z</updated>
+<updated>2026-12-12T05:58:59Z</updated>
+<entry>
+<title>[MIDDELS] ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal</title>
+<id>urn:trusselradar:item:374d4439d3e6</id>
+<link href="https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"/>
+<link rel="related" href="https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"/>
+<updated>2026-12-11T17:00:00Z</updated>
+<author><name>Microsoft Threat Intelligence</name></author>
+<summary>Microsoft Threat Intelligence rapporterer aktivitet knyttet til Russland: Turla (Russland, FSB Senter 16). Aktører: Turla</summary>
+</entry>
 <entry>
 <title>[MIDDELS] Major African Stock Exchange Targeted in AI-Assisted Attack 19 Nov 2026 12 Min Read</title>
 <id>urn:trusselradar:item:b0150ee01dbc</id>

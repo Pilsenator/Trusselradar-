@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--b2d4e13e-e5c5-5874-8862-cc798e876fd4",
+ "id": "bundle--b99fe655-c7c0-59f7-a510-b98453f614b8",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,46 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "name": "Turla",
+   "aliases": [
+    "Secret Blizzard"
+   ],
+   "description": "Attribuert til russia (FSB Senter 16).",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--9b2bbf23-d255-5005-908c-cba38a427928",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "name": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+   "published": "2026-12-11T17:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Microsoft Threat Intelligence rapporterer aktivitet knyttet til Russland: Turla (Russland, FSB Senter 16).",
+   "labels": [
+    "prioritet:middels",
+    "land:russia"
+   ],
+   "object_refs": [
+    "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    }
+   ]
   },
   {
    "type": "intrusion-set",
@@ -7117,16 +7157,6 @@
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
     }
    ]
-  },
-  {
-   "type": "intrusion-set",
-   "spec_version": "2.1",
-   "id": "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
-   "created": "2026-11-10T09:57:00.000Z",
-   "modified": "2026-11-10T09:57:00.000Z",
-   "name": "Turla",
-   "description": "Attribuert til russia (FSB Senter 16).",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
   },
   {
    "type": "indicator",

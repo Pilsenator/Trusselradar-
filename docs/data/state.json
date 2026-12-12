@@ -3631,6 +3631,281 @@
    "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
    "score": 0.0,
    "source": "crowdstrike"
+  },
+  "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/": {
+   "status": "error",
+   "ts": "2026-12-12T05:58:24Z",
+   "error": "429 Client Error: Too Many Requests for url: https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/",
+   "tries": 1
+  },
+  "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/": {
+   "status": "error",
+   "ts": "2026-12-12T05:58:38Z",
+   "error": "429 Client Error: Too Many Requests for url: https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/",
+   "tries": 1
+  },
+  "https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/": {
+   "status": "error",
+   "ts": "2026-12-12T05:58:56Z",
+   "error": "429 Client Error: Too Many Requests for url: https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/",
+   "tries": 1
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/": {
+   "status": "included",
+   "ts": "2026-12-12T05:58:56Z",
+   "id": "374d4439d3e6"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:56Z",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:56Z",
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:56Z",
+   "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://therecord.media/principal-investments-cyberattack-disruption-for-customers": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:56Z",
+   "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:56Z",
+   "title": "PostgreSQL security advisory (AV26-1262)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://therecord.media/nasem-report-rejects-idea-cyber-force": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:56Z",
+   "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:56Z",
+   "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+   "score": 4.5,
+   "source": "the-record"
+  },
+  "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:56Z",
+   "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:56Z",
+   "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://www.elastic.co/security-labs/threat-command/agentic-attack-endpoint-telemetry-detection": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "36 hours, no isolation: Automating containment for agentic attacks",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "Perspectives on the Cryptographic Threat Horizon",
+   "score": 3.0,
+   "source": "unit42"
+  },
+  "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "Outsourced IT? Make Cyber Essentials easier",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "Threat actors use AI-assisted framework to target Linux systems",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://unit42.paloaltonetworks.com/incident-response-tipping-point/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "A major step change in AI's offensive cyber capability demands a response",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "NCSC statement on recent post-quantum cryptography research",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "Exploits and vulnerabilities in Q3 2026",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://unit42.paloaltonetworks.com/ai-threat-horizon/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:57Z",
+   "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:58Z",
+   "title": "The Great Escape: Tradecraft insights from an agentic swarm",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:58Z",
+   "title": "Securing Grandma's groceries with Pierre Cadieux",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://securelist.com/tr/how-to-protect-against-preinstalled-android-malware/122093/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:58Z",
+   "title": "How to protect against preinstalled Android malware",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:58Z",
+   "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:58Z",
+   "title": "Recent Trends and Tactics of Agentic AI Attacks",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:58Z",
+   "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:58Z",
+   "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://securelist.com/black-friday-threat-report-2026/122061/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:58Z",
+   "title": "Black Friday, red flags: too-good-to-be-true deals hiding real threats",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:58Z",
+   "title": "Dialing for Data: Inside the Com’s High-Profile Heists",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:58Z",
+   "title": "The internet needs a nap (and you do, too)",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/": {
+   "status": "excluded",
+   "ts": "2026-12-12T05:58:59Z",
+   "title": "The challenge of defending against bulletproof dead drops on public blockchains",
+   "score": 0.0,
+   "source": "talos"
   }
  },
  "http_cache": {
@@ -3639,12 +3914,12 @@
    "last_modified": null
   },
   "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml": {
-   "etag": "W/\"1796917202\"",
-   "last_modified": "Thu, 10 Dec 2026 15:40:02 GMT"
+   "etag": "W/\"1797004162\"",
+   "last_modified": "Fri, 11 Dec 2026 15:49:22 GMT"
   },
   "https://cert.cyber.gouv.fr/cti/feed/": {
-   "etag": "\"e178eec881ed7b225b2af7d81122e136\"",
-   "last_modified": "Fri, 11 Dec 2026 09:59:54 GMT"
+   "etag": "\"29c7c2d1d04d2ec14d9bfd600a079c97\"",
+   "last_modified": "Fri, 11 Dec 2026 14:39:49 GMT"
   },
   "https://cert.europa.eu/publications/threat-intelligence-rss": {
    "etag": null,
@@ -3663,16 +3938,16 @@
    "last_modified": null
   },
   "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/": {
-   "etag": "\"9b7395e51b5706158a4cf3505e290dca-gzip\"",
-   "last_modified": "Thu, 10 Dec 2026 20:37:21 GMT"
+   "etag": "\"beac5b26697223db138d00af7645f49a-gzip\"",
+   "last_modified": "Sat, 12 Dec 2026 03:20:28 GMT"
   },
   "https://blog.talosintelligence.com/rss/": {
-   "etag": "W/\"92613-cz0cWnU4xV2PHUDfrJvMbpe6DR4\"",
+   "etag": "W/\"92584-BZrREYdopm8nnsF4oe7GGfNK+o8\"",
    "last_modified": null
   },
   "https://unit42.paloaltonetworks.com/feed/": {
-   "etag": "\"934d1683e52d76037ca3ce2619f1c45c-gzip\"",
-   "last_modified": "Thu, 10 Dec 2026 18:07:29 GMT"
+   "etag": "\"ab622e77558da7247efceb247d0f4c3d-gzip\"",
+   "last_modified": "Fri, 11 Dec 2026 21:22:01 GMT"
   },
   "https://www.welivesecurity.com/en/rss/feed/": {
    "etag": null,
@@ -3683,7 +3958,7 @@
    "last_modified": "Wed, 09 Dec 2026 20:07:54 GMT"
   },
   "https://www.sentinelone.com/labs/feed/": {
-   "etag": "W/\"292b9ad8482e916177956b6b64775487\"",
+   "etag": "W/\"9b59f85a627b5ba6ffbffc5818f090d2\"",
    "last_modified": null
   },
   "https://research.checkpoint.com/feed/": {
@@ -3691,16 +3966,16 @@
    "last_modified": "Thu, 10 Dec 2026 17:21:05 GMT"
   },
   "https://securelist.com/feed/": {
-   "etag": "W/\"ef5e94369ce8a06b038de88b1c87cfac\"",
-   "last_modified": "Fri, 11 Dec 2026 10:42:56 GMT"
+   "etag": "W/\"48bf6c087b2ca2ef2408e7483b9280ed\"",
+   "last_modified": "Fri, 11 Dec 2026 17:11:34 GMT"
   },
   "https://www.volexity.com/feed/": {
-   "etag": "\"e9c2869810bdf5ae5e086a96400be905-gzip\"",
-   "last_modified": "Thu, 10 Dec 2026 19:22:37 GMT"
+   "etag": "\"59607fe6578d8787ba54f52bd213637d-gzip\"",
+   "last_modified": "Fri, 11 Dec 2026 15:09:01 GMT"
   },
   "https://www.proofpoint.com/us/threat-insight-blog.xml": {
-   "etag": "\"1796998237\"",
-   "last_modified": "Fri, 11 Dec 2026 14:10:37 GMT"
+   "etag": "\"1797053408\"",
+   "last_modified": "Sat, 12 Dec 2026 05:30:08 GMT"
   },
   "https://www.sekoia.com/blog/rss.xml": {
    "etag": null,
@@ -3719,58 +3994,58 @@
    "last_modified": null
   },
   "https://www.crowdstrike.com/en-us/blog/feed": {
-   "etag": "\"154b-66256034a0afa-gzip\"",
-   "last_modified": "Fri, 11 Dec 2026 06:43:42 GMT"
+   "etag": "\"154b-66264b1fc2668-gzip\"",
+   "last_modified": "Sat, 12 Dec 2026 00:14:42 GMT"
   }
  },
  "sources": {
   "cisa": {
-   "last_checked": "2026-12-11T14:16:16Z",
+   "last_checked": "2026-12-12T05:56:27Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:16:16Z"
+   "last_ok": "2026-12-12T05:56:27Z"
   },
   "ncsc-uk": {
-   "last_checked": "2026-12-11T14:16:16Z",
-   "entries": 0,
+   "last_checked": "2026-12-12T05:56:27Z",
+   "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-11T14:16:16Z"
+   "last_ok": "2026-12-12T05:56:27Z"
   },
   "cert-fr": {
-   "last_checked": "2026-12-11T14:16:16Z",
-   "entries": 0,
+   "last_checked": "2026-12-12T05:56:27Z",
+   "entries": 40,
    "ok": true,
-   "last_ok": "2026-12-11T14:16:16Z"
+   "last_ok": "2026-12-12T05:56:27Z"
   },
   "cert-eu": {
-   "last_checked": "2026-12-11T14:16:16Z",
+   "last_checked": "2026-12-12T05:56:28Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:16:16Z"
+   "last_ok": "2026-12-12T05:56:28Z"
   },
   "cccs": {
-   "last_checked": "2026-12-11T14:16:17Z",
+   "last_checked": "2026-12-12T05:56:28Z",
    "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-11T14:16:17Z"
+   "last_ok": "2026-12-12T05:56:28Z"
   },
   "asd-acsc": {
-   "last_checked": "2026-12-11T14:17:44Z",
+   "last_checked": "2026-12-12T05:57:55Z",
    "entries": 0,
    "last_error": "feed: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
    "ok": false
   },
   "nsm": {
-   "last_checked": "2026-12-11T14:17:46Z",
+   "last_checked": "2026-12-12T05:57:56Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:46Z"
+   "last_ok": "2026-12-12T05:57:56Z"
   },
   "google-gtig": {
-   "last_checked": "2026-12-11T14:17:54Z",
+   "last_checked": "2026-12-12T05:57:59Z",
    "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:54Z"
+   "last_ok": "2026-12-12T05:57:59Z"
   },
   "google-tag": {
    "last_checked": "2026-12-11T11:50:11Z",
@@ -3779,112 +4054,112 @@
    "ok": false
   },
   "microsoft": {
-   "last_checked": "2026-12-11T14:17:54Z",
-   "entries": 0,
+   "last_checked": "2026-12-12T05:57:59Z",
+   "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:54Z"
+   "last_ok": "2026-12-12T05:57:59Z"
   },
   "talos": {
-   "last_checked": "2026-12-11T14:17:54Z",
-   "entries": 0,
+   "last_checked": "2026-12-12T05:57:59Z",
+   "entries": 15,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:54Z"
+   "last_ok": "2026-12-12T05:57:59Z"
   },
   "unit42": {
-   "last_checked": "2026-12-11T14:17:54Z",
-   "entries": 0,
+   "last_checked": "2026-12-12T05:57:59Z",
+   "entries": 15,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:54Z"
+   "last_ok": "2026-12-12T05:57:59Z"
   },
   "eset": {
-   "last_checked": "2026-12-11T14:17:54Z",
+   "last_checked": "2026-12-12T05:58:00Z",
    "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:54Z"
+   "last_ok": "2026-12-12T05:58:00Z"
   },
   "lumen-bll": {
-   "last_checked": "2026-12-11T14:17:54Z",
+   "last_checked": "2026-12-12T05:58:00Z",
    "entries": 1,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:54Z"
+   "last_ok": "2026-12-12T05:58:00Z"
   },
   "crowdstrike": {
-   "last_checked": "2026-12-11T14:17:54Z",
+   "last_checked": "2026-12-12T05:58:00Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:54Z"
+   "last_ok": "2026-12-12T05:58:00Z"
   },
   "recorded-future": {
-   "last_checked": "2026-12-11T14:17:54Z",
+   "last_checked": "2026-12-12T05:58:00Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:54Z"
+   "last_ok": "2026-12-12T05:58:00Z"
   },
   "sentinellabs": {
-   "last_checked": "2026-12-11T14:17:54Z",
-   "entries": 0,
+   "last_checked": "2026-12-12T05:58:00Z",
+   "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:54Z"
+   "last_ok": "2026-12-12T05:58:00Z"
   },
   "checkpoint": {
-   "last_checked": "2026-12-11T14:17:55Z",
+   "last_checked": "2026-12-12T05:58:00Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:55Z"
+   "last_ok": "2026-12-12T05:58:00Z"
   },
   "securelist": {
-   "last_checked": "2026-12-11T14:17:55Z",
-   "entries": 0,
+   "last_checked": "2026-12-12T05:58:01Z",
+   "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:55Z"
+   "last_ok": "2026-12-12T05:58:01Z"
   },
   "symantec": {
-   "last_checked": "2026-12-11T14:17:55Z",
+   "last_checked": "2026-12-12T05:58:02Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:55Z"
+   "last_ok": "2026-12-12T05:58:02Z"
   },
   "volexity": {
-   "last_checked": "2026-12-11T14:17:56Z",
+   "last_checked": "2026-12-12T05:58:02Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:56Z"
+   "last_ok": "2026-12-12T05:58:02Z"
   },
   "proofpoint": {
-   "last_checked": "2026-12-11T14:17:56Z",
+   "last_checked": "2026-12-12T05:58:03Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:56Z"
+   "last_ok": "2026-12-12T05:58:03Z"
   },
   "sekoia": {
-   "last_checked": "2026-12-11T14:17:56Z",
+   "last_checked": "2026-12-12T05:58:03Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:56Z"
+   "last_ok": "2026-12-12T05:58:03Z"
   },
   "trendmicro": {
-   "last_checked": "2026-12-11T14:17:56Z",
+   "last_checked": "2026-12-12T05:58:03Z",
    "entries": 12,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:56Z"
+   "last_ok": "2026-12-12T05:58:03Z"
   },
   "fortiguard": {
-   "last_checked": "2026-12-11T14:17:57Z",
+   "last_checked": "2026-12-12T05:58:04Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-11T14:17:57Z"
+   "last_ok": "2026-12-12T05:58:04Z"
   },
   "elastic": {
-   "last_checked": "2026-12-11T14:18:00Z",
-   "entries": 328,
+   "last_checked": "2026-12-12T05:58:07Z",
+   "entries": 330,
    "ok": true,
-   "last_ok": "2026-12-11T14:18:00Z"
+   "last_ok": "2026-12-12T05:58:07Z"
   },
   "the-record": {
-   "last_checked": "2026-12-11T14:18:00Z",
+   "last_checked": "2026-12-12T05:58:07Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-11T14:18:00Z"
+   "last_ok": "2026-12-12T05:58:07Z"
   }
  }
 }

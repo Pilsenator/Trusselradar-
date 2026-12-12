@@ -1,0 +1,77 @@
+{
+ "id": "374d4439d3e6",
+ "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+ "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+ "source_id": "microsoft",
+ "source_name": "Microsoft Threat Intelligence",
+ "source_kind": "vendor",
+ "source_tier": 1,
+ "published": "2026-12-11T17:00:00Z",
+ "first_seen": "2026-12-12T05:58:56Z",
+ "feed_excerpt": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and cust",
+ "attribution": {
+  "state_score": 7.0,
+  "countries": [
+   "russia"
+  ],
+  "primary_actors": [
+   {
+    "name": "Turla",
+    "country": "russia",
+    "sponsor": "FSB Senter 16",
+    "telecom_focus": true,
+    "mentions": 1,
+    "in_title": true,
+    "source": "katalog",
+    "matched": [
+     "Secret Blizzard"
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "name": "Turla",
+    "country": "russia",
+    "sponsor": "FSB Senter 16",
+    "telecom_focus": true,
+    "mentions": 1,
+    "matched": [
+     "Secret Blizzard"
+    ],
+    "in_title": true,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 24,
+  "categories": {},
+  "telecom_actor": true
+ },
+ "iocs": [],
+ "attachments": [],
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "russia",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "Turla"
+  ],
+  "executive_summary": "Microsoft Threat Intelligence rapporterer aktivitet knyttet til Russland: Turla (Russland, FSB Senter 16).",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 34
+}
