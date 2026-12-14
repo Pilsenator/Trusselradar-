@@ -113,6 +113,7 @@ python -m http.server -d docs 8000    # åpne http://localhost:8000
 | `python -m trusselradar digest --days 7 --out uke.md` | Markdown-sammendrag for ledergruppen |
 | `python -m trusselradar remove <id>` | Fjerner en sak (f.eks. falsk positiv). Den blir ikke hentet inn igjen |
 | `python -m trusselradar reset-excluded` | Vurderer forkastede artikler på nytt etter endringer i aktørkatalogen |
+| `python -m trusselradar reset-excluded --source <id>` | Vurderer forkastede artikler fra én kilde på nytt (f.eks. etter rettet tekstuttrekk) |
 | `python -m trusselradar rebuild` | Utleder hovedaktører og sammendrag på nytt for lagrede saker, og kjører kvalitetskontrollen |
 | `python -m trusselradar requeue --all` | Henter og analyserer alle saker på nytt (f.eks. etter forbedret tekstuttrekk) |
 | `python -m trusselradar export` | Bygger eksporter og dashboard-data på nytt |

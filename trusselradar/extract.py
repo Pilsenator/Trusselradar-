@@ -86,6 +86,78 @@ class Article:
     text: str
     links: list[tuple[str, str]] = field(default_factory=list)  # (absolute url, link text)
     published: str | None = None  # raw date string from page metadata
+    # Article body from schema.org JSON-LD (``articleBody``), if the page has one. Used as a
+    # fallback when the DOM text turns out to be page template only (see pipeline).
+    alt_text: str = ""
+
+
+# Paragraph text below this length is navigation, captions or teasers rather than body text.
+_MIN_PARA_CHARS = 40
+
+
+def _para_text_len(tag) -> int:
+    """Characters of real paragraph text inside a tag."""
+    total = 0
+    for p in tag.find_all("p"):
+        n = len(p.get_text(" ", strip=True))
+        if n >= _MIN_PARA_CHARS:
+            total += n
+    return total
+
+
+def _densest_container(soup):
+    """The element that directly holds the most paragraph text (a light readability heuristic).
+
+    Body text sits in sibling ``<p>`` elements under one container. Teaser cards and "recent
+    posts" lists hold at most a short paragraph each, so they never win against a real article.
+    """
+    scores: dict[int, list] = {}
+    for p in soup.find_all("p"):
+        n = len(p.get_text(" ", strip=True))
+        parent = p.parent
+        if n < _MIN_PARA_CHARS or parent is None:
+            continue
+        entry = scores.setdefault(id(parent), [parent, 0])
+        entry[1] += n
+        grand = parent.parent
+        if grand is not None and grand.name not in ("body", "html", "[document]"):
+            g = scores.setdefault(id(grand), [grand, 0])
+            g[1] += n // 2
+    if not scores:
+        return None
+    return max(scores.values(), key=lambda e: e[1])[0]
+
+
+def _ld_article_body(soup) -> str:
+    """Longest ``articleBody`` found in schema.org JSON-LD blocks (incl. ``@graph``)."""
+    import json
+
+    best = ""
+
+    def walk(node):
+        nonlocal best
+        if isinstance(node, dict):
+            body = node.get("articleBody")
+            if isinstance(body, str) and len(body) > len(best):
+                best = body
+            for v in node.values():
+                walk(v)
+        elif isinstance(node, list):
+            for v in node:
+                walk(v)
+
+    for tag in soup.find_all("script", attrs={"type": "application/ld+json"}):
+        raw = tag.string or tag.get_text() or ""
+        try:
+            walk(json.loads(raw))
+        except (ValueError, TypeError):
+            continue
+    if not best:
+        return ""
+    # articleBody is sometimes HTML-escaped markup rather than plain text
+    if "<" in best and ">" in best:
+        best = BeautifulSoup(best, "lxml").get_text("\n", strip=True)
+    return re.sub(r"\n{3,}", "\n\n", best).strip()
 
 
 def _page_published(soup) -> str | None:
@@ -115,17 +187,33 @@ def html_to_article(html: str, base_url: str) -> Article:
         title = soup.title.string.strip()
 
     published = _page_published(soup)
+    alt_text = _ld_article_body(soup)  # before <script> tags are removed
     for tag in soup(_NOISE_TAGS):
         tag.decompose()
+    total_para = _para_text_len(soup)
     for tag in soup.find_all(True):
         if tag.attrs is None:
             continue
         cls = " ".join(tag.get("class", []) or []) + " " + (tag.get("id") or "")
         if cls.strip() and _NOISE_CLASS_RE.search(cls) and tag.name not in ("body", "main", "article"):
+            # Compound class names such as "content-with-sidebar" or "post-share-wrapper" can
+            # sit on the element that wraps the whole article. A real share/related widget
+            # never holds most of the page's paragraph text, so such an element is kept.
+            para = _para_text_len(tag)
+            if para >= 600 and para >= 0.5 * total_para:
+                continue
             tag.decompose()
 
     candidates = soup.find_all("article") or soup.find_all("main")
     root = max(candidates, key=lambda t: len(t.get_text(" ", strip=True))) if candidates else (soup.body or soup)
+    # Some sites render the body outside <article> and use <article> only for "recent posts"
+    # cards. Prefer the element that actually holds the paragraphs when it has clearly more
+    # body text than the chosen root.
+    dense = _densest_container(soup)
+    if dense is not None and dense is not root:
+        dense_para, root_para = _para_text_len(dense), _para_text_len(root)
+        if dense_para >= 600 and dense_para > 2 * root_para:
+            root = dense
 
     links = []
     for a in root.find_all("a", href=True):
@@ -140,7 +228,7 @@ def html_to_article(html: str, base_url: str) -> Article:
         br.replace_with("\n")
     text = root.get_text("\n", strip=True)
     text = re.sub(r"\n{3,}", "\n\n", text)
-    return Article(title=title, text=text, links=links, published=published)
+    return Article(title=title, text=text, links=links, published=published, alt_text=alt_text)
 
 
 _IOC_LIKE_RE = re.compile(r"\[\.\]|\(\.\)|hxxp|\b[a-fA-F0-9]{32,}\b|\b\d{1,3}(?:\.\d{1,3}){3}\b")

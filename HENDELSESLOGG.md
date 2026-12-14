@@ -1,5 +1,40 @@
 # Hendelseslogg – kvalitet
 
+## 2026-12-14 – VAPOR PANDA-rapport fikk prioritet «lav» (tekstuttrekk ga bare sidemal)
+
+**Hva skjedde:** CrowdStrikes rapport «New Details Emerge on VAPOR PANDA's Ongoing Global ARTEX Campaign»
+(10.12) fikk relevans 0, ingen IOC-er og prioritet «lav», selv om rapporten beskriver to telekomoperatører
+som ofre. Avviket ble funnet i ukesoppsummeringen, der primærkilden ble lest manuelt.
+
+**Grunnårsak:** For CrowdStrike ga tekstuttrekket bare «siste innlegg»-listen, ikke selve artikkelen.
+Alle ti CrowdStrike-artikler i `boilerplate.json` hadde nøyaktig de samme 56 linjene, og blant dem var
+titlene på alle ti innleggene. Det tredje laget for fjerning av sidemal (linjer som går igjen i flere
+artikler) fjernet derfor hele teksten. Attribusjonen hvilte da bare på tittelen (VAPOR PANDA nevnt én
+gang, akkurat nok til terskelen). Relevans, IOC-er og tegn på utnyttelse ble beregnet fra tom tekst.
+Ingenting varslet om at teksten manglet. Samme mønster finnes hos Microsoft (2 linjer per artikkel, bl.a.
+Secret Blizzard-saken 11.12), NCSC UK og CCCS (3 linjer per artikkel). Andre CrowdStrike-artikler, for
+eksempel om ARTEX og NemesIIS, ble forkastet med attribusjonsscore 0 av samme grunn.
+
+**Tiltak:**
+- Tekstuttrekket velger nå containeren som faktisk holder avsnittene når den har klart mer brødtekst enn
+  `<article>`/`<main>` (sider der `<article>` bare brukes til kort med andre innlegg).
+- Elementer med støyord i sammensatte klassenavn (`content-with-sidebar`, `post-share-wrapper`) fjernes
+  ikke lenger når de holder mesteparten av sidens brødtekst.
+- `articleBody` fra schema.org JSON-LD brukes som reserve når DOM-teksten er tom etter fjerning av sidemal.
+- Vakt mot tynn tekst (`min_article_chars`, standard 600): saken merkes med `extraction.status = "thin"`,
+  får en synlig kvalitetsadvarsel og minst prioritet «høy» (nivå 1) eller «middels», slik at den daglige
+  briefen leser primærkilden. Kilden får `extraction_warning` i `sources.json`.
+- Forkastede artikler med tynn tekst merkes `thin` i `state.json`. `reset-excluded --source <id>` vurderer
+  forkastede artikler fra én kilde på nytt.
+- Regresjonstester (`tests/test_extraction_health.py`).
+- VAPOR PANDA- og Secret Blizzard-sakene er lagt i kø på nytt (`requeue`), og forkastede artikler fra
+  CrowdStrike, Microsoft, NCSC UK og CCCS vurderes på nytt (`reset-excluded --source …`).
+
+**Gjenstående risiko:** Tiltakene er testet mot syntetiske sider. Den faktiske HTML-en fra CrowdStrike er
+ikke tilgjengelig fra utviklingsmiljøet. Rendres artikkelteksten bare i nettleseren (JavaScript), vil
+uttrekket fortsatt være tynt. Da fanger vakten det opp, og kilden får en synlig advarsel i stedet for
+stille feil. Kontroller `extraction_warning` i `sources.json` etter neste kjøring.
+
 ## 2026-12-11 – Feil aktør i sammendrag («Kina: Star Blizzard»)
 
 **Hva skjedde:** Saken om Google GTIGs rapport om PLUME CASTLE (kinesisk aktør) fikk sammendraget

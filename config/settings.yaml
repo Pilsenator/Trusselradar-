@@ -15,6 +15,12 @@ max_new_items_per_run: 40
 # Ett spesifikt aktørnavn nevnt 3+ ganger, eller én gang i tittelen, er nok.
 state_score_threshold: 5
 
+# Artikler med mindre tekst enn dette (tegn, etter fjerning av sidemal) regnes som «tynne»:
+# tekstuttrekket har bommet, typisk fordi kilden har endret sidemalen. Tynne saker merkes i
+# dashboardet, får minst prioritet «høy» (nivå 1-kilder) eller «middels», og kilden får en
+# advarsel i sources.json. Se HENDELSESLOGG.md (VAPOR PANDA, desember 2026).
+min_article_chars: 600
+
 # Prioritet (sammensatt score 0–100 → nivå)
 priority_thresholds:
   kritisk: 72

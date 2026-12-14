@@ -8,6 +8,7 @@
     python -m trusselradar digest --days 7     # Markdown-sammendrag for ledelsen
     python -m trusselradar remove ITEM_ID      # fjern en sak (f.eks. falsk positiv)
     python -m trusselradar reset-excluded      # vurder forkastede saker på nytt etter katalogendringer
+    python -m trusselradar reset-excluded --source crowdstrike  # bare én kilde (f.eks. etter rettet tekstuttrekk)
     python -m trusselradar rebuild             # utled hovedaktører/sammendrag på nytt + kvalitetskontroll
     python -m trusselradar requeue --all       # hent og analyser alle saker på nytt
 """
@@ -139,9 +140,15 @@ def cmd_reset_excluded(cfg, args) -> int:
     p = Pipeline(cfg)
     seen = p.store.state["seen"]
     statuses = {"excluded"} | ({"excluded_by_llm"} if args.include_llm else set())
-    keys = [k for k, v in seen.items() if v.get("status") in statuses]
+    keys = [k for k, v in seen.items() if v.get("status") in statuses
+            and (not args.source or v.get("source") in args.source)]
     for k in keys:
         del seen[k]
+    if args.source:  # a 304 Not Modified from the feed would otherwise hide the articles
+        for sid in args.source:
+            src = cfg.source(sid)
+            if src and src.feed:
+                p.store.state.get("http_cache", {}).pop(src.feed, None)
     p.store.save_state()
     print(f"{len(keys)} forkastede artikler vurderes på nytt ved neste kjøring.")
     return 0
@@ -194,6 +201,7 @@ def main(argv: list[str] | None = None) -> int:
 
     rx = sub.add_parser("reset-excluded", help="vurder forkastede artikler på nytt (etter endringer i aktørkatalogen)")
     rx.add_argument("--include-llm", action="store_true", help="ta også med saker LLM-en forkastet")
+    rx.add_argument("--source", action="append", help="bare forkastede artikler fra denne kilde-id-en (kan gjentas)")
     rx.set_defaults(func=cmd_reset_excluded)
 
     args = ap.parse_args(argv)

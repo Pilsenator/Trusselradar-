@@ -12,6 +12,16 @@ from .classify import Matcher, attribute
 COUNTRY_LABEL = {"russia": "Russland", "china": "Kina"}
 
 
+def extraction_warnings(item: dict) -> list[str]:
+    """Warnings about the input text itself. Unlike check_item problems, these do not mean the
+    summary is wrong, so they never cause the summary to be replaced."""
+    ext = item.get("extraction") or {}
+    if ext.get("status") == "thin":
+        return [f"Artikkelteksten kunne ikke hentes ut ({ext.get('chars', 0)} tegn etter fjerning av sidemal). "
+                "Relevans, IOC-er og prioritet bygger bare på tittel og feed-utdrag. Les primærkilden."]
+    return []
+
+
 def check_item(item: dict, matcher: Matcher) -> list[str]:
     problems: list[str] = []
     attr = item["attribution"]
