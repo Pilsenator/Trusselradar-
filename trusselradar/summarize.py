@@ -150,6 +150,9 @@ def rule_summary(item: dict) -> dict[str, Any]:
     else:
         parts = [f"{item['source_name']} omtaler statlig aktivitet knyttet til {country_txt}. "
                  "Ingen enkeltaktør står sentralt i teksten."]
+    thin = (item.get("extraction") or {}).get("status") == "thin"
+    if thin:
+        parts.append("Artikkelteksten kunne ikke hentes ut automatisk, så vurderingen bygger bare på tittelen.")
     if cats:
         parts.append(f"Relevansområder for oss: {', '.join(cats).lower()}.")
     if net or hashes:

@@ -12,7 +12,7 @@ from .classify import attribute, build_matcher, countries_for, priority, relevan
 from .config import Config, Source
 from .extract import extract_iocs, find_ioc_links, html_to_article, merge_iocs, registered_domain
 from .store import Store, now_iso, parse_iso
-from .quality import check_item
+from .quality import check_item, extraction_warnings
 from .summarize import llm_available, llm_summary, rule_summary, safe_summary
 
 log = logging.getLogger(__name__)
@@ -32,6 +32,7 @@ class Pipeline:
         self.allow_exact = {d.lower() for d in cfg.setting("exact_allowlist", default=[]) or []}
         self.use_llm = llm_available(cfg)
         self.new_items: list[dict] = []
+        self.extraction_log: list[tuple[str, str]] = []  # (source id, "ok" | "thin") per analysed article
 
     # ------------------------------------------------------------------ discovery
     def discover(self, only: list[str] | None = None) -> list[tuple[F.Entry, Source]]:
@@ -77,14 +78,37 @@ class Pipeline:
             return {"text": text, "title": entry.title, "links": [], "published": None, "final_url": entry.url}
         art = html_to_article(resp.text, resp.url)
         return {"text": art.text, "title": art.title, "links": art.links, "published": art.published,
-                "final_url": resp.url}
+                "final_url": resp.url, "alt_text": art.alt_text}
+
+    def _article_text(self, src: Source, iid: str, fetched: dict) -> tuple[str, dict]:
+        """Article text after template removal, plus a record of how well extraction went.
+
+        If the DOM text is (almost) all page template, the JSON-LD article body is tried. If the
+        text is still too thin, the item is marked so that relevance and priority are not
+        silently computed from the title alone.
+        """
+        min_chars = int(self.cfg.setting("min_article_chars", default=600))
+        raw = fetched["text"]
+        text, removed = boilerplate.strip(self.store.boilerplate, src.id, iid, raw)
+        method = "html"
+        alt = fetched.get("alt_text") or ""
+        if len(text) < min_chars and len(alt) > len(text):
+            alt_clean, alt_removed = boilerplate.strip(self.store.boilerplate, src.id, iid, alt)
+            if len(alt_clean) > len(text):
+                text, removed, method = alt_clean, alt_removed, "json-ld"
+        info = {"status": "ok" if len(text) >= min_chars else "thin", "method": method,
+                "chars": len(text), "template_lines_removed": removed}
+        if info["status"] == "thin":
+            log.warning("  tynn artikkeltekst (%d tegn etter malfjerning, %d linjer fjernet): %s",
+                        len(text), removed, fetched.get("final_url"))
+        return text, info
 
     def process(self, entry: F.Entry, src: Source, *, force: bool = False, fetched: dict | None = None) -> dict | None:
         canon = F.canonical_url(entry.url)
         fetched = fetched or self.fetch_article(entry)
         iid = F.item_id(entry.url)
         boilerplate.register(self.store.boilerplate, src.id, iid, fetched["text"])
-        text, removed_lines = boilerplate.strip(self.store.boilerplate, src.id, iid, fetched["text"])
+        text, extraction = self._article_text(src, iid, fetched)
         art_title, art_links, art_pub = fetched["title"], fetched["links"], fetched["published"]
         final_url = fetched["final_url"]
         # Listing pages often give generic anchor text ("Read more"); prefer the page title then
@@ -96,13 +120,17 @@ class Pipeline:
             self.store.mark_seen(canon, "old", title=title[:200])
             return None
 
+        self.extraction_log.append((src.id, extraction["status"]))
         attr = attribute(self.matcher, title, text)
         if not force and attr.score < self.threshold:
-            self.store.mark_seen(canon, "excluded", title=title[:200], score=round(attr.score, 1), source=src.id)
+            extra = {"thin": True} if extraction["status"] == "thin" else {}
+            self.store.mark_seen(canon, "excluded", title=title[:200], score=round(attr.score, 1), source=src.id, **extra)
             log.info("  utenfor scope (%.1f): %s", attr.score, title)
             return None
 
-        rel = relevance(self.cfg.keywords, title, text, attr)
+        thin = extraction["status"] == "thin"
+        # With no usable body, the feed excerpt is the only other text about the article
+        rel = relevance(self.cfg.keywords, title, f"{text}\n{entry.summary or ''}" if thin else text, attr)
 
         # IOCs
         iocs, attachments = [], []
@@ -143,6 +171,7 @@ class Pipeline:
             "relevance": rel,
             "iocs": ioc_dicts,
             "attachments": attachments,
+            "extraction": extraction,
         }
         item["ioc_counts"] = dict(Counter(i["type"] for i in ioc_dicts))
 
@@ -178,6 +207,8 @@ class Pipeline:
             iocs_high=high, exploitation=bool(_EXPLOIT_RE.search(text)),
             llm_relevance=summary.get("telecom_tech_relevance"),
         )
+        if thin:
+            level, score = thin_priority_floor(self.cfg.settings, level, score, src.tier)
         item["priority"], item["priority_score"] = level, score
 
         finalize_quality(item, self.matcher)
@@ -208,6 +239,23 @@ class Pipeline:
             shared |= mine & {(i["value"], i.get("context")) for i in other.get("iocs", [])}
         return shared
 
+    def _record_extraction_health(self) -> None:
+        """Per-source text extraction status in sources.json. A source whose articles keep
+        coming out thin has changed its page layout; the feed itself may still look healthy."""
+        per: dict[str, Counter] = {}
+        for sid, status in self.extraction_log:
+            per.setdefault(sid, Counter())[status] += 1
+        for sid, c in per.items():
+            st = self.store.state["sources"].setdefault(sid, {})
+            total, thin = sum(c.values()), c.get("thin", 0)
+            st["extraction"] = {"checked": now_iso(), "articles": total, "thin": thin}
+            if thin:
+                st["extraction_warning"] = (f"{thin} av {total} artikler ga for lite tekst etter fjerning av sidemal. "
+                                            "Tekstuttrekket for kilden må sjekkes.")
+                log.warning("%s: %s", sid, st["extraction_warning"])
+            else:
+                st.pop("extraction_warning", None)
+
     def run(self, *, only: list[str] | None = None, limit: int | None = None) -> dict:
         limit = limit or int(self.cfg.setting("max_new_items_per_run", default=40))
         cands = self.discover(only)
@@ -236,9 +284,28 @@ class Pipeline:
                 log.warning("  feil: %s", exc)
                 self.store.mark_seen(F.canonical_url(entry.url), "error", error=str(exc)[:200])
         stats["remaining"] = max(0, len(cands) - limit)
+        self._record_extraction_health()
         self.store.prune_seen()
         self.store.save_state()
         return dict(stats)
+
+
+_LEVELS = ["lav", "middels", "høy", "kritisk"]
+
+
+def thin_priority_floor(settings: dict, level: str, score: int, tier: int) -> tuple[str, int]:
+    """Minimum priority for an in-scope item whose text could not be extracted.
+
+    Relevance, IOCs and exploitation signals all come from the body text. Without it the
+    computed priority says nothing about the article, so it must not bury the item: tier 1
+    sources get at least "høy" (the daily brief then reads the primary source), others
+    at least "middels".
+    """
+    floor = "høy" if tier == 1 else "middels"
+    if _LEVELS.index(level) >= _LEVELS.index(floor):
+        return level, score
+    th = settings.get("priority_thresholds", {})
+    return floor, max(score, int(th.get(floor, {"høy": 52, "middels": 32}[floor])))
 
 
 def finalize_quality(item: dict, matcher) -> None:
@@ -248,6 +315,7 @@ def finalize_quality(item: dict, matcher) -> None:
         log.error("  KVALITETSFEIL i regelbasert sammendrag (%s): %s", item["id"], problems)
         item["summary"] = safe_summary(item, problems)
         problems = check_item(item, matcher) + [f"Erstattet sammendrag: {p}" for p in problems]
+    problems = extraction_warnings(item) + problems
     if problems:
         item["quality_warnings"] = problems
     else:
