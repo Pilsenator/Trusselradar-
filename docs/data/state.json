@@ -2464,13 +2464,6 @@
    "status": "old",
    "ts": "2026-12-11T13:44:42Z"
   },
-  "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:44Z",
-   "title": "AL26-031 - Vulnerability impacting Microsoft Internet Information Services (IIS) - CVE-2026-105519",
-   "score": 0.0,
-   "source": "cccs"
-  },
   "https://therecord.media/cyberattack-hits-czech-interior-ministry": {
    "status": "excluded",
    "ts": "2026-12-11T13:44:44Z",
@@ -2485,26 +2478,12 @@
    "score": 0.0,
    "source": "the-record"
   },
-  "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:45Z",
-   "title": "Microsoft security advisory (AV26-1260)",
-   "score": 0.0,
-   "source": "cccs"
-  },
   "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis": {
    "status": "excluded",
    "ts": "2026-12-11T13:44:46Z",
    "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
    "score": 0.0,
    "source": "elastic"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:47Z",
-   "title": "SolarWinds security advisory (AV26-1259)",
-   "score": 0.0,
-   "source": "cccs"
   },
   "https://therecord.media/national-cyber-director-trump": {
    "status": "excluded",
@@ -2513,61 +2492,12 @@
    "score": 0.0,
    "source": "the-record"
   },
-  "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:47Z",
-   "title": "Fortinet security advisory (AV26-1256) – Update 1",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:48Z",
-   "title": "Palo Alto Networks security advisory (AV26-1253) – Update 1",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:50Z",
-   "title": "JetBrains security advisory (AV26-1224) – Update 2",
-   "score": 0.0,
-   "source": "cccs"
-  },
   "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches": {
    "status": "excluded",
    "ts": "2026-12-11T13:44:50Z",
    "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
    "score": 0.0,
    "source": "the-record"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:51Z",
-   "title": "Atlassian security advisory (AV26-1258)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:51Z",
-   "title": "Citrix security advisory (AV26-1257)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:52Z",
-   "title": "Apache security advisory (AV26-1255)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:53Z",
-   "title": "GitLab security advisory (AV26-1254)",
-   "score": 0.0,
-   "source": "cccs"
   },
   "https://therecord.media/nestle-data-breach-two-groups-claim-hack": {
    "status": "excluded",
@@ -2597,131 +2527,12 @@
    "score": 0.0,
    "source": "elastic"
   },
-  "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:56Z",
-   "title": "Grafana security advisory (AV26-1252)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:56Z",
-   "title": "Fortra security advisory (AV26-1251)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:58Z",
-   "title": "Cisco security advisory (AV26-1250)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:59Z",
-   "title": "F5 security advisory (AV26-1249)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:44:59Z",
-   "title": "Adobe security advisory (AV26-1248)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:45:00Z",
-   "title": "Erlang security advisory (AV26-1247)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:45:02Z",
-   "title": "Google security advisory (AV26-1246)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:45:03Z",
-   "title": "MongoDB security advisory (AV26-1245)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:45:04Z",
-   "title": "WatchGuard security advisory (AV26-1244)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:45:04Z",
-   "title": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 1",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:45:05Z",
-   "title": "AL26-030 - Critical vulnerability impacting Microsoft .NET Framework and ASP.NET - CVE-2026-142748",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:45:07Z",
-   "title": "Ivanti security advisory (AV26-1242)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/qualcomm-security-advisory-av26-1241": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:45:08Z",
-   "title": "Qualcomm security advisory (AV26-1241)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/android-security-advisory-december-2026-monthly-rollup-av26-1240": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:45:09Z",
-   "title": "Android security advisory – December 2026 monthly rollup (AV26-1240)",
-   "score": 0.0,
-   "source": "cccs"
-  },
   "https://www.proofpoint.com/us/blog/threat-insight/2026-year-ai-slop": {
    "status": "excluded",
    "ts": "2026-12-11T13:45:10Z",
    "title": "2026: The Year of AI Slop",
    "score": 4.0,
    "source": "proofpoint"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-december-2026-monthly-rollup-av26-1239": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:45:10Z",
-   "title": "SAP security advisory – December 2026 monthly rollup (AV26-1239)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1238": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:45:11Z",
-   "title": "[Control systems] Hitachi security advisory (AV26-1238)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1237": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:45:12Z",
-   "title": "TeamViewer security advisory (AV26-1237)",
-   "score": 0.0,
-   "source": "cccs"
   },
   "https://www.sekoia.com/blog/what-cisos-should-ask-before-handing-work-to-ai-agents": {
    "status": "excluded",
@@ -2744,54 +2555,12 @@
    "score": 0.0,
    "source": "sekoia"
   },
-  "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1236": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:44Z",
-   "title": "Microsoft security advisory (AV26-1236)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1235": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:45Z",
-   "title": "Red Hat security advisory (AV26-1235)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1234": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:46Z",
-   "title": "Apache security advisory (AV26-1234)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1233": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:47Z",
-   "title": "Dell security advisory (AV26-1233)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1166": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:48Z",
-   "title": "Atlassian security advisory (AV26-1166) – Update 1",
-   "score": 0.0,
-   "source": "cccs"
-  },
   "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd": {
    "status": "excluded",
    "ts": "2026-12-11T13:50:48Z",
    "title": "30 new rules for GitHub attacks that start with a stolen identity",
    "score": 0.0,
    "source": "elastic"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1232": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:49Z",
-   "title": "Microsoft security advisory (AV26-1232)",
-   "score": 0.0,
-   "source": "cccs"
   },
   "https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval": {
    "status": "excluded",
@@ -2800,61 +2569,12 @@
    "score": 0.0,
    "source": "elastic"
   },
-  "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:50Z",
-   "title": "Google security advisory (AV26-1231)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1230": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:51Z",
-   "title": "Acronis security advisory (AV26-1230)",
-   "score": 0.0,
-   "source": "cccs"
-  },
   "https://nsm.no/aktuelt/nsm-anbefaler-en-rask-overgang-til-kvantesikker-kryptografi": {
    "status": "excluded",
    "ts": "2026-12-11T13:50:52Z",
    "title": "NSM anbefaler en rask overgang til kvantesikker kryptografi",
    "score": 0.0,
    "source": "nsm"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1229": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:53Z",
-   "title": "TeamViewer security advisory (AV26-1229)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1228": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:53Z",
-   "title": "Fortra security advisory (AV26-1228)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:55Z",
-   "title": "Mitel security advisory (AV26-1227)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/vbulletin-security-advisory-av26-1226": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:56Z",
-   "title": "vBulletin security advisory (AV26-1226)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/opentext-security-advisory-av26-1225": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:57Z",
-   "title": "OpenText security advisory (AV26-1225)",
-   "score": 0.0,
-   "source": "cccs"
   },
   "https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases": {
    "status": "excluded",
@@ -2863,48 +2583,6 @@
    "score": 0.0,
    "source": "elastic"
   },
-  "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1223": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:58Z",
-   "title": "Citrix security advisory (AV26-1223)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1214": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:50:59Z",
-   "title": "Red Hat security advisory (AV26-1214)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1222": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:51:00Z",
-   "title": "WatchGuard security advisory (AV26-1222)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:51:01Z",
-   "title": "Veeam security advisory (AV26-777) – Update 1",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/control-systems-advantech-security-advisory-av26-1221": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:51:01Z",
-   "title": "[Control systems] Advantech security advisory (AV26-1221)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/hpe-security-advisory-av26-1220": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:51:03Z",
-   "title": "HPE security advisory (AV26-1220)",
-   "score": 0.0,
-   "source": "cccs"
-  },
   "https://www.sekoia.com/blog/the-foundation-that-we-feel-is-behind-sekoias-inclusion-in-the-first-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems": {
    "status": "excluded",
    "ts": "2026-12-11T13:51:03Z",
@@ -2912,40 +2590,12 @@
    "score": 0.0,
    "source": "sekoia"
   },
-  "https://cyber.gc.ca/en/alerts-advisories/django-security-advisory-av26-1219": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:51:04Z",
-   "title": "Django security advisory (AV26-1219)",
-   "score": 0.0,
-   "source": "cccs"
-  },
   "https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows": {
    "status": "excluded",
    "ts": "2026-12-11T13:51:04Z",
    "title": "94% noise and 20 silent rules: What our first automated detection tuning run found",
    "score": 0.0,
    "source": "elastic"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/apache-struts-security-advisory-av26-1218": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:51:04Z",
-   "title": "Apache Struts security advisory (AV26-1218)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/zyxel-security-advisory-av26-1217": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:51:06Z",
-   "title": "Zyxel security advisory (AV26-1217)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/control-systems-codesys-security-advisory-av26-1216": {
-   "status": "excluded",
-   "ts": "2026-12-11T13:51:07Z",
-   "title": "[Control systems] Codesys security advisory (AV26-1216)",
-   "score": 0.0,
-   "source": "cccs"
   },
   "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights": {
    "status": "excluded",
@@ -3039,13 +2689,6 @@
    "status": "included",
    "ts": "2026-12-11T14:04:36Z",
    "id": "9327bd5edc12"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1261": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:04:37Z",
-   "title": "MongoDB security advisory (AV26-1261)",
-   "score": 0.0,
-   "source": "cccs"
   },
   "https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/": {
    "status": "excluded",
@@ -3324,13 +2967,6 @@
    "ts": "2026-12-11T14:08:46Z",
    "id": "0a281e08dc87"
   },
-  "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:08:46Z",
-   "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-   "score": 0.0,
-   "source": "microsoft"
-  },
   "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/": {
    "status": "excluded",
    "ts": "2026-12-11T14:08:48Z",
@@ -3399,13 +3035,6 @@
    "ts": "2026-12-11T14:08:53Z",
    "id": "39c517c1fc19"
   },
-  "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:08:53Z",
-   "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
-   "score": 0.0,
-   "source": "ncsc-uk"
-  },
   "https://www.recordedfuture.com/blog/november-2026-cve-landscape": {
    "status": "included",
    "ts": "2026-12-11T14:08:55Z",
@@ -3422,20 +3051,6 @@
    "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
    "score": 0.0,
    "source": "talos"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:08:58Z",
-   "title": "ClickFix campaign targets crypto users with AI coding agent",
-   "score": 0.0,
-   "source": "microsoft"
-  },
-  "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:08:58Z",
-   "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
-   "score": 0.0,
-   "source": "ncsc-uk"
   },
   "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/": {
    "status": "excluded",
@@ -3500,13 +3115,6 @@
    "score": 0.0,
    "source": "talos"
   },
-  "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:09:09Z",
-   "title": "Cryptographic agility: part of your PQC migration",
-   "score": 0.0,
-   "source": "ncsc-uk"
-  },
   "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/": {
    "status": "excluded",
    "ts": "2026-12-11T14:09:10Z",
@@ -3564,74 +3172,6 @@
    "score": 0.0,
    "source": "sekoia"
   },
-  "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/": {
-   "status": "included",
-   "ts": "2026-12-11T14:18:09Z",
-   "id": "ddd1c90d5303"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:18:09Z",
-   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
-   "score": 0.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:18:09Z",
-   "title": "CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026",
-   "score": 0.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:18:09Z",
-   "title": "The Rise of ARTEX: How Security Leaders Must Respond",
-   "score": 0.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:18:09Z",
-   "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
-   "score": 0.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:18:09Z",
-   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
-   "score": 0.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:18:09Z",
-   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
-   "score": 0.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:18:09Z",
-   "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
-   "score": 0.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:18:09Z",
-   "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
-   "score": 0.0,
-   "source": "crowdstrike"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/": {
-   "status": "excluded",
-   "ts": "2026-12-11T14:18:09Z",
-   "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
-   "score": 0.0,
-   "source": "crowdstrike"
-  },
   "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/": {
    "status": "error",
    "ts": "2026-12-15T02:01:47Z",
@@ -3650,25 +3190,6 @@
    "error": "429 Client Error: Too Many Requests for url: https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/",
    "tries": 2
   },
-  "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/": {
-   "status": "included",
-   "ts": "2026-12-12T05:58:56Z",
-   "id": "374d4439d3e6"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/": {
-   "status": "excluded",
-   "ts": "2026-12-12T05:58:56Z",
-   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-   "score": 0.0,
-   "source": "microsoft"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/": {
-   "status": "excluded",
-   "ts": "2026-12-12T05:58:56Z",
-   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-   "score": 0.0,
-   "source": "microsoft"
-  },
   "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies": {
    "status": "excluded",
    "ts": "2026-12-12T05:58:56Z",
@@ -3682,13 +3203,6 @@
    "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
    "score": 0.0,
    "source": "the-record"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262": {
-   "status": "excluded",
-   "ts": "2026-12-12T05:58:56Z",
-   "title": "PostgreSQL security advisory (AV26-1262)",
-   "score": 0.0,
-   "source": "cccs"
   },
   "https://therecord.media/nasem-report-rejects-idea-cyber-force": {
    "status": "excluded",
@@ -3725,13 +3239,6 @@
    "score": 0.0,
    "source": "elastic"
   },
-  "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/": {
-   "status": "excluded",
-   "ts": "2026-12-12T05:58:57Z",
-   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-   "score": 0.0,
-   "source": "microsoft"
-  },
   "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/": {
    "status": "excluded",
    "ts": "2026-12-12T05:58:57Z",
@@ -3746,20 +3253,6 @@
    "score": 0.0,
    "source": "unit42"
   },
-  "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier": {
-   "status": "excluded",
-   "ts": "2026-12-12T05:58:57Z",
-   "title": "Outsourced IT? Make Cyber Essentials easier",
-   "score": 0.0,
-   "source": "ncsc-uk"
-  },
-  "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography": {
-   "status": "excluded",
-   "ts": "2026-12-12T05:58:57Z",
-   "title": "NCSC advises urgent action on migration to post-quantum cryptography",
-   "score": 0.0,
-   "source": "ncsc-uk"
-  },
   "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/": {
    "status": "excluded",
    "ts": "2026-12-12T05:58:57Z",
@@ -3767,33 +3260,12 @@
    "score": 0.0,
    "source": "unit42"
   },
-  "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/": {
-   "status": "excluded",
-   "ts": "2026-12-12T05:58:57Z",
-   "title": "Threat actors use AI-assisted framework to target Linux systems",
-   "score": 0.0,
-   "source": "microsoft"
-  },
   "https://unit42.paloaltonetworks.com/incident-response-tipping-point/": {
    "status": "excluded",
    "ts": "2026-12-12T05:58:57Z",
    "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
    "score": 0.0,
    "source": "unit42"
-  },
-  "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response": {
-   "status": "excluded",
-   "ts": "2026-12-12T05:58:57Z",
-   "title": "A major step change in AI's offensive cyber capability demands a response",
-   "score": 0.0,
-   "source": "ncsc-uk"
-  },
-  "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research": {
-   "status": "excluded",
-   "ts": "2026-12-12T05:58:57Z",
-   "title": "NCSC statement on recent post-quantum cryptography research",
-   "score": 0.0,
-   "source": "ncsc-uk"
   },
   "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/": {
    "status": "excluded",
@@ -3864,20 +3336,6 @@
    "title": "Recent Trends and Tactics of Agentic AI Attacks",
    "score": 0.0,
    "source": "unit42"
-  },
-  "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc": {
-   "status": "excluded",
-   "ts": "2026-12-12T05:58:58Z",
-   "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
-   "score": 0.0,
-   "source": "ncsc-uk"
-  },
-  "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks": {
-   "status": "excluded",
-   "ts": "2026-12-12T05:58:58Z",
-   "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
-   "score": 0.0,
-   "source": "ncsc-uk"
   },
   "https://securelist.com/black-friday-threat-report-2026/122061/": {
    "status": "excluded",
@@ -4026,20 +3484,6 @@
    "score": 0.0,
    "source": "the-record"
   },
-  "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/": {
-   "status": "excluded",
-   "ts": "2026-12-15T02:02:27Z",
-   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-   "score": 0.0,
-   "source": "microsoft"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265": {
-   "status": "excluded",
-   "ts": "2026-12-15T02:02:27Z",
-   "title": "Progress security advisory (AV26-1265)",
-   "score": 0.0,
-   "source": "cccs"
-  },
   "https://therecord.media/akira-ransomware-takedown": {
    "status": "excluded",
    "ts": "2026-12-15T02:02:27Z",
@@ -4082,33 +3526,12 @@
    "score": 0.0,
    "source": "the-record"
   },
-  "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1264": {
-   "status": "excluded",
-   "ts": "2026-12-15T02:02:27Z",
-   "title": "Red Hat security advisory (AV26-1264)",
-   "score": 0.0,
-   "source": "cccs"
-  },
-  "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263": {
-   "status": "excluded",
-   "ts": "2026-12-15T02:02:27Z",
-   "title": "Dell security advisory (AV26-1263)",
-   "score": 0.0,
-   "source": "cccs"
-  },
   "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/": {
    "status": "excluded",
    "ts": "2026-12-15T02:02:27Z",
    "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
    "score": 0.0,
    "source": "securelist"
-  },
-  "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/": {
-   "status": "excluded",
-   "ts": "2026-12-15T02:02:27Z",
-   "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
-   "score": 0.0,
-   "source": "crowdstrike"
   },
   "https://www.recordedfuture.com/research/post-quantum-cryptography-migration": {
    "status": "excluded",
@@ -4201,24 +3624,10 @@
    "score": 0.0,
    "source": "recorded-future"
   },
-  "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/": {
-   "status": "excluded",
-   "ts": "2026-12-15T02:02:28Z",
-   "title": "The risks of device code authentication for AI coding agents",
-   "score": 0.0,
-   "source": "microsoft"
-  },
   "https://securelist.com/operation-shadowcloud-graphdoor/122005/": {
    "status": "included",
    "ts": "2026-12-15T02:02:28Z",
    "id": "e8de38078dda"
-  },
-  "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/": {
-   "status": "excluded",
-   "ts": "2026-12-15T02:02:28Z",
-   "title": "High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors",
-   "score": 0.0,
-   "source": "microsoft"
   },
   "https://www.recordedfuture.com/blog/threat-intelligence-roi": {
    "status": "excluded",
@@ -4266,19 +3675,11 @@
    "etag": null,
    "last_modified": null
   },
-  "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml": {
-   "etag": "W/\"1797004162\"",
-   "last_modified": "Fri, 11 Dec 2026 15:49:22 GMT"
-  },
   "https://cert.cyber.gouv.fr/cti/feed/": {
    "etag": "\"ad9125dcb447c9c0883e509393525809\"",
    "last_modified": "Mon, 14 Dec 2026 13:54:09 GMT"
   },
   "https://cert.europa.eu/publications/threat-intelligence-rss": {
-   "etag": null,
-   "last_modified": null
-  },
-  "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en": {
    "etag": null,
    "last_modified": null
   },
@@ -4289,10 +3690,6 @@
   "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/": {
    "etag": null,
    "last_modified": null
-  },
-  "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/": {
-   "etag": "\"0d05571900393692fa7b6997cd51489d-gzip\"",
-   "last_modified": "Tue, 15 Dec 2026 01:01:28 GMT"
   },
   "https://blog.talosintelligence.com/rss/": {
    "etag": "W/\"92582-9teZLdEEIMHO5nDsEu0YE8LgfC8\"",
@@ -4345,10 +3742,6 @@
   "https://therecord.media/feed/": {
    "etag": null,
    "last_modified": null
-  },
-  "https://www.crowdstrike.com/en-us/blog/feed": {
-   "etag": "\"154d-662a250d92d14-gzip\"",
-   "last_modified": "Tue, 15 Dec 2026 01:45:40 GMT"
   }
  },
  "sources": {
