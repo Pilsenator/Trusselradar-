@@ -1,0 +1,328 @@
+{
+ "id": "fc1fe5cb80de",
+ "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+ "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+ "source_id": "microsoft",
+ "source_name": "Microsoft Threat Intelligence",
+ "source_kind": "vendor",
+ "source_tier": 1,
+ "published": "2026-11-25T18:09:06Z",
+ "first_seen": "2026-12-15T23:22:45Z",
+ "feed_excerpt": "The agentic offensive framework (AOF) ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application e",
+ "attribution": {
+  "state_score": 6.0,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [],
+  "actors": [
+   {
+    "name": "Salt Typhoon",
+    "country": "china",
+    "sponsor": "MSS-tilknyttede selskaper",
+    "telecom_focus": true,
+    "mentions": 1,
+    "matched": [
+     "Salt Typhoon"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [
+   {
+    "name": "Crystal Typhoon",
+    "country": "china",
+    "vendor": "Microsoft",
+    "mentions": 1,
+    "in_title": false
+   }
+  ],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 68,
+  "categories": {
+   "telecom_core": {
+    "label": "Telekom-kjerne",
+    "score": 3.6,
+    "keywords": [
+     "ISP"
+    ]
+   },
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 9.8,
+    "keywords": [
+     "firewall",
+     "VPN"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 24.0,
+    "keywords": [
+     "Microsoft 365",
+     "Entra ID",
+     "Azure",
+     "OAuth",
+     "SharePoint",
+     "Active Directory"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 9.6,
+    "keywords": [
+     "supply chain",
+     "source code",
+     "GitHub"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 4.0,
+    "keywords": [
+     "authentication bypass"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [
+  {
+   "type": "domain",
+   "value": "webhook.site",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "and netcat to download remote access trojans, and curl with rotating webhook.site URLs to deliver scripts and return command output. Secure accounts an"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1003.006",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ting | ARTEX agents run Kerberoasting scripts in compromised domains. T1003.006 OS Credential Dumping: DCSync | ARTEX agents run DCSync scripts to ob"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1003.008",
+   "confidence": "high",
+   "origin": "article",
+   "context": "s .env files, configuration files, and keys after gaining a foothold. T1003.008 OS Credential Dumping: /etc/passwd and /etc/shadow | ARTEX reads /etc"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1021",
+   "confidence": "high",
+   "origin": "article",
+   "context": "len cloud credentials and enumerate cloud resources. Lateral Movement T1021 Remote Services | ARTEX agents capture credentials for other reachabl"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1059",
+   "confidence": "high",
+   "origin": "article",
+   "context": "-party application whose credentials Storm-0940 had stolen. Execution T1059 Command and Scripting Interpreter | ARTEX runs shell, Python, and Pow"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1078",
+   "confidence": "high",
+   "origin": "article",
+   "context": "entication, and access-control flaws in internet-facing applications. T1078 Valid Accounts | ARTEX reuses credentials that it captures, or that t"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1078.004",
+   "confidence": "high",
+   "origin": "article",
+   "context": "hat the operator supplies, against applications, hosts, and services. T1078.004 Valid Accounts: Cloud Accounts | ARTEX agents authenticated to Micros"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1087.002",
+   "confidence": "high",
+   "origin": "article",
+   "context": "rosoft Graph and directory reconnaissance during Storm-0940 activity. T1087.002 Account Discovery: Domain Account | ARTEX agents enumerate Active Dir"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1087.004",
+   "confidence": "high",
+   "origin": "article",
+   "context": "TEX agents run DCSync scripts to obtain domain credentials. Discovery T1087.004 Account Discovery: Cloud Account | ARTEX agents performed Microsoft G"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1090",
+   "confidence": "high",
+   "origin": "article",
+   "context": "reads from cloud storage with stolen credentials. Command and Control T1090 Proxy | ARTEX can send target traffic through a configured outbound p"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1098.001",
+   "confidence": "high",
+   "origin": "article",
+   "context": "rites them through database logging, and then sends commands to them. T1098.001 Account Manipulation: Additional Cloud Credentials | ARTEX agents add"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1098.003",
+   "confidence": "high",
+   "origin": "article",
+   "context": "s to maintain access during Storm-0940 activity. Privilege Escalation T1098.003 Account Manipulation: Additional Cloud Roles | ARTEX agents assigned"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1102.002",
+   "confidence": "high",
+   "origin": "article",
+   "context": "al private network (VPN), proxy, and Tor infrastructure when blocked. T1102.002 Web Service: Bidirectional Communication | ARTEX agents have used cur"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1110.001",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ion assigning itself the Global Administrator role. Credential Access T1110.001 Brute Force: Password Guessing | ARTEX tests weak passwords and brute"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1110.003",
+   "confidence": "high",
+   "origin": "article",
+   "context": "Guessing | ARTEX tests weak passwords and brute forces sign-in forms. T1110.003 Brute Force: Password Spraying | Storm-0940 used ARTEX to accelerate"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1199",
+   "confidence": "high",
+   "origin": "article",
+   "context": "tenants with stolen application credentials that Storm-0940 supplied. T1199 Trusted Relationship | ARTEX agents reached downstream tenants throug"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1213.006",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ough remote services such as Secure Shell (SSH) and WinRM. Collection T1213.006 Data from Information Repositories: Databases | ARTEX extracts databa"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1505.003",
+   "confidence": "high",
+   "origin": "article",
+   "context": "rfaces, such as Kudu, when they had credentials for them. Persistence T1505.003 Server Software Component: Web Shell | ARTEX uploads web shells, or w"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1530",
+   "confidence": "high",
+   "origin": "article",
+   "context": "through SQL injection, such as with sqlmap, or with database clients. T1530 Data from Cloud Storage | ARTEX agents perform mass reads from cloud"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1552.005",
+   "confidence": "high",
+   "origin": "article",
+   "context": "d /etc/shadow | ARTEX reads /etc/shadow on compromised Linux servers. T1552.005 Unsecured Credentials: Cloud Instance Metadata API | ARTEX agents hav"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1558.003",
+   "confidence": "high",
+   "origin": "article",
+   "context": "d an XXE flaw to query a cloud metadata service for role credentials. T1558.003 Steal or Forge Kerberos Tickets: Kerberoasting | ARTEX agents run Ker"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1580",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ents enumerate Active Directory objects, including privileged groups. T1580 Cloud Infrastructure Discovery | ARTEX agents map the permissions of"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1588.002",
+   "confidence": "high",
+   "origin": "article",
+   "context": "epositories or forks and pair it with commercial or self-hosted LLMs. T1588.002 Obtain Capabilities: Tool | ARTEX agents install offensive tools at r"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1588.007",
+   "confidence": "high",
+   "origin": "article",
+   "context": "echniques, refer to the MITRE ATT&CK framework . Resource Development T1588.007 Obtain Capabilities: Artificial Intelligence | Threat actors obtain A"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1594",
+   "confidence": "high",
+   "origin": "article",
+   "context": ", sending hundreds of requests to learn which ones the server allows. T1594 Search Victim-Owned Websites | ARTEX agents harvest JavaScript bundle"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1595.001",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ffensive tools at runtime or write equivalent scripts. Reconnaissance T1595.001 Active Scanning: Scanning IP Blocks | ARTEX runs nmap for port and se"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1595.002",
+   "confidence": "high",
+   "origin": "article",
+   "context": ": Scanning IP Blocks | ARTEX runs nmap for port and service scanning. T1595.002 Active Scanning: Vulnerability Scanning | ARTEX agents probe web appl"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1595.003",
+   "confidence": "high",
+   "origin": "article",
+   "context": "nd APIs for injection, authentication, and access-control weaknesses. T1595.003 Active Scanning: Wordlist Scanning | ARTEX agents enumerate directori"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1651",
+   "confidence": "high",
+   "origin": "article",
+   "context": "sed servers through command injection, web shells, and remote shells. T1651 Cloud Administration Command | ARTEX agents have run commands through"
+  }
+ ],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 51341,
+  "template_lines_removed": 26
+ },
+ "ioc_counts": {
+  "domain": 1,
+  "mitre_attack": 28
+ },
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "Microsoft Threat Intelligence omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: sky og identitet, nettverksutstyr og edge, leverandørkjede og it-tjenester. Det er trukket ut 1 nettverksindikatorer og 0 filhasher.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 55
+}

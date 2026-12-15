@@ -1,0 +1,130 @@
+{
+ "id": "ddd1c90d5303",
+ "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+ "title": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
+ "source_id": "crowdstrike",
+ "source_name": "CrowdStrike Blog",
+ "source_kind": "vendor",
+ "source_tier": 1,
+ "published": "2026-12-10T06:00:00Z",
+ "first_seen": "2026-12-15T23:22:45Z",
+ "feed_excerpt": "",
+ "attribution": {
+  "state_score": 19.0,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [
+   {
+    "name": "VAPOR PANDA",
+    "country": "china",
+    "sponsor": "navnekonvensjon (CrowdStrike)",
+    "telecom_focus": false,
+    "mentions": 20,
+    "in_title": true,
+    "source": "navnekonvensjon",
+    "matched": [
+     "VAPOR PANDA"
+    ]
+   }
+  ],
+  "actors": [],
+  "other_actor_names": [
+   {
+    "name": "VAPOR PANDA",
+    "country": "china",
+    "vendor": "CrowdStrike",
+    "mentions": 20,
+    "in_title": true
+   }
+  ],
+  "attribution_phrases": [
+   "China nexus",
+   "China-nexus"
+  ]
+ },
+ "relevance": {
+  "score": 47,
+  "categories": {
+   "telecom_core": {
+    "label": "Telekom-kjerne",
+    "score": 5.4,
+    "keywords": [
+     "telecom"
+    ]
+   },
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 2.8,
+    "keywords": [
+     "firewall"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 13.2,
+    "keywords": [
+     "Microsoft 365",
+     "Entra ID",
+     "identity provider",
+     "SSO"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 6.0,
+    "keywords": [
+     "GitHub",
+     "semiconductor"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 4.0,
+    "keywords": [
+     "zero-day",
+     "zero day"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 4.0,
+    "keywords": [
+     "Norway",
+     "Europe"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 14798,
+  "template_lines_removed": 60
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "VAPOR PANDA"
+  ],
+  "executive_summary": "CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, telekom-kjerne.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 66
+}

@@ -1,0 +1,195 @@
+{
+ "id": "374d4439d3e6",
+ "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+ "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+ "source_id": "microsoft",
+ "source_name": "Microsoft Threat Intelligence",
+ "source_kind": "vendor",
+ "source_tier": 1,
+ "published": "2026-12-11T17:00:00Z",
+ "first_seen": "2026-12-15T23:22:45Z",
+ "feed_excerpt": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and cust",
+ "attribution": {
+  "state_score": 17.0,
+  "countries": [
+   "russia"
+  ],
+  "primary_actors": [
+   {
+    "name": "Turla",
+    "country": "russia",
+    "sponsor": "FSB Senter 16",
+    "telecom_focus": true,
+    "mentions": 19,
+    "in_title": true,
+    "source": "katalog",
+    "matched": [
+     "Turla",
+     "Secret Blizzard",
+     "Venomous Bear",
+     "Uroburos"
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "name": "Turla",
+    "country": "russia",
+    "sponsor": "FSB Senter 16",
+    "telecom_focus": true,
+    "mentions": 19,
+    "matched": [
+     "Turla",
+     "Secret Blizzard",
+     "Venomous Bear",
+     "Uroburos"
+    ],
+    "in_title": true,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "Center 16",
+   "FSB"
+  ]
+ },
+ "relevance": {
+  "score": 46,
+  "categories": {
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 7.0,
+    "keywords": [
+     "firewall",
+     "Versa"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 4.8,
+    "keywords": [
+     "Office 365",
+     "Google Cloud"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 2.4,
+    "keywords": [
+     "source code"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "Europe"
+    ]
+   }
+  },
+  "telecom_actor": true
+ },
+ "iocs": [
+  {
+   "type": "domain",
+   "value": "ai104xrppc.smartrelease.jp",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "wW5p1TohH27FiO+NPSAmP8k09OGCGJRQp37Z++AZ5rltY92buYFQQ== AQAB 60 20785 http://ai104xrppc.smartrelease.jp/wcnnp/wp-content/plugins/advanced-custom-fields-pro/acd.php mJwsQqL27B80bFvKnviM07TerBTvZgqnW8xrVAqIAV2B2M4Fb6Svgv559mTjhb0mhAcjd"
+  },
+  {
+   "type": "domain",
+   "value": "frostystash.ba",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "/FrostyStash.AA!dha – HackTool:MSIL/FrostyStash.F!dha – HackTool:MSIL/FrostyStash.BA!dha – HackTool:MSIL/FrostyMorph.A!dha – Secret Blizzard actor activit"
+  },
+  {
+   "type": "url",
+   "value": "http://ai104xrppc.smartrelease.jp/wcnnp/wp-content/plugins/advanced-custom-fields-pro/acd.php",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "wW5p1TohH27FiO+NPSAmP8k09OGCGJRQp37Z++AZ5rltY92buYFQQ== AQAB 60 20785 http://ai104xrppc.smartrelease.jp/wcnnp/wp-content/plugins/advanced-custom-fields-pro/acd.php mJwsQqL27B80bFvKnviM07TerBTvZgqnW8xrVAqIAV2B2M4Fb6Svgv559mTjhb0mhAcjd"
+  },
+  {
+   "type": "sha256",
+   "value": "2af7b513c05e76d7da5f75bb0a223c894a706c99ef2c2ddfe4eae542f95a08e0",
+   "confidence": "high",
+   "origin": "article",
+   "context": "variants. Our analysis focuses on the samples with the SHA-256 hashes 2af7b513c05e76d7da5f75bb0a223c894a706c99ef2c2ddfe4eae542f95a08e0 (bridge component), dfd5cb91d06b9649d4cab500343af80ad1144a9e46641cc40"
+  },
+  {
+   "type": "sha256",
+   "value": "45bb8d1ab2c13bf4354294e13d3c9be15de625d807301905b98462f43f93e893",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "flow of how a string is decrypted in a bridge component with SHA-256 45bb8d1ab2c13bf4354294e13d3c9be15de625d807301905b98462f43f93e893. Figure 8: Logic flow of decrypting a string To assist security resea"
+  },
+  {
+   "type": "sha256",
+   "value": "5e83b384a2f3d824611152e9dc7e7537b8f97908a9e86920ad83ecffa8687b71",
+   "confidence": "high",
+   "origin": "article",
+   "context": "e4c09866676c553a934c0885aed6914c41cbce9b56bc7f16 SHA-256 ShadowWraith 5e83b384a2f3d824611152e9dc7e7537b8f97908a9e86920ad83ecffa8687b71 SHA-256 ShadowWraith 2af7b513c05e76d7da5f75bb0a223c894a706c99ef2c2ddf"
+  },
+  {
+   "type": "sha256",
+   "value": "c215f5a83d31fcf0e4c09866676c553a934c0885aed6914c41cbce9b56bc7f16",
+   "confidence": "high",
+   "origin": "article",
+   "context": "g technical deep dive, we are focusing on the sample with the SHA-256 c215f5a83d31fcf0e4c09866676c553a934c0885aed6914c41cbce9b56bc7f16. C2 capabilities ShadowWraith uses dynamic in-memory compilation to e"
+  },
+  {
+   "type": "sha256",
+   "value": "dfd5cb91d06b9649d4cab500343af80ad1144a9e46641cc406f43dd169003c22",
+   "confidence": "high",
+   "origin": "article",
+   "context": "7da5f75bb0a223c894a706c99ef2c2ddfe4eae542f95a08e0 (bridge component), dfd5cb91d06b9649d4cab500343af80ad1144a9e46641cc406f43dd169003c22 (network component), and e1d16fb635060d23e889b0617d77f0cf06d00cc19b43"
+  },
+  {
+   "type": "sha256",
+   "value": "e1d16fb635060d23e889b0617d77f0cf06d00cc19b43a2c8b5ac53ac027ac722",
+   "confidence": "high",
+   "origin": "article",
+   "context": "b500343af80ad1144a9e46641cc406f43dd169003c22 (network component), and e1d16fb635060d23e889b0617d77f0cf06d00cc19b43a2c8b5ac53ac027ac722 (system component). FrostyStash’s architecture: The bridge in the mid"
+  }
+ ],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 24617,
+  "template_lines_removed": 25
+ },
+ "ioc_counts": {
+  "domain": 2,
+  "url": 1,
+  "sha256": 6
+ },
+ "summary": {
+  "state_nexus": "russia",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "Turla"
+  ],
+  "executive_summary": "Microsoft Threat Intelligence rapporterer aktivitet knyttet til Russland: Turla (Russland, FSB Senter 16). Relevansområder for oss: nettverksutstyr og edge, sky og identitet, leverandørkjede og it-tjenester. Det er trukket ut 3 nettverksindikatorer og 6 filhasher.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Søk etter filhashene i EDR og legg dem inn i blokkeringslister.",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 61
+}

@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--df9d454e-a1f7-56e7-88b3-aed719769471",
+ "id": "bundle--7cdd465a-9956-5b48-956b-e36fc47bd993",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,363 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "name": "Turla",
+   "aliases": [
+    "Secret Blizzard",
+    "Uroburos",
+    "Venomous Bear"
+   ],
+   "description": "Attribuert til russia (FSB Senter 16).",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0b82f814-232f-510a-b075-67dc788d559b",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "name": "domain: ai104xrppc.smartrelease.jp",
+   "pattern": "[domain-name:value = 'ai104xrppc.smartrelease.jp']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T17:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--f246febb-cc45-51f3-9766-9b1611f07054",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--0b82f814-232f-510a-b075-67dc788d559b",
+   "target_ref": "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3936e6d8-b01a-5d02-931c-f3e9287d5a08",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "name": "domain: frostystash.ba",
+   "pattern": "[domain-name:value = 'frostystash.ba']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T17:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--e67258a9-9b95-5caf-8590-96e172655ee7",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--3936e6d8-b01a-5d02-931c-f3e9287d5a08",
+   "target_ref": "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--22b596d5-e4d6-54c9-b702-283b40df9b15",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "name": "url: http://ai104xrppc.smartrelease.jp/wcnnp/wp-content/plugins/advanced-custom-fields-pro/acd.php",
+   "pattern": "[url:value = 'http://ai104xrppc.smartrelease.jp/wcnnp/wp-content/plugins/advanced-custom-fields-pro/acd.php']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T17:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--7f651a51-dcbd-556e-8e71-5eb593acd5ef",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--22b596d5-e4d6-54c9-b702-283b40df9b15",
+   "target_ref": "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b54b865a-4313-56a2-b487-e16faf8ecf23",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "name": "sha256: 2af7b513c05e76d7da5f75bb0a223c894a706c99ef2c2ddfe4eae542f95a08e0",
+   "pattern": "[file:hashes.'SHA-256' = '2af7b513c05e76d7da5f75bb0a223c894a706c99ef2c2ddfe4eae542f95a08e0']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T17:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--a0fd89dd-fbbd-5da8-9e51-2722e0d83af6",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--b54b865a-4313-56a2-b487-e16faf8ecf23",
+   "target_ref": "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f508fdd0-fa7b-5345-a5f3-d4534f487661",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "name": "sha256: 45bb8d1ab2c13bf4354294e13d3c9be15de625d807301905b98462f43f93e893",
+   "pattern": "[file:hashes.'SHA-256' = '45bb8d1ab2c13bf4354294e13d3c9be15de625d807301905b98462f43f93e893']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T17:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--70df0e6b-bc28-54b6-aaaa-a9b268537665",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--f508fdd0-fa7b-5345-a5f3-d4534f487661",
+   "target_ref": "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c992f74c-3edb-5b64-b300-70775eebb7d8",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "name": "sha256: 5e83b384a2f3d824611152e9dc7e7537b8f97908a9e86920ad83ecffa8687b71",
+   "pattern": "[file:hashes.'SHA-256' = '5e83b384a2f3d824611152e9dc7e7537b8f97908a9e86920ad83ecffa8687b71']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T17:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--15293815-df29-5315-bf33-d8f9d0283f2e",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c992f74c-3edb-5b64-b300-70775eebb7d8",
+   "target_ref": "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4db93be0-2e4c-51b4-98d6-1e2a0d0530ab",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "name": "sha256: c215f5a83d31fcf0e4c09866676c553a934c0885aed6914c41cbce9b56bc7f16",
+   "pattern": "[file:hashes.'SHA-256' = 'c215f5a83d31fcf0e4c09866676c553a934c0885aed6914c41cbce9b56bc7f16']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T17:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--d80922bc-3d75-593b-8acf-7fc9c7b8649a",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--4db93be0-2e4c-51b4-98d6-1e2a0d0530ab",
+   "target_ref": "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c7d61602-dc69-5b4b-872d-7e0695991124",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "name": "sha256: dfd5cb91d06b9649d4cab500343af80ad1144a9e46641cc406f43dd169003c22",
+   "pattern": "[file:hashes.'SHA-256' = 'dfd5cb91d06b9649d4cab500343af80ad1144a9e46641cc406f43dd169003c22']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T17:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--00a9dee4-ca77-5f57-ac76-c40e4d883fe4",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c7d61602-dc69-5b4b-872d-7e0695991124",
+   "target_ref": "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7ca5ab51-4ae8-5556-819b-e54cf54db055",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "name": "sha256: e1d16fb635060d23e889b0617d77f0cf06d00cc19b43a2c8b5ac53ac027ac722",
+   "pattern": "[file:hashes.'SHA-256' = 'e1d16fb635060d23e889b0617d77f0cf06d00cc19b43a2c8b5ac53ac027ac722']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-11T17:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--fbb5f367-aaeb-5883-b9df-dcb9ba968b5b",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--7ca5ab51-4ae8-5556-819b-e54cf54db055",
+   "target_ref": "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--9b2bbf23-d255-5005-908c-cba38a427928",
+   "created": "2026-12-11T17:00:00.000Z",
+   "modified": "2026-12-11T17:00:00.000Z",
+   "name": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+   "published": "2026-12-11T17:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Microsoft Threat Intelligence rapporterer aktivitet knyttet til Russland: Turla (Russland, FSB Senter 16). Relevansområder for oss: nettverksutstyr og edge, sky og identitet, leverandørkjede og it-tjenester. Det er trukket ut 3 nettverksindikatorer og 6 filhasher.",
+   "labels": [
+    "prioritet:høy",
+    "land:russia"
+   ],
+   "object_refs": [
+    "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
+    "indicator--0b82f814-232f-510a-b075-67dc788d559b",
+    "relationship--f246febb-cc45-51f3-9766-9b1611f07054",
+    "indicator--3936e6d8-b01a-5d02-931c-f3e9287d5a08",
+    "relationship--e67258a9-9b95-5caf-8590-96e172655ee7",
+    "indicator--22b596d5-e4d6-54c9-b702-283b40df9b15",
+    "relationship--7f651a51-dcbd-556e-8e71-5eb593acd5ef",
+    "indicator--b54b865a-4313-56a2-b487-e16faf8ecf23",
+    "relationship--a0fd89dd-fbbd-5da8-9e51-2722e0d83af6",
+    "indicator--f508fdd0-fa7b-5345-a5f3-d4534f487661",
+    "relationship--70df0e6b-bc28-54b6-aaaa-a9b268537665",
+    "indicator--c992f74c-3edb-5b64-b300-70775eebb7d8",
+    "relationship--15293815-df29-5315-bf33-d8f9d0283f2e",
+    "indicator--4db93be0-2e4c-51b4-98d6-1e2a0d0530ab",
+    "relationship--d80922bc-3d75-593b-8acf-7fc9c7b8649a",
+    "indicator--c7d61602-dc69-5b4b-872d-7e0695991124",
+    "relationship--00a9dee4-ca77-5f57-ac76-c40e4d883fe4",
+    "indicator--7ca5ab51-4ae8-5556-819b-e54cf54db055",
+    "relationship--fbb5f367-aaeb-5883-b9df-dcb9ba968b5b"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    }
+   ]
   },
   {
    "type": "intrusion-set",
@@ -3752,6 +4109,43 @@
   {
    "type": "intrusion-set",
    "spec_version": "2.1",
+   "id": "intrusion-set--5d42b1ff-24bc-5618-bda9-06dca11cfab6",
+   "created": "2026-12-10T06:00:00.000Z",
+   "modified": "2026-12-10T06:00:00.000Z",
+   "name": "VAPOR PANDA",
+   "description": "Attribuert til china (navnekonvensjon (CrowdStrike)).",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--b85105d2-8ad5-5e77-a08a-06c43950baf5",
+   "created": "2026-12-10T06:00:00.000Z",
+   "modified": "2026-12-10T06:00:00.000Z",
+   "name": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
+   "published": "2026-12-10T06:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, telekom-kjerne.",
+   "labels": [
+    "prioritet:høy",
+    "land:china"
+   ],
+   "object_refs": [
+    "intrusion-set--5d42b1ff-24bc-5618-bda9-06dca11cfab6"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "CrowdStrike Blog",
+     "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
+    }
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
    "id": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
    "created": "2026-12-09T14:00:31.000Z",
    "modified": "2026-12-09T14:00:31.000Z",
@@ -5605,6 +5999,55 @@
     {
      "source_name": "CERT-EU – Threat Intelligence",
      "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-12/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b30c7628-633c-55f2-812c-9a5b45abe844",
+   "created": "2026-11-25T18:09:06.000Z",
+   "modified": "2026-11-25T18:09:06.000Z",
+   "name": "domain: webhook.site",
+   "pattern": "[domain-name:value = 'webhook.site']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-25T18:09:06.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--cd42d05f-dffe-5408-9038-b2c253b2e8b2",
+   "created": "2026-11-25T18:09:06.000Z",
+   "modified": "2026-11-25T18:09:06.000Z",
+   "name": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+   "published": "2026-11-25T18:09:06.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Microsoft Threat Intelligence omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: sky og identitet, nettverksutstyr og edge, leverandørkjede og it-tjenester. Det er trukket ut 1 nettverksindikatorer og 0 filhasher.",
+   "labels": [
+    "prioritet:høy",
+    "land:china"
+   ],
+   "object_refs": [
+    "indicator--b30c7628-633c-55f2-812c-9a5b45abe844"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
     }
    ]
   },
@@ -8557,16 +9000,6 @@
    ]
   },
   {
-   "type": "intrusion-set",
-   "spec_version": "2.1",
-   "id": "intrusion-set--5d42b1ff-24bc-5618-bda9-06dca11cfab6",
-   "created": "2026-11-13T20:57:13.000Z",
-   "modified": "2026-11-13T20:57:13.000Z",
-   "name": "VAPOR PANDA",
-   "description": "Attribuert til china (navnekonvensjon (CrowdStrike)).",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-  },
-  {
    "type": "report",
    "spec_version": "2.1",
    "id": "report--ef79f704-989a-5f97-ba0c-9e3cd9efc839",
@@ -8592,16 +9025,6 @@
      "url": "https://blog.talosintelligence.com/artex-and-beyond/"
     }
    ]
-  },
-  {
-   "type": "intrusion-set",
-   "spec_version": "2.1",
-   "id": "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
-   "created": "2026-11-10T09:57:00.000Z",
-   "modified": "2026-11-10T09:57:00.000Z",
-   "name": "Turla",
-   "description": "Attribuert til russia (FSB Senter 16).",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
   },
   {
    "type": "indicator",

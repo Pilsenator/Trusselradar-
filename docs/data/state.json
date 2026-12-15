@@ -3668,6 +3668,298 @@
    "title": "DoppelCart Fraud Network Grows to More Than 250,000 Domains",
    "score": 0.0,
    "source": "recorded-future"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/": {
+   "status": "included",
+   "ts": "2026-12-15T23:22:45Z",
+   "id": "374d4439d3e6"
+  },
+  "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/": {
+   "status": "included",
+   "ts": "2026-12-15T23:22:45Z",
+   "id": "ddd1c90d5303"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/": {
+   "status": "included",
+   "ts": "2026-12-15T23:22:45Z",
+   "id": "fc1fe5cb80de"
+  },
+  "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:45Z",
+   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/mozilla-security-advisory-av26-1268": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:45Z",
+   "title": "Mozilla security advisory (AV26-1268)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "VMware security advisory (AV26-1203) – Update 1",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://therecord.media/radnet-radiology-company-reports-cyberattacks": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1267": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "GitLab security advisory (AV26-1267)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1266": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "Apple security advisory (AV26-1266)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://therecord.media/ukraine-sbu-operation-against-scam-centers": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://securelist.com/tr/valleyrat-targets-belarus/122281/": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://www.recordedfuture.com/blog/ai-attack-tools-pattern-based-detection": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "How AI Complicates Pattern-Based Detection",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "Progress security advisory (AV26-1265)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1264": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "Red Hat security advisory (AV26-1264)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "Dell security advisory (AV26-1263)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:46Z",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "PostgreSQL security advisory (AV26-1262)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1261": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "MongoDB security advisory (AV26-1261)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "Microsoft security advisory (AV26-1260) – Update 1",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "AL26-031 - Vulnerability impacting Microsoft Internet Information Services (IIS) - CVE-2026-105519",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "SolarWinds security advisory (AV26-1259)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "Fortinet security advisory (AV26-1256) – Update 1",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "Palo Alto Networks security advisory (AV26-1253) – Update 1",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "JetBrains security advisory (AV26-1224) – Update 2",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "Atlassian security advisory (AV26-1258)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "Citrix security advisory (AV26-1257)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "Apache security advisory (AV26-1255)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "GitLab security advisory (AV26-1254)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "Grafana security advisory (AV26-1252)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "Fortra security advisory (AV26-1251)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "Cisco security advisory (AV26-1250)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "F5 security advisory (AV26-1249)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "Adobe security advisory (AV26-1248)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247": {
+   "status": "excluded",
+   "ts": "2026-12-15T23:22:47Z",
+   "title": "Erlang security advisory (AV26-1247)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
   }
  },
  "http_cache": {
@@ -3692,23 +3984,23 @@
    "last_modified": null
   },
   "https://blog.talosintelligence.com/rss/": {
-   "etag": "W/\"92582-9teZLdEEIMHO5nDsEu0YE8LgfC8\"",
+   "etag": "W/\"925b2-nlSj2s1yG2bgLjRwO1vrCKPH/94\"",
    "last_modified": null
   },
   "https://unit42.paloaltonetworks.com/feed/": {
-   "etag": "\"62ceeefefd5ed657139fd2770b18cb33-gzip\"",
-   "last_modified": "Mon, 14 Dec 2026 23:03:46 GMT"
+   "etag": "\"e988a30d7ecafd181444a1fd00bd7361-gzip\"",
+   "last_modified": "Tue, 15 Dec 2026 15:00:08 GMT"
   },
   "https://www.welivesecurity.com/en/rss/feed/": {
    "etag": null,
    "last_modified": null
   },
   "https://www.recordedfuture.com/feed": {
-   "etag": "\"8209eda2ba9d2d7a790ffb8af1e997bb\"",
-   "last_modified": "Mon, 14 Dec 2026 16:29:33 GMT"
+   "etag": "\"5e6dba8694faf9cca2b85a980e87f1f2\"",
+   "last_modified": "Tue, 15 Dec 2026 23:21:10 GMT"
   },
   "https://www.sentinelone.com/labs/feed/": {
-   "etag": "W/\"2e02cec35c782dabdbe35318d71b1c29\"",
+   "etag": "W/\"21e94bf4daca3bba16a10495d83efb93\"",
    "last_modified": null
   },
   "https://research.checkpoint.com/feed/": {
@@ -3716,20 +4008,20 @@
    "last_modified": "Mon, 14 Dec 2026 15:52:09 GMT"
   },
   "https://securelist.com/feed/": {
-   "etag": "W/\"556326abc20ac4fae0687a632d5f804b\"",
-   "last_modified": "Mon, 14 Dec 2026 11:08:22 GMT"
+   "etag": "W/\"90975484cea068b0bc20ce58bcb8abec\"",
+   "last_modified": "Tue, 15 Dec 2026 15:43:50 GMT"
   },
   "https://www.volexity.com/feed/": {
-   "etag": "\"87fd4cc0f414b0f4ebc9d1dbc9425457-gzip\"",
-   "last_modified": "Mon, 14 Dec 2026 22:11:40 GMT"
+   "etag": "\"02f675a322e8dca83e036369ee58ece0-gzip\"",
+   "last_modified": "Tue, 15 Dec 2026 19:51:05 GMT"
   },
   "https://www.proofpoint.com/us/threat-insight-blog.xml": {
-   "etag": "\"1797300086\"",
-   "last_modified": "Tue, 15 Dec 2026 02:01:26 GMT"
+   "etag": "\"1797376932\"",
+   "last_modified": "Tue, 15 Dec 2026 23:22:12 GMT"
   },
   "https://www.sekoia.com/blog/rss.xml": {
    "etag": null,
-   "last_modified": "Thu, 10 Dec 2026 15:54:48 GMT"
+   "last_modified": "Tue, 15 Dec 2026 16:25:17 GMT"
   },
   "https://feeds.fortinet.com/fortinet/blog/threat-research": {
    "etag": "\"9dc5937ef5a73ad7032e56c814be3904\"",
@@ -3742,56 +4034,78 @@
   "https://therecord.media/feed/": {
    "etag": null,
    "last_modified": null
+  },
+  "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml": {
+   "etag": "W/\"1797343352\"",
+   "last_modified": "Tue, 15 Dec 2026 14:02:32 GMT"
+  },
+  "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/": {
+   "etag": "\"884df6e266d2f8c423b4fc4189d4825b-gzip\"",
+   "last_modified": "Tue, 15 Dec 2026 19:15:00 GMT"
+  },
+  "https://www.crowdstrike.com/en-us/blog/feed": {
+   "etag": "\"154d-662a73661f03f-gzip\"",
+   "last_modified": "Tue, 15 Dec 2026 07:36:11 GMT"
   }
  },
  "sources": {
   "cisa": {
-   "last_checked": "2026-12-15T01:59:49Z",
+   "last_checked": "2026-12-15T23:20:36Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-15T01:59:49Z"
+   "last_ok": "2026-12-15T23:20:36Z"
   },
   "ncsc-uk": {
-   "last_checked": "2026-12-15T01:59:49Z",
-   "entries": 0,
+   "last_checked": "2026-12-15T23:20:36Z",
+   "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-15T01:59:49Z"
+   "last_ok": "2026-12-15T23:20:36Z"
   },
   "cert-fr": {
-   "last_checked": "2026-12-15T01:59:49Z",
-   "entries": 40,
+   "last_checked": "2026-12-15T23:20:36Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-15T01:59:49Z"
+   "last_ok": "2026-12-15T23:20:36Z"
   },
   "cert-eu": {
-   "last_checked": "2026-12-15T01:59:50Z",
+   "last_checked": "2026-12-15T23:20:37Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-15T01:59:50Z"
+   "last_ok": "2026-12-15T23:20:37Z"
   },
   "cccs": {
-   "last_checked": "2026-12-15T01:59:51Z",
+   "last_checked": "2026-12-15T23:20:37Z",
    "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-15T01:59:51Z"
+   "last_ok": "2026-12-15T23:20:37Z",
+   "extraction": {
+    "checked": "2026-12-15T23:22:47Z",
+    "articles": 25,
+    "thin": 18
+   },
+   "extraction_warning": "18 av 25 artikler ga for lite tekst etter fjerning av sidemal. Tekstuttrekket for kilden må sjekkes."
   },
   "asd-acsc": {
-   "last_checked": "2026-12-15T02:01:19Z",
+   "last_checked": "2026-12-15T23:22:05Z",
    "entries": 0,
    "last_error": "feed: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
    "ok": false
   },
   "nsm": {
-   "last_checked": "2026-12-15T02:01:19Z",
+   "last_checked": "2026-12-15T23:22:05Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:19Z"
+   "last_ok": "2026-12-15T23:22:05Z"
   },
   "google-gtig": {
-   "last_checked": "2026-12-15T02:01:22Z",
+   "last_checked": "2026-12-15T23:22:08Z",
    "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:22Z"
+   "last_ok": "2026-12-15T23:22:08Z"
   },
   "google-tag": {
    "last_checked": "2026-12-11T11:50:11Z",
@@ -3800,112 +4114,142 @@
    "ok": false
   },
   "microsoft": {
-   "last_checked": "2026-12-15T02:01:22Z",
+   "last_checked": "2026-12-15T23:22:08Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:22Z"
+   "last_ok": "2026-12-15T23:22:08Z",
+   "extraction": {
+    "checked": "2026-12-15T23:22:47Z",
+    "articles": 5,
+    "thin": 0
+   }
   },
   "talos": {
-   "last_checked": "2026-12-15T02:01:22Z",
+   "last_checked": "2026-12-15T23:22:08Z",
    "entries": 15,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:22Z"
+   "last_ok": "2026-12-15T23:22:08Z"
   },
   "unit42": {
-   "last_checked": "2026-12-15T02:01:22Z",
+   "last_checked": "2026-12-15T23:22:09Z",
    "entries": 15,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:22Z"
+   "last_ok": "2026-12-15T23:22:09Z",
+   "extraction": {
+    "checked": "2026-12-15T23:22:47Z",
+    "articles": 1,
+    "thin": 0
+   }
   },
   "eset": {
-   "last_checked": "2026-12-15T02:01:23Z",
+   "last_checked": "2026-12-15T23:22:09Z",
    "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:23Z"
+   "last_ok": "2026-12-15T23:22:09Z"
   },
   "lumen-bll": {
-   "last_checked": "2026-12-15T02:01:23Z",
+   "last_checked": "2026-12-15T23:22:09Z",
    "entries": 1,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:23Z"
+   "last_ok": "2026-12-15T23:22:09Z"
   },
   "crowdstrike": {
-   "last_checked": "2026-12-15T02:01:23Z",
+   "last_checked": "2026-12-15T23:22:09Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:23Z"
+   "last_ok": "2026-12-15T23:22:09Z",
+   "extraction": {
+    "checked": "2026-12-15T23:22:47Z",
+    "articles": 3,
+    "thin": 0
+   }
   },
   "recorded-future": {
-   "last_checked": "2026-12-15T02:01:23Z",
+   "last_checked": "2026-12-15T23:22:09Z",
    "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:23Z"
+   "last_ok": "2026-12-15T23:22:09Z",
+   "extraction": {
+    "checked": "2026-12-15T23:22:47Z",
+    "articles": 1,
+    "thin": 0
+   }
   },
   "sentinellabs": {
-   "last_checked": "2026-12-15T02:01:23Z",
+   "last_checked": "2026-12-15T23:22:09Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:23Z"
+   "last_ok": "2026-12-15T23:22:09Z"
   },
   "checkpoint": {
-   "last_checked": "2026-12-15T02:01:24Z",
-   "entries": 15,
+   "last_checked": "2026-12-15T23:22:10Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:24Z"
+   "last_ok": "2026-12-15T23:22:10Z"
   },
   "securelist": {
-   "last_checked": "2026-12-15T02:01:25Z",
+   "last_checked": "2026-12-15T23:22:11Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:25Z"
+   "last_ok": "2026-12-15T23:22:11Z",
+   "extraction": {
+    "checked": "2026-12-15T23:22:47Z",
+    "articles": 1,
+    "thin": 0
+   }
   },
   "symantec": {
-   "last_checked": "2026-12-15T02:01:25Z",
+   "last_checked": "2026-12-15T23:22:11Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:25Z"
+   "last_ok": "2026-12-15T23:22:11Z"
   },
   "volexity": {
-   "last_checked": "2026-12-15T02:01:26Z",
+   "last_checked": "2026-12-15T23:22:12Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:26Z"
+   "last_ok": "2026-12-15T23:22:12Z"
   },
   "proofpoint": {
-   "last_checked": "2026-12-15T02:01:26Z",
+   "last_checked": "2026-12-15T23:22:12Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:26Z"
+   "last_ok": "2026-12-15T23:22:12Z"
   },
   "sekoia": {
-   "last_checked": "2026-12-15T02:01:26Z",
-   "entries": 0,
+   "last_checked": "2026-12-15T23:22:13Z",
+   "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:26Z"
+   "last_ok": "2026-12-15T23:22:13Z"
   },
   "trendmicro": {
-   "last_checked": "2026-12-15T02:01:27Z",
+   "last_checked": "2026-12-15T23:22:13Z",
    "entries": 12,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:27Z"
+   "last_ok": "2026-12-15T23:22:13Z"
   },
   "fortiguard": {
-   "last_checked": "2026-12-15T02:01:27Z",
+   "last_checked": "2026-12-15T23:22:13Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:27Z"
+   "last_ok": "2026-12-15T23:22:13Z"
   },
   "elastic": {
-   "last_checked": "2026-12-15T02:01:29Z",
+   "last_checked": "2026-12-15T23:22:17Z",
    "entries": 331,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:29Z"
+   "last_ok": "2026-12-15T23:22:17Z"
   },
   "the-record": {
-   "last_checked": "2026-12-15T02:01:30Z",
+   "last_checked": "2026-12-15T23:22:17Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-15T02:01:30Z"
+   "last_ok": "2026-12-15T23:22:17Z",
+   "extraction": {
+    "checked": "2026-12-15T23:22:47Z",
+    "articles": 4,
+    "thin": 0
+   }
   }
  }
 }

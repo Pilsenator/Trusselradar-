@@ -1,4 +1,4 @@
-# Trusselradar – generert 2026-12-15T11:37:11Z – siste 180 dager – konfidens >= high
+# Trusselradar – generert 2026-12-15T23:22:47Z – siste 180 dager – konfidens >= high
 # Kontroller mot egen allowlist før automatisk blokkering.
 20details.zip
 3utilities.com
@@ -12,6 +12,7 @@ ab3army.org
 ad.starx-net.com
 ads-it-assets.com
 adsprism-stat.com
+ai104xrppc.smartrelease.jp
 america250.holiday
 are.com
 assets-int.com
