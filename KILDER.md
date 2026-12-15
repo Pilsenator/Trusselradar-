@@ -117,8 +117,9 @@ sammen via aliaskatalogen i [`config/actors.yaml`](config/actors.yaml).
 ### Google Threat Analysis Group (TAG)
 - **Hvorfor:** Statsstøttet phishing og zero-day-utnyttelse sett fra Gmail, Chrome og Android, med
   god dekning av russiske phishingaktører (COLDRIVER, APT28).
-- **Begrensninger:** Lavere volum etter at TAG ble integrert i GTIG. Beholdes fordi feeden fortsatt
-  har primærinnhold.
+- **Begrensninger:** Deaktivert. TAG er integrert i GTIG og publiserer nå via GTIG-bloggen, som dekkes
+  over. Den gamle TAG-siden viser til Googles generelle sikkerhetsblogg (`blog.google/security/rss/`),
+  som i desember 2026 ikke hadde innlegg fra TAG.
 
 ### Microsoft Threat Intelligence
 - **Hvorfor:** Unik innsikt fra **identitet, e-post og sky** (Entra ID, Microsoft 365, Azure) og

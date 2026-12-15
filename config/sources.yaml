@@ -119,8 +119,11 @@ sources:
     org: Google
     kind: vendor
     tier: 1
-    feed: https://blog.google/threat-analysis-group/rss/
-    enabled: false   # feeden svarer 404 (des. 2026) – TAG publiserer nå via GTIG-bloggen
+    # Gammel adresse (/threat-analysis-group/rss/) svarer 404. TAG-siden viser nå til denne feeden.
+    feed: https://blog.google/security/rss/
+    # Fortsatt av: feeden er Googles generelle sikkerhetsblogg. Ingen av de 20 innleggene
+    # 14.12.2026 var fra TAG. TAG publiserer nå via GTIG-bloggen (google-gtig).
+    enabled: false
     rationale: >-
       Statsstøttet phishing og zero-day-utnyttelse sett fra Gmail, Chrome og Android. Lavere
       volum etter sammenslåingen med GTIG, men fortsatt primærinnsikt.
