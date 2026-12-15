@@ -1,7 +1,8 @@
-# Trusselradar – generert 2026-12-14T05:45:10Z – siste 180 dager – konfidens >= high
+# Trusselradar – generert 2026-12-15T02:02:28Z – siste 180 dager – konfidens >= high
 # Kontroller mot egen allowlist før automatisk blokkering.
 0000011308110611081620004001006f
 00000a13061204110520000200001106
+14ec33ea808e697870d00c5e434c2952
 4cd50ab93b32ec271abf5d7248a31d8f
 5dfa47b84bb4738e7ec7b38c9bf853bb
 63680900b42bf3f41f71c3a4cff80e15

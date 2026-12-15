@@ -1,0 +1,109 @@
+{
+ "id": "3c3eab5ceb3d",
+ "url": "https://blog.talosintelligence.com/artex-and-beyond/",
+ "title": "ARTEX and beyond: AI-enabled penetration testing platforms",
+ "source_id": "talos",
+ "source_name": "Cisco Talos",
+ "source_kind": "vendor",
+ "source_tier": 1,
+ "published": "2026-11-13T20:57:13Z",
+ "first_seen": "2026-12-15T02:02:28Z",
+ "feed_excerpt": "AI-enabled penetration testing and red team frameworks can automate and chain reconnaissance, vulnerability testing, and follow-on actions, lowering the skill threshold for attackers and accelerating intrusions when the tools are misused.",
+ "attribution": {
+  "state_score": 12.5,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [
+   {
+    "name": "VAPOR PANDA",
+    "country": "china",
+    "sponsor": "navnekonvensjon (CrowdStrike)",
+    "telecom_focus": false,
+    "mentions": 4,
+    "in_title": false,
+    "source": "navnekonvensjon",
+    "matched": [
+     "VAPOR PANDA"
+    ]
+   }
+  ],
+  "actors": [],
+  "other_actor_names": [
+   {
+    "name": "VAPOR PANDA",
+    "country": "china",
+    "vendor": "CrowdStrike",
+    "mentions": 4,
+    "in_title": false
+   }
+  ],
+  "attribution_phrases": [
+   "China nexus",
+   "China-nexus"
+  ]
+ },
+ "relevance": {
+  "score": 46,
+  "categories": {
+   "telecom_core": {
+    "label": "Telekom-kjerne",
+    "score": 5.4,
+    "keywords": [
+     "telecommunications"
+    ]
+   },
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 2.8,
+    "keywords": [
+     "VPN"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 12.0,
+    "keywords": [
+     "Microsoft 365",
+     "Azure",
+     "AWS"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 14.4,
+    "keywords": [
+     "supply chain",
+     "code signing",
+     "GitHub",
+     "semiconductor"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "VAPOR PANDA"
+  ],
+  "executive_summary": "Cisco Talos rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: leverandørkjede og it-tjenester, sky og identitet, telekom-kjerne.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 50
+}

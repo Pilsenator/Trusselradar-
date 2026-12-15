@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-14T05:45:10Z</updated>
+<updated>2026-12-15T02:02:28Z</updated>
 <entry>
 <title>[MIDDELS] ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal</title>
 <id>urn:trusselradar:item:374d4439d3e6</id>
@@ -112,6 +112,15 @@
 <summary>Sekoia TDR rapporterer aktivitet knyttet til Kina: Mustang Panda (Kina, Kina-nexus). Relevansområder for oss: telekom-kjerne, kritisk infrastruktur, leverandørkjede og it-tjenester. Det er trukket ut 2 nettverksindikatorer og 0 filhasher. Aktører: Mustang Panda</summary>
 </entry>
 <entry>
+<title>[MIDDELS] Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2</title>
+<id>urn:trusselradar:item:e8de38078dda</id>
+<link href="https://securelist.com/operation-shadowcloud-graphdoor/122005/"/>
+<link rel="related" href="https://securelist.com/operation-shadowcloud-graphdoor/122005/"/>
+<updated>2026-11-17T08:00:43Z</updated>
+<author><name>Kaspersky Securelist (GReAT)</name></author>
+<summary>Kaspersky Securelist (GReAT) rapporterer aktivitet knyttet til Kina: Salt Typhoon (Kina, MSS-tilknyttede selskaper). Relevansområder for oss: sky og identitet, telekom-kjerne, leverandørkjede og it-tjenester. Det er trukket ut 31 nettverksindikatorer og 10 filhasher. Aktører: Salt Typhoon</summary>
+</entry>
+<entry>
 <title>[HØY] GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold</title>
 <id>urn:trusselradar:item:b5e1ece521f3</id>
 <link href="https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"/>
@@ -119,6 +128,15 @@
 <updated>2026-11-16T14:00:00Z</updated>
 <author><name>Google Threat Intelligence Group (Mandiant)</name></author>
 <summary>Google Threat Intelligence Group (Mandiant) omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, aktiv utnyttelse, norden og europa. Det er trukket ut 22 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2026-109618, CVE-2026-109619, CVE-2026-40217, CVE-2026-81578, CVE-2026-82078.</summary>
+</entry>
+<entry>
+<title>[MIDDELS] ARTEX and beyond: AI-enabled penetration testing platforms</title>
+<id>urn:trusselradar:item:3c3eab5ceb3d</id>
+<link href="https://blog.talosintelligence.com/artex-and-beyond/"/>
+<link rel="related" href="https://blog.talosintelligence.com/artex-and-beyond/"/>
+<updated>2026-11-13T20:57:13Z</updated>
+<author><name>Cisco Talos</name></author>
+<summary>Cisco Talos rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: leverandørkjede og it-tjenester, sky og identitet, telekom-kjerne. Aktører: VAPOR PANDA</summary>
 </entry>
 <entry>
 <title>[KRITISK] Exchange for breakfast: Turla’s Cereal tricks are not for kids</title>

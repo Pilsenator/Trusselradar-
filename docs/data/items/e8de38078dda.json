@@ -1,0 +1,421 @@
+{
+ "id": "e8de38078dda",
+ "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/",
+ "title": "Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2",
+ "source_id": "securelist",
+ "source_name": "Kaspersky Securelist (GReAT)",
+ "source_kind": "vendor",
+ "source_tier": 2,
+ "published": "2026-11-17T08:00:43Z",
+ "first_seen": "2026-12-15T02:02:28Z",
+ "feed_excerpt": "In part 2 of our analysis of the recently uncovered Operation ShadowCloud, we discuss the GraphDoor backdoor, additional plug-ins, and technical attribution.",
+ "attribution": {
+  "state_score": 7.5,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [
+   {
+    "name": "Salt Typhoon",
+    "country": "china",
+    "sponsor": "MSS-tilknyttede selskaper",
+    "telecom_focus": true,
+    "mentions": 4,
+    "in_title": false,
+    "source": "katalog",
+    "matched": [
+     "FamousSparrow"
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "name": "Salt Typhoon",
+    "country": "china",
+    "sponsor": "MSS-tilknyttede selskaper",
+    "telecom_focus": true,
+    "mentions": 4,
+    "matched": [
+     "FamousSparrow"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 42,
+  "categories": {
+   "telecom_core": {
+    "label": "Telekom-kjerne",
+    "score": 3.6,
+    "keywords": [
+     "roaming"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 6.0,
+    "keywords": [
+     "SharePoint"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 3.6,
+    "keywords": [
+     "GitHub"
+    ]
+   }
+  },
+  "telecom_actor": true
+ },
+ "iocs": [
+  {
+   "type": "ipv4",
+   "value": "103.106.230.33",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "preventing direct capture of C2 domain information. The IP addresses 103.106.230.33 and 123.58.205.105 resolve to the domains ms.twnic.top and ekmt.tw ,"
+  },
+  {
+   "type": "ipv4",
+   "value": "103.137.63.39",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "53724 (EXTRAVM LLC) 216.146.25.173 NA NA NA AS 63018 (Dedicated.com) 103.137.63.39 xyz abc NA AS 131642 (Pittqiao Network Information Co., Ltd.) 103.227"
+  },
+  {
+   "type": "ipv4",
+   "value": "103.214.68.20",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "torm Network, Inc) 172.86.66.19 NA NA NA AS 14956 (RouterHosting LLC) 103.214.68.20 aaa zzljq6Qj NA AS 53724 (EXTRAVM LLC) 216.146.25.173 NA NA NA AS 630"
+  },
+  {
+   "type": "ipv4",
+   "value": "103.227.224.189",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "7.63.39 xyz abc NA AS 131642 (Pittqiao Network Information Co., Ltd.) 103.227.224.189 whatfuck BQdTQYer123123 NA AS 148996 (GLOBAL COMMUNICATION NETWORK LI"
+  },
+  {
+   "type": "ipv4",
+   "value": "104.194.152.173",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ck BQdTQYer123123 NA AS 148996 (GLOBAL COMMUNICATION NETWORK LIMITED) 104.194.152.173 abc abc NA AS 14956 (RouterHosting LLC) 66.42.52.137 abc user abc IKt"
+  },
+  {
+   "type": "ipv4",
+   "value": "104.194.153.161",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "terHosting LLC) 45.59.124.164 abc abc NA AS 14956 (RouterHosting LLC) 104.194.153.161 abc abc abc rrVa8mhb NA AS 14956 (RouterHosting LLC) 153.75.95.27 NA"
+  },
+  {
+   "type": "ipv4",
+   "value": "104.194.154.28",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ckdoor. Proxy server address Proxy username Proxy password Domain ASN 104.194.154.28 NA NA NA AS 14956 (RouterHosting LLC) 216.73.158.72 NA NA NA AS 53724"
+  },
+  {
+   "type": "ipv4",
+   "value": "122.147.252.16",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "956 (RouterHosting LLC) 216.73.158.72 NA NA NA AS 53724 (EXTRAVM LLC) 122.147.252.16 NA NA NA AS 9919 (New Century InfoComm Tech Co., Ltd.) 103.106.230.33"
+  },
+  {
+   "type": "ipv4",
+   "value": "123.58.205.105",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "capture of C2 domain information. The IP addresses 103.106.230.33 and 123.58.205.105 resolve to the domains ms.twnic.top and ekmt.tw , respectively. Both"
+  },
+  {
+   "type": "ipv4",
+   "value": "153.75.94.148",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".52.137 abc user abc IKtxbUi7 NA AS 20473 (The Constant Company, LLC) 153.75.94.148 abc abc NA AS 14956 (RouterHosting LLC) 45.59.124.164 abc abc NA AS 1"
+  },
+  {
+   "type": "ipv4",
+   "value": "153.75.95.27",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "104.194.153.161 abc abc abc rrVa8mhb NA AS 14956 (RouterHosting LLC) 153.75.95.27 NA NA NA AS 14956 (RouterHosting LLC) 216.73.158.117 abc abc NA AS 53"
+  },
+  {
+   "type": "ipv4",
+   "value": "154.205.154.209",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "(RouterHosting LLC) 216.73.158.117 abc abc NA AS 53724 (EXTRAVM LLC) 154.205.154.209 NA NA NA AS 154177 (LIGHT NODE LIMITED) 43.134.62.111 NA NA NA AS 132"
+  },
+  {
+   "type": "ipv4",
+   "value": "172.86.66.19",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "165.4.203 admin123 1qaz@WSX!@# NA AS 136258 (BrainStorm Network, Inc) 172.86.66.19 NA NA NA AS 14956 (RouterHosting LLC) 103.214.68.20 aaa zzljq6Qj NA A"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.146.25.173",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "uterHosting LLC) 103.214.68.20 aaa zzljq6Qj NA AS 53724 (EXTRAVM LLC) 216.146.25.173 NA NA NA AS 63018 (Dedicated.com) 103.137.63.39 xyz abc NA AS 131642"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.73.158.117",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "RouterHosting LLC) 153.75.95.27 NA NA NA AS 14956 (RouterHosting LLC) 216.73.158.117 abc abc NA AS 53724 (EXTRAVM LLC) 154.205.154.209 NA NA NA AS 154177"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.73.158.72",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "sword Domain ASN 104.194.154.28 NA NA NA AS 14956 (RouterHosting LLC) 216.73.158.72 NA NA NA AS 53724 (EXTRAVM LLC) 122.147.252.16 NA NA NA AS 9919 (New"
+  },
+  {
+   "type": "ipv4",
+   "value": "223.165.4.203",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "wsx-pl ekmt.tw AS 135377 (UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED) 223.165.4.203 admin123 1qaz@WSX!@# NA AS 136258 (BrainStorm Network, Inc) 172.86.66"
+  },
+  {
+   "type": "ipv4",
+   "value": "38.52.17.113",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "izhongyi Avenue) 38.54.17.113 NA NA NA AS 154177 (LIGHT NODE LIMITED) 38.52.17.113 NA NA NA AS 33152 (Kit Carson Electric Cooperative, Inc) Conclusion T"
+  },
+  {
+   "type": "ipv4",
+   "value": "38.54.17.113",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".134.62.111 NA NA NA AS 132203 (Tencent Building, Kejizhongyi Avenue) 38.54.17.113 NA NA NA AS 154177 (LIGHT NODE LIMITED) 38.52.17.113 NA NA NA AS 3315"
+  },
+  {
+   "type": "ipv4",
+   "value": "43.134.62.111",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "(EXTRAVM LLC) 154.205.154.209 NA NA NA AS 154177 (LIGHT NODE LIMITED) 43.134.62.111 NA NA NA AS 132203 (Tencent Building, Kejizhongyi Avenue) 38.54.17.11"
+  },
+  {
+   "type": "ipv4",
+   "value": "45.59.124.164",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "t Company, LLC) 153.75.94.148 abc abc NA AS 14956 (RouterHosting LLC) 45.59.124.164 abc abc NA AS 14956 (RouterHosting LLC) 104.194.153.161 abc abc abc r"
+  },
+  {
+   "type": "ipv4",
+   "value": "66.42.52.137",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "WORK LIMITED) 104.194.152.173 abc abc NA AS 14956 (RouterHosting LLC) 66.42.52.137 abc user abc IKtxbUi7 NA AS 20473 (The Constant Company, LLC) 153.75."
+  },
+  {
+   "type": "domain",
+   "value": "buildersemp.sharepoint.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "body is stored in this file on the SharePoint drive. PUT /v1.0/sites/buildersemp.sharepoint.com,bbd13fe9-7971-4091-85b4-19e19a02f0d3,615825b3-4c44-473a-8e85-07a9e279"
+  },
+  {
+   "type": "domain",
+   "value": "cskautogo.sharepoint.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ea808e697870d00c5e434c2952 SharePoint site buildersemp.sharepoint.com cskautogo.sharepoint.com Proxy C2 server 104.194.154.28 216.73.158.72 122.147.252.16 103.106.2"
+  },
+  {
+   "type": "domain",
+   "value": "dedicated.com",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "zzljq6Qj NA AS 53724 (EXTRAVM LLC) 216.146.25.173 NA NA NA AS 63018 (Dedicated.com) 103.137.63.39 xyz abc NA AS 131642 (Pittqiao Network Information Co."
+  },
+  {
+   "type": "domain",
+   "value": "ekmt.tw",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "106.230.33 and 123.58.205.105 resolve to the domains ms.twnic.top and ekmt.tw , respectively. Both domains ( twnic.top , ekmt.tw ) were also used a"
+  },
+  {
+   "type": "domain",
+   "value": "login.microsoftonline.com",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "l\" \"is_need_lock\":\"false\" The malware first opens a TLS connection to login.microsoftonline.com on port 443. Once the TLS handshake completes, it decrypts three hard"
+  },
+  {
+   "type": "domain",
+   "value": "main.pusher.ably.net",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "cure WebSocket connection to Ably’s Pusher‑compatible endpoint: wss://main.pusher.ably.net/app/<APP_KEY>?protocol=7&client=cpp-socks5 Use Pusher Channels protoc"
+  },
+  {
+   "type": "domain",
+   "value": "ms.twnic.top",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "IP addresses 103.106.230.33 and 123.58.205.105 resolve to the domains ms.twnic.top and ekmt.tw , respectively. Both domains ( twnic.top , ekmt.tw ) were"
+  },
+  {
+   "type": "domain",
+   "value": "sharepoint.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ation%\"} 1 2 3 4 5 6 7 8 9 10 11 PUT / v1 . 0 / sites / buildersemp . sharepoint.com , bbd13fe9 - 7971 - 4091 - 85b4 - 19e19a02f0d3 , 615825b3 - 4c44 - 47"
+  },
+  {
+   "type": "domain",
+   "value": "twnic.top",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "o the domains ms.twnic.top and ekmt.tw , respectively. Both domains ( twnic.top , ekmt.tw ) were also used as Cobalt Strike beacon C2 servers. The be"
+  },
+  {
+   "type": "md5",
+   "value": "14ec33ea808e697870d00c5e434c2952",
+   "confidence": "high",
+   "origin": "article",
+   "context": "Table of Contents Introduction GraphDoor (MD5 14ec33ea808e697870d00c5e434c2952) Plug-ins Attribution Infrastructure Conclusion Indicators of Comprom"
+  },
+  {
+   "type": "md5",
+   "value": "32151547d912488ac5242731057170a3",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "strap code is similar to that used in the Type 1 loader jli.dll (MD5: 32151547d912488ac5242731057170a3) . The plug-in requires three configuration parameters: Ably APP_KEY"
+  },
+  {
+   "type": "md5",
+   "value": "45b3aa39bc33528650d9181cd946b2df",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "ched the malicious executable C:\\Program Files\\PDF24\\pdfset.exe (MD5: 45b3aa39bc33528650d9181cd946b2df), which injects the PLEAD RAT into memory. Threat actor Staging direc"
+  },
+  {
+   "type": "md5",
+   "value": "733f8002aa9531b25384c0014d15cc1f",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "side-loaded the malicious DLL %ProgramData%\\excint\\wtsapi32.dll (MD5: 733f8002aa9531b25384c0014d15cc1f) . The malicious wtsapi32.dll reads an encrypted payload from a file"
+  },
+  {
+   "type": "md5",
+   "value": "86a46af43e18288e1df439b2a9a6f7ca",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "of the FamousSparrow campaign, the attacker executed excint.exe (MD5: 86a46af43e18288e1df439b2a9a6f7ca), which is a renamed component of Avast Antivirus (located in %Progra"
+  },
+  {
+   "type": "md5",
+   "value": "91bee19d31d32346cd4d1febb4308606",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "ramData%\\excInt\\sg\\zoomit.exe %ProgramData%\\excint\\sg\\WINMM.dll (MD5: 91bee19d31d32346cd4d1febb4308606) 2026.03.05 In the CopperTurtle case, the attacker launched the malic"
+  },
+  {
+   "type": "md5",
+   "value": "9a5e0ab7466594dcf46943c413db7b81",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "\\Program Files\\PDF24\\pdf.exe C:\\Program Files\\pdf24\\SbieDll.dll (MD5: 9a5e0ab7466594dcf46943c413db7b81) 2026.05.04 Infrastructure The backdoor does not embed a hard-coded C"
+  },
+  {
+   "type": "md5",
+   "value": "b4956b230d296cb4b015b42b11d80e32",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "MD5: e9d4081fac4a5111e6856f333d490439). The injected Go program (MD5: b4956b230d296cb4b015b42b11d80e32) carries a hard‑coded project path: C:/Users/user/Desktop/armon/serve"
+  },
+  {
+   "type": "md5",
+   "value": "d89b2fe0759df2d534e7a728700a6f8c",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "MD5: e9d4081fac4a5111e6856f333d490439). The injected Go program (MD5: d89b2fe0759df2d534e7a728700a6f8c) acts as a proxy client and is derived from the open‑source reverse‑p"
+  },
+  {
+   "type": "md5",
+   "value": "e9d4081fac4a5111e6856f333d490439",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "reflective loading, working much like the Type 1 loader jli.dll (MD5: e9d4081fac4a5111e6856f333d490439). The injected Go program (MD5: d89b2fe0759df2d534e7a728700a6f8c) act"
+  }
+ ],
+ "attachments": [],
+ "ioc_counts": {
+  "ipv4": 22,
+  "domain": 9,
+  "md5": 10
+ },
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "Salt Typhoon"
+  ],
+  "executive_summary": "Kaspersky Securelist (GReAT) rapporterer aktivitet knyttet til Kina: Salt Typhoon (Kina, MSS-tilknyttede selskaper). Relevansområder for oss: sky og identitet, telekom-kjerne, leverandørkjede og it-tjenester. Det er trukket ut 31 nettverksindikatorer og 10 filhasher.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Søk etter filhashene i EDR og legg dem inn i blokkeringslister.",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 45
+}

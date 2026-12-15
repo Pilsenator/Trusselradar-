@@ -1,4 +1,4 @@
-# Trusselradar – generert 2026-12-14T05:45:10Z – siste 180 dager – konfidens >= high
+# Trusselradar – generert 2026-12-15T02:02:28Z – siste 180 dager – konfidens >= high
 # Kontroller mot egen allowlist før automatisk blokkering.
 20details.zip
 3utilities.com
@@ -17,6 +17,7 @@ are.com
 assets-int.com
 blog.tibetanmonasteries.com
 bore.pub
+buildersemp.sharepoint.com
 c.statcounter.com
 cdn.adv-static.com
 cdn.cloudshare.sbs
@@ -30,6 +31,7 @@ cloudflare-dns.com
 cloudflare.com
 config.pinyin.sogou.com
 core.telegram.org
+cskautogo.sharepoint.com
 cwe-bench.com
 danoam334iqjo0ap2scg6ofosjxfgqhsa.oast.pro
 ddns.net
@@ -43,6 +45,7 @@ doca.gov.in
 dushun.ru
 earlysilence.ru
 edge-ord.clouds-stacks.com
+ekmt.tw
 ers.dev
 estaca.ru
 file.tibetanmonasteries.com
@@ -71,6 +74,7 @@ mastodon.social
 maybefallout.ru
 micsinfy.eu
 mipb.ikn.army.mil
+ms.twnic.top
 myddns.me
 n.com
 n.top
@@ -91,6 +95,7 @@ servebeer.com
 serveftp.com
 servehttp.com
 serveirc.com
+sharepoint.com
 slack.com
 sogou-cdn.com
 srkwk.3742eddi.work
@@ -108,6 +113,7 @@ tibetanmonasteries.com
 tibetpost.net
 trycloudflare.com
 tunnels.ms
+twnic.top
 veryinappropriate.ru
 wasabisys.com
 webhop.me

@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--b99fe655-c7c0-59f7-a510-b98453f614b8",
+ "id": "bundle--2412d359-9c82-5fcd-a6de-121b24b5b9e0",
  "objects": [
   {
    "type": "identity",
@@ -6592,6 +6592,1481 @@
    ]
   },
   {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "Salt Typhoon",
+   "aliases": [
+    "FamousSparrow"
+   ],
+   "description": "Attribuert til china (MSS-tilknyttede selskaper).",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2558028e-9d63-5ddd-9645-e8bc1310c746",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 103.106.230.33",
+   "pattern": "[ipv4-addr:value = '103.106.230.33']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--b9f6cd33-eeb3-5b0e-b52d-511b7be480a4",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--2558028e-9d63-5ddd-9645-e8bc1310c746",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--212dcad4-6678-5a67-b7f2-763fcd3352d8",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 103.137.63.39",
+   "pattern": "[ipv4-addr:value = '103.137.63.39']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--b3505701-73bb-5fbe-a54e-496be87afc49",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--212dcad4-6678-5a67-b7f2-763fcd3352d8",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ea42263a-9485-5b84-b401-034df42ea9a4",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 103.214.68.20",
+   "pattern": "[ipv4-addr:value = '103.214.68.20']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--a4ff487b-2061-598a-89a9-0a7c7bfee12e",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--ea42263a-9485-5b84-b401-034df42ea9a4",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--09b7b2bd-d5f7-5308-9add-0a839e24bb03",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 103.227.224.189",
+   "pattern": "[ipv4-addr:value = '103.227.224.189']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--6b33890c-0efc-5baa-8929-090b88cef9ab",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--09b7b2bd-d5f7-5308-9add-0a839e24bb03",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b020f508-8c28-5bce-8911-f263dbf7dda0",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 104.194.152.173",
+   "pattern": "[ipv4-addr:value = '104.194.152.173']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--b1d380ee-e2ea-52b0-8f78-83b6440d23b3",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--b020f508-8c28-5bce-8911-f263dbf7dda0",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5e4047ae-d3e2-5522-a52c-0908dc124e45",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 104.194.153.161",
+   "pattern": "[ipv4-addr:value = '104.194.153.161']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--f4b92989-924c-5064-89ca-e4881a6b90d7",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--5e4047ae-d3e2-5522-a52c-0908dc124e45",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c38d4f99-6f32-5664-8648-11259980c657",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 104.194.154.28",
+   "pattern": "[ipv4-addr:value = '104.194.154.28']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--e0aa634e-82c4-526a-bdc1-5fe94a5a09bf",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c38d4f99-6f32-5664-8648-11259980c657",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1129cda9-2cf4-5e17-8504-57a0f58ad4d8",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 122.147.252.16",
+   "pattern": "[ipv4-addr:value = '122.147.252.16']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--66828c72-ff54-54e0-b6fd-8c43e6e2667a",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--1129cda9-2cf4-5e17-8504-57a0f58ad4d8",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--01680ef3-5ad5-52ca-b3d8-927f56c33f31",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 123.58.205.105",
+   "pattern": "[ipv4-addr:value = '123.58.205.105']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--6b4d1fb0-822a-53c4-a5b6-a085554776fd",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--01680ef3-5ad5-52ca-b3d8-927f56c33f31",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5ff72f4f-0539-5536-ae65-76724aaa6e13",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 153.75.94.148",
+   "pattern": "[ipv4-addr:value = '153.75.94.148']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--400d3883-6f51-59e0-b366-4d28c1552cad",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--5ff72f4f-0539-5536-ae65-76724aaa6e13",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4fe37aab-e04b-5a71-b7c0-ff5b4d181c08",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 153.75.95.27",
+   "pattern": "[ipv4-addr:value = '153.75.95.27']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--401fa79e-d868-5074-900c-34731ad0de11",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--4fe37aab-e04b-5a71-b7c0-ff5b4d181c08",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--14c522d3-20c6-5b37-9f65-eb60adebd2f8",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 154.205.154.209",
+   "pattern": "[ipv4-addr:value = '154.205.154.209']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--68ef2536-8555-55b0-8919-19242b445af0",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--14c522d3-20c6-5b37-9f65-eb60adebd2f8",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--67a11924-a58b-5573-a3d3-666ccb227cb2",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 172.86.66.19",
+   "pattern": "[ipv4-addr:value = '172.86.66.19']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--11a4b8dc-97df-59c9-8da2-8c90eb1299ae",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--67a11924-a58b-5573-a3d3-666ccb227cb2",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--731f41c2-f50f-567c-b67c-9caa2e5423e0",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 216.146.25.173",
+   "pattern": "[ipv4-addr:value = '216.146.25.173']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--2e4eded7-4fc0-539e-93ec-c928857a701e",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--731f41c2-f50f-567c-b67c-9caa2e5423e0",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f08a3e55-0fd0-5b3d-ad6e-819a7016030f",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 216.73.158.117",
+   "pattern": "[ipv4-addr:value = '216.73.158.117']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--1f8d242e-ddd9-5a3a-8da2-ab34b608c415",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--f08a3e55-0fd0-5b3d-ad6e-819a7016030f",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--07db4f3a-8895-5914-accb-6f08882192f2",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 216.73.158.72",
+   "pattern": "[ipv4-addr:value = '216.73.158.72']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--b3226e67-4d20-5bfa-9a33-84b40f2c41f5",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--07db4f3a-8895-5914-accb-6f08882192f2",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--590a69f4-ac01-51ca-8502-624b7b911ddc",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 223.165.4.203",
+   "pattern": "[ipv4-addr:value = '223.165.4.203']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--c660703b-af91-5ad9-b360-eca1cb94d760",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--590a69f4-ac01-51ca-8502-624b7b911ddc",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--12f96d51-443f-586f-b9b0-3b6f9d4957e1",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 38.52.17.113",
+   "pattern": "[ipv4-addr:value = '38.52.17.113']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--c40792da-75a2-5595-9cd8-15cb3dc3a4a9",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--12f96d51-443f-586f-b9b0-3b6f9d4957e1",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d32f187c-5b08-5622-979e-ce14914d9859",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 38.54.17.113",
+   "pattern": "[ipv4-addr:value = '38.54.17.113']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--e8ef2fa5-7267-5a9e-ab52-6d95f1fc9e8b",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--d32f187c-5b08-5622-979e-ce14914d9859",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--14bb8023-3147-5ce0-b8f1-200a1d030075",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 43.134.62.111",
+   "pattern": "[ipv4-addr:value = '43.134.62.111']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--b5128941-ab69-5f7c-bda6-c1897549f6aa",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--14bb8023-3147-5ce0-b8f1-200a1d030075",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e10b9f3d-f48c-5369-8864-c20e47341605",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 45.59.124.164",
+   "pattern": "[ipv4-addr:value = '45.59.124.164']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--1f291e0e-7c74-5a3e-b100-d5c0738b05c7",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--e10b9f3d-f48c-5369-8864-c20e47341605",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fa5fd520-1a17-541d-a155-b50cd0d42e3f",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "ipv4: 66.42.52.137",
+   "pattern": "[ipv4-addr:value = '66.42.52.137']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--50d41c9c-81d7-5f89-a569-0b017b0afb1a",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--fa5fd520-1a17-541d-a155-b50cd0d42e3f",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ede166f6-2f01-5f25-a589-dc308d9a8cb6",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "domain: buildersemp.sharepoint.com",
+   "pattern": "[domain-name:value = 'buildersemp.sharepoint.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--011f01ed-7ee9-5eec-a352-f060275ae219",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--ede166f6-2f01-5f25-a589-dc308d9a8cb6",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5263e273-e7ad-5f4f-9532-104d000581b5",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "domain: cskautogo.sharepoint.com",
+   "pattern": "[domain-name:value = 'cskautogo.sharepoint.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--ffdfa80a-0908-5251-a05f-8c77188c51bb",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--5263e273-e7ad-5f4f-9532-104d000581b5",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--91d40a18-7583-5145-ba5b-3fc2d51d0d74",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "domain: dedicated.com",
+   "pattern": "[domain-name:value = 'dedicated.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--8b9cf645-afd9-514e-a379-8b28b5aff9d2",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--91d40a18-7583-5145-ba5b-3fc2d51d0d74",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--79f03775-ba42-558f-93a4-d5987f050b88",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "domain: ekmt.tw",
+   "pattern": "[domain-name:value = 'ekmt.tw']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--d5e2b77a-af33-5e82-adb3-20b90a585128",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--79f03775-ba42-558f-93a4-d5987f050b88",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d67ef2b5-1d66-51b4-acf2-e14ad6904f86",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "domain: login.microsoftonline.com",
+   "pattern": "[domain-name:value = 'login.microsoftonline.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--d3e86fc5-e284-5471-8727-40eaa91099ad",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--d67ef2b5-1d66-51b4-acf2-e14ad6904f86",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d618ef49-2b00-5f52-987a-dbc2af192e5f",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "domain: main.pusher.ably.net",
+   "pattern": "[domain-name:value = 'main.pusher.ably.net']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--458b6977-9369-5a1e-b4da-9c1a156c1aec",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--d618ef49-2b00-5f52-987a-dbc2af192e5f",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--c0f63cd7-8d3f-5308-bb0a-79625b4f0475",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "domain: ms.twnic.top",
+   "pattern": "[domain-name:value = 'ms.twnic.top']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--457e3081-35d9-57ce-ba4a-ae4145b9231c",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c0f63cd7-8d3f-5308-bb0a-79625b4f0475",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--883e1fe9-bab7-54e4-a554-eb8dc5e47b1e",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "domain: sharepoint.com",
+   "pattern": "[domain-name:value = 'sharepoint.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--d1dfc144-ceeb-532e-8229-fb218b775a5a",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--883e1fe9-bab7-54e4-a554-eb8dc5e47b1e",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ecab191a-d9f2-53cf-8eb5-fa9920f2d855",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "domain: twnic.top",
+   "pattern": "[domain-name:value = 'twnic.top']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--fbcf217a-0911-506a-8f4d-661bab6eac80",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--ecab191a-d9f2-53cf-8eb5-fa9920f2d855",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--85bd128d-801e-56ca-95e4-47f43794096b",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "md5: 14ec33ea808e697870d00c5e434c2952",
+   "pattern": "[file:hashes.MD5 = '14ec33ea808e697870d00c5e434c2952']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--44089f5f-757a-58bf-810e-67b24976a595",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--85bd128d-801e-56ca-95e4-47f43794096b",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0e0e0b38-0616-51d1-bbcd-2d6004a0870b",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "md5: 32151547d912488ac5242731057170a3",
+   "pattern": "[file:hashes.MD5 = '32151547d912488ac5242731057170a3']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--c0a2aa8a-4072-5601-8944-d45f5241a6ba",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--0e0e0b38-0616-51d1-bbcd-2d6004a0870b",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--490022b7-0dc7-58a0-8d5e-0ea728c68863",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "md5: 45b3aa39bc33528650d9181cd946b2df",
+   "pattern": "[file:hashes.MD5 = '45b3aa39bc33528650d9181cd946b2df']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--858d465e-1dac-56e8-af12-c6032f3e173e",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--490022b7-0dc7-58a0-8d5e-0ea728c68863",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6dc3842b-0388-518c-aa3a-122f84db28a2",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "md5: 733f8002aa9531b25384c0014d15cc1f",
+   "pattern": "[file:hashes.MD5 = '733f8002aa9531b25384c0014d15cc1f']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--470e726c-8162-59e2-9f38-ff1e49952c95",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--6dc3842b-0388-518c-aa3a-122f84db28a2",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--244521ad-bdce-5a8b-a112-520806b1fb11",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "md5: 86a46af43e18288e1df439b2a9a6f7ca",
+   "pattern": "[file:hashes.MD5 = '86a46af43e18288e1df439b2a9a6f7ca']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--8ae1d479-3030-552c-9256-76c9f404f42a",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--244521ad-bdce-5a8b-a112-520806b1fb11",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b8fa3444-3771-51f6-a802-bcbd4fba1a41",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "md5: 91bee19d31d32346cd4d1febb4308606",
+   "pattern": "[file:hashes.MD5 = '91bee19d31d32346cd4d1febb4308606']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--16b21819-b942-5f36-9870-58ec888d68ec",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--b8fa3444-3771-51f6-a802-bcbd4fba1a41",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--216cfaf3-b6fa-5b86-b34b-d31a1218f49f",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "md5: 9a5e0ab7466594dcf46943c413db7b81",
+   "pattern": "[file:hashes.MD5 = '9a5e0ab7466594dcf46943c413db7b81']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--9ea42e9e-a978-57e0-84c5-3441f989e064",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--216cfaf3-b6fa-5b86-b34b-d31a1218f49f",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--04b2b57c-5b66-5023-b9dc-70a9dde7eb18",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "md5: b4956b230d296cb4b015b42b11d80e32",
+   "pattern": "[file:hashes.MD5 = 'b4956b230d296cb4b015b42b11d80e32']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--a31a41b0-c2f1-5b5d-b941-d4f25f2f13b0",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--04b2b57c-5b66-5023-b9dc-70a9dde7eb18",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4e12f6ee-33f7-5105-813a-332b9acb304d",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "md5: d89b2fe0759df2d534e7a728700a6f8c",
+   "pattern": "[file:hashes.MD5 = 'd89b2fe0759df2d534e7a728700a6f8c']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--20d3ca88-8961-5efb-a534-37b57f7f9455",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--4e12f6ee-33f7-5105-813a-332b9acb304d",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--19a79818-577c-5411-8886-c0a9e4aeb3f2",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "md5: e9d4081fac4a5111e6856f333d490439",
+   "pattern": "[file:hashes.MD5 = 'e9d4081fac4a5111e6856f333d490439']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-17T08:00:43.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--0be54668-1450-5c6c-b8e1-b097c757169d",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--19a79818-577c-5411-8886-c0a9e4aeb3f2",
+   "target_ref": "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--9587c675-10b7-54ca-a115-3acbb267d9ab",
+   "created": "2026-11-17T08:00:43.000Z",
+   "modified": "2026-11-17T08:00:43.000Z",
+   "name": "Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2",
+   "published": "2026-11-17T08:00:43.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Kaspersky Securelist (GReAT) rapporterer aktivitet knyttet til Kina: Salt Typhoon (Kina, MSS-tilknyttede selskaper). Relevansområder for oss: sky og identitet, telekom-kjerne, leverandørkjede og it-tjenester. Det er trukket ut 31 nettverksindikatorer og 10 filhasher.",
+   "labels": [
+    "prioritet:middels",
+    "land:china"
+   ],
+   "object_refs": [
+    "intrusion-set--5df8cad7-4a4d-5075-aacb-05a6b81c9a94",
+    "indicator--2558028e-9d63-5ddd-9645-e8bc1310c746",
+    "relationship--b9f6cd33-eeb3-5b0e-b52d-511b7be480a4",
+    "indicator--212dcad4-6678-5a67-b7f2-763fcd3352d8",
+    "relationship--b3505701-73bb-5fbe-a54e-496be87afc49",
+    "indicator--ea42263a-9485-5b84-b401-034df42ea9a4",
+    "relationship--a4ff487b-2061-598a-89a9-0a7c7bfee12e",
+    "indicator--09b7b2bd-d5f7-5308-9add-0a839e24bb03",
+    "relationship--6b33890c-0efc-5baa-8929-090b88cef9ab",
+    "indicator--b020f508-8c28-5bce-8911-f263dbf7dda0",
+    "relationship--b1d380ee-e2ea-52b0-8f78-83b6440d23b3",
+    "indicator--5e4047ae-d3e2-5522-a52c-0908dc124e45",
+    "relationship--f4b92989-924c-5064-89ca-e4881a6b90d7",
+    "indicator--c38d4f99-6f32-5664-8648-11259980c657",
+    "relationship--e0aa634e-82c4-526a-bdc1-5fe94a5a09bf",
+    "indicator--1129cda9-2cf4-5e17-8504-57a0f58ad4d8",
+    "relationship--66828c72-ff54-54e0-b6fd-8c43e6e2667a",
+    "indicator--01680ef3-5ad5-52ca-b3d8-927f56c33f31",
+    "relationship--6b4d1fb0-822a-53c4-a5b6-a085554776fd",
+    "indicator--5ff72f4f-0539-5536-ae65-76724aaa6e13",
+    "relationship--400d3883-6f51-59e0-b366-4d28c1552cad",
+    "indicator--4fe37aab-e04b-5a71-b7c0-ff5b4d181c08",
+    "relationship--401fa79e-d868-5074-900c-34731ad0de11",
+    "indicator--14c522d3-20c6-5b37-9f65-eb60adebd2f8",
+    "relationship--68ef2536-8555-55b0-8919-19242b445af0",
+    "indicator--67a11924-a58b-5573-a3d3-666ccb227cb2",
+    "relationship--11a4b8dc-97df-59c9-8da2-8c90eb1299ae",
+    "indicator--731f41c2-f50f-567c-b67c-9caa2e5423e0",
+    "relationship--2e4eded7-4fc0-539e-93ec-c928857a701e",
+    "indicator--f08a3e55-0fd0-5b3d-ad6e-819a7016030f",
+    "relationship--1f8d242e-ddd9-5a3a-8da2-ab34b608c415",
+    "indicator--07db4f3a-8895-5914-accb-6f08882192f2",
+    "relationship--b3226e67-4d20-5bfa-9a33-84b40f2c41f5",
+    "indicator--590a69f4-ac01-51ca-8502-624b7b911ddc",
+    "relationship--c660703b-af91-5ad9-b360-eca1cb94d760",
+    "indicator--12f96d51-443f-586f-b9b0-3b6f9d4957e1",
+    "relationship--c40792da-75a2-5595-9cd8-15cb3dc3a4a9",
+    "indicator--d32f187c-5b08-5622-979e-ce14914d9859",
+    "relationship--e8ef2fa5-7267-5a9e-ab52-6d95f1fc9e8b",
+    "indicator--14bb8023-3147-5ce0-b8f1-200a1d030075",
+    "relationship--b5128941-ab69-5f7c-bda6-c1897549f6aa",
+    "indicator--e10b9f3d-f48c-5369-8864-c20e47341605",
+    "relationship--1f291e0e-7c74-5a3e-b100-d5c0738b05c7",
+    "indicator--fa5fd520-1a17-541d-a155-b50cd0d42e3f",
+    "relationship--50d41c9c-81d7-5f89-a569-0b017b0afb1a",
+    "indicator--ede166f6-2f01-5f25-a589-dc308d9a8cb6",
+    "relationship--011f01ed-7ee9-5eec-a352-f060275ae219",
+    "indicator--5263e273-e7ad-5f4f-9532-104d000581b5",
+    "relationship--ffdfa80a-0908-5251-a05f-8c77188c51bb",
+    "indicator--91d40a18-7583-5145-ba5b-3fc2d51d0d74",
+    "relationship--8b9cf645-afd9-514e-a379-8b28b5aff9d2",
+    "indicator--79f03775-ba42-558f-93a4-d5987f050b88",
+    "relationship--d5e2b77a-af33-5e82-adb3-20b90a585128",
+    "indicator--d67ef2b5-1d66-51b4-acf2-e14ad6904f86",
+    "relationship--d3e86fc5-e284-5471-8727-40eaa91099ad",
+    "indicator--d618ef49-2b00-5f52-987a-dbc2af192e5f",
+    "relationship--458b6977-9369-5a1e-b4da-9c1a156c1aec",
+    "indicator--c0f63cd7-8d3f-5308-bb0a-79625b4f0475",
+    "relationship--457e3081-35d9-57ce-ba4a-ae4145b9231c",
+    "indicator--883e1fe9-bab7-54e4-a554-eb8dc5e47b1e",
+    "relationship--d1dfc144-ceeb-532e-8229-fb218b775a5a",
+    "indicator--ecab191a-d9f2-53cf-8eb5-fa9920f2d855",
+    "relationship--fbcf217a-0911-506a-8f4d-661bab6eac80",
+    "indicator--85bd128d-801e-56ca-95e4-47f43794096b",
+    "relationship--44089f5f-757a-58bf-810e-67b24976a595",
+    "indicator--0e0e0b38-0616-51d1-bbcd-2d6004a0870b",
+    "relationship--c0a2aa8a-4072-5601-8944-d45f5241a6ba",
+    "indicator--490022b7-0dc7-58a0-8d5e-0ea728c68863",
+    "relationship--858d465e-1dac-56e8-af12-c6032f3e173e",
+    "indicator--6dc3842b-0388-518c-aa3a-122f84db28a2",
+    "relationship--470e726c-8162-59e2-9f38-ff1e49952c95",
+    "indicator--244521ad-bdce-5a8b-a112-520806b1fb11",
+    "relationship--8ae1d479-3030-552c-9256-76c9f404f42a",
+    "indicator--b8fa3444-3771-51f6-a802-bcbd4fba1a41",
+    "relationship--16b21819-b942-5f36-9870-58ec888d68ec",
+    "indicator--216cfaf3-b6fa-5b86-b34b-d31a1218f49f",
+    "relationship--9ea42e9e-a978-57e0-84c5-3441f989e064",
+    "indicator--04b2b57c-5b66-5023-b9dc-70a9dde7eb18",
+    "relationship--a31a41b0-c2f1-5b5d-b941-d4f25f2f13b0",
+    "indicator--4e12f6ee-33f7-5105-813a-332b9acb304d",
+    "relationship--20d3ca88-8961-5efb-a534-37b57f7f9455",
+    "indicator--19a79818-577c-5411-8886-c0a9e4aeb3f2",
+    "relationship--0be54668-1450-5c6c-b8e1-b097c757169d"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
+    }
+   ]
+  },
+  {
    "type": "indicator",
    "spec_version": "2.1",
    "id": "indicator--6ede1a54-b799-5673-a2e1-3c34580ad06c",
@@ -7155,6 +8630,33 @@
     {
      "source_name": "Google Threat Intelligence Group (Mandiant)",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--ef79f704-989a-5f97-ba0c-9e3cd9efc839",
+   "created": "2026-11-13T20:57:13.000Z",
+   "modified": "2026-11-13T20:57:13.000Z",
+   "name": "ARTEX and beyond: AI-enabled penetration testing platforms",
+   "published": "2026-11-13T20:57:13.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Cisco Talos rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: leverandørkjede og it-tjenester, sky og identitet, telekom-kjerne.",
+   "labels": [
+    "prioritet:middels",
+    "land:china"
+   ],
+   "object_refs": [
+    "intrusion-set--5d42b1ff-24bc-5618-bda9-06dca11cfab6"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Cisco Talos",
+     "url": "https://blog.talosintelligence.com/artex-and-beyond/"
     }
    ]
   },
