@@ -1,0 +1,97 @@
+{
+ "id": "14febf13ae1e",
+ "url": "https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future",
+ "title": "How to Build a Threat Actor Profile for Your Organization",
+ "source_id": "recorded-future",
+ "source_name": "Recorded Future Insikt Group",
+ "source_kind": "vendor",
+ "source_tier": 2,
+ "published": "2026-12-16T00:00:00Z",
+ "first_seen": "2026-12-16T11:49:55Z",
+ "feed_excerpt": "Learn how to build a threat actor profile for your organization, from data collection to tracking, attribution signals, and operational use cases.",
+ "attribution": {
+  "state_score": 7.5,
+  "countries": [
+   "russia"
+  ],
+  "primary_actors": [
+   {
+    "name": "APT28",
+    "country": "russia",
+    "sponsor": "GRU enhet 26165",
+    "telecom_focus": false,
+    "mentions": 4,
+    "in_title": false,
+    "source": "katalog",
+    "matched": [
+     "APT28",
+     "Fancy Bear",
+     "Forest Blizzard",
+     "BlueDelta"
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "name": "APT28",
+    "country": "russia",
+    "sponsor": "GRU enhet 26165",
+    "telecom_focus": false,
+    "mentions": 4,
+    "matched": [
+     "APT28",
+     "Fancy Bear",
+     "Forest Blizzard",
+     "BlueDelta"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 4,
+  "categories": {
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 2.8,
+    "keywords": [
+     "edge devices"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 11317,
+  "template_lines_removed": 0
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "russia",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "APT28"
+  ],
+  "executive_summary": "Recorded Future Insikt Group rapporterer aktivitet knyttet til Russland: APT28 (Russland, GRU enhet 26165). Relevansområder for oss: nettverksutstyr og edge.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "lav",
+ "priority_score": 20
+}

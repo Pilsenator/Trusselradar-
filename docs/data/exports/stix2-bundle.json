@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--7cdd465a-9956-5b48-956b-e36fc47bd993",
+ "id": "bundle--76f0d45f-a43a-5579-8521-a0459d9fc470",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,48 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "name": "APT28",
+   "aliases": [
+    "BlueDelta",
+    "Fancy Bear",
+    "Forest Blizzard"
+   ],
+   "description": "Attribuert til russia (GRU enhet 26165).",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--d2dadf69-f66d-5ef7-9035-d5edae454ad5",
+   "created": "2026-12-16T00:00:00.000Z",
+   "modified": "2026-12-16T00:00:00.000Z",
+   "name": "How to Build a Threat Actor Profile for Your Organization",
+   "published": "2026-12-16T00:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Recorded Future Insikt Group rapporterer aktivitet knyttet til Russland: APT28 (Russland, GRU enhet 26165). Relevansområder for oss: nettverksutstyr og edge.",
+   "labels": [
+    "prioritet:lav",
+    "land:russia"
+   ],
+   "object_refs": [
+    "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Recorded Future Insikt Group",
+     "url": "https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future"
+    }
+   ]
   },
   {
    "type": "intrusion-set",
@@ -4144,19 +4186,6 @@
    ]
   },
   {
-   "type": "intrusion-set",
-   "spec_version": "2.1",
-   "id": "intrusion-set--755c9e68-5478-5072-8c4f-4971d3e97577",
-   "created": "2026-12-09T14:00:31.000Z",
-   "modified": "2026-12-09T14:00:31.000Z",
-   "name": "APT28",
-   "aliases": [
-    "UAC0063"
-   ],
-   "description": "Attribuert til russia (GRU enhet 26165).",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-  },
-  {
    "type": "indicator",
    "spec_version": "2.1",
    "id": "indicator--a11fe679-495d-56d7-a3bf-731b06d84890",
@@ -4635,6 +4664,33 @@
     {
      "source_name": "Check Point Research",
      "url": "https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--65562c91-71d9-5285-a376-1f1036a030ce",
+   "created": "2026-12-09T06:00:00.000Z",
+   "modified": "2026-12-09T06:00:00.000Z",
+   "name": "The Rise of ARTEX: How Security Leaders Must Respond",
+   "published": "2026-12-09T06:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, nettverksutstyr og edge.",
+   "labels": [
+    "prioritet:middels",
+    "land:china"
+   ],
+   "object_refs": [
+    "intrusion-set--5d42b1ff-24bc-5618-bda9-06dca11cfab6"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "CrowdStrike Blog",
+     "url": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/"
     }
    ]
   },

@@ -2,7 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-15T23:22:47Z</updated>
+<updated>2026-12-16T11:49:56Z</updated>
+<entry>
+<title>[LAV] How to Build a Threat Actor Profile for Your Organization</title>
+<id>urn:trusselradar:item:14febf13ae1e</id>
+<link href="https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future"/>
+<link rel="related" href="https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future"/>
+<updated>2026-12-16T00:00:00Z</updated>
+<author><name>Recorded Future Insikt Group</name></author>
+<summary>Recorded Future Insikt Group rapporterer aktivitet knyttet til Russland: APT28 (Russland, GRU enhet 26165). Relevansområder for oss: nettverksutstyr og edge. Aktører: APT28</summary>
+</entry>
 <entry>
 <title>[HØY] ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal</title>
 <id>urn:trusselradar:item:374d4439d3e6</id>
@@ -56,6 +65,15 @@
 <updated>2026-12-09T14:00:31Z</updated>
 <author><name>Check Point Research</name></author>
 <summary>Check Point Research rapporterer aktivitet knyttet til Russland: APT28 (Russland, GRU enhet 26165). Relevansområder for oss: nettverksutstyr og edge, sky og identitet, aktiv utnyttelse. Det er trukket ut 8 nettverksindikatorer og 5 filhasher. Aktører: APT28</summary>
+</entry>
+<entry>
+<title>[MIDDELS] The Rise of ARTEX: How Security Leaders Must Respond</title>
+<id>urn:trusselradar:item:15343638158a</id>
+<link href="https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/"/>
+<link rel="related" href="https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/"/>
+<updated>2026-12-09T06:00:00Z</updated>
+<author><name>CrowdStrike Blog</name></author>
+<summary>CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, nettverksutstyr og edge. Aktører: VAPOR PANDA</summary>
 </entry>
 <entry>
 <title>[LAV] AI-Enabled Cybercrime: The Race to Autonomy</title>
