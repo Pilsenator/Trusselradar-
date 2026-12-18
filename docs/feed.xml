@@ -2,7 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-18T12:57:21Z</updated>
+<updated>2026-12-18T19:51:10Z</updated>
+<entry>
+<title>[LAV] Polish energy giants report cyberattacks, warn of service disruptions, possible data theft</title>
+<id>urn:trusselradar:item:cd999295a3b5</id>
+<link href="https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"/>
+<link rel="related" href="https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"/>
+<updated>2026-12-18T15:21:00Z</updated>
+<author><name>The Record</name></author>
+<summary>The Record omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: norden og europa, aktiv utnyttelse.</summary>
+</entry>
 <entry>
 <title>[LAV] How to Build a Threat Actor Profile for Your Organization</title>
 <id>urn:trusselradar:item:14febf13ae1e</id>

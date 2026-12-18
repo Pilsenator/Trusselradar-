@@ -1,0 +1,74 @@
+{
+ "id": "cd999295a3b5",
+ "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+ "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+ "source_id": "the-record",
+ "source_name": "The Record",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-18T15:21:00Z",
+ "first_seen": "2026-12-18T19:51:09Z",
+ "feed_excerpt": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+ "attribution": {
+  "state_score": 6.0,
+  "countries": [
+   "russia"
+  ],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "Center 16",
+   "FSB"
+  ]
+ },
+ "relevance": {
+  "score": 11,
+  "categories": {
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 2.0,
+    "keywords": [
+     "destructive"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 6.0,
+    "keywords": [
+     "Norway",
+     "Europe",
+     "European"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 5204,
+  "template_lines_removed": 1
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "russia",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "The Record omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: norden og europa, aktiv utnyttelse.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "lav",
+ "priority_score": 18
+}
