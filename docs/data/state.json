@@ -4884,7 +4884,7 @@
   },
   "https://nsm.no/rss/nyheter-fra-nsm/": {
    "etag": null,
-   "last_modified": null
+   "last_modified": "Sun, 20 Dec 2026 05:14:07 GMT"
   },
   "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/": {
    "etag": null,
@@ -4923,8 +4923,8 @@
    "last_modified": "Fri, 18 Dec 2026 19:06:59 GMT"
   },
   "https://www.proofpoint.com/us/threat-insight-blog.xml": {
-   "etag": "\"1797723008\"",
-   "last_modified": "Sat, 19 Dec 2026 23:30:08 GMT"
+   "etag": "\"1797743652\"",
+   "last_modified": "Sun, 20 Dec 2026 05:14:12 GMT"
   },
   "https://www.sekoia.com/blog/rss.xml": {
    "etag": null,
@@ -4961,16 +4961,16 @@
  },
  "sources": {
   "cisa": {
-   "last_checked": "2026-12-19T23:54:46Z",
+   "last_checked": "2026-12-20T05:12:38Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-19T23:54:46Z"
+   "last_ok": "2026-12-20T05:12:38Z"
   },
   "ncsc-uk": {
-   "last_checked": "2026-12-19T23:54:46Z",
+   "last_checked": "2026-12-20T05:12:38Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-19T23:54:46Z",
+   "last_ok": "2026-12-20T05:12:38Z",
    "extraction": {
     "checked": "2026-12-17T10:00:54Z",
     "articles": 2,
@@ -4978,10 +4978,10 @@
    }
   },
   "cert-fr": {
-   "last_checked": "2026-12-19T23:54:47Z",
+   "last_checked": "2026-12-20T05:12:38Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-19T23:54:47Z",
+   "last_ok": "2026-12-20T05:12:38Z",
    "extraction": {
     "checked": "2026-12-16T21:13:33Z",
     "articles": 1,
@@ -4989,17 +4989,16 @@
    }
   },
   "cert-eu": {
-   "last_checked": "2026-12-19T23:54:58Z",
-   "entries": 0,
-   "ok": false,
-   "last_ok": "2026-12-19T15:04:25Z",
-   "last_error": "feed: 502 Server Error: Bad Gateway for url: https://cert.europa.eu/publications/threat-intelligence-rss"
+   "last_checked": "2026-12-20T05:12:39Z",
+   "entries": 10,
+   "ok": true,
+   "last_ok": "2026-12-20T05:12:39Z"
   },
   "cccs": {
-   "last_checked": "2026-12-19T23:54:58Z",
+   "last_checked": "2026-12-20T05:12:39Z",
    "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-19T23:54:58Z",
+   "last_ok": "2026-12-20T05:12:39Z",
    "extraction": {
     "checked": "2026-12-18T19:51:09Z",
     "articles": 6,
@@ -5008,16 +5007,16 @@
    "extraction_warning": "4 av 6 artikler ga for lite tekst etter fjerning av sidemal. Tekstuttrekket for kilden må sjekkes."
   },
   "asd-acsc": {
-   "last_checked": "2026-12-19T23:56:26Z",
+   "last_checked": "2026-12-20T05:14:07Z",
    "entries": 0,
    "last_error": "feed: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
    "ok": false
   },
   "nsm": {
-   "last_checked": "2026-12-19T23:56:27Z",
+   "last_checked": "2026-12-20T05:14:07Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:27Z",
+   "last_ok": "2026-12-20T05:14:07Z",
    "extraction": {
     "checked": "2026-12-18T19:51:09Z",
     "articles": 1,
@@ -5025,10 +5024,10 @@
    }
   },
   "google-gtig": {
-   "last_checked": "2026-12-19T23:56:29Z",
+   "last_checked": "2026-12-20T05:14:09Z",
    "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:29Z"
+   "last_ok": "2026-12-20T05:14:09Z"
   },
   "google-tag": {
    "last_checked": "2026-12-11T11:50:11Z",
@@ -5037,10 +5036,10 @@
    "ok": false
   },
   "microsoft": {
-   "last_checked": "2026-12-19T23:56:29Z",
+   "last_checked": "2026-12-20T05:14:09Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:29Z",
+   "last_ok": "2026-12-20T05:14:09Z",
    "extraction": {
     "checked": "2026-12-16T21:13:33Z",
     "articles": 4,
@@ -5048,10 +5047,10 @@
    }
   },
   "talos": {
-   "last_checked": "2026-12-19T23:56:30Z",
+   "last_checked": "2026-12-20T05:14:09Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:30Z",
+   "last_ok": "2026-12-20T05:14:09Z",
    "extraction": {
     "checked": "2026-12-17T22:13:42Z",
     "articles": 1,
@@ -5059,10 +5058,10 @@
    }
   },
   "unit42": {
-   "last_checked": "2026-12-19T23:56:30Z",
+   "last_checked": "2026-12-20T05:14:09Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:30Z",
+   "last_ok": "2026-12-20T05:14:09Z",
    "extraction": {
     "checked": "2026-12-18T19:51:09Z",
     "articles": 1,
@@ -5070,22 +5069,22 @@
    }
   },
   "eset": {
-   "last_checked": "2026-12-19T23:56:30Z",
+   "last_checked": "2026-12-20T05:14:10Z",
    "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:30Z"
+   "last_ok": "2026-12-20T05:14:10Z"
   },
   "lumen-bll": {
-   "last_checked": "2026-12-19T23:56:30Z",
+   "last_checked": "2026-12-20T05:14:10Z",
    "entries": 1,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:30Z"
+   "last_ok": "2026-12-20T05:14:10Z"
   },
   "crowdstrike": {
-   "last_checked": "2026-12-19T23:56:30Z",
+   "last_checked": "2026-12-20T05:14:10Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:30Z",
+   "last_ok": "2026-12-20T05:14:10Z",
    "extraction": {
     "checked": "2026-12-19T00:38:03Z",
     "articles": 1,
@@ -5093,10 +5092,10 @@
    }
   },
   "recorded-future": {
-   "last_checked": "2026-12-19T23:56:30Z",
+   "last_checked": "2026-12-20T05:14:10Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:30Z",
+   "last_ok": "2026-12-20T05:14:10Z",
    "extraction": {
     "checked": "2026-12-17T17:57:39Z",
     "articles": 1,
@@ -5104,22 +5103,22 @@
    }
   },
   "sentinellabs": {
-   "last_checked": "2026-12-19T23:56:30Z",
+   "last_checked": "2026-12-20T05:14:10Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:30Z"
+   "last_ok": "2026-12-20T05:14:10Z"
   },
   "checkpoint": {
-   "last_checked": "2026-12-19T23:56:31Z",
+   "last_checked": "2026-12-20T05:14:10Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:31Z"
+   "last_ok": "2026-12-20T05:14:10Z"
   },
   "securelist": {
-   "last_checked": "2026-12-19T23:56:31Z",
+   "last_checked": "2026-12-20T05:14:11Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:31Z",
+   "last_ok": "2026-12-20T05:14:11Z",
    "extraction": {
     "checked": "2026-12-18T12:57:21Z",
     "articles": 1,
@@ -5127,10 +5126,10 @@
    }
   },
   "symantec": {
-   "last_checked": "2026-12-19T23:56:31Z",
+   "last_checked": "2026-12-20T05:14:11Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:31Z",
+   "last_ok": "2026-12-20T05:14:11Z",
    "extraction": {
     "checked": "2026-12-17T17:57:39Z",
     "articles": 1,
@@ -5138,16 +5137,16 @@
    }
   },
   "volexity": {
-   "last_checked": "2026-12-19T23:56:32Z",
+   "last_checked": "2026-12-20T05:14:12Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:32Z"
+   "last_ok": "2026-12-20T05:14:12Z"
   },
   "proofpoint": {
-   "last_checked": "2026-12-19T23:56:32Z",
+   "last_checked": "2026-12-20T05:14:13Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:32Z",
+   "last_ok": "2026-12-20T05:14:13Z",
    "extraction": {
     "checked": "2026-12-16T11:49:56Z",
     "articles": 1,
@@ -5155,10 +5154,10 @@
    }
   },
   "sekoia": {
-   "last_checked": "2026-12-19T23:56:33Z",
-   "entries": 100,
+   "last_checked": "2026-12-20T05:14:13Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:33Z",
+   "last_ok": "2026-12-20T05:14:13Z",
    "extraction": {
     "checked": "2026-12-18T19:51:09Z",
     "articles": 1,
@@ -5166,16 +5165,16 @@
    }
   },
   "trendmicro": {
-   "last_checked": "2026-12-19T23:56:33Z",
+   "last_checked": "2026-12-20T05:14:13Z",
    "entries": 12,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:33Z"
+   "last_ok": "2026-12-20T05:14:13Z"
   },
   "fortiguard": {
-   "last_checked": "2026-12-19T23:56:33Z",
+   "last_checked": "2026-12-20T05:14:14Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:33Z",
+   "last_ok": "2026-12-20T05:14:14Z",
    "extraction": {
     "checked": "2026-12-17T17:57:39Z",
     "articles": 4,
@@ -5183,10 +5182,10 @@
    }
   },
   "elastic": {
-   "last_checked": "2026-12-19T23:56:37Z",
+   "last_checked": "2026-12-20T05:14:16Z",
    "entries": 334,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:37Z",
+   "last_ok": "2026-12-20T05:14:16Z",
    "extraction": {
     "checked": "2026-12-18T19:51:09Z",
     "articles": 1,
@@ -5194,10 +5193,10 @@
    }
   },
   "the-record": {
-   "last_checked": "2026-12-19T23:56:37Z",
+   "last_checked": "2026-12-20T05:14:17Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-19T23:56:37Z",
+   "last_ok": "2026-12-20T05:14:17Z",
    "extraction": {
     "checked": "2026-12-18T19:51:09Z",
     "articles": 4,
