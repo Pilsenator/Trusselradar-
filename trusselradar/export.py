@@ -39,6 +39,7 @@ def _compact(item: dict) -> dict:
         "tracks": item.get("tracks", ["statlig"]),
         "weak_attribution": bool(item.get("weak_attribution")),
         "norway": _norway_compact(item.get("norway")),
+        "also_reported": len(item.get("also_reported", [])),
         "priority": item["priority"],
         "priority_score": item["priority_score"],
         "relevance_score": item["relevance"]["score"],
@@ -58,6 +59,7 @@ def _norway_compact(n: dict | None) -> dict | None:
         "claimed": bool(n.get("claimed")), "groups": n.get("groups", []), "methods": n.get("methods", []),
         "vectors": n.get("vectors", []), "sectors": n.get("sectors", []),
         "victim": (n.get("victim") or {}).get("name"),
+        "kind": n.get("kind", "hendelse"),
     }
 
 
@@ -78,7 +80,7 @@ def weekly_stats(items: list[dict], weeks: int = 26) -> dict:
         "total": 0, "tracks": Counter(), "priority": Counter(), "countries": Counter(), "actors": Counter(),
         "sources": Counter(), "iocs_network": 0, "iocs_hashes": 0, "cves": Counter(),
         "no_actor_types": Counter(), "no_methods": Counter(), "no_vectors": Counter(), "no_sectors": Counter(),
-        "no_groups": Counter(), "no_claimed": 0, "item_ids": [],
+        "no_groups": Counter(), "no_claimed": 0, "no_incidents": 0, "no_context": 0, "item_ids": [],
     })
     for it in items:
         wk = iso_week(it.get("published") or it.get("first_seen"))
@@ -102,7 +104,11 @@ def weekly_stats(items: list[dict], weeks: int = 26) -> dict:
             if i["type"] == "cve":
                 b["cves"][i["value"]] += 1
         n = it.get("norway")
+        if n and n.get("kind") == "kontekst":
+            b["no_context"] += 1
+            n = None  # trends/advice/police actions are not counted as incidents
         if n:
+            b["no_incidents"] += 1
             b["no_actor_types"][n.get("actor_type_label") or "Ukjent"] += 1
             for m in n.get("methods", []):
                 b["no_methods"][m] += 1
@@ -120,7 +126,8 @@ def weekly_stats(items: list[dict], weeks: int = 26) -> dict:
         monday = datetime.fromisocalendar(int(y), int(w), 1).date()
         row = {"week": wk, "start": monday.isoformat(), "end": (monday + timedelta(days=6)).isoformat(),
                "total": b["total"], "iocs_network": b["iocs_network"], "iocs_hashes": b["iocs_hashes"],
-               "no_claimed": b["no_claimed"], "item_ids": b["item_ids"]}
+               "no_claimed": b["no_claimed"], "no_incidents": b["no_incidents"], "no_context": b["no_context"],
+               "item_ids": b["item_ids"]}
         for k in ("tracks", "priority", "countries", "no_actor_types", "no_methods", "no_vectors", "no_sectors"):
             row[k] = dict(b[k].most_common())
         for k, n_top in (("actors", 10), ("sources", 10), ("cves", 10), ("no_groups", 10)):

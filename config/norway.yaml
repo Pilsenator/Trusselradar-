@@ -101,6 +101,28 @@ foreign_terms:
   - østerriksk
   - sveitsisk
   - islandsk
+  # landnavn (angriperland som Russland og Kina står bevisst ikke her)
+  - Frankrike
+  - Sverige
+  - Danmark
+  - Finland
+  - Tyskland
+  - Storbritannia
+  - England
+  - USA
+  - Australia
+  - Nederland
+  - Italia
+  - Spania
+  - Polen
+  - Ukraina
+  - Tsjekkia
+  - Japan
+  - Canada
+  - Belgia
+  - Østerrike
+  - Sveits
+  - Island
 
 actor_types:
   statlig:
@@ -247,3 +269,68 @@ ransomware_live_activity:
   Media: Media
   Agriculture: Primærnæring
   Real Estate: Eiendom
+
+# Hendelse eller kontekst? En hendelse har et konkret offer som er angrepet. Kontekst er trender,
+# statistikk, råd, lovforslag og politiaksjoner. Kontekst tas med, men får lav prioritet og
+# telles separat i statistikken.
+incident_patterns:
+  - '\brammet\b'
+  - '\butsatt for\b'
+  - '\bangrepet\b'
+  - '\bangrep (?:mot|på)\b'
+  - '\bhacket\b'
+  - '\bdatainnbrudd (?:hos|i|mot)\b'
+  - '\blekk(?:et|asje fra)\b'
+  - '\bstanse[rt]\b'
+  - '\better (?:et )?(?:data|hacker|cyber)angrep\b'
+  - '\better (?:et )?datainnbrudd\b'
+  - '\b(?:er |var )?nede\b'
+  - '\bslått ut\b'
+  - '\bute av drift\b'
+  - '\betterforsker\b'
+  - '\b(?:tar|tok|tatt) på seg\b'
+  - '\bhevder (?:å|angrep)\b'
+  - '\bvarslet etter\b'
+  - '\bberørt\b'
+  - '\bkryptert\b'
+  - '\btruer\b'
+  - '\bstjålet\b'
+  - '\bhit by\b'
+  - '\battacked\b'
+  - '\bbreach (?:at|of)\b'
+  - '\bhacked\b'
+  - '\bclaims? (?:attack|responsibility)\b'
+  - '\bcompromised\b'
+  - '\bdisrupt(?:ed|s|ion)\b'
+  - '\bexploited\b'
+context_patterns:
+  - '\bveiledning'
+  - '\bråd\b'
+  - '\btips\b'
+  - '\bslik\b'
+  - '\blov(?:forslag|en)?\b'
+  - '\bulovlig\b'
+  - '\brapport\b'
+  - '\bstatistikk'
+  - '\btidobling\b'
+  - '\bøkning\b'
+  - '\beksplosjon i\b'
+  - '\b\d+ varsler\b'
+  - '\bkonferanse'
+  - '\bkurs\b'
+  - '\bKI-verktøy'
+  - 'aksjon mot\b'
+  - '\bpågrepet\b'
+  - '\barrestert\b'
+  - '\bdømt\b'
+  - '\bsiktet\b'
+  - '\btakedown\b'
+  - '\barrested\b'
+  - '\bsentenced\b'
+# Benektelser: «ingenting som tyder på dataangrep» er ikke et angrep.
+negation_patterns:
+  - '\bingen(?:ting)? (?:som )?tyder på (?:et )?(?:data|cyber|hacker)angrep'
+  - '\bikke (?:et |snakk om (?:et )?)?(?:data|cyber|hacker)angrep'
+  - '\bingen tegn (?:til|på) (?:data|cyber|hacker)angrep'
+  - '\bnot (?:a |the result of a )?cyber ?attack'
+  - '\bno (?:indication|evidence) of (?:a )?cyber ?attack'

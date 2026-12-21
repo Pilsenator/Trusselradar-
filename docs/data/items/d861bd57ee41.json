@@ -52,7 +52,8 @@
     "dataangrep"
    ],
    "norway_terms": []
-  }
+  },
+  "kind": "kontekst"
  },
  "ioc_counts": {},
  "summary": {
@@ -73,6 +74,6 @@
   "benign_iocs": [],
   "generated_by": "regelbasert"
  },
- "priority": "kritisk",
- "priority_score": 74
+ "priority": "lav",
+ "priority_score": 20
 }

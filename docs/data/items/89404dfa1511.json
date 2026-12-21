@@ -62,7 +62,8 @@
    "norway_terms": [
     "norske"
    ]
-  }
+  },
+  "kind": "hendelse"
  },
  "ioc_counts": {},
  "summary": {
@@ -87,5 +88,13 @@
  "priority_score": 51,
  "quality_warnings": [
   "Artikkelteksten kunne ikke hentes ut (0 tegn etter fjerning av sidemal). Relevans, IOC-er og prioritet bygger bare på tittel og feed-utdrag. Les primærkilden."
+ ],
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "PST etterforsker hackerangrep mot norske kjøleanlegg",
+   "url": "https://www.adressa.no/nyheter/innenriks/i/r8gBG0/pst-etterforsker-hackerangrep-mot-norske-kjoeleanlegg",
+   "published": "2026-12-11T15:59:00Z"
+  }
  ]
 }

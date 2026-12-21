@@ -59,7 +59,8 @@
    "norway_terms": [
     "norske"
    ]
-  }
+  },
+  "kind": "kontekst"
  },
  "ioc_counts": {},
  "summary": {
@@ -81,6 +82,6 @@
   "benign_iocs": [],
   "generated_by": "regelbasert"
  },
- "priority": "høy",
- "priority_score": 58
+ "priority": "lav",
+ "priority_score": 20
 }

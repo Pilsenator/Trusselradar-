@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:45:11Z",
+ "generated_at": "2026-12-21T07:49:20Z",
  "weeks": [
   {
    "week": "2026-W52",
@@ -9,6 +9,8 @@
    "iocs_network": 0,
    "iocs_hashes": 0,
    "no_claimed": 0,
+   "no_incidents": 1,
+   "no_context": 0,
    "item_ids": [
     "0777e6b5a514"
    ],
@@ -43,84 +45,72 @@
    "week": "2026-W51",
    "start": "2026-12-14",
    "end": "2026-12-20",
-   "total": 30,
+   "total": 21,
    "iocs_network": 0,
    "iocs_hashes": 0,
    "no_claimed": 1,
+   "no_incidents": 10,
+   "no_context": 9,
    "item_ids": [
-    "d527de2bfdb8",
-    "a87557f2c8bd",
     "d861bd57ee41",
     "097b47b6f7c3",
     "b68dce9c5076",
-    "5e78f8ef0fa1",
     "cd999295a3b5",
     "ae07e2a1a707",
     "05197bf3e5e2",
     "8910d0f54363",
     "4a69a8a7254c",
     "fb46a610db00",
-    "7164f6c59170",
-    "ffde97abcfec",
     "5f5b19fa78cb",
-    "cd6b11cdaf68",
     "b1cb583d4853",
     "14febf13ae1e",
     "791536ad0164",
-    "954929438bc5",
     "fd770f048014",
     "2d33488472bf",
     "dded7e68f7e8",
-    "a6405baf68d9",
     "63a65580adcf",
     "9a38da4089d8",
-    "a159519248e2",
     "3eb2d9029a0d",
     "b67f7c636e23",
     "624750889550"
    ],
    "tracks": {
-    "norge": 28,
-    "statlig": 6
+    "norge": 19,
+    "statlig": 5
    },
    "priority": {
-    "middels": 20,
-    "høy": 7,
-    "lav": 2,
-    "kritisk": 1
+    "lav": 11,
+    "middels": 9,
+    "høy": 1
    },
    "countries": {
-    "russia": 5,
+    "russia": 4,
     "china": 1
    },
    "no_actor_types": {
-    "Ukjent": 16,
-    "Kriminell": 11,
-    "Statlig/statsstøttet": 1
+    "Ukjent": 7,
+    "Kriminell": 3
    },
    "no_methods": {
-    "Datatyveri/lekkasje": 4,
-    "Løsepengevirus": 4,
+    "Datatyveri/lekkasje": 2,
     "Spionasje": 1,
     "Phishing/svindel-e-post": 1,
     "DDoS/tjenestenekt": 1
    },
    "no_vectors": {
-    "Ikke oppgitt": 20,
-    "Stjålne påloggingsdata": 6,
-    "Feilkonfigurasjon": 2,
-    "Leverandør/tredjepart": 2,
+    "Ikke oppgitt": 6,
+    "Stjålne påloggingsdata": 3,
     "VPN/brannmur/edge-enhet": 1,
     "Phishing/e-post": 1,
+    "Leverandør/tredjepart": 1,
     "Sosial manipulering": 1
    },
    "no_sectors": {
-    "Forsvar og justis": 5,
-    "Media": 4,
-    "Finans og forsikring": 2,
-    "Helse": 2,
-    "Utdanning og forskning": 2,
-    "Offentlig forvaltning": 2
+    "Media": 1,
+    "Utdanning og forskning": 1,
+    "Offentlig forvaltning": 1,
+    "Finans og forsikring": 1,
+    "Forsvar og justis": 1
    },
    "actors": [
     [
@@ -131,7 +121,7 @@
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
-     27
+     18
     ],
     [
      "The Record",
@@ -147,26 +137,22 @@
     ]
    ],
    "cves": [],
-   "no_groups": [
-    [
-     "Akira",
-     3
-    ]
-   ]
+   "no_groups": []
   },
   {
    "week": "2026-W50",
    "start": "2026-12-07",
    "end": "2026-12-13",
-   "total": 16,
+   "total": 15,
    "iocs_network": 58,
    "iocs_hashes": 67,
    "no_claimed": 2,
+   "no_incidents": 4,
+   "no_context": 1,
    "item_ids": [
     "8ed4bdbce36e",
     "89404dfa1511",
     "374d4439d3e6",
-    "a73cff8c94da",
     "b0150ee01dbc",
     "d0118d5f645d",
     "d967a6322b9c",
@@ -182,12 +168,12 @@
    ],
    "tracks": {
     "statlig": 10,
-    "norge": 6
+    "norge": 5
    },
    "priority": {
-    "middels": 7,
-    "høy": 6,
-    "lav": 2,
+    "middels": 6,
+    "høy": 5,
+    "lav": 3,
     "kritisk": 1
    },
    "countries": {
@@ -195,20 +181,18 @@
     "russia": 4
    },
    "no_actor_types": {
-    "Ukjent": 4,
+    "Ukjent": 2,
     "Kriminell": 2
    },
    "no_methods": {
     "Datatyveri/lekkasje": 2,
-    "Løsepengevirus": 2,
-    "Sabotasje/destruktivt": 1,
-    "Spionasje": 1
+    "Løsepengevirus": 2
    },
    "no_vectors": {
-    "Ikke oppgitt": 6
+    "Ikke oppgitt": 4
    },
    "no_sectors": {
-    "Forsvar og justis": 2,
+    "Forsvar og justis": 1,
     "Telekom og IT": 1,
     "Industri og produksjon": 1
    },
@@ -241,7 +225,7 @@
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
-     3
+     2
     ],
     [
      "ransomware.live – norske ofre",
@@ -341,6 +325,8 @@
    "iocs_network": 10,
    "iocs_hashes": 16,
    "no_claimed": 0,
+   "no_incidents": 1,
+   "no_context": 3,
    "item_ids": [
     "1e59d121d9ab",
     "932f25f8f1dd",
@@ -354,29 +340,22 @@
     "statlig": 2
    },
    "priority": {
-    "middels": 2,
-    "høy": 2,
-    "lav": 1,
+    "lav": 4,
+    "høy": 1,
     "kritisk": 1
    },
    "countries": {
     "china": 2
    },
    "no_actor_types": {
-    "Kriminell": 3,
-    "Ukjent": 1
+    "Kriminell": 1
    },
-   "no_methods": {
-    "Spionasje": 1
-   },
+   "no_methods": {},
    "no_vectors": {
-    "Ikke oppgitt": 4
+    "Ikke oppgitt": 1
    },
    "no_sectors": {
-    "Energi og kraft": 2,
-    "Industri og produksjon": 1,
-    "Media": 1,
-    "Forsvar og justis": 1
+    "Energi og kraft": 1
    },
    "actors": [
     [
@@ -426,6 +405,8 @@
    "iocs_network": 1,
    "iocs_hashes": 0,
    "no_claimed": 1,
+   "no_incidents": 3,
+   "no_context": 0,
    "item_ids": [
     "fc1fe5cb80de",
     "9f6e93414342",
@@ -491,6 +472,8 @@
    "iocs_network": 73,
    "iocs_hashes": 11,
    "no_claimed": 1,
+   "no_incidents": 1,
+   "no_context": 2,
    "item_ids": [
     "d7b58bd80369",
     "e2f7c720bda8",
@@ -507,27 +490,25 @@
    },
    "priority": {
     "høy": 4,
-    "middels": 3,
-    "kritisk": 1
+    "lav": 2,
+    "kritisk": 1,
+    "middels": 1
    },
    "countries": {
     "china": 4,
     "russia": 1
    },
    "no_actor_types": {
-    "Ukjent": 2,
     "Kriminell": 1
    },
    "no_methods": {
-    "DDoS/tjenestenekt": 1,
     "Datatyveri/lekkasje": 1,
     "Løsepengevirus": 1
    },
    "no_vectors": {
-    "Ikke oppgitt": 3
+    "Ikke oppgitt": 1
    },
    "no_sectors": {
-    "Offentlig forvaltning": 1,
     "Telekom og IT": 1
    },
    "actors": [
@@ -623,6 +604,8 @@
    "iocs_network": 69,
    "iocs_hashes": 0,
    "no_claimed": 0,
+   "no_incidents": 0,
+   "no_context": 0,
    "item_ids": [
     "3c3eab5ceb3d",
     "a731319ae302"
@@ -678,6 +661,8 @@
    "iocs_network": 52,
    "iocs_hashes": 18,
    "no_claimed": 0,
+   "no_incidents": 0,
+   "no_context": 0,
    "item_ids": [
     "db830ff79d37",
     "0a281e08dc87",
@@ -783,6 +768,8 @@
    "iocs_network": 14,
    "iocs_hashes": 0,
    "no_claimed": 0,
+   "no_incidents": 0,
+   "no_context": 0,
    "item_ids": [
     "4400201e3866"
    ],

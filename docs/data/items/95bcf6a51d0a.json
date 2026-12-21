@@ -54,7 +54,8 @@
    "norway_terms": [
     "kommune"
    ]
-  }
+  },
+  "kind": "hendelse"
  },
  "ioc_counts": {},
  "summary": {

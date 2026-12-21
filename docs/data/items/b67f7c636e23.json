@@ -60,7 +60,8 @@
     "hackergruppe"
    ],
    "norway_terms": []
-  }
+  },
+  "kind": "kontekst"
  },
  "ioc_counts": {},
  "summary": {
@@ -80,6 +81,6 @@
   "generated_by": "regelbasert"
  },
  "weak_attribution": true,
- "priority": "høy",
- "priority_score": 54
+ "priority": "lav",
+ "priority_score": 20
 }

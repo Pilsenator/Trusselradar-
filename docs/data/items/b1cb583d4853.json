@@ -55,7 +55,8 @@
     "Norge",
     "kommune"
    ]
-  }
+  },
+  "kind": "hendelse"
  },
  "ioc_counts": {},
  "summary": {
@@ -77,5 +78,19 @@
   "generated_by": "regelbasert"
  },
  "priority": "middels",
- "priority_score": 50
+ "priority_score": 50,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Norgesgruppen stanser gavekortsalg etter datainnbrudd",
+   "url": "https://www.msn.com/nb-no/nyheter/norge/norgesgruppen-stanser-gavekortsalg-etter-datainnbrudd/ar-AA2jH55c",
+   "published": "2026-12-16T06:34:07Z"
+  },
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Stanser salg av gavekort etter datainnbrudd",
+   "url": "https://www.banett.no/nyheter/n/Wmqg3a/stanser-salg-av-gavekort-etter-datainnbrudd",
+   "published": "2026-12-16T08:46:00Z"
+  }
+ ]
 }

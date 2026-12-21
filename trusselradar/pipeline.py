@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 from . import boilerplate
 from . import fetch as F
 from .classify import attribute, build_matcher, countries_for, priority, qualifies, relevance, select_primary_actors
-from .norway import build_norway_matcher, classify_incident, in_scope, sector_from_activity
+from .norway import build_norway_matcher, classify_incident, in_scope, incident_kind, sector_from_activity
 from .config import Config, Source
 from .extract import extract_iocs, find_ioc_links, html_to_article, merge_iocs, registered_domain
 from .store import Store, now_iso, parse_iso
@@ -18,6 +18,8 @@ from .summarize import llm_available, llm_summary, rule_summary, safe_summary
 
 log = logging.getLogger(__name__)
 MAX_IOCS_PER_ITEM = 3000
+_JUNK_TITLE = re.compile(r"^\s*(?:for\s+)?\d+\s*(?:min|minutter|t|timer|sek|sekunder)\b|^\s*\d{1,2}[:.]\d{2}\s*$|"
+                         r"^\s*(?:oppdatert|siste nytt|nyhetsvarsel)\b", re.IGNORECASE)
 _EXPLOIT_RE = re.compile(r"zero[- ]day|0-day|actively exploited|exploited in the wild|in-the-wild exploitation", re.I)
 
 
@@ -137,7 +139,8 @@ class Pipeline:
         art_title, art_links, art_pub = fetched["title"], fetched["links"], fetched["published"]
         final_url = fetched["final_url"]
         # Listing pages often give generic anchor text ("Read more"); prefer the page title then
-        title = entry.title if len(entry.title or "") >= 15 else (art_title or entry.title or entry.url)
+        title = entry.title if len(entry.title or "") >= 15 and not _JUNK_TITLE.match(entry.title) \
+            else (art_title or entry.title or entry.url)
         title = title.strip()
         published = entry.published or F._iso(art_pub)  # noqa: SLF001
         pub_dt = parse_iso(published)
@@ -213,7 +216,16 @@ class Pipeline:
         if scope:
             incident = self._incident(entry, title, f"{text}\n{lead}", attr)
             incident["scope"] = scope
+            incident["kind"] = "hendelse" if entry.data is not None else incident_kind(self.nm, title, lead or text[:400])
             item["norway"] = incident
+            dup = None if force else self._find_duplicate(item)
+            if dup:
+                dup.setdefault("also_reported", []).append(
+                    {"source": src.name, "title": title, "url": entry.url, "published": published})
+                self.store.save_item(dup)
+                self.store.mark_seen(canon, "duplicate", id=dup["id"], title=title[:200], source=src.id)
+                log.info("  samme hendelse som %s: %s", dup["id"], title)
+                return None
         item["ioc_counts"] = dict(Counter(i["type"] for i in ioc_dicts))
 
         # Summary
@@ -293,6 +305,99 @@ class Pipeline:
         })
         return inc
 
+    def _find_duplicate(self, item: dict) -> dict | None:
+        """Same Norwegian incident reported by another outlet within 4 days → merge into the first item."""
+        mine = _title_tokens(item["title"])
+        my_dt = parse_iso(item.get("published")) or datetime.now(timezone.utc)
+        my_site = ((item["norway"].get("victim") or {}).get("website") or "").lower()
+        if not mine and not my_site:
+            return None
+        for other in self.store.iter_items():
+            if not other.get("norway") or other["id"] == item["id"]:
+                continue
+            o_dt = parse_iso(other.get("published")) or my_dt
+            if abs((o_dt - my_dt).days) > 4:
+                continue
+            o_site = ((other["norway"].get("victim") or {}).get("website") or "").lower()
+            if my_site and my_site == o_site:
+                return other
+            theirs = _title_tokens(other["title"])
+            shared = mine & theirs
+            if shared and len(shared) / min(len(mine), len(theirs)) >= 0.5 and (len(shared) >= 2 or min(len(mine), len(theirs)) <= 2):
+                return other
+        return None
+
+    def rebuild_norway(self) -> dict:
+        """Apply the current Norway rules to stored items, using title and feed excerpt only:
+        incident/context, negations, foreign incidents, junk titles and duplicates."""
+        from .norway import _any, _hits
+        stats = Counter()
+        items = sorted((i for i in self.store.iter_items() if i.get("norway")), key=lambda i: i.get("first_seen") or "")
+        kept: list[dict] = []
+        for it in items:
+            n = it["norway"]
+            src = self.cfg.source(it["source_id"])
+            lead = it.get("feed_excerpt") or ""
+            head = f"{it['title']}\n{lead}"
+            canon = F.canonical_url(it["url"])
+            if _JUNK_TITLE.match(it["title"]):  # title unusable: fetch and analyse again next run
+                self.store.delete_item(it["id"])
+                self.store.state["seen"].pop(canon, None)
+                stats["requeued_junk_title"] += 1
+                continue
+            foreign = src is not None and src.lang == "nb" and _hits(self.nm.foreign, it["title"]) and not _hits(self.nm.norway, head)
+            if foreign and "statlig" in it.get("tracks", []):  # foreign state incident: keep, but not as Norwegian
+                it["tracks"] = ["statlig"]
+                it.pop("norway", None)
+                it.pop("also_reported", None)
+                if it.get("summary", {}).get("generated_by") == "regelbasert":
+                    it["summary"] = rule_summary(it)
+                finalize_quality(it, self.matcher)
+                self.store.save_item(it)
+                stats["moved_to_state_only"] += 1
+                continue
+            if _any(self.nm.negation, head) or (foreign and it.get("tracks") == ["norge"]):
+                self.store.delete_item(it["id"])
+                self.store.mark_seen(canon, "excluded", title=it["title"][:200], source=it["source_id"])
+                stats["removed"] += 1
+                continue
+            if not n.get("victim"):
+                n["kind"] = incident_kind(self.nm, it["title"], lead)
+            else:
+                n["kind"] = "hendelse"
+            it["norway"] = n
+            dup = None
+            for other in kept:
+                self_tokens, o_tokens = _title_tokens(it["title"]), _title_tokens(other["title"])
+                shared = self_tokens & o_tokens
+                d1 = parse_iso(it.get("published")) or datetime.now(timezone.utc)
+                d2 = parse_iso(other.get("published")) or d1
+                if (abs((d1 - d2).days) <= 4 and shared and self_tokens and o_tokens
+                        and len(shared) / min(len(self_tokens), len(o_tokens)) >= 0.5
+                        and (len(shared) >= 2 or min(len(self_tokens), len(o_tokens)) <= 2)):
+                    dup = other
+                    break
+            if dup:
+                dup.setdefault("also_reported", []).append(
+                    {"source": it["source_name"], "title": it["title"], "url": it["url"], "published": it.get("published")})
+                self.store.save_item(dup)
+                self.store.delete_item(it["id"])
+                self.store.mark_seen(canon, "duplicate", id=dup["id"], title=it["title"][:200], source=it["source_id"])
+                stats["merged"] += 1
+                continue
+            if it.get("tracks") == ["norge"] or (n["kind"] == "kontekst" and it.get("weak_attribution")):
+                it["priority"], it["priority_score"] = norway_priority(self.cfg.settings, n, it["relevance"]["score"])
+            elif it.get("weak_attribution"):
+                it["priority"], it["priority_score"] = cap_priority(self.cfg.settings, it["priority"], it["priority_score"], "middels")
+            if it.get("summary", {}).get("generated_by") == "regelbasert":
+                it["summary"] = rule_summary(it)
+            finalize_quality(it, self.matcher)
+            self.store.save_item(it)
+            kept.append(it)
+            stats["kept"] += 1
+        self.store.save_state()
+        return dict(stats)
+
     def _template_leakage(self, source_id: str, url: str, iocs: list[dict]) -> set[tuple[str, str]]:
         """(value, context) pairs that also occur in another stored item from the same source.
         Identical surrounding text across different articles means page-template content."""
@@ -316,7 +421,10 @@ class Pipeline:
             st = self.store.state["sources"].setdefault(sid, {})
             total, thin = sum(c.values()), c.get("thin", 0)
             st["extraction"] = {"checked": now_iso(), "articles": total, "thin": thin}
-            if thin:
+            src = self.cfg.source(sid)
+            if thin and src is not None and src.kind == "news":
+                st.pop("extraction_warning", None)  # paywalls and short news items: expected, not a fault
+            elif thin:
                 st["extraction_warning"] = (f"{thin} av {total} artikler ga for lite tekst etter fjerning av sidemal. "
                                             "Tekstuttrekket for kilden må sjekkes.")
                 log.warning("%s: %s", sid, st["extraction_warning"])
@@ -439,7 +547,10 @@ CRITICAL_SECTORS = {"Telekom og IT", "Energi og kraft", "Forsvar og justis", "He
 
 
 def norway_priority(settings: dict, incident: dict, relevance_score: int) -> tuple[str, int]:
-    """Norwegian incidents: who is behind it, which sector is hit, and how damaging the method is."""
+    """Norwegian incidents: who is behind it, which sector is hit, and how damaging the method is.
+    Context items (trends, advice, police actions) are kept but always «lav»."""
+    if incident.get("kind") == "kontekst":
+        return "lav", min(30, int(20 + 0.1 * relevance_score))
     base = {"statlig": 62, "kriminell": 46, "hacktivist": 40, "ukjent": 38}.get(incident.get("actor_type"), 38)
     if set(incident.get("sectors", [])) & CRITICAL_SECTORS:
         base += 12
@@ -449,3 +560,17 @@ def norway_priority(settings: dict, incident: dict, relevance_score: int) -> tup
         base -= 6
     score = int(min(100, round(base + 0.15 * relevance_score)))
     return _level(settings, score), score
+
+
+_GENERIC_TITLE_WORDS = {
+    "dataan", "cybera", "hacker", "datain", "datale", "løsepe", "rammet", "utsatt", "etter", "norske", "norsk",
+    "norge", "nordme", "angrep", "angrepe", "hevder", "sier", "mener", "kommun", "svært", "alvorl", "advare",
+    "nytt", "flere", "over", "mot", "med", "for", "fra", "kunder", "varsle", "attack", "cybera", "norway",
+    "norweg", "hackers", "breach",
+}
+
+
+def _title_tokens(title: str) -> set[str]:
+    """Distinctive title words, truncated to 6 letters so «gavekort»/«gavekortsalg» match."""
+    words = re.findall(r"[a-zæøå0-9]{4,}", title.lower())
+    return {w[:6] for w in words if w[:6] not in _GENERIC_TITLE_WORDS}

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hashlib
+import warnings
 import html as htmllib
 import io
 import logging
@@ -144,7 +145,10 @@ def _fetch_one_feed(http: Http, src: Source, feed_url: str, state: dict) -> list
     resp.raise_for_status()
     parsed = feedparser.parse(resp.content)
     if parsed.bozo and not parsed.entries:
-        raise ValueError(f"ugyldig feed: {parsed.bozo_exception}")
+        lenient = _lenient_rss(resp.content)
+        if not lenient:
+            raise ValueError(f"ugyldig feed: {parsed.bozo_exception}")
+        parsed = feedparser.FeedParserDict(entries=lenient)
     state["http_cache"][feed_url] = {
         "etag": resp.headers.get("ETag"),
         "last_modified": resp.headers.get("Last-Modified"),
@@ -158,6 +162,30 @@ def _fetch_one_feed(http: Http, src: Source, feed_url: str, state: dict) -> list
         summary = BeautifulSoup(e.get("summary", "") or "", "lxml").get_text(" ", strip=True)
         title = htmllib.unescape(htmllib.unescape(e.get("title") or "")).strip()
         out.append(Entry(src.id, link, title, published, summary[:600]))
+    return out
+
+
+def _lenient_rss(content: bytes) -> list[dict]:
+    """Fallback for feeds that are not well-formed XML (e.g. a stray control character):
+    parse <item> elements with a forgiving HTML parser instead of failing the whole source."""
+    from bs4 import XMLParsedAsHTMLWarning
+
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", XMLParsedAsHTMLWarning)
+        soup = BeautifulSoup(content, "lxml")
+    out = []
+    for it in soup.find_all("item"):
+        def txt(tag):
+            el = it.find(tag)
+            return el.get_text(" ", strip=True) if el else ""
+        link = txt("link")
+        tag = it.find("link")
+        if not link and tag is not None and isinstance(tag.next_sibling, str):
+            link = tag.next_sibling.strip()  # the HTML parser treats <link> as a void element
+        if not link:
+            guid = txt("guid")
+            link = guid if guid.startswith("http") else ""
+        out.append({"title": txt("title"), "link": link, "published": txt("pubdate"), "summary": txt("description")})
     return out
 
 

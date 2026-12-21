@@ -61,7 +61,8 @@
     "hackergruppe"
    ],
    "norway_terms": []
-  }
+  },
+  "kind": "kontekst"
  },
  "ioc_counts": {},
  "summary": {
@@ -81,9 +82,17 @@
   "generated_by": "regelbasert"
  },
  "weak_attribution": true,
- "priority": "høy",
- "priority_score": 54,
+ "priority": "lav",
+ "priority_score": 20,
  "quality_warnings": [
   "Artikkelteksten kunne ikke hentes ut (0 tegn etter fjerning av sidemal). Relevans, IOC-er og prioritet bygger bare på tittel og feed-utdrag. Les primærkilden."
+ ],
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Storaksjon mot russisk hackergruppe – knyttes til hundrevis av cyberangrep",
+   "url": "https://www.abcnyheter.no/nyheter/storaksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/1763273",
+   "published": "2026-12-14T07:13:00Z"
+  }
  ]
 }

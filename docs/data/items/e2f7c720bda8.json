@@ -52,7 +52,8 @@
     "dataangrep"
    ],
    "norway_terms": []
-  }
+  },
+  "kind": "kontekst"
  },
  "ioc_counts": {},
  "summary": {
@@ -73,8 +74,8 @@
   "benign_iocs": [],
   "generated_by": "regelbasert"
  },
- "priority": "middels",
- "priority_score": 50,
+ "priority": "lav",
+ "priority_score": 20,
  "quality_warnings": [
   "Artikkelteksten kunne ikke hentes ut (0 tegn etter fjerning av sidemal). Relevans, IOC-er og prioritet bygger bare på tittel og feed-utdrag. Les primærkilden."
  ]

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-21T07:45:11Z</updated>
+<updated>2026-12-21T07:49:20Z</updated>
 <entry>
 <title>[MIDDELS] Datalekkasje fra Ikea – nordmenn rammet</title>
 <id>urn:trusselradar:item:0777e6b5a514</id>
@@ -13,25 +13,7 @@
 <summary>Teknisk Ukeblad melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
-<title>[MIDDELS] Ikea utsatt for global datalekkasje – norske kunder rammet</title>
-<id>urn:trusselradar:item:d527de2bfdb8</id>
-<link href="https://www.msn.com/nb-no/okonomi/generelt/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/ar-AA2k1AOY"/>
-<link rel="related" href="https://www.msn.com/nb-no/okonomi/generelt/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/ar-AA2k1AOY"/>
-<updated>2026-12-20T21:46:30Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[MIDDELS] Ikea rammet av datalekkasje</title>
-<id>urn:trusselradar:item:a87557f2c8bd</id>
-<link href="https://www.nrk.no/nyheter/ikea-rammet-av-datalekkasje-1.18097865"/>
-<link rel="related" href="https://www.nrk.no/nyheter/ikea-rammet-av-datalekkasje-1.18097865"/>
-<updated>2026-12-20T16:00:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[KRITISK] Microsoft vil at bransjen tilbyr billigere KI-verktøy i kampen for å hindre dataangrep</title>
+<title>[LAV] Microsoft vil at bransjen tilbyr billigere KI-verktøy i kampen for å hindre dataangrep</title>
 <id>urn:trusselradar:item:d861bd57ee41</id>
 <link href="https://www.adressa.no/nyheter/innenriks/i/Lo1q31/microsoft-vil-at-bransjen-tilbyr-billigere-ki-verktoey-i-kampen-for-aa-hindre-dataangrep"/>
 <link rel="related" href="https://www.adressa.no/nyheter/innenriks/i/Lo1q31/microsoft-vil-at-bransjen-tilbyr-billigere-ki-verktoey-i-kampen-for-aa-hindre-dataangrep"/>
@@ -49,22 +31,13 @@
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
-<title>[HØY] Banker om dataangrep: Garanterer betaling i minst syv døgn</title>
+<title>[LAV] Banker om dataangrep: Garanterer betaling i minst syv døgn</title>
 <id>urn:trusselradar:item:b68dce9c5076</id>
 <link href="https://www.vg.no/nyheter/i/0v4WnA/banker-under-dataangrep-garanterer-betaling-i-minst-syv-doegn"/>
 <link rel="related" href="https://www.vg.no/nyheter/i/0v4WnA/banker-under-dataangrep-garanterer-betaling-i-minst-syv-doegn"/>
 <updated>2026-12-19T11:12:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen finans og forsikring, forsvar og justis. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata.</summary>
-</entry>
-<entry>
-<title>[MIDDELS] Flere hackerangrep mot dagligvarekjeder i Australia</title>
-<id>urn:trusselradar:item:5e78f8ef0fa1</id>
-<link href="https://www.adressa.no/nyheter/innenriks/i/ezP6X9/flere-hackerangrep-mot-dagligvarekjeder-i-australia"/>
-<link rel="related" href="https://www.adressa.no/nyheter/innenriks/i/ezP6X9/flere-hackerangrep-mot-dagligvarekjeder-i-australia"/>
-<updated>2026-12-18T18:29:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
 <title>[LAV] Polish energy giants report cyberattacks, warn of service disruptions, possible data theft</title>
@@ -94,7 +67,7 @@
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
-<title>[HØY] Valgte åpenhet om dataangrep:</title>
+<title>[MIDDELS] Valgte åpenhet om dataangrep:</title>
 <id>urn:trusselradar:item:8910d0f54363</id>
 <link href="https://www.aftenposten.no/brandstudio/feature/v/visma/ble-utsatt-for-dataangrep/"/>
 <link rel="related" href="https://www.aftenposten.no/brandstudio/feature/v/visma/ble-utsatt-for-dataangrep/"/>
@@ -103,7 +76,7 @@
 <summary>Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Saken gjelder også norske virksomheter (media); oppgitt inngangsvektor: vpn/brannmur/edge-enhet, stjålne påloggingsdata.</summary>
 </entry>
 <entry>
-<title>[HØY] CHAI gir sykehus nye veiledninger om KI-drevne cyberangrep</title>
+<title>[LAV] CHAI gir sykehus nye veiledninger om KI-drevne cyberangrep</title>
 <id>urn:trusselradar:item:4a69a8a7254c</id>
 <link href="https://www.unite.ai/no/chai-hospital-ai-cybersecurity-playbooks/"/>
 <link rel="related" href="https://www.unite.ai/no/chai-hospital-ai-cybersecurity-playbooks/"/>
@@ -121,24 +94,6 @@
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
-<title>[MIDDELS] For 21 min siden</title>
-<id>urn:trusselradar:item:7164f6c59170</id>
-<link href="https://samsungmagazine.eu/no/2026/12/16/ai-hackers-tetris/"/>
-<link rel="related" href="https://samsungmagazine.eu/no/2026/12/16/ai-hackers-tetris/"/>
-<updated>2026-12-16T12:41:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[MIDDELS] Stanser salg av gavekort etter datainnbrudd</title>
-<id>urn:trusselradar:item:ffde97abcfec</id>
-<link href="https://www.banett.no/nyheter/n/Wmqg3a/stanser-salg-av-gavekort-etter-datainnbrudd"/>
-<link rel="related" href="https://www.banett.no/nyheter/n/Wmqg3a/stanser-salg-av-gavekort-etter-datainnbrudd"/>
-<updated>2026-12-16T08:46:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: feilkonfigurasjon.</summary>
-</entry>
-<entry>
 <title>[MIDDELS] Datainnbrudd hos Forskningsrådet: 28.000 personer berørt</title>
 <id>urn:trusselradar:item:5f5b19fa78cb</id>
 <link href="https://www.aftenposten.no/norge/i/GPQryq/datainnbrudd-hos-forskningsraadet-28000-personer-beroert"/>
@@ -146,15 +101,6 @@
 <updated>2026-12-16T07:53:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje og phishing/svindel-e-post mot norsk virksomhet innen utdanning og forskning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: phishing/e-post, leverandør/tredjepart, sosial manipulering.</summary>
-</entry>
-<entry>
-<title>[MIDDELS] Norgesgruppen stanser gavekortsalg etter datainnbrudd</title>
-<id>urn:trusselradar:item:cd6b11cdaf68</id>
-<link href="https://www.msn.com/nb-no/nyheter/norge/norgesgruppen-stanser-gavekortsalg-etter-datainnbrudd/ar-AA2jH55c"/>
-<link rel="related" href="https://www.msn.com/nb-no/nyheter/norge/norgesgruppen-stanser-gavekortsalg-etter-datainnbrudd/ar-AA2jH55c"/>
-<updated>2026-12-16T06:34:07Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
 <title>[MIDDELS] E24: Har stanset salg av gavekort etter datainnbrudd</title>
@@ -184,16 +130,7 @@
 <summary>Teknisk Ukeblad melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
-<title>[MIDDELS] Utsatt for omfattende IT-problemer: – Ingenting som tyder på dataangrep</title>
-<id>urn:trusselradar:item:954929438bc5</id>
-<link href="https://www.an.no/sykehuset-setter-gul-beredskap-jobber-med-a-fa-oversikt/s/80-4-87740"/>
-<link rel="related" href="https://www.an.no/sykehuset-setter-gul-beredskap-jobber-med-a-fa-oversikt/s/80-4-87740"/>
-<updated>2026-12-15T07:13:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen helse, media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[MIDDELS] Eksplosjon i dataangrep mot Norge: Nesten 700 varsler på én måned</title>
+<title>[LAV] Eksplosjon i dataangrep mot Norge: Nesten 700 varsler på én måned</title>
 <id>urn:trusselradar:item:fd770f048014</id>
 <link href="https://itavisen.no/2026/12/15/ai-drevne-dataangrep-eksploderer-norge-datatilsynet/"/>
 <link rel="related" href="https://itavisen.no/2026/12/15/ai-drevne-dataangrep-eksploderer-norge-datatilsynet/"/>
@@ -202,7 +139,7 @@
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen media. Antatt aktørtype: kriminell (stikkord: utpressing, kriminelle). Inngangsvektor: stjålne påloggingsdata, leverandør/tredjepart.</summary>
 </entry>
 <entry>
-<title>[MIDDELS] Datatilsynet advarer: Tidobling i meldinger om dataangrep</title>
+<title>[LAV] Datatilsynet advarer: Tidobling i meldinger om dataangrep</title>
 <id>urn:trusselradar:item:2d33488472bf</id>
 <link href="https://www.tek.no/nyheter/nyhet/i/Lo11qJ/datatilsynet-advarer-tidobling-i-meldinger-om-dataangrep"/>
 <link rel="related" href="https://www.tek.no/nyheter/nyhet/i/Lo11qJ/datatilsynet-advarer-tidobling-i-meldinger-om-dataangrep"/>
@@ -211,7 +148,7 @@
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
-<title>[MIDDELS] Tidobling av dataangrep på noen måneder: 700 i november</title>
+<title>[LAV] Tidobling av dataangrep på noen måneder: 700 i november</title>
 <id>urn:trusselradar:item:dded7e68f7e8</id>
 <link href="https://www.nrk.no/artikkel/tidobling-av-dataangrep-pa-noen-maneder-700-i-november-1536017"/>
 <link rel="related" href="https://www.nrk.no/artikkel/tidobling-av-dataangrep-pa-noen-maneder-700-i-november-1536017"/>
@@ -220,16 +157,7 @@
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen media. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata, feilkonfigurasjon.</summary>
 </entry>
 <entry>
-<title>[MIDDELS] Anklager Russland for dataangrep mot energisektoren</title>
-<id>urn:trusselradar:item:a6405baf68d9</id>
-<link href="https://energiwatch.no/nyheter/politikk_marked/article19926271.ece"/>
-<link rel="related" href="https://energiwatch.no/nyheter/politikk_marked/article19926271.ece"/>
-<updated>2026-12-14T23:17:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[MIDDELS] Dataangrep mot kommunene: Vil ha penger, ikke råd</title>
+<title>[LAV] Dataangrep mot kommunene: Vil ha penger, ikke råd</title>
 <id>urn:trusselradar:item:63a65580adcf</id>
 <link href="https://www.dolen.no/nyheter/n/xJ44RG/dataangrep-mot-kommunene-vil-ha-penger-ikke-raad"/>
 <link rel="related" href="https://www.dolen.no/nyheter/n/xJ44RG/dataangrep-mot-kommunene-vil-ha-penger-ikke-raad"/>
@@ -247,16 +175,7 @@
 <summary>Norske nyheter (Bing News-søk) melder om ddos/tjenestenekt mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata.</summary>
 </entry>
 <entry>
-<title>[HØY] Storaksjon mot russisk hackergruppe – knyttes til hundrevis av cyberangrep</title>
-<id>urn:trusselradar:item:a159519248e2</id>
-<link href="https://www.abcnyheter.no/nyheter/storaksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/1763273"/>
-<link rel="related" href="https://www.abcnyheter.no/nyheter/storaksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/1763273"/>
-<updated>2026-12-14T07:13:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Artikkelteksten kunne ikke hentes ut automatisk, så vurderingen bygger bare på tittelen. Saken gjelder også norske virksomheter.</summary>
-</entry>
-<entry>
-<title>[HØY] Storaksjon mot russisk hackergruppe – knyttes til hundrevis av cyberangrep</title>
+<title>[LAV] Storaksjon mot russisk hackergruppe – knyttes til hundrevis av cyberangrep</title>
 <id>urn:trusselradar:item:3eb2d9029a0d</id>
 <link href="https://www.msn.com/nb-no/nyheter/other/storaksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/ar-AA2jwBmL"/>
 <link rel="related" href="https://www.msn.com/nb-no/nyheter/other/storaksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/ar-AA2jwBmL"/>
@@ -265,7 +184,7 @@
 <summary>Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Artikkelteksten kunne ikke hentes ut automatisk, så vurderingen bygger bare på tittelen. Saken gjelder også norske virksomheter.</summary>
 </entry>
 <entry>
-<title>[HØY] Stor internasjonal aksjon mot russisk hackergruppe</title>
+<title>[LAV] Stor internasjonal aksjon mot russisk hackergruppe</title>
 <id>urn:trusselradar:item:b67f7c636e23</id>
 <link href="https://www.nrk.no/nyheter/stor-internasjonal-aksjon-mot-russisk-hackergruppe-1.18096800"/>
 <link rel="related" href="https://www.nrk.no/nyheter/stor-internasjonal-aksjon-mot-russisk-hackergruppe-1.18096800"/>
@@ -283,7 +202,7 @@
 <summary>Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: kriminell (stikkord: kriminelle). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor: stjålne påloggingsdata.</summary>
 </entry>
 <entry>
-<title>[MIDDELS] KI-agenter stoppet et hackerangrep i skyen for å spille Tetris</title>
+<title>[LAV] KI-agenter stoppet et hackerangrep i skyen for å spille Tetris</title>
 <id>urn:trusselradar:item:8ed4bdbce36e</id>
 <link href="https://no.martincid.com/technology-no/ki-agenter-stoppet-et-hackerangrep-i-skyen-for-a-spille-tetris/"/>
 <link rel="related" href="https://no.martincid.com/technology-no/ki-agenter-stoppet-et-hackerangrep-i-skyen-for-a-spille-tetris/"/>
@@ -308,15 +227,6 @@
 <updated>2026-12-11T17:00:00Z</updated>
 <author><name>Microsoft Threat Intelligence</name></author>
 <summary>Microsoft Threat Intelligence rapporterer aktivitet knyttet til Russland: Turla (Russland, FSB Senter 16). Relevansområder for oss: nettverksutstyr og edge, sky og identitet, leverandørkjede og it-tjenester. Det er trukket ut 3 nettverksindikatorer og 6 filhasher. Aktører: Turla</summary>
-</entry>
-<entry>
-<title>[HØY] PST etterforsker hackerangrep mot norske kjøleanlegg</title>
-<id>urn:trusselradar:item:a73cff8c94da</id>
-<link href="https://www.adressa.no/nyheter/innenriks/i/r8gBG0/pst-etterforsker-hackerangrep-mot-norske-kjoeleanlegg"/>
-<link rel="related" href="https://www.adressa.no/nyheter/innenriks/i/r8gBG0/pst-etterforsker-hackerangrep-mot-norske-kjoeleanlegg"/>
-<updated>2026-12-11T15:59:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om sabotasje/destruktivt og spionasje mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
 <title>[MIDDELS] Major African Stock Exchange Targeted in AI-Assisted Attack 19 Nov 2026 12 Min Read</title>
@@ -427,7 +337,7 @@
 <summary>ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot hauglandgruppen.no innen industri og produksjon. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: safepay). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
-<title>[MIDDELS] Gjør det ulovlig å betale løsepenger etter utpressings-virus</title>
+<title>[LAV] Gjør det ulovlig å betale løsepenger etter utpressings-virus</title>
 <id>urn:trusselradar:item:1e59d121d9ab</id>
 <link href="https://www.tu.no/sikkerhet/vil-gjore-det-ulovlig-a-betale-losepenger-etter-utpressingsvirus-angrep/7191519"/>
 <link rel="related" href="https://www.tu.no/sikkerhet/vil-gjore-det-ulovlig-a-betale-losepenger-etter-utpressingsvirus-angrep/7191519"/>
@@ -445,7 +355,7 @@
 <summary>Teknisk Ukeblad melder om et cyberangrep mot norsk virksomhet innen energi og kraft. Antatt aktørtype: kriminell (stikkord: lekkasjeside). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
-<title>[MIDDELS] Økning i cyberangrep og fremmede rundt anleggene: – Pakker sakene fort og forsvinner</title>
+<title>[LAV] Økning i cyberangrep og fremmede rundt anleggene: – Pakker sakene fort og forsvinner</title>
 <id>urn:trusselradar:item:f9e281545135</id>
 <link href="https://www.nrk.no/buskerud/okning-i-cyberangrep-og-fremmede-rundt-anleggene_-_-pakker-sakene-fort-og-forsvinner-1.18093270"/>
 <link rel="related" href="https://www.nrk.no/buskerud/okning-i-cyberangrep-og-fremmede-rundt-anleggene_-_-pakker-sakene-fort-og-forsvinner-1.18093270"/>
@@ -463,7 +373,7 @@
 <summary>Kaspersky Securelist (GReAT) rapporterer aktivitet knyttet til Kina: APT27 (Kina, MSS-kontraktør). Relevansområder for oss: leverandørkjede og it-tjenester, aktiv utnyttelse, norden og europa. Det er trukket ut 10 nettverksindikatorer og 16 filhasher. Aktører: APT27</summary>
 </entry>
 <entry>
-<title>[HØY] Dataangrep og hacking</title>
+<title>[LAV] Dataangrep og hacking</title>
 <id>urn:trusselradar:item:85b45a5c57b5</id>
 <link href="https://www.nrk.no/nyheter/dataangrep-og-hacking-1.11351804"/>
 <link rel="related" href="https://www.nrk.no/nyheter/dataangrep-og-hacking-1.11351804"/>
@@ -517,7 +427,7 @@
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
-<title>[MIDDELS] Problemer med ID-porten løst</title>
+<title>[LAV] Problemer med ID-porten løst</title>
 <id>urn:trusselradar:item:d7b58bd80369</id>
 <link href="https://www.aftenposten.no/verden/i/nLaJ7n/problemer-med-id-porten-loest"/>
 <link rel="related" href="https://www.aftenposten.no/verden/i/nLaJ7n/problemer-med-id-porten-loest"/>
@@ -526,7 +436,7 @@
 <summary>Norske nyheter (Bing News-søk) melder om ddos/tjenestenekt mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
-<title>[MIDDELS] ID-porten er oppe igjen</title>
+<title>[LAV] ID-porten er oppe igjen</title>
 <id>urn:trusselradar:item:e2f7c720bda8</id>
 <link href="https://www.dagsavisen.no/notice/10645565"/>
 <link rel="related" href="https://www.dagsavisen.no/notice/10645565"/>
@@ -542,5 +452,95 @@
 <updated>2026-11-20T20:59:33Z</updated>
 <author><name>ransomware.live – norske ofre</name></author>
 <summary>ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Vizrt innen telekom og it. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: everest). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
+<title>[KRITISK] ARMORY CASTLE Exploits vSphere</title>
+<id>urn:trusselradar:item:fd0ccfc83548</id>
+<link href="https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/"/>
+<link rel="related" href="https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/"/>
+<updated>2026-11-19T14:00:00Z</updated>
+<author><name>Google Threat Intelligence Group (Mandiant)</name></author>
+<summary>Google Threat Intelligence Group (Mandiant) rapporterer aktivitet knyttet til Kina: ARMORY CASTLE (Kina). Relevansområder for oss: sky og identitet, aktiv utnyttelse, nettverksutstyr og edge. Det er trukket ut 18 nettverksindikatorer og 1 filhasher. Sårbarheter som nevnes: CVE-2025-22457, CVE-2026-102764, CVE-2026-123890, CVE-2026-59309. Aktører: ARMORY CASTLE</summary>
+</entry>
+<entry>
+<title>[HØY] COLD RELIC: A Case Study in Impersonation and Compromise</title>
+<id>urn:trusselradar:item:f2cd3341b495</id>
+<link href="https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/"/>
+<link rel="related" href="https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/"/>
+<updated>2026-11-17T14:00:00Z</updated>
+<author><name>Google Threat Intelligence Group (Mandiant)</name></author>
+<summary>Google Threat Intelligence Group (Mandiant) rapporterer aktivitet knyttet til Russland: Star Blizzard (Russland, FSB Senter 18). Relevansområder for oss: sky og identitet, telekom-kjerne, nettverksutstyr og edge. Aktører: Star Blizzard</summary>
+</entry>
+<entry>
+<title>[HØY] A Glimpse Into The India-China Cyber Espionage Landscape</title>
+<id>urn:trusselradar:item:db23bb79b942</id>
+<link href="https://www.sekoia.com/blog/neighbors-being-neighborly-a-glimpse-into-the-india-china-cyber-espionage-landscape"/>
+<link rel="related" href="https://www.sekoia.com/blog/neighbors-being-neighborly-a-glimpse-into-the-india-china-cyber-espionage-landscape"/>
+<updated>2026-11-17T09:00:00Z</updated>
+<author><name>Sekoia TDR</name></author>
+<summary>Sekoia TDR rapporterer aktivitet knyttet til Kina: Mustang Panda (Kina, Kina-nexus). Relevansområder for oss: telekom-kjerne, kritisk infrastruktur, leverandørkjede og it-tjenester. Det er trukket ut 2 nettverksindikatorer og 0 filhasher. Aktører: Mustang Panda</summary>
+</entry>
+<entry>
+<title>[MIDDELS] Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2</title>
+<id>urn:trusselradar:item:e8de38078dda</id>
+<link href="https://securelist.com/operation-shadowcloud-graphdoor/122005/"/>
+<link rel="related" href="https://securelist.com/operation-shadowcloud-graphdoor/122005/"/>
+<updated>2026-11-17T08:00:43Z</updated>
+<author><name>Kaspersky Securelist (GReAT)</name></author>
+<summary>Kaspersky Securelist (GReAT) rapporterer aktivitet knyttet til Kina: Salt Typhoon (Kina, MSS-tilknyttede selskaper). Relevansområder for oss: sky og identitet, telekom-kjerne, leverandørkjede og it-tjenester. Det er trukket ut 31 nettverksindikatorer og 10 filhasher. Aktører: Salt Typhoon</summary>
+</entry>
+<entry>
+<title>[HØY] GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold</title>
+<id>urn:trusselradar:item:b5e1ece521f3</id>
+<link href="https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"/>
+<link rel="related" href="https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"/>
+<updated>2026-11-16T14:00:00Z</updated>
+<author><name>Google Threat Intelligence Group (Mandiant)</name></author>
+<summary>Google Threat Intelligence Group (Mandiant) omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, aktiv utnyttelse, norden og europa. Det er trukket ut 22 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2026-109618, CVE-2026-109619, CVE-2026-40217, CVE-2026-81578, CVE-2026-82078.</summary>
+</entry>
+<entry>
+<title>[MIDDELS] ARTEX and beyond: AI-enabled penetration testing platforms</title>
+<id>urn:trusselradar:item:3c3eab5ceb3d</id>
+<link href="https://blog.talosintelligence.com/artex-and-beyond/"/>
+<link rel="related" href="https://blog.talosintelligence.com/artex-and-beyond/"/>
+<updated>2026-11-13T20:57:13Z</updated>
+<author><name>Cisco Talos</name></author>
+<summary>Cisco Talos rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: leverandørkjede og it-tjenester, sky og identitet, telekom-kjerne. Aktører: VAPOR PANDA</summary>
+</entry>
+<entry>
+<title>[KRITISK] Exchange for breakfast: Turla’s Cereal tricks are not for kids</title>
+<id>urn:trusselradar:item:a731319ae302</id>
+<link href="https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"/>
+<link rel="related" href="https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"/>
+<updated>2026-11-10T09:57:00Z</updated>
+<author><name>ESET Research (WeLiveSecurity)</name></author>
+<summary>ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Russland: Turla (Russland, FSB Senter 16). Relevansområder for oss: norden og europa, sky og identitet, nettverksutstyr og edge. Det er trukket ut 69 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2025-8088. Aktører: Turla</summary>
+</entry>
+<entry>
+<title>[KRITISK] Cyber Brief 26-11 - October 2026</title>
+<id>urn:trusselradar:item:db830ff79d37</id>
+<link href="https://cert.europa.eu/publications/threat-intelligence/cb26-11/"/>
+<link rel="related" href="https://cert.europa.eu/publications/threat-intelligence/cb26-11/"/>
+<updated>2026-11-06T15:00:00Z</updated>
+<author><name>CERT-EU – Threat Intelligence</name></author>
+<summary>CERT-EU – Threat Intelligence rapporterer aktivitet knyttet til Kina og Russland: Flax Typhoon (Kina, Integrity Technology Group), Star Blizzard (Russland, FSB Senter 18). Relevansområder for oss: nettverksutstyr og edge, norden og europa, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-0257, CVE-2026-104286, CVE-2026-111497, CVE-2026-21589, CVE-2026-46300, CVE-2026-76519. Aktører: Flax Typhoon, Star Blizzard</summary>
+</entry>
+<entry>
+<title>[HØY] Poisoned Source: APT29 Watering Holes Targets Mobile Devices</title>
+<id>urn:trusselradar:item:0a281e08dc87</id>
+<link href="https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"/>
+<link rel="related" href="https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"/>
+<updated>2026-11-04T17:33:00Z</updated>
+<author><name>Sekoia TDR</name></author>
+<summary>Sekoia TDR rapporterer aktivitet knyttet til Russland: APT29 (Russland, SVR). Relevansområder for oss: leverandørkjede og it-tjenester, norden og europa, nettverksutstyr og edge. Det er trukket ut 25 nettverksindikatorer og 13 filhasher. Sårbarheter som nevnes: CVE-2024-27808, CVE-2024-27833, CVE-2024-27834, CVE-2025-14174, CVE-2025-24201, CVE-2025-27038. Aktører: APT29</summary>
+</entry>
+<entry>
+<title>[HØY] SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware</title>
+<id>urn:trusselradar:item:a9c6a0863b5f</id>
+<link href="https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/"/>
+<link rel="related" href="https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/"/>
+<updated>2026-11-04T09:55:00Z</updated>
+<author><name>ESET Research (WeLiveSecurity)</name></author>
+<summary>ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Kina: Mustang Panda (Kina, Kina-nexus). Relevansområder for oss: nettverksutstyr og edge, leverandørkjede og it-tjenester, norden og europa. Det er trukket ut 10 nettverksindikatorer og 2 filhasher. Sårbarheter som nevnes: CVE-2026-120422. Aktører: Mustang Panda</summary>
 </entry>
 </feed>

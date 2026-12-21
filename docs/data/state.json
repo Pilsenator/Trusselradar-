@@ -3141,9 +3141,11 @@
    "tries": 1
   },
   "https://www.abcnyheter.no/nyheter/storaksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/1763273": {
-   "status": "included",
-   "ts": "2026-12-21T07:44:57Z",
-   "id": "a159519248e2"
+   "status": "duplicate",
+   "ts": "2026-12-21T07:48:30Z",
+   "id": "3eb2d9029a0d",
+   "title": "Storaksjon mot russisk hackergruppe – knyttes til hundrevis av cyberangrep",
+   "source": "no-nyheter"
   },
   "https://www.msn.com/nb-no/nyheter/other/storaksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/ar-AA2jwBmL": {
    "status": "included",
@@ -3189,9 +3191,11 @@
    "thin": true
   },
   "https://www.msn.com/nb-no/okonomi/generelt/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/ar-AA2k1AOY": {
-   "status": "included",
-   "ts": "2026-12-21T07:44:57Z",
-   "id": "d527de2bfdb8"
+   "status": "duplicate",
+   "ts": "2026-12-21T07:48:30Z",
+   "id": "0777e6b5a514",
+   "title": "Ikea utsatt for global datalekkasje – norske kunder rammet",
+   "source": "no-nyheter"
   },
   "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump": {
    "status": "excluded",
@@ -3213,9 +3217,11 @@
    "id": "d861bd57ee41"
   },
   "https://www.nrk.no/nyheter/ikea-rammet-av-datalekkasje-1.18097865": {
-   "status": "included",
-   "ts": "2026-12-21T07:44:57Z",
-   "id": "a87557f2c8bd"
+   "status": "duplicate",
+   "ts": "2026-12-21T07:48:30Z",
+   "id": "0777e6b5a514",
+   "title": "Ikea rammet av datalekkasje",
+   "source": "no-nyheter"
   },
   "https://www.tu.no/energi/fire-ting-du-ikke-visste-om-vann/7191355": {
    "status": "excluded",
@@ -3343,9 +3349,10 @@
    "source": "the-record"
   },
   "https://www.adressa.no/nyheter/innenriks/i/ezP6X9/flere-hackerangrep-mot-dagligvarekjeder-i-australia": {
-   "status": "included",
-   "ts": "2026-12-21T07:44:57Z",
-   "id": "5e78f8ef0fa1"
+   "status": "excluded",
+   "ts": "2026-12-21T07:48:30Z",
+   "title": "Flere hackerangrep mot dagligvarekjeder i Australia",
+   "source": "no-nyheter"
   },
   "https://therecord.media/british-tax-agency-hacked-and-never-told-victims": {
    "status": "excluded",
@@ -3897,11 +3904,6 @@
    "source": "tu",
    "thin": true
   },
-  "https://samsungmagazine.eu/no/2026/12/16/ai-hackers-tetris/": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:00Z",
-   "id": "7164f6c59170"
-  },
   "https://www.tu.no/industri/slutt-for-europeisk-industri-slik-vil-eu-redde-stumpene/7195056": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:00Z",
@@ -3948,9 +3950,11 @@
    "thin": true
   },
   "https://www.banett.no/nyheter/n/Wmqg3a/stanser-salg-av-gavekort-etter-datainnbrudd": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:00Z",
-   "id": "ffde97abcfec"
+   "status": "duplicate",
+   "ts": "2026-12-21T07:48:30Z",
+   "id": "b1cb583d4853",
+   "title": "Stanser salg av gavekort etter datainnbrudd",
+   "source": "no-nyheter"
   },
   "https://securelist.com/python-pickle-exploitation/122317/": {
    "status": "excluded",
@@ -3973,9 +3977,11 @@
    "thin": true
   },
   "https://www.msn.com/nb-no/nyheter/norge/norgesgruppen-stanser-gavekortsalg-etter-datainnbrudd/ar-AA2jH55c": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:00Z",
-   "id": "cd6b11cdaf68"
+   "status": "duplicate",
+   "ts": "2026-12-21T07:48:30Z",
+   "id": "b1cb583d4853",
+   "title": "Norgesgruppen stanser gavekortsalg etter datainnbrudd",
+   "source": "no-nyheter"
   },
   "https://www.tv2.no/direkte/jpybz/siste-nytt/6b22a16dabbe57b9f37e2350/e24-har-stanset-salg-av-gavekort-etter-datainnbrudd": {
    "status": "included",
@@ -4120,9 +4126,10 @@
    "thin": true
   },
   "https://www.an.no/sykehuset-setter-gul-beredskap-jobber-med-a-fa-oversikt/s/80-4-87740": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:00Z",
-   "id": "954929438bc5"
+   "status": "excluded",
+   "ts": "2026-12-21T07:48:30Z",
+   "title": "Utsatt for omfattende IT-problemer: – Ingenting som tyder på dataangrep",
+   "source": "no-nyheter"
   },
   "https://www.tu.no/sikkerhet/regjeringen-alle-skal-vaere-pa-vei-til-kvantesikker-kryptografi-i-lopet-av-2027/7194692": {
    "status": "excluded",
@@ -4178,9 +4185,11 @@
    "id": "dded7e68f7e8"
   },
   "https://energiwatch.no/nyheter/politikk_marked/article19926271.ece": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:01Z",
-   "id": "a6405baf68d9"
+   "status": "duplicate",
+   "ts": "2026-12-21T07:48:30Z",
+   "id": "791536ad0164",
+   "title": "Anklager Russland for dataangrep mot energisektoren",
+   "source": "no-nyheter"
   },
   "https://unit42.paloaltonetworks.com/booba-project-extortion/": {
    "status": "excluded",
@@ -4469,9 +4478,11 @@
    "source": "elastic"
   },
   "https://www.adressa.no/nyheter/innenriks/i/r8gBG0/pst-etterforsker-hackerangrep-mot-norske-kjoeleanlegg": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:03Z",
-   "id": "a73cff8c94da"
+   "status": "duplicate",
+   "ts": "2026-12-21T07:48:30Z",
+   "id": "89404dfa1511",
+   "title": "PST etterforsker hackerangrep mot norske kjøleanlegg",
+   "source": "no-nyheter"
   },
   "https://www.tu.no/bygg/brannvesenets-interne-krokstadelva-rapport-har-ikke-avdekket-alvorlige-feil/7193943": {
    "status": "excluded",

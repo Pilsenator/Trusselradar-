@@ -134,6 +134,7 @@
       h("h3", {}, it.title),
       it.actors.length ? h("div", {}, ...it.actors.map((a) => h("span", { class: "chip" }, a))) : null,
       it.norway ? h("div", {},
+        it.norway.kind === "kontekst" ? h("span", { class: "chip", title: "Trend, råd, statistikk eller politiaksjon – ikke en enkelt hendelse" }, "Kontekst") :
         h("span", { class: "chip at-" + it.norway.actor_type }, it.norway.actor_type_label + (it.norway.claimed ? " (påstand)" : "")),
         ...(it.norway.groups || []).filter((g) => !it.actors.includes(g)).map((g) => h("span", { class: "chip" }, g)),
         ...(it.norway.methods || []).slice(0, 2).map((m) => h("span", { class: "chip m" }, m))) : null,
@@ -141,6 +142,7 @@
       h("div", { class: "foot-row" },
         h("span", { title: "Relevans for teknologi og telekom" }, "Relevans ", h("span", { class: "bar" }, h("i", { style: `width:${it.relevance_score}%` })), " ", it.relevance_score),
         h("span", {}, `${netIocs(it.ioc_counts)} IOC-er`),
+        it.also_reported ? h("span", {}, `omtalt av ${it.also_reported + 1} kilder`) : null,
         it.cves.length ? h("span", {}, it.cves.slice(0, 3).join(", ") + (it.cves.length > 3 ? " …" : "")) : null),
     )));
   }
@@ -181,7 +183,7 @@
     if (it.norway) {
       const n = it.norway, inc = s.incident || {};
       const v = n.victim || {};
-      out.push(h("h4", {}, "Norsk hendelse"));
+      out.push(h("h4", {}, n.kind === "kontekst" ? "Norsk kontekst (trend, råd eller politiaksjon)" : "Norsk hendelse"));
       const row = (k, val) => val ? h("tr", {}, h("th", {}, k), h("td", {}, val)) : null;
       out.push(h("table", { class: "kv" }, h("tbody", {},
         row("Offer", inc.victim || v.name ? `${inc.victim || v.name}${v.website ? " (" + v.website + ")" : ""}` : "Ikke navngitt i kilden"),
@@ -193,6 +195,10 @@
         row("Inngangsvektor", inc.initial_access || (n.vectors || []).join(", ")),
         row("Datamengde (påstått)", v.data_size),
       )));
+      if ((it.also_reported || []).length) {
+        out.push(h("div", { class: "note" }, "Også omtalt av: "));
+        out.push(h("ul", {}, it.also_reported.map((r) => h("li", {}, h("a", { href: r.url, target: "_blank", rel: "noopener noreferrer" }, r.title), ` – ${r.source}`))));
+      }
       out.push(h("div", { class: "note" }, s.generated_by && s.generated_by.startsWith("llm")
         ? "Vurdert av språkmodell ut fra primærkilden."
         : "Klassifisert automatisk ut fra stikkord i kilden. Den daglige briefen gir en manuell vurdering."));
@@ -355,16 +361,16 @@
       h("div", { class: "kpis" },
         kpi(w.total, "Saker totalt", `${tr.statlig || 0} statlige RU/CN · ${nNo} mot norske virksomheter`),
         kpi((pr.kritisk || 0) + (pr["høy"] || 0), "Kritisk eller høy", `${pr.kritisk || 0} kritisk`),
-        kpi(nNo, "Angrep mot norske virksomheter", `${w.no_claimed} med påstand fra aktøren selv`),
+        kpi(w.no_incidents ?? nNo, "Angrep mot norske virksomheter", `${w.no_claimed} med påstand fra aktøren selv · ${w.no_context || 0} kontekstsaker`),
         kpi((w.iocs_network + w.iocs_hashes).toLocaleString("nb-NO"), "IOC-er", `${w.iocs_network} nettverk · ${w.iocs_hashes} hasher`)),
       h("h3", { class: "sh" }, "Statlige aktører (Russland og Kina)"),
       h("div", { class: "statgrid" },
         bars("Land", relabel(w.countries)), bars("Mest omtalte aktører", w.actors), bars("Prioritet", w.priority),
         bars("Mest nevnte CVE-er", w.cves)),
-      h("h3", { class: "sh" }, "Cyberangrep mot norske virksomheter"),
+      h("h3", { class: "sh" }, "Cyberangrep mot norske virksomheter (bare hendelser, ikke kontekstsaker)"),
       h("div", { class: "statgrid" },
-        bars("Hvem står bak (aktørtype)", w.no_actor_types, nNo), bars("Angrepsmetode", w.no_methods, nNo),
-        bars("Inngangsvektor", w.no_vectors, nNo), bars("Rammet bransje", w.no_sectors, nNo),
+        bars("Hvem står bak (aktørtype)", w.no_actor_types, w.no_incidents), bars("Angrepsmetode", w.no_methods, w.no_incidents),
+        bars("Inngangsvektor", w.no_vectors, w.no_incidents), bars("Rammet bransje", w.no_sectors, w.no_incidents),
         bars("Navngitte grupper", w.no_groups)),
       h("h3", { class: "sh" }, "Utvikling, siste 12 uker"),
       h("div", { class: "table-wrap" }, h("table", {}, h("thead", {}, h("tr", {}, ...["Uke", "Totalt", "Statlige RU/CN", "Russland", "Kina", "Norge", "Kritisk/høy", "IOC-er"].map((x) => h("th", {}, x)))),

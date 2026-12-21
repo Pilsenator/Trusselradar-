@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--e3144939-ef99-5033-9878-41f99dcae346",
+ "id": "bundle--c25e9a9d-4151-56e0-b387-7a623290e611",
  "objects": [
   {
    "type": "identity",
@@ -40,58 +40,6 @@
   {
    "type": "report",
    "spec_version": "2.1",
-   "id": "report--0828d49e-147f-5580-9cc1-48fe58dee388",
-   "created": "2026-12-20T21:46:30.000Z",
-   "modified": "2026-12-20T21:46:30.000Z",
-   "name": "Ikea utsatt for global datalekkasje – norske kunder rammet",
-   "published": "2026-12-20T21:46:30.000Z",
-   "report_types": [
-    "threat-report"
-   ],
-   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
-   "labels": [
-    "prioritet:middels"
-   ],
-   "object_refs": [
-    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-   ],
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "Norske nyheter (Bing News-søk)",
-     "url": "https://www.msn.com/nb-no/okonomi/generelt/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/ar-AA2k1AOY"
-    }
-   ]
-  },
-  {
-   "type": "report",
-   "spec_version": "2.1",
-   "id": "report--c87bcfb9-ff1c-5038-9e8c-9cf37db2053e",
-   "created": "2026-12-20T16:00:00.000Z",
-   "modified": "2026-12-20T16:00:00.000Z",
-   "name": "Ikea rammet av datalekkasje",
-   "published": "2026-12-20T16:00:00.000Z",
-   "report_types": [
-    "threat-report"
-   ],
-   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
-   "labels": [
-    "prioritet:middels"
-   ],
-   "object_refs": [
-    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-   ],
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "Norske nyheter (Bing News-søk)",
-     "url": "https://www.nrk.no/nyheter/ikea-rammet-av-datalekkasje-1.18097865"
-    }
-   ]
-  },
-  {
-   "type": "report",
-   "spec_version": "2.1",
    "id": "report--5353b5a0-bd27-5761-8b06-30e0422ddcd2",
    "created": "2026-12-20T16:00:00.000Z",
    "modified": "2026-12-20T16:00:00.000Z",
@@ -102,7 +50,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: statlig/statsstøttet (attribusjonsfrase: statlig aktør). Inngangsvektor er ikke oppgitt i kilden.",
    "labels": [
-    "prioritet:kritisk"
+    "prioritet:lav"
    ],
    "object_refs": [
     "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
@@ -154,7 +102,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen finans og forsikring, forsvar og justis. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata.",
    "labels": [
-    "prioritet:høy"
+    "prioritet:lav"
    ],
    "object_refs": [
     "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
@@ -164,32 +112,6 @@
     {
      "source_name": "Norske nyheter (Bing News-søk)",
      "url": "https://www.vg.no/nyheter/i/0v4WnA/banker-under-dataangrep-garanterer-betaling-i-minst-syv-doegn"
-    }
-   ]
-  },
-  {
-   "type": "report",
-   "spec_version": "2.1",
-   "id": "report--b056d02f-5e81-5315-a9a9-1bbe7ce97d21",
-   "created": "2026-12-18T18:29:00.000Z",
-   "modified": "2026-12-18T18:29:00.000Z",
-   "name": "Flere hackerangrep mot dagligvarekjeder i Australia",
-   "published": "2026-12-18T18:29:00.000Z",
-   "report_types": [
-    "threat-report"
-   ],
-   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor er ikke oppgitt i kilden.",
-   "labels": [
-    "prioritet:middels"
-   ],
-   "object_refs": [
-    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-   ],
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "Norske nyheter (Bing News-søk)",
-     "url": "https://www.adressa.no/nyheter/innenriks/i/ezP6X9/flere-hackerangrep-mot-dagligvarekjeder-i-australia"
     }
    ]
   },
@@ -285,7 +207,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Saken gjelder også norske virksomheter (media); oppgitt inngangsvektor: vpn/brannmur/edge-enhet, stjålne påloggingsdata.",
    "labels": [
-    "prioritet:høy",
+    "prioritet:middels",
     "land:china"
    ],
    "object_refs": [
@@ -312,7 +234,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) melder om løsepengevirus mot norsk virksomhet innen helse, forsvar og justis. Antatt aktørtype: kriminell (stikkord: løsepengevirus). Inngangsvektor er ikke oppgitt i kilden.",
    "labels": [
-    "prioritet:høy"
+    "prioritet:lav"
    ],
    "object_refs": [
     "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
@@ -354,58 +276,6 @@
   {
    "type": "report",
    "spec_version": "2.1",
-   "id": "report--8c615a1e-8ab1-5bb8-b8db-0382dd115aca",
-   "created": "2026-12-16T12:41:00.000Z",
-   "modified": "2026-12-16T12:41:00.000Z",
-   "name": "For 21 min siden",
-   "published": "2026-12-16T12:41:00.000Z",
-   "report_types": [
-    "threat-report"
-   ],
-   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
-   "labels": [
-    "prioritet:middels"
-   ],
-   "object_refs": [
-    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-   ],
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "Norske nyheter (Bing News-søk)",
-     "url": "https://samsungmagazine.eu/no/2026/12/16/ai-hackers-tetris/"
-    }
-   ]
-  },
-  {
-   "type": "report",
-   "spec_version": "2.1",
-   "id": "report--eebee4a0-599d-55c0-90fc-93a0607b606b",
-   "created": "2026-12-16T08:46:00.000Z",
-   "modified": "2026-12-16T08:46:00.000Z",
-   "name": "Stanser salg av gavekort etter datainnbrudd",
-   "published": "2026-12-16T08:46:00.000Z",
-   "report_types": [
-    "threat-report"
-   ],
-   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: feilkonfigurasjon.",
-   "labels": [
-    "prioritet:middels"
-   ],
-   "object_refs": [
-    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-   ],
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "Norske nyheter (Bing News-søk)",
-     "url": "https://www.banett.no/nyheter/n/Wmqg3a/stanser-salg-av-gavekort-etter-datainnbrudd"
-    }
-   ]
-  },
-  {
-   "type": "report",
-   "spec_version": "2.1",
    "id": "report--41baef6d-eac7-58b5-beb1-54a43559a048",
    "created": "2026-12-16T07:53:00.000Z",
    "modified": "2026-12-16T07:53:00.000Z",
@@ -426,32 +296,6 @@
     {
      "source_name": "Norske nyheter (Bing News-søk)",
      "url": "https://www.aftenposten.no/norge/i/GPQryq/datainnbrudd-hos-forskningsraadet-28000-personer-beroert"
-    }
-   ]
-  },
-  {
-   "type": "report",
-   "spec_version": "2.1",
-   "id": "report--fbf9e67d-6d31-5627-96fb-7e7e1911f4f5",
-   "created": "2026-12-16T06:34:07.000Z",
-   "modified": "2026-12-16T06:34:07.000Z",
-   "name": "Norgesgruppen stanser gavekortsalg etter datainnbrudd",
-   "published": "2026-12-16T06:34:07.000Z",
-   "report_types": [
-    "threat-report"
-   ],
-   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
-   "labels": [
-    "prioritet:middels"
-   ],
-   "object_refs": [
-    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-   ],
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "Norske nyheter (Bing News-søk)",
-     "url": "https://www.msn.com/nb-no/nyheter/norge/norgesgruppen-stanser-gavekortsalg-etter-datainnbrudd/ar-AA2jH55c"
     }
    ]
   },
@@ -552,32 +396,6 @@
   {
    "type": "report",
    "spec_version": "2.1",
-   "id": "report--8802eed0-c718-5a40-9509-389f7bca61d3",
-   "created": "2026-12-15T07:13:00.000Z",
-   "modified": "2026-12-15T07:13:00.000Z",
-   "name": "Utsatt for omfattende IT-problemer: – Ingenting som tyder på dataangrep",
-   "published": "2026-12-15T07:13:00.000Z",
-   "report_types": [
-    "threat-report"
-   ],
-   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen helse, media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
-   "labels": [
-    "prioritet:middels"
-   ],
-   "object_refs": [
-    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-   ],
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "Norske nyheter (Bing News-søk)",
-     "url": "https://www.an.no/sykehuset-setter-gul-beredskap-jobber-med-a-fa-oversikt/s/80-4-87740"
-    }
-   ]
-  },
-  {
-   "type": "report",
-   "spec_version": "2.1",
    "id": "report--e6e89207-d24e-5af7-b117-e009dbd0fcfc",
    "created": "2026-12-15T01:05:00.000Z",
    "modified": "2026-12-15T01:05:00.000Z",
@@ -588,7 +406,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen media. Antatt aktørtype: kriminell (stikkord: utpressing, kriminelle). Inngangsvektor: stjålne påloggingsdata, leverandør/tredjepart.",
    "labels": [
-    "prioritet:middels"
+    "prioritet:lav"
    ],
    "object_refs": [
     "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
@@ -614,7 +432,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
    "labels": [
-    "prioritet:middels"
+    "prioritet:lav"
    ],
    "object_refs": [
     "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
@@ -640,7 +458,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen media. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata, feilkonfigurasjon.",
    "labels": [
-    "prioritet:middels"
+    "prioritet:lav"
    ],
    "object_refs": [
     "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
@@ -650,32 +468,6 @@
     {
      "source_name": "Norske nyheter (Bing News-søk)",
      "url": "https://www.nrk.no/artikkel/tidobling-av-dataangrep-pa-noen-maneder-700-i-november-1536017"
-    }
-   ]
-  },
-  {
-   "type": "report",
-   "spec_version": "2.1",
-   "id": "report--c78c9678-fcff-5d42-895a-6910fe9f605e",
-   "created": "2026-12-14T23:17:00.000Z",
-   "modified": "2026-12-14T23:17:00.000Z",
-   "name": "Anklager Russland for dataangrep mot energisektoren",
-   "published": "2026-12-14T23:17:00.000Z",
-   "report_types": [
-    "threat-report"
-   ],
-   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
-   "labels": [
-    "prioritet:middels"
-   ],
-   "object_refs": [
-    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-   ],
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "Norske nyheter (Bing News-søk)",
-     "url": "https://energiwatch.no/nyheter/politikk_marked/article19926271.ece"
     }
    ]
   },
@@ -692,7 +484,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning, utdanning og forskning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
    "labels": [
-    "prioritet:middels"
+    "prioritet:lav"
    ],
    "object_refs": [
     "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
@@ -734,33 +526,6 @@
   {
    "type": "report",
    "spec_version": "2.1",
-   "id": "report--98de5d43-a4ae-5821-8dbb-97e3f753ce0c",
-   "created": "2026-12-14T07:13:00.000Z",
-   "modified": "2026-12-14T07:13:00.000Z",
-   "name": "Storaksjon mot russisk hackergruppe – knyttes til hundrevis av cyberangrep",
-   "published": "2026-12-14T07:13:00.000Z",
-   "report_types": [
-    "threat-report"
-   ],
-   "description": "Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Artikkelteksten kunne ikke hentes ut automatisk, så vurderingen bygger bare på tittelen. Saken gjelder også norske virksomheter.",
-   "labels": [
-    "prioritet:høy",
-    "land:russia"
-   ],
-   "object_refs": [
-    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-   ],
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "Norske nyheter (Bing News-søk)",
-     "url": "https://www.abcnyheter.no/nyheter/storaksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/1763273"
-    }
-   ]
-  },
-  {
-   "type": "report",
-   "spec_version": "2.1",
    "id": "report--30da660e-6f69-5d7d-9699-d36f852b9908",
    "created": "2026-12-14T06:41:42.000Z",
    "modified": "2026-12-14T06:41:42.000Z",
@@ -771,7 +536,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Artikkelteksten kunne ikke hentes ut automatisk, så vurderingen bygger bare på tittelen. Saken gjelder også norske virksomheter.",
    "labels": [
-    "prioritet:høy",
+    "prioritet:lav",
     "land:russia"
    ],
    "object_refs": [
@@ -798,7 +563,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Saken gjelder også norske virksomheter.",
    "labels": [
-    "prioritet:høy",
+    "prioritet:lav",
     "land:russia"
    ],
    "object_refs": [
@@ -851,7 +616,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
    "labels": [
-    "prioritet:middels"
+    "prioritet:lav"
    ],
    "object_refs": [
     "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
@@ -1244,32 +1009,6 @@
     {
      "source_name": "Microsoft Threat Intelligence",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
-    }
-   ]
-  },
-  {
-   "type": "report",
-   "spec_version": "2.1",
-   "id": "report--4edf8f12-babc-52e7-9ec0-459508a11b5b",
-   "created": "2026-12-11T15:59:00.000Z",
-   "modified": "2026-12-11T15:59:00.000Z",
-   "name": "PST etterforsker hackerangrep mot norske kjøleanlegg",
-   "published": "2026-12-11T15:59:00.000Z",
-   "report_types": [
-    "threat-report"
-   ],
-   "description": "Norske nyheter (Bing News-søk) melder om sabotasje/destruktivt og spionasje mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
-   "labels": [
-    "prioritet:høy"
-   ],
-   "object_refs": [
-    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-   ],
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "Norske nyheter (Bing News-søk)",
-     "url": "https://www.adressa.no/nyheter/innenriks/i/r8gBG0/pst-etterforsker-hackerangrep-mot-norske-kjoeleanlegg"
     }
    ]
   },
@@ -7010,7 +6749,7 @@
    ],
    "description": "Teknisk Ukeblad melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: løsepenger). Inngangsvektor er ikke oppgitt i kilden.",
    "labels": [
-    "prioritet:middels"
+    "prioritet:lav"
    ],
    "object_refs": [
     "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
@@ -7062,7 +6801,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) melder om spionasje mot norsk virksomhet innen industri og produksjon, media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
    "labels": [
-    "prioritet:middels"
+    "prioritet:lav"
    ],
    "object_refs": [
     "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
@@ -8038,7 +7777,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft, forsvar og justis. Antatt aktørtype: kriminell (stikkord: løsepenger). Inngangsvektor er ikke oppgitt i kilden.",
    "labels": [
-    "prioritet:høy"
+    "prioritet:lav"
    ],
    "object_refs": [
     "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
@@ -8220,7 +7959,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) melder om ddos/tjenestenekt mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
    "labels": [
-    "prioritet:middels"
+    "prioritet:lav"
    ],
    "object_refs": [
     "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
@@ -8246,7 +7985,7 @@
    ],
    "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
    "labels": [
-    "prioritet:middels"
+    "prioritet:lav"
    ],
    "object_refs": [
     "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"

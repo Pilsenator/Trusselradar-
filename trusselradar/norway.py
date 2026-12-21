@@ -44,6 +44,9 @@ class NorwayMatcher:
     methods: dict
     vectors: dict
     sectors: dict
+    incident: list
+    context: list
+    negation: list
 
 
 def build_norway_matcher(cfg: dict, extra_groups: list[str] | None = None) -> NorwayMatcher:
@@ -61,7 +64,23 @@ def build_norway_matcher(cfg: dict, extra_groups: list[str] | None = None) -> No
         norway=_compile(cfg.get("norway_terms")), attack=_compile(cfg.get("attack_terms")),
         foreign=_compile(cfg.get("foreign_terms")), actor_types=at,
         methods=cats("methods"), vectors=cats("vectors"), sectors=cats("sectors"),
+        incident=[re.compile(p, re.IGNORECASE) for p in cfg.get("incident_patterns") or []],
+        context=[re.compile(p, re.IGNORECASE) for p in cfg.get("context_patterns") or []],
+        negation=[re.compile(p, re.IGNORECASE) for p in cfg.get("negation_patterns") or []],
     )
+
+
+def _any(rxs, text) -> bool:
+    return any(rx.search(text) for rx in rxs)
+
+
+def incident_kind(nm: NorwayMatcher, title: str, lead: str) -> str:
+    """«hendelse» (a concrete victim was attacked) or «kontekst» (trends, advice, law enforcement)."""
+    if _any(nm.incident, title) and not _any(nm.context, title):
+        return "hendelse"
+    if _any(nm.context, title):
+        return "kontekst"
+    return "hendelse" if _any(nm.incident, lead) else "kontekst"
 
 
 def _hits(pairs, text) -> list[str]:
@@ -71,6 +90,8 @@ def _hits(pairs, text) -> list[str]:
 def in_scope(nm: NorwayMatcher, title: str, lead: str, text: str, lang: str) -> dict | None:
     """Return scope evidence if this is an attack with Norwegian context, else None."""
     head = f"{title}\n{lead}"
+    if _any(nm.negation, head):
+        return None
     if lang == "nb":
         attack_head = _hits(nm.attack, head)
         if attack_head:

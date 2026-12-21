@@ -27,6 +27,16 @@ ARTICLES = {
                   "<p>Synthetic. Flere kjeder i Frankrike er rammet. Det er ingen kjent norsk tilknytning.</p>"),
     "ikea": ("Datalekkasje fra Ikea – nordmenn rammet",
              "<p>Synthetic. Kunder i Norge er berørt av en datalekkasje hos en internasjonal møbelkjede.</p>"),
+    "ikea2": ("Ikea utsatt for global datalekkasje – norske kunder rammet",
+              "<p>Synthetic. Møbelkjeden bekrefter at også kunder i Norge er berørt av lekkasjen.</p>"),
+    "trend": ("Tidobling i meldinger om dataangrep mot norske virksomheter",
+              "<p>Synthetic. Datatilsynet fikk 700 varsler om dataangrep i november, mot 70 i fjor.</p>"),
+    "negasjon": ("Utsatt for omfattende IT-problemer: – Ingenting som tyder på dataangrep",
+                 "<p>Synthetic. Kommunen har hatt driftsproblemer i Norge hele dagen.</p>"),
+    "australia": ("Flere hackerangrep mot dagligvarekjeder i Australia",
+                  "<p>Synthetic. Kjedene i Australia er rammet. Norske kjeder er ikke berørt.</p>"),
+    "junk": ("For 21 min siden",
+             "<p>Synthetic. Tripletex er utsatt for et hackerangrep, og kunder i Norge kan være rammet.</p>"),
 }
 RL = [
     {"activity": "Construction", "country": "NO", "data_size": "120 GB", "description": "", "discovered": "2026-12-11 08:00:00",
@@ -52,7 +62,9 @@ class Http:
             return r
         k = url.rsplit("/", 1)[-1]
         t, body = ARTICLES[k]
-        return FakeResp(url, f"<html><body><article><h1>{t}</h1>{body}</article></body></html>")
+        if k == "junk":
+            t = "Tripletex utsatt for hackerangrep"
+        return FakeResp(url, f"<html><head><title>{t}</title></head><body><article><h1>{t}</h1>{body}</article></body></html>")
 
 
 @pytest.fixture()
@@ -130,11 +142,36 @@ def test_weekly_stats(run):
     cfg, _, _ = run
     st = json.loads((cfg.data_dir / "stats.json").read_text())
     w = st["weeks"][0]
-    assert w["tracks"]["norge"] == 4
+    assert w["tracks"]["norge"] == 6  # kommune, ddos, ikea (+ikea2 merged), trend, junk→Tripletex, ransomware.live
+    assert w["no_context"] == 1 and w["no_incidents"] == 5
     assert w["no_actor_types"]["Kriminell"] == 2
     assert w["no_vectors"]["Ikke oppgitt"] >= 1
     idx = json.loads((cfg.data_dir / "index.json").read_text())
     assert all(i["norway"] for i in idx["items"])
+
+
+def test_same_incident_from_two_outlets_is_merged(run):
+    _, p, items = run
+    assert "Ikea utsatt for global datalekkasje – norske kunder rammet" not in items
+    first = items["Datalekkasje fra Ikea – nordmenn rammet"]
+    assert [r["title"] for r in first["also_reported"]] == ["Ikea utsatt for global datalekkasje – norske kunder rammet"]
+
+
+def test_context_negation_foreign_and_junk_titles(run):
+    _, _, items = run
+    assert items["Tidobling i meldinger om dataangrep mot norske virksomheter"]["norway"]["kind"] == "kontekst"
+    assert items["Tidobling i meldinger om dataangrep mot norske virksomheter"]["priority"] == "lav"
+    assert not any("Ingenting som tyder på dataangrep" in t for t in items)
+    assert "Flere hackerangrep mot dagligvarekjeder i Australia" not in items
+    assert "Tripletex utsatt for hackerangrep" in items and "For 21 min siden" not in items
+
+
+def test_lenient_rss_parser():
+    from trusselradar.fetch import _lenient_rss
+    bad = (b"<?xml version='1.0'?><rss><channel><item><title>Datainnbrudd hos X \x0b</title>"
+           b"<link>https://digi.example/a</link><pubDate>Mon, 21 Dec 2026 07:11:20 +0100</pubDate></item></channel></rss>")
+    items = _lenient_rss(bad)
+    assert items[0]["link"] == "https://digi.example/a" and items[0]["title"].startswith("Datainnbrudd")
 
 
 def test_english_source_needs_norway_in_same_sentence():

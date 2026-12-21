@@ -63,7 +63,8 @@
     "norske",
     "nordmenn"
    ]
-  }
+  },
+  "kind": "hendelse"
  },
  "ioc_counts": {},
  "summary": {
@@ -86,5 +87,19 @@
  "priority_score": 38,
  "quality_warnings": [
   "Artikkelteksten kunne ikke hentes ut (0 tegn etter fjerning av sidemal). Relevans, IOC-er og prioritet bygger bare på tittel og feed-utdrag. Les primærkilden."
+ ],
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Ikea rammet av datalekkasje",
+   "url": "https://www.nrk.no/nyheter/ikea-rammet-av-datalekkasje-1.18097865",
+   "published": "2026-12-20T16:00:00Z"
+  },
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Ikea utsatt for global datalekkasje – norske kunder rammet",
+   "url": "https://www.msn.com/nb-no/okonomi/generelt/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/ar-AA2k1AOY",
+   "published": "2026-12-20T21:46:30Z"
+  }
  ]
 }

@@ -50,7 +50,8 @@
     "datainnbrudd"
    ],
    "norway_terms": []
-  }
+  },
+  "kind": "hendelse"
  },
  "ioc_counts": {},
  "summary": {

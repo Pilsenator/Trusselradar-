@@ -61,7 +61,8 @@
     "dataangrep"
    ],
    "norway_terms": []
-  }
+  },
+  "kind": "hendelse"
  },
  "ioc_counts": {},
  "summary": {
@@ -81,6 +82,6 @@
   "generated_by": "regelbasert"
  },
  "weak_attribution": true,
- "priority": "høy",
- "priority_score": 54
+ "priority": "middels",
+ "priority_score": 51
 }

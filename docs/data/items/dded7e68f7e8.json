@@ -65,7 +65,8 @@
     "Norge",
     "norske"
    ]
-  }
+  },
+  "kind": "kontekst"
  },
  "ioc_counts": {},
  "summary": {
@@ -86,6 +87,6 @@
   "benign_iocs": [],
   "generated_by": "regelbasert"
  },
- "priority": "middels",
- "priority_score": 48
+ "priority": "lav",
+ "priority_score": 21
 }
