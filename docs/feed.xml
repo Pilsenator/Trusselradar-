@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-21T07:59:09Z</updated>
+<updated>2026-12-21T08:07:15Z</updated>
 <entry>
 <title>[MIDDELS] Datalekkasje fra Ikea – nordmenn rammet</title>
 <id>urn:trusselradar:item:0777e6b5a514</id>
@@ -11,6 +11,15 @@
 <updated>2026-12-21T06:11:20Z</updated>
 <author><name>Teknisk Ukeblad</name></author>
 <summary>Teknisk Ukeblad melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
+<title>[LAV] Banker om dataangrep: Garanterer betaling i minst syv døgn</title>
+<id>urn:trusselradar:item:b68dce9c5076</id>
+<link href="https://www.vg.no/nyheter/i/0v4WnA/banker-under-dataangrep-garanterer-betaling-i-minst-syv-doegn"/>
+<link rel="related" href="https://www.vg.no/nyheter/i/0v4WnA/banker-under-dataangrep-garanterer-betaling-i-minst-syv-doegn"/>
+<updated>2026-12-19T11:12:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata.</summary>
 </entry>
 <entry>
 <title>[LAV] Polish energy giants report cyberattacks, warn of service disruptions, possible data theft</title>
@@ -94,6 +103,15 @@
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: utpressing, kriminelle). Inngangsvektor: stjålne påloggingsdata, leverandør/tredjepart.</summary>
 </entry>
 <entry>
+<title>[LAV] Tidobling av dataangrep på noen måneder: 700 i november</title>
+<id>urn:trusselradar:item:dded7e68f7e8</id>
+<link href="https://www.nrk.no/artikkel/tidobling-av-dataangrep-pa-noen-maneder-700-i-november-1536017"/>
+<link rel="related" href="https://www.nrk.no/artikkel/tidobling-av-dataangrep-pa-noen-maneder-700-i-november-1536017"/>
+<updated>2026-12-14T23:34:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen media. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata, feilkonfigurasjon.</summary>
+</entry>
+<entry>
 <title>[LAV] Dataangrep mot kommunene: Vil ha penger, ikke råd</title>
 <id>urn:trusselradar:item:63a65580adcf</id>
 <link href="https://www.dolen.no/nyheter/n/xJ44RG/dataangrep-mot-kommunene-vil-ha-penger-ikke-raad"/>
@@ -128,6 +146,15 @@
 <updated>2026-12-14T06:18:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Saken gjelder også norske virksomheter.</summary>
+</entry>
+<entry>
+<title>[MIDDELS] Kunder varslet etter datainnbrudd hos Kondomeriet – kan ha fått ordrehistorikk stjålet</title>
+<id>urn:trusselradar:item:624750889550</id>
+<link href="https://www.avisenagder.no/kunder-varslet-etter-datainnbrudd-hos-kondomeriet-kan-ha-fatt-ordrehistorikk-stjalet/s/80-99-34505"/>
+<link rel="related" href="https://www.avisenagder.no/kunder-varslet-etter-datainnbrudd-hos-kondomeriet-kan-ha-fatt-ordrehistorikk-stjalet/s/80-99-34505"/>
+<updated>2026-12-14T06:12:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: kriminelle). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor: stjålne påloggingsdata.</summary>
 </entry>
 <entry>
 <title>[MIDDELS] PST etterforsker hackerangrep mot norske kjøleanlegg</title>
@@ -265,6 +292,24 @@
 <summary>ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot hauglandgruppen.no innen industri og produksjon. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: safepay). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
+<title>[HØY] Hackere truer Vestlandets største kraftselskap</title>
+<id>urn:trusselradar:item:932f25f8f1dd</id>
+<link href="https://www.tu.no/sikkerhet/hackere-truer-eviny/7191161"/>
+<link rel="related" href="https://www.tu.no/sikkerhet/hackere-truer-eviny/7191161"/>
+<updated>2026-12-04T09:17:48Z</updated>
+<author><name>Teknisk Ukeblad</name></author>
+<summary>Teknisk Ukeblad melder om løsepengevirus mot norsk virksomhet innen energi og kraft. Antatt aktørtype: kriminell (stikkord: ransomware, utpressing, lekkasjeside). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
+<title>[LAV] Økning i cyberangrep og fremmede rundt anleggene: – Pakker sakene fort og forsvinner</title>
+<id>urn:trusselradar:item:f9e281545135</id>
+<link href="https://www.nrk.no/buskerud/okning-i-cyberangrep-og-fremmede-rundt-anleggene_-_-pakker-sakene-fort-og-forsvinner-1.18093270"/>
+<link rel="related" href="https://www.nrk.no/buskerud/okning-i-cyberangrep-og-fremmede-rundt-anleggene_-_-pakker-sakene-fort-og-forsvinner-1.18093270"/>
+<updated>2026-12-04T06:26:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om spionasje mot norsk virksomhet innen media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
 <title>[LAV] From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia</title>
 <id>urn:trusselradar:item:85687e72b8a4</id>
 <link href="https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"/>
@@ -326,6 +371,15 @@
 <updated>2026-11-23T10:00:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: utnyttet sårbarhet, stjålne påloggingsdata.</summary>
+</entry>
+<entry>
+<title>[LAV] Problemer med ID-porten løst</title>
+<id>urn:trusselradar:item:d7b58bd80369</id>
+<link href="https://www.aftenposten.no/verden/i/nLaJ7n/problemer-med-id-porten-loest"/>
+<link rel="related" href="https://www.aftenposten.no/verden/i/nLaJ7n/problemer-med-id-porten-loest"/>
+<updated>2026-11-21T06:59:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om ddos/tjenestenekt mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
 <title>[HØY] Løsepengegruppen everest hevder angrep på Vizrt</title>

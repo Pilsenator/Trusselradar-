@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T07:59:09Z",
+ "generated_at": "2026-12-21T08:07:15Z",
  "weeks": [
   {
    "week": "2026-W52",
@@ -45,13 +45,14 @@
    "week": "2026-W51",
    "start": "2026-12-14",
    "end": "2026-12-20",
-   "total": 13,
+   "total": 16,
    "iocs_network": 0,
    "iocs_hashes": 0,
-   "no_claimed": 0,
-   "no_incidents": 6,
-   "no_context": 5,
+   "no_claimed": 1,
+   "no_incidents": 7,
+   "no_context": 7,
    "item_ids": [
+    "b68dce9c5076",
     "cd999295a3b5",
     "05197bf3e5e2",
     "8910d0f54363",
@@ -61,18 +62,20 @@
     "791536ad0164",
     "5eed605b1186",
     "fd770f048014",
+    "dded7e68f7e8",
     "63a65580adcf",
     "9a38da4089d8",
     "3eb2d9029a0d",
-    "b67f7c636e23"
+    "b67f7c636e23",
+    "624750889550"
    ],
    "tracks": {
-    "norge": 11,
+    "norge": 14,
     "statlig": 5
    },
    "priority": {
-    "lav": 7,
-    "middels": 6
+    "lav": 9,
+    "middels": 7
    },
    "countries": {
     "russia": 4,
@@ -80,17 +83,17 @@
    },
    "no_actor_types": {
     "Ukjent": 4,
-    "Kriminell": 2
+    "Kriminell": 3
    },
    "no_methods": {
+    "Datatyveri/lekkasje": 2,
     "Spionasje": 1,
-    "Datatyveri/lekkasje": 1,
     "Phishing/svindel-e-post": 1,
     "DDoS/tjenestenekt": 1
    },
    "no_vectors": {
     "Ikke oppgitt": 3,
-    "Stjålne påloggingsdata": 2,
+    "Stjålne påloggingsdata": 3,
     "VPN/brannmur/edge-enhet": 1,
     "Phishing/e-post": 1,
     "Leverandør/tredjepart": 1,
@@ -108,7 +111,7 @@
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
-     10
+     13
     ],
     [
      "The Record",
@@ -307,24 +310,27 @@
    "week": "2026-W49",
    "start": "2026-11-30",
    "end": "2026-12-06",
-   "total": 4,
+   "total": 6,
    "iocs_network": 10,
    "iocs_hashes": 16,
-   "no_claimed": 0,
-   "no_incidents": 1,
-   "no_context": 1,
+   "no_claimed": 1,
+   "no_incidents": 2,
+   "no_context": 2,
    "item_ids": [
+    "932f25f8f1dd",
+    "f9e281545135",
     "85687e72b8a4",
     "85b45a5c57b5",
     "39d6fc44f2f8",
     "6818089c22e1"
    ],
    "tracks": {
-    "statlig": 2,
-    "norge": 2
+    "norge": 4,
+    "statlig": 2
    },
    "priority": {
-    "lav": 2,
+    "lav": 3,
+    "høy": 1,
     "middels": 1,
     "kritisk": 1
    },
@@ -332,13 +338,17 @@
     "china": 2
    },
    "no_actor_types": {
+    "Kriminell": 1,
     "Ukjent": 1
    },
-   "no_methods": {},
+   "no_methods": {
+    "Løsepengevirus": 1
+   },
    "no_vectors": {
-    "Ikke oppgitt": 1
+    "Ikke oppgitt": 2
    },
    "no_sectors": {
+    "Energi og kraft": 1,
     "Offentlig forvaltning": 1
    },
    "actors": [
@@ -349,11 +359,15 @@
    ],
    "sources": [
     [
-     "Kaspersky Securelist (GReAT)",
+     "Norske nyheter (Bing News-søk)",
+     2
+    ],
+    [
+     "Teknisk Ukeblad",
      1
     ],
     [
-     "Norske nyheter (Bing News-søk)",
+     "Kaspersky Securelist (GReAT)",
      1
     ],
     [
@@ -449,13 +463,14 @@
    "week": "2026-W47",
    "start": "2026-11-16",
    "end": "2026-11-22",
-   "total": 8,
+   "total": 9,
    "iocs_network": 73,
    "iocs_hashes": 11,
    "no_claimed": 1,
    "no_incidents": 3,
-   "no_context": 0,
+   "no_context": 1,
    "item_ids": [
+    "d7b58bd80369",
     "91cc4bf39f5f",
     "2e349ee58920",
     "fd0ccfc83548",
@@ -467,11 +482,12 @@
    ],
    "tracks": {
     "statlig": 5,
-    "norge": 3
+    "norge": 4
    },
    "priority": {
     "høy": 5,
     "kritisk": 2,
+    "lav": 1,
     "middels": 1
    },
    "countries": {
@@ -514,12 +530,12 @@
    ],
    "sources": [
     [
-     "Google Threat Intelligence Group (Mandiant)",
+     "Norske nyheter (Bing News-søk)",
      3
     ],
     [
-     "Norske nyheter (Bing News-søk)",
-     2
+     "Google Threat Intelligence Group (Mandiant)",
+     3
     ],
     [
      "ransomware.live – norske ofre",

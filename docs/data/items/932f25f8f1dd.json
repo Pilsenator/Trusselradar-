@@ -1,0 +1,85 @@
+{
+ "id": "932f25f8f1dd",
+ "url": "https://www.tu.no/sikkerhet/hackere-truer-eviny/7191161",
+ "title": "Hackere truer Vestlandets største kraftselskap",
+ "source_id": "tu",
+ "source_name": "Teknisk Ukeblad",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-04T09:17:48Z",
+ "first_seen": "2026-12-21T08:07:13Z",
+ "feed_excerpt": "Vestlandets største kraftselskap oppført på lekkasjeside. De har politianmeldt forholdet.",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 784,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "stikkord: ransomware, utpressing, lekkasjeside",
+  "claimed": true,
+  "groups": [],
+  "methods": [
+   "Løsepengevirus"
+  ],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Energi og kraft"
+  ],
+  "scope": {
+   "basis": "norsk kilde, norsk tilknytning i teksten",
+   "attack_terms": [
+    "hackere"
+   ],
+   "norway_terms": [
+    "Bergen",
+    "Eviny"
+   ]
+  },
+  "kind": "hendelse"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Teknisk Ukeblad melder om løsepengevirus mot norsk virksomhet innen energi og kraft. Antatt aktørtype: kriminell (stikkord: ransomware, utpressing, lekkasjeside). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Energi og kraft"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt.",
+   "Sjekk om virksomheten er leverandør eller kunde, og om delte data kan være lekket."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 66
+}

@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--89f53ef0-08f0-546c-b763-44cf246bd1ba",
+ "id": "bundle--849e635c-44fb-58b6-a7fd-a6c295f54fcd",
  "objects": [
   {
    "type": "identity",
@@ -34,6 +34,32 @@
     {
      "source_name": "Teknisk Ukeblad",
      "url": "https://www.tu.no/sikkerhet/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/7196619"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--2cb39171-1358-582b-853c-92dcca193971",
+   "created": "2026-12-19T11:12:00.000Z",
+   "modified": "2026-12-19T11:12:00.000Z",
+   "name": "Banker om dataangrep: Garanterer betaling i minst syv døgn",
+   "published": "2026-12-19T11:12:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.vg.no/nyheter/i/0v4WnA/banker-under-dataangrep-garanterer-betaling-i-minst-syv-doegn"
     }
    ]
   },
@@ -292,6 +318,32 @@
   {
    "type": "report",
    "spec_version": "2.1",
+   "id": "report--fd79d0c0-23b5-55cc-90fb-5a95bbe14b7c",
+   "created": "2026-12-14T23:34:00.000Z",
+   "modified": "2026-12-14T23:34:00.000Z",
+   "name": "Tidobling av dataangrep på noen måneder: 700 i november",
+   "published": "2026-12-14T23:34:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen media. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata, feilkonfigurasjon.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.nrk.no/artikkel/tidobling-av-dataangrep-pa-noen-maneder-700-i-november-1536017"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
    "id": "report--c5c26fba-c297-5016-8b56-2cb6946ff88f",
    "created": "2026-12-14T22:26:00.000Z",
    "modified": "2026-12-14T22:26:00.000Z",
@@ -392,6 +444,32 @@
     {
      "source_name": "Norske nyheter (Bing News-søk)",
      "url": "https://www.nrk.no/nyheter/stor-internasjonal-aksjon-mot-russisk-hackergruppe-1.18096800"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--194b8f96-6cd3-56cc-8f2b-1358f8cc1143",
+   "created": "2026-12-14T06:12:00.000Z",
+   "modified": "2026-12-14T06:12:00.000Z",
+   "name": "Kunder varslet etter datainnbrudd hos Kondomeriet – kan ha fått ordrehistorikk stjålet",
+   "published": "2026-12-14T06:12:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: kriminelle). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor: stjålne påloggingsdata.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.avisenagder.no/kunder-varslet-etter-datainnbrudd-hos-kondomeriet-kan-ha-fatt-ordrehistorikk-stjalet/s/80-99-34505"
     }
    ]
   },
@@ -6529,6 +6607,58 @@
    ]
   },
   {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--563a3f39-e039-5dcc-8ccd-a769e3391237",
+   "created": "2026-12-04T09:17:48.000Z",
+   "modified": "2026-12-04T09:17:48.000Z",
+   "name": "Hackere truer Vestlandets største kraftselskap",
+   "published": "2026-12-04T09:17:48.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Teknisk Ukeblad melder om løsepengevirus mot norsk virksomhet innen energi og kraft. Antatt aktørtype: kriminell (stikkord: ransomware, utpressing, lekkasjeside). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Teknisk Ukeblad",
+     "url": "https://www.tu.no/sikkerhet/hackere-truer-eviny/7191161"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--b86cb9b4-8106-5cd2-b6ae-d63f8f79c789",
+   "created": "2026-12-04T06:26:00.000Z",
+   "modified": "2026-12-04T06:26:00.000Z",
+   "name": "Økning i cyberangrep og fremmede rundt anleggene: – Pakker sakene fort og forsvinner",
+   "published": "2026-12-04T06:26:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om spionasje mot norsk virksomhet innen media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.nrk.no/buskerud/okning-i-cyberangrep-og-fremmede-rundt-anleggene_-_-pakker-sakene-fort-og-forsvinner-1.18093270"
+    }
+   ]
+  },
+  {
    "type": "intrusion-set",
    "spec_version": "2.1",
    "id": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
@@ -7657,6 +7787,32 @@
     {
      "source_name": "Norske nyheter (Bing News-søk)",
      "url": "https://therecord.media/norway-microsoft-cyberattack-equinor"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--23cd8f56-3a17-59fb-a959-b11bcbccb8ba",
+   "created": "2026-11-21T06:59:00.000Z",
+   "modified": "2026-11-21T06:59:00.000Z",
+   "name": "Problemer med ID-porten løst",
+   "published": "2026-11-21T06:59:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om ddos/tjenestenekt mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.aftenposten.no/verden/i/nLaJ7n/problemer-med-id-porten-loest"
     }
    ]
   },

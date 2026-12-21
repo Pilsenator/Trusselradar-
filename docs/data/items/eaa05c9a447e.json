@@ -81,5 +81,13 @@
   "generated_by": "regelbasert"
  },
  "priority": "middels",
- "priority_score": 38
+ "priority_score": 38,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Datainnbrudd hos Thon – e-postadresser på avveie",
+   "url": "https://www.tb.no/datainnbrudd-hos-thon-e-postadresser-pa-avveie/s/80-76-103455",
+   "published": "2026-12-08T00:12:00Z"
+  }
+ ]
 }
