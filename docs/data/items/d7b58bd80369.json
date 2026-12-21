@@ -1,0 +1,77 @@
+{
+ "id": "d7b58bd80369",
+ "url": "https://www.aftenposten.no/verden/i/nLaJ7n/problemer-med-id-porten-loest",
+ "title": "Problemer med ID-porten løst",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-11-21T06:59:00Z",
+ "first_seen": "2026-12-21T07:45:11Z",
+ "feed_excerpt": "Årsaken til problemet var et DDoS-angrep. Det bekreftet Digitaliseringsdirektoratet til VG lørdag. Problemene oppsto rundt klokken 13.15 og ble oppdaget raskt. Tre timer senere melder Digdir at ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 420,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [
+   "DDoS/tjenestenekt"
+  ],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "DDoS"
+   ],
+   "norway_terms": []
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om ddos/tjenestenekt mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt.",
+   "Kontroller DDoS-beskyttelse for egne publikumstjenester."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 38
+}

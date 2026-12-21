@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--2234e69f-af1d-55fa-be1d-ae31dee99e70",
+ "id": "bundle--e3144939-ef99-5033-9878-41f99dcae346",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,188 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--0e76beac-eafd-5e86-a7ee-b25b796a29c1",
+   "created": "2026-12-21T06:11:20.000Z",
+   "modified": "2026-12-21T06:11:20.000Z",
+   "name": "Datalekkasje fra Ikea – nordmenn rammet",
+   "published": "2026-12-21T06:11:20.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Teknisk Ukeblad melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Teknisk Ukeblad",
+     "url": "https://www.tu.no/sikkerhet/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/7196619"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--0828d49e-147f-5580-9cc1-48fe58dee388",
+   "created": "2026-12-20T21:46:30.000Z",
+   "modified": "2026-12-20T21:46:30.000Z",
+   "name": "Ikea utsatt for global datalekkasje – norske kunder rammet",
+   "published": "2026-12-20T21:46:30.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.msn.com/nb-no/okonomi/generelt/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/ar-AA2k1AOY"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--c87bcfb9-ff1c-5038-9e8c-9cf37db2053e",
+   "created": "2026-12-20T16:00:00.000Z",
+   "modified": "2026-12-20T16:00:00.000Z",
+   "name": "Ikea rammet av datalekkasje",
+   "published": "2026-12-20T16:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.nrk.no/nyheter/ikea-rammet-av-datalekkasje-1.18097865"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--5353b5a0-bd27-5761-8b06-30e0422ddcd2",
+   "created": "2026-12-20T16:00:00.000Z",
+   "modified": "2026-12-20T16:00:00.000Z",
+   "name": "Microsoft vil at bransjen tilbyr billigere KI-verktøy i kampen for å hindre dataangrep",
+   "published": "2026-12-20T16:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: statlig/statsstøttet (attribusjonsfrase: statlig aktør). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:kritisk"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.adressa.no/nyheter/innenriks/i/Lo1q31/microsoft-vil-at-bransjen-tilbyr-billigere-ki-verktoey-i-kampen-for-aa-hindre-dataangrep"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--23f281c3-79e4-5fce-8cf7-60c7c876773e",
+   "created": "2026-12-19T13:42:01.000Z",
+   "modified": "2026-12-19T13:42:01.000Z",
+   "name": "Advarer: Rammet av datainnbrudd",
+   "published": "2026-12-19T13:42:01.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.msn.com/nb-no/nyheter/norge/advarer-rammet-av-datainnbrudd/ar-AA2jXiZp"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--2cb39171-1358-582b-853c-92dcca193971",
+   "created": "2026-12-19T11:12:00.000Z",
+   "modified": "2026-12-19T11:12:00.000Z",
+   "name": "Banker om dataangrep: Garanterer betaling i minst syv døgn",
+   "published": "2026-12-19T11:12:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen finans og forsikring, forsvar og justis. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.vg.no/nyheter/i/0v4WnA/banker-under-dataangrep-garanterer-betaling-i-minst-syv-doegn"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--b056d02f-5e81-5315-a9a9-1bbe7ce97d21",
+   "created": "2026-12-18T18:29:00.000Z",
+   "modified": "2026-12-18T18:29:00.000Z",
+   "name": "Flere hackerangrep mot dagligvarekjeder i Australia",
+   "published": "2026-12-18T18:29:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.adressa.no/nyheter/innenriks/i/ezP6X9/flere-hackerangrep-mot-dagligvarekjeder-i-australia"
+    }
+   ]
   },
   {
    "type": "report",
@@ -35,6 +217,267 @@
     {
      "source_name": "The Record",
      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--ef11aad5-bcab-52b3-9b62-691f25c9746f",
+   "created": "2026-12-18T08:41:00.000Z",
+   "modified": "2026-12-18T08:41:00.000Z",
+   "name": "Advokat: Forskere kan ha krav på erstatning etter hackerangrep",
+   "published": "2026-12-18T08:41:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.khrono.no/advokat-forskere-kan-ha-krav-pa-erstatning-etter-hackerangrep/1109500"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--fed3f22d-3be8-50a6-b02f-ca6f866d9bc0",
+   "created": "2026-12-18T01:11:00.000Z",
+   "modified": "2026-12-18T01:11:00.000Z",
+   "name": "Gavekortleverandør er rammet av hackerangrep – påvirker hele Skandinavia",
+   "published": "2026-12-18T01:11:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.banett.no/nyheter/n/Qrx94x/gavekortleverandoer-er-rammet-av-hackerangrep-paavirker-hele-skandinavia"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--e727144d-d1e1-52b3-b5d5-53ea5ea01414",
+   "created": "2026-12-17T18:31:00.000Z",
+   "modified": "2026-12-17T18:31:00.000Z",
+   "name": "Valgte åpenhet om dataangrep:",
+   "published": "2026-12-17T18:31:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Saken gjelder også norske virksomheter (media); oppgitt inngangsvektor: vpn/brannmur/edge-enhet, stjålne påloggingsdata.",
+   "labels": [
+    "prioritet:høy",
+    "land:china"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.aftenposten.no/brandstudio/feature/v/visma/ble-utsatt-for-dataangrep/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--82897124-3e29-5e3d-8d98-6e92930fd18b",
+   "created": "2026-12-17T12:25:00.000Z",
+   "modified": "2026-12-17T12:25:00.000Z",
+   "name": "CHAI gir sykehus nye veiledninger om KI-drevne cyberangrep",
+   "published": "2026-12-17T12:25:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om løsepengevirus mot norsk virksomhet innen helse, forsvar og justis. Antatt aktørtype: kriminell (stikkord: løsepengevirus). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.unite.ai/no/chai-hospital-ai-cybersecurity-playbooks/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--c30771da-109a-5061-b7a3-e30257d61763",
+   "created": "2026-12-17T09:12:00.000Z",
+   "modified": "2026-12-17T09:12:00.000Z",
+   "name": "Tripletex utsatt for hackerangrep: –⁠ Svært alvorlig",
+   "published": "2026-12-17T09:12:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.vg.no/nyheter/i/53nLdE/kundedata-paa-avveie-etter-angrep-mot-tripletex"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--8c615a1e-8ab1-5bb8-b8db-0382dd115aca",
+   "created": "2026-12-16T12:41:00.000Z",
+   "modified": "2026-12-16T12:41:00.000Z",
+   "name": "For 21 min siden",
+   "published": "2026-12-16T12:41:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://samsungmagazine.eu/no/2026/12/16/ai-hackers-tetris/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--eebee4a0-599d-55c0-90fc-93a0607b606b",
+   "created": "2026-12-16T08:46:00.000Z",
+   "modified": "2026-12-16T08:46:00.000Z",
+   "name": "Stanser salg av gavekort etter datainnbrudd",
+   "published": "2026-12-16T08:46:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: feilkonfigurasjon.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.banett.no/nyheter/n/Wmqg3a/stanser-salg-av-gavekort-etter-datainnbrudd"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--41baef6d-eac7-58b5-beb1-54a43559a048",
+   "created": "2026-12-16T07:53:00.000Z",
+   "modified": "2026-12-16T07:53:00.000Z",
+   "name": "Datainnbrudd hos Forskningsrådet: 28.000 personer berørt",
+   "published": "2026-12-16T07:53:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje og phishing/svindel-e-post mot norsk virksomhet innen utdanning og forskning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: phishing/e-post, leverandør/tredjepart, sosial manipulering.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.aftenposten.no/norge/i/GPQryq/datainnbrudd-hos-forskningsraadet-28000-personer-beroert"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--fbf9e67d-6d31-5627-96fb-7e7e1911f4f5",
+   "created": "2026-12-16T06:34:07.000Z",
+   "modified": "2026-12-16T06:34:07.000Z",
+   "name": "Norgesgruppen stanser gavekortsalg etter datainnbrudd",
+   "published": "2026-12-16T06:34:07.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.msn.com/nb-no/nyheter/norge/norgesgruppen-stanser-gavekortsalg-etter-datainnbrudd/ar-AA2jH55c"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--468716c4-9c0e-51fd-b453-2eb00b599f50",
+   "created": "2026-12-16T06:34:00.000Z",
+   "modified": "2026-12-16T06:34:00.000Z",
+   "name": "E24: Har stanset salg av gavekort etter datainnbrudd",
+   "published": "2026-12-16T06:34:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b22a16dabbe57b9f37e2350/e24-har-stanset-salg-av-gavekort-etter-datainnbrudd"
     }
    ]
   },
@@ -77,6 +520,373 @@
     {
      "source_name": "Recorded Future Insikt Group",
      "url": "https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--f1da7048-07de-5ce2-ba32-174d26d9be37",
+   "created": "2026-12-15T10:59:05.000Z",
+   "modified": "2026-12-15T10:59:05.000Z",
+   "name": "Britisk energi ble hacket av Russland – Nato oppretter nytt nettverk",
+   "published": "2026-12-15T10:59:05.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Teknisk Ukeblad melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Teknisk Ukeblad",
+     "url": "https://www.tu.no/energi/britisk-energi-ble-hacket-av-russland-nato-oppretter-nytt-nettverk/7194805"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--8802eed0-c718-5a40-9509-389f7bca61d3",
+   "created": "2026-12-15T07:13:00.000Z",
+   "modified": "2026-12-15T07:13:00.000Z",
+   "name": "Utsatt for omfattende IT-problemer: – Ingenting som tyder på dataangrep",
+   "published": "2026-12-15T07:13:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen helse, media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.an.no/sykehuset-setter-gul-beredskap-jobber-med-a-fa-oversikt/s/80-4-87740"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--e6e89207-d24e-5af7-b117-e009dbd0fcfc",
+   "created": "2026-12-15T01:05:00.000Z",
+   "modified": "2026-12-15T01:05:00.000Z",
+   "name": "Eksplosjon i dataangrep mot Norge: Nesten 700 varsler på én måned",
+   "published": "2026-12-15T01:05:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen media. Antatt aktørtype: kriminell (stikkord: utpressing, kriminelle). Inngangsvektor: stjålne påloggingsdata, leverandør/tredjepart.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://itavisen.no/2026/12/15/ai-drevne-dataangrep-eksploderer-norge-datatilsynet/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--e8882535-0ee9-5a82-9e4d-a3132e7ebdd5",
+   "created": "2026-12-15T00:37:00.000Z",
+   "modified": "2026-12-15T00:37:00.000Z",
+   "name": "Datatilsynet advarer: Tidobling i meldinger om dataangrep",
+   "published": "2026-12-15T00:37:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.tek.no/nyheter/nyhet/i/Lo11qJ/datatilsynet-advarer-tidobling-i-meldinger-om-dataangrep"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--fd79d0c0-23b5-55cc-90fb-5a95bbe14b7c",
+   "created": "2026-12-14T23:34:00.000Z",
+   "modified": "2026-12-14T23:34:00.000Z",
+   "name": "Tidobling av dataangrep på noen måneder: 700 i november",
+   "published": "2026-12-14T23:34:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen media. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata, feilkonfigurasjon.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.nrk.no/artikkel/tidobling-av-dataangrep-pa-noen-maneder-700-i-november-1536017"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--c78c9678-fcff-5d42-895a-6910fe9f605e",
+   "created": "2026-12-14T23:17:00.000Z",
+   "modified": "2026-12-14T23:17:00.000Z",
+   "name": "Anklager Russland for dataangrep mot energisektoren",
+   "published": "2026-12-14T23:17:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://energiwatch.no/nyheter/politikk_marked/article19926271.ece"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--c5c26fba-c297-5016-8b56-2cb6946ff88f",
+   "created": "2026-12-14T22:26:00.000Z",
+   "modified": "2026-12-14T22:26:00.000Z",
+   "name": "Dataangrep mot kommunene: Vil ha penger, ikke råd",
+   "published": "2026-12-14T22:26:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning, utdanning og forskning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.dolen.no/nyheter/n/xJ44RG/dataangrep-mot-kommunene-vil-ha-penger-ikke-raad"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--956f29b2-50d0-5ee9-be88-c6964b04f27e",
+   "created": "2026-12-14T11:43:00.000Z",
+   "modified": "2026-12-14T11:43:00.000Z",
+   "name": "Bank rammet av alvorlig hackerangrep: Over 1.300 kunders opplysninger på avveie",
+   "published": "2026-12-14T11:43:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om ddos/tjenestenekt mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.dagens.no/nyheter/bank-rammet-av-alvorlig-hackerangrep-over-1-300-kunders-opplysninger-pa-avveie"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--98de5d43-a4ae-5821-8dbb-97e3f753ce0c",
+   "created": "2026-12-14T07:13:00.000Z",
+   "modified": "2026-12-14T07:13:00.000Z",
+   "name": "Storaksjon mot russisk hackergruppe – knyttes til hundrevis av cyberangrep",
+   "published": "2026-12-14T07:13:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Artikkelteksten kunne ikke hentes ut automatisk, så vurderingen bygger bare på tittelen. Saken gjelder også norske virksomheter.",
+   "labels": [
+    "prioritet:høy",
+    "land:russia"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.abcnyheter.no/nyheter/storaksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/1763273"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--30da660e-6f69-5d7d-9699-d36f852b9908",
+   "created": "2026-12-14T06:41:42.000Z",
+   "modified": "2026-12-14T06:41:42.000Z",
+   "name": "Storaksjon mot russisk hackergruppe – knyttes til hundrevis av cyberangrep",
+   "published": "2026-12-14T06:41:42.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Artikkelteksten kunne ikke hentes ut automatisk, så vurderingen bygger bare på tittelen. Saken gjelder også norske virksomheter.",
+   "labels": [
+    "prioritet:høy",
+    "land:russia"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.msn.com/nb-no/nyheter/other/storaksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/ar-AA2jwBmL"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--3712a39c-5936-5c80-938d-5ab2a9274178",
+   "created": "2026-12-14T06:18:00.000Z",
+   "modified": "2026-12-14T06:18:00.000Z",
+   "name": "Stor internasjonal aksjon mot russisk hackergruppe",
+   "published": "2026-12-14T06:18:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Saken gjelder også norske virksomheter.",
+   "labels": [
+    "prioritet:høy",
+    "land:russia"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.nrk.no/nyheter/stor-internasjonal-aksjon-mot-russisk-hackergruppe-1.18096800"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--194b8f96-6cd3-56cc-8f2b-1358f8cc1143",
+   "created": "2026-12-14T06:12:00.000Z",
+   "modified": "2026-12-14T06:12:00.000Z",
+   "name": "Kunder varslet etter datainnbrudd hos Kondomeriet – kan ha fått ordrehistorikk stjålet",
+   "published": "2026-12-14T06:12:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: kriminell (stikkord: kriminelle). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor: stjålne påloggingsdata.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.avisenagder.no/kunder-varslet-etter-datainnbrudd-hos-kondomeriet-kan-ha-fatt-ordrehistorikk-stjalet/s/80-99-34505"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--8a0e4b13-d65e-5df0-a403-62030d634421",
+   "created": "2026-12-12T18:09:00.000Z",
+   "modified": "2026-12-12T18:09:00.000Z",
+   "name": "KI-agenter stoppet et hackerangrep i skyen for å spille Tetris",
+   "published": "2026-12-12T18:09:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://no.martincid.com/technology-no/ki-agenter-stoppet-et-hackerangrep-i-skyen-for-a-spille-tetris/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--9e25052c-d8f8-5174-b1a3-734f50c964f7",
+   "created": "2026-12-12T08:41:24.000Z",
+   "modified": "2026-12-12T08:41:24.000Z",
+   "name": "PST etterforsker hackerangrep mot norske kjøleanlegg",
+   "published": "2026-12-12T08:41:24.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Teknisk Ukeblad melder om et cyberangrep mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Teknisk Ukeblad",
+     "url": "https://www.tu.no/sikkerhet/pst-etterforsker-hackerangrep-mot-norske-kjoleanlegg/7194010"
     }
    ]
   },
@@ -434,6 +1244,32 @@
     {
      "source_name": "Microsoft Threat Intelligence",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--4edf8f12-babc-52e7-9ec0-459508a11b5b",
+   "created": "2026-12-11T15:59:00.000Z",
+   "modified": "2026-12-11T15:59:00.000Z",
+   "name": "PST etterforsker hackerangrep mot norske kjøleanlegg",
+   "published": "2026-12-11T15:59:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om sabotasje/destruktivt og spionasje mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.adressa.no/nyheter/innenriks/i/r8gBG0/pst-etterforsker-hackerangrep-mot-norske-kjoeleanlegg"
     }
    ]
   },
@@ -1489,6 +2325,32 @@
     {
      "source_name": "Symantec / Carbon Black Threat Hunter Team",
      "url": "https://www.security.com/threat-intelligence/african-stock-exchange-ai-assisted-attack"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--b1155273-d080-51bf-8944-7bdd01632dda",
+   "created": "2026-12-11T10:49:36.000Z",
+   "modified": "2026-12-11T10:49:36.000Z",
+   "name": "Løsepengegruppen thegentlemen hevder angrep på Langset",
+   "published": "2026-12-11T10:49:36.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Langset innen telekom og it. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: thegentlemen). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ransomware.live – norske ofre",
+     "url": "https://www.ransomware.live/group/thegentlemen?victim=Langset"
     }
    ]
   },
@@ -6059,6 +6921,1139 @@
   {
    "type": "report",
    "spec_version": "2.1",
+   "id": "report--95a6bf23-580e-5348-a9bf-fd5789740373",
+   "created": "2026-12-08T16:27:35.000Z",
+   "modified": "2026-12-08T16:27:35.000Z",
+   "name": "2026: The Year of AI Slop",
+   "published": "2026-12-08T16:27:35.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Proofpoint Threat Insight omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, norden og europa.",
+   "labels": [
+    "prioritet:lav",
+    "land:china"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Proofpoint Threat Insight",
+     "url": "https://www.proofpoint.com/us/blog/threat-insight/2026-year-ai-slop"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--0267dc06-d53d-5ed3-8993-20af4aa003dd",
+   "created": "2026-12-08T10:22:00.000Z",
+   "modified": "2026-12-08T10:22:00.000Z",
+   "name": "Datainnbrudd hos Thon – info fra 8000 bookinger på avveie",
+   "published": "2026-12-08T10:22:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.aftenposten.no/norge/i/kMRr7j/datainnbrudd-hos-thon-info-fra-8000-bookinger-paa-avveie"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--955016a3-5ebb-5426-b849-f830ffd43bb9",
+   "created": "2026-12-08T07:58:12.000Z",
+   "modified": "2026-12-08T07:58:12.000Z",
+   "name": "Løsepengegruppen safepay hevder angrep på hauglandgruppen.no",
+   "published": "2026-12-08T07:58:12.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot hauglandgruppen.no innen industri og produksjon. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: safepay). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ransomware.live – norske ofre",
+     "url": "https://www.ransomware.live/group/safepay?victim=hauglandgruppen.no"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--e2f12310-0380-5545-bb7e-ab47a600bf4e",
+   "created": "2026-12-05T04:00:00.000Z",
+   "modified": "2026-12-05T04:00:00.000Z",
+   "name": "Gjør det ulovlig å betale løsepenger etter utpressings-virus",
+   "published": "2026-12-05T04:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Teknisk Ukeblad melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: løsepenger). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Teknisk Ukeblad",
+     "url": "https://www.tu.no/sikkerhet/vil-gjore-det-ulovlig-a-betale-losepenger-etter-utpressingsvirus-angrep/7191519"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--563a3f39-e039-5dcc-8ccd-a769e3391237",
+   "created": "2026-12-04T09:17:48.000Z",
+   "modified": "2026-12-04T09:17:48.000Z",
+   "name": "Hackere truer Vestlandets største kraftselskap",
+   "published": "2026-12-04T09:17:48.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Teknisk Ukeblad melder om et cyberangrep mot norsk virksomhet innen energi og kraft. Antatt aktørtype: kriminell (stikkord: lekkasjeside). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Teknisk Ukeblad",
+     "url": "https://www.tu.no/sikkerhet/hackere-truer-eviny/7191161"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--b86cb9b4-8106-5cd2-b6ae-d63f8f79c789",
+   "created": "2026-12-04T06:26:00.000Z",
+   "modified": "2026-12-04T06:26:00.000Z",
+   "name": "Økning i cyberangrep og fremmede rundt anleggene: – Pakker sakene fort og forsvinner",
+   "published": "2026-12-04T06:26:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om spionasje mot norsk virksomhet innen industri og produksjon, media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.nrk.no/buskerud/okning-i-cyberangrep-og-fremmede-rundt-anleggene_-_-pakker-sakene-fort-og-forsvinner-1.18093270"
+    }
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "APT27",
+   "aliases": [
+    "LuckyMouse"
+   ],
+   "description": "Attribuert til china (MSS-kontraktør).",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8e90dc02-484d-5bb3-9677-cdd56c50b595",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "ipv4: 107.148.37.48",
+   "pattern": "[ipv4-addr:value = '107.148.37.48']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--58c43001-7518-5d44-b0c6-8cf4044296c9",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--8e90dc02-484d-5bb3-9677-cdd56c50b595",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--04bc8c74-5227-53b5-8925-cd3952fa3e20",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "ipv4: 176.32.39.195",
+   "pattern": "[ipv4-addr:value = '176.32.39.195']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--e8f8c129-0866-50c6-a947-dfe33d986889",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--04bc8c74-5227-53b5-8925-cd3952fa3e20",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--797b0410-f1bb-57be-ba5e-7f0836071eae",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "ipv4: 38.180.38.218",
+   "pattern": "[ipv4-addr:value = '38.180.38.218']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--9dd673f6-03a2-5de3-811d-ae078272f339",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--797b0410-f1bb-57be-ba5e-7f0836071eae",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--efd0ff0f-7dda-58d3-93e7-f79fd42d58f0",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "ipv4: 45.89.229.19",
+   "pattern": "[ipv4-addr:value = '45.89.229.19']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--77eaaa5c-d301-5c7d-9e70-2514d128c9e9",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--efd0ff0f-7dda-58d3-93e7-f79fd42d58f0",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a871fbe8-2684-5349-9b75-199115165c72",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "ipv4: 5.39.253.206",
+   "pattern": "[ipv4-addr:value = '5.39.253.206']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--140a18b7-f391-5b44-92c0-9e0e04518487",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--a871fbe8-2684-5349-9b75-199115165c72",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--654191a8-fc2d-54d2-ace9-21c29c204004",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "ipv4: 82.25.35.104",
+   "pattern": "[ipv4-addr:value = '82.25.35.104']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--1f146e9c-e041-5062-9296-bbf0fb453dee",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--654191a8-fc2d-54d2-ace9-21c29c204004",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d530ed7e-e1b4-5285-a868-2855c560181c",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "domain: mscoree.cab",
+   "pattern": "[domain-name:value = 'mscoree.cab']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--c09b1a7d-cbfd-54d0-9e3a-4df4f77cdc51",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--d530ed7e-e1b4-5285-a868-2855c560181c",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1576e05c-c4da-55d5-83c8-107b3784e36d",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "domain: seat.glongtim.com",
+   "pattern": "[domain-name:value = 'seat.glongtim.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--6d2f1117-dbc6-5988-b5f0-f81b5beb96d7",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--1576e05c-c4da-55d5-83c8-107b3784e36d",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ebdc5f7e-88aa-57be-ae71-cb95a78872c8",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "domain: top.argshipgis.com",
+   "pattern": "[domain-name:value = 'top.argshipgis.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--05afbf11-24b8-56c0-a791-3d5b2f8bcbcb",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--ebdc5f7e-88aa-57be-ae71-cb95a78872c8",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--598367ba-6469-557f-8a0a-885e789f8b50",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "domain: top.glongtim.com",
+   "pattern": "[domain-name:value = 'top.glongtim.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--dfa5384f-b064-5012-99e9-68267ec77046",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--598367ba-6469-557f-8a0a-885e789f8b50",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--458a215a-e70f-5baa-895c-d06e8619116f",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: 05f52c204d17e8e77c49307b20ed51f0",
+   "pattern": "[file:hashes.MD5 = '05f52c204d17e8e77c49307b20ed51f0']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--2ae854dc-f35b-5023-a79f-4a5bf3a786e1",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--458a215a-e70f-5baa-895c-d06e8619116f",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9cd2329b-f185-58b9-b8be-6a182e66bcb1",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: 1bfe2b9493128574907a8279256a8bcc",
+   "pattern": "[file:hashes.MD5 = '1bfe2b9493128574907a8279256a8bcc']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--f6f9771d-3ba9-5179-bcb6-cb94d1bbd8d4",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--9cd2329b-f185-58b9-b8be-6a182e66bcb1",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d9db3157-8b77-571d-8c93-657b344314be",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: 24425b8093a62f0dd6146433c1512da8",
+   "pattern": "[file:hashes.MD5 = '24425b8093a62f0dd6146433c1512da8']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--2edc0293-10a6-59d7-8603-5ded03edc68a",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--d9db3157-8b77-571d-8c93-657b344314be",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--00401dfe-3baa-585d-a565-052366adcc64",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: 3fc2e5595db5fd940064055400ba0b89",
+   "pattern": "[file:hashes.MD5 = '3fc2e5595db5fd940064055400ba0b89']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--8fefcf3e-ce95-551a-b7f0-c530c2fc582a",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--00401dfe-3baa-585d-a565-052366adcc64",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--265bab9e-ff1e-5b36-990f-6686dc8cb8dc",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: 43f77c670bd24663463f169a533d749c",
+   "pattern": "[file:hashes.MD5 = '43f77c670bd24663463f169a533d749c']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--aeabcb61-428b-507e-ab4b-bf03c7161c7c",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--265bab9e-ff1e-5b36-990f-6686dc8cb8dc",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9772208a-4383-595d-8990-90461fb2728b",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: 49d010bce681df8d560184e5aaa3cfe2",
+   "pattern": "[file:hashes.MD5 = '49d010bce681df8d560184e5aaa3cfe2']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--535538f7-2d47-5070-91ff-e39f47feee27",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--9772208a-4383-595d-8990-90461fb2728b",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bd8cd5ed-0128-58e8-8e73-eb2ece7b47bd",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: 6001829a128fe264b4403138700c11a8",
+   "pattern": "[file:hashes.MD5 = '6001829a128fe264b4403138700c11a8']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--b1a1178c-0206-59e3-b189-35132a574b93",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--bd8cd5ed-0128-58e8-8e73-eb2ece7b47bd",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--89007d3d-74cd-5502-98ee-227b20cd309c",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: 6a63d036581e091260e959f2821a7baf",
+   "pattern": "[file:hashes.MD5 = '6a63d036581e091260e959f2821a7baf']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--eeca0d26-45ca-5603-81e9-02238b983ced",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--89007d3d-74cd-5502-98ee-227b20cd309c",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--532543ed-2ab6-5086-926d-adbe56dbb749",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: 8ebef026edb03188c032074521584f67",
+   "pattern": "[file:hashes.MD5 = '8ebef026edb03188c032074521584f67']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--0caae6e4-6fdd-5d3d-8cbb-5e0c9a493739",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--532543ed-2ab6-5086-926d-adbe56dbb749",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0f357089-aa2b-5811-b101-a196e1ae627f",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: 9466aa6a33ee07d0b3cb4189d439a3ca",
+   "pattern": "[file:hashes.MD5 = '9466aa6a33ee07d0b3cb4189d439a3ca']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--1153a54e-342e-5092-ada5-e404d8a8536e",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--0f357089-aa2b-5811-b101-a196e1ae627f",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--99839269-3150-59b2-b676-187fce5ca9cf",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: a435b2a7b224fa96a614a12350200d59",
+   "pattern": "[file:hashes.MD5 = 'a435b2a7b224fa96a614a12350200d59']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--bbfcd790-b0bc-56d2-8e18-23a6e86a30dd",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--99839269-3150-59b2-b676-187fce5ca9cf",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--604b6550-d8eb-5e50-918b-6833715c3acd",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: a73f0fa21e7f895d6182aaa0290d889e",
+   "pattern": "[file:hashes.MD5 = 'a73f0fa21e7f895d6182aaa0290d889e']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--ef6bc242-0d4e-56e5-8c72-666dc2a4a125",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--604b6550-d8eb-5e50-918b-6833715c3acd",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6aff9bfc-66b8-587b-a34b-93de718342ff",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: c12f657efa3fa47e43e2b313a4e28d27",
+   "pattern": "[file:hashes.MD5 = 'c12f657efa3fa47e43e2b313a4e28d27']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--5e438d00-e6a6-539f-9905-cd4a818deead",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--6aff9bfc-66b8-587b-a34b-93de718342ff",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5986e9f3-d126-50d7-9f6f-6517bb9f7205",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: ced9a1d9f49704d4fbc9a3b03d8610a1",
+   "pattern": "[file:hashes.MD5 = 'ced9a1d9f49704d4fbc9a3b03d8610a1']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--2b461e11-24ca-5422-a89e-c47a460eb76f",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--5986e9f3-d126-50d7-9f6f-6517bb9f7205",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a23bd3fd-b078-5992-a9fa-8f46df935939",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: d7078d00009d85cc42aa367635d4ddc4",
+   "pattern": "[file:hashes.MD5 = 'd7078d00009d85cc42aa367635d4ddc4']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--f6b8184c-bf4c-5ea4-a2ca-313489b11067",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--a23bd3fd-b078-5992-a9fa-8f46df935939",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8fd8632c-3447-56c3-b938-3070fc1572f3",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "md5: e2a4fa22e28b65aa5abcaf6ddcb10623",
+   "pattern": "[file:hashes.MD5 = 'e2a4fa22e28b65aa5abcaf6ddcb10623']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-03T07:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--a71f67d8-cc28-55a8-bcd8-859877f84c40",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--8fd8632c-3447-56c3-b938-3070fc1572f3",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--5850514a-e2c4-56fa-8c95-320652618a5e",
+   "created": "2026-12-03T07:00:00.000Z",
+   "modified": "2026-12-03T07:00:00.000Z",
+   "name": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
+   "published": "2026-12-03T07:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Kaspersky Securelist (GReAT) rapporterer aktivitet knyttet til Kina: APT27 (Kina, MSS-kontraktør). Relevansområder for oss: leverandørkjede og it-tjenester, aktiv utnyttelse, norden og europa. Det er trukket ut 10 nettverksindikatorer og 16 filhasher.",
+   "labels": [
+    "prioritet:lav",
+    "land:china"
+   ],
+   "object_refs": [
+    "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+    "indicator--8e90dc02-484d-5bb3-9677-cdd56c50b595",
+    "relationship--58c43001-7518-5d44-b0c6-8cf4044296c9",
+    "indicator--04bc8c74-5227-53b5-8925-cd3952fa3e20",
+    "relationship--e8f8c129-0866-50c6-a947-dfe33d986889",
+    "indicator--797b0410-f1bb-57be-ba5e-7f0836071eae",
+    "relationship--9dd673f6-03a2-5de3-811d-ae078272f339",
+    "indicator--efd0ff0f-7dda-58d3-93e7-f79fd42d58f0",
+    "relationship--77eaaa5c-d301-5c7d-9e70-2514d128c9e9",
+    "indicator--a871fbe8-2684-5349-9b75-199115165c72",
+    "relationship--140a18b7-f391-5b44-92c0-9e0e04518487",
+    "indicator--654191a8-fc2d-54d2-ace9-21c29c204004",
+    "relationship--1f146e9c-e041-5062-9296-bbf0fb453dee",
+    "indicator--d530ed7e-e1b4-5285-a868-2855c560181c",
+    "relationship--c09b1a7d-cbfd-54d0-9e3a-4df4f77cdc51",
+    "indicator--1576e05c-c4da-55d5-83c8-107b3784e36d",
+    "relationship--6d2f1117-dbc6-5988-b5f0-f81b5beb96d7",
+    "indicator--ebdc5f7e-88aa-57be-ae71-cb95a78872c8",
+    "relationship--05afbf11-24b8-56c0-a791-3d5b2f8bcbcb",
+    "indicator--598367ba-6469-557f-8a0a-885e789f8b50",
+    "relationship--dfa5384f-b064-5012-99e9-68267ec77046",
+    "indicator--458a215a-e70f-5baa-895c-d06e8619116f",
+    "relationship--2ae854dc-f35b-5023-a79f-4a5bf3a786e1",
+    "indicator--9cd2329b-f185-58b9-b8be-6a182e66bcb1",
+    "relationship--f6f9771d-3ba9-5179-bcb6-cb94d1bbd8d4",
+    "indicator--d9db3157-8b77-571d-8c93-657b344314be",
+    "relationship--2edc0293-10a6-59d7-8603-5ded03edc68a",
+    "indicator--00401dfe-3baa-585d-a565-052366adcc64",
+    "relationship--8fefcf3e-ce95-551a-b7f0-c530c2fc582a",
+    "indicator--265bab9e-ff1e-5b36-990f-6686dc8cb8dc",
+    "relationship--aeabcb61-428b-507e-ab4b-bf03c7161c7c",
+    "indicator--9772208a-4383-595d-8990-90461fb2728b",
+    "relationship--535538f7-2d47-5070-91ff-e39f47feee27",
+    "indicator--bd8cd5ed-0128-58e8-8e73-eb2ece7b47bd",
+    "relationship--b1a1178c-0206-59e3-b189-35132a574b93",
+    "indicator--89007d3d-74cd-5502-98ee-227b20cd309c",
+    "relationship--eeca0d26-45ca-5603-81e9-02238b983ced",
+    "indicator--532543ed-2ab6-5086-926d-adbe56dbb749",
+    "relationship--0caae6e4-6fdd-5d3d-8cbb-5e0c9a493739",
+    "indicator--0f357089-aa2b-5811-b101-a196e1ae627f",
+    "relationship--1153a54e-342e-5092-ada5-e404d8a8536e",
+    "indicator--99839269-3150-59b2-b676-187fce5ca9cf",
+    "relationship--bbfcd790-b0bc-56d2-8e18-23a6e86a30dd",
+    "indicator--604b6550-d8eb-5e50-918b-6833715c3acd",
+    "relationship--ef6bc242-0d4e-56e5-8c72-666dc2a4a125",
+    "indicator--6aff9bfc-66b8-587b-a34b-93de718342ff",
+    "relationship--5e438d00-e6a6-539f-9905-cd4a818deead",
+    "indicator--5986e9f3-d126-50d7-9f6f-6517bb9f7205",
+    "relationship--2b461e11-24ca-5422-a89e-c47a460eb76f",
+    "indicator--a23bd3fd-b078-5992-a9fa-8f46df935939",
+    "relationship--f6b8184c-bf4c-5ea4-a2ca-313489b11067",
+    "indicator--8fd8632c-3447-56c3-b938-3070fc1572f3",
+    "relationship--a71f67d8-cc28-55a8-bcd8-859877f84c40"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Kaspersky Securelist (GReAT)",
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--36c2565a-8eff-5ccf-b145-5778a1d26c8f",
+   "created": "2026-12-02T08:28:00.000Z",
+   "modified": "2026-12-02T08:28:00.000Z",
+   "name": "Dataangrep og hacking",
+   "published": "2026-12-02T08:28:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft, forsvar og justis. Antatt aktørtype: kriminell (stikkord: løsepenger). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.nrk.no/nyheter/dataangrep-og-hacking-1.11351804"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
    "id": "report--57732aec-c689-59d4-a7a4-0ef491efde82",
    "created": "2026-12-01T15:10:00.000Z",
    "modified": "2026-12-01T15:10:00.000Z",
@@ -6131,6 +8126,162 @@
     {
      "source_name": "Microsoft Threat Intelligence",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--b66ebc1e-53c4-581d-b6f9-6b723a65b667",
+   "created": "2026-11-25T13:53:15.000Z",
+   "modified": "2026-11-25T13:53:15.000Z",
+   "name": "Løsepengegruppen N0n hevder angrep på Eviny",
+   "published": "2026-11-25T13:53:15.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Eviny innen energi og kraft. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: N0n). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ransomware.live – norske ofre",
+     "url": "https://www.ransomware.live/group/N0n?victim=Eviny"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--d6683fe4-9e0e-51cf-8fd2-e273b397db3b",
+   "created": "2026-11-23T10:00:00.000Z",
+   "modified": "2026-11-23T10:00:00.000Z",
+   "name": "Norway says hackers exploited Microsoft security flaw to attack energy firms Equinor, Skagerak Energi",
+   "published": "2026-11-23T10:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: utnyttet sårbarhet, stjålne påloggingsdata.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://therecord.media/norway-microsoft-cyberattack-equinor"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--2e67b4ce-0980-54d2-aa55-8280143fe284",
+   "created": "2026-11-23T06:24:00.000Z",
+   "modified": "2026-11-23T06:24:00.000Z",
+   "name": "Nytt dataangrep mot ID-porten – tilbake i normal drift",
+   "published": "2026-11-23T06:24:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b044ca2b889fa7d588cb64f/nytt-dataangrep-mot-idporten-tilbake-i-normal-drift"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--23cd8f56-3a17-59fb-a959-b11bcbccb8ba",
+   "created": "2026-11-21T06:59:00.000Z",
+   "modified": "2026-11-21T06:59:00.000Z",
+   "name": "Problemer med ID-porten løst",
+   "published": "2026-11-21T06:59:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om ddos/tjenestenekt mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.aftenposten.no/verden/i/nLaJ7n/problemer-med-id-porten-loest"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--fda5cc01-f699-5369-8ef4-71a6f0dd2525",
+   "created": "2026-11-21T06:20:00.000Z",
+   "modified": "2026-11-21T06:20:00.000Z",
+   "name": "ID-porten er oppe igjen",
+   "published": "2026-11-21T06:20:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.dagsavisen.no/notice/10645565"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--1b753468-ce9f-5bb5-948d-4ea7b2178d8a",
+   "created": "2026-11-20T20:59:33.000Z",
+   "modified": "2026-11-20T20:59:33.000Z",
+   "name": "Løsepengegruppen everest hevder angrep på Vizrt",
+   "published": "2026-11-20T20:59:33.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Vizrt innen telekom og it. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: everest). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ransomware.live – norske ofre",
+     "url": "https://www.ransomware.live/group/everest?victim=Vizrt"
     }
    ]
   },

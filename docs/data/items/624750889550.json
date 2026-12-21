@@ -1,0 +1,88 @@
+{
+ "id": "624750889550",
+ "url": "https://www.avisenagder.no/kunder-varslet-etter-datainnbrudd-hos-kondomeriet-kan-ha-fatt-ordrehistorikk-stjalet/s/80-99-34505",
+ "title": "Kunder varslet etter datainnbrudd hos Kondomeriet – kan ha fått ordrehistorikk stjålet",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-14T06:12:00Z",
+ "first_seen": "2026-12-21T07:45:02Z",
+ "feed_excerpt": "Kriminelle har brutt seg inn i kundedatabasen hos nettbutikken Kondomeriet. Nå varsles potensielt berørte kunder – også i Flekkefjord-området – om at navn, adresse og bestillingshistorikk kan være på ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 3,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "Norge"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 2820,
+  "template_lines_removed": 1
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "stikkord: kriminelle",
+  "claimed": true,
+  "groups": [],
+  "methods": [
+   "Datatyveri/lekkasje"
+  ],
+  "vectors": [
+   "Stjålne påloggingsdata"
+  ],
+  "sectors": [
+   "Forsvar og justis"
+  ],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "datainnbrudd"
+   ],
+   "norway_terms": []
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: kriminell (stikkord: kriminelle). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor: stjålne påloggingsdata.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Forsvar og justis"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 58
+}

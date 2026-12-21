@@ -1,0 +1,89 @@
+{
+ "id": "a159519248e2",
+ "url": "https://www.abcnyheter.no/nyheter/storaksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/1763273",
+ "title": "Storaksjon mot russisk hackergruppe – knyttes til hundrevis av cyberangrep",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-14T07:13:00Z",
+ "first_seen": "2026-12-21T07:44:57Z",
+ "feed_excerpt": "Politi i tolv ulike land har slått til mot den russiske hackergruppen Akira, som blant annet skal ha stått bak løsepengevirus-angrepet mot Tietoevry.",
+ "attribution": {
+  "state_score": 5.0,
+  "countries": [
+   "russia"
+  ],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "mønster: russisk aktør"
+  ]
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "thin",
+  "method": "html",
+  "chars": 0,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "statlig",
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "navngitt løsepengegruppe: Akira",
+  "claimed": false,
+  "groups": [
+   "Akira"
+  ],
+  "methods": [
+   "Løsepengevirus"
+  ],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "cyberangrep",
+    "løsepengevirus",
+    "hackergruppe"
+   ],
+   "norway_terms": []
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "russia",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Artikkelteksten kunne ikke hentes ut automatisk, så vurderingen bygger bare på tittelen. Saken gjelder også norske virksomheter.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "weak_attribution": true,
+ "priority": "høy",
+ "priority_score": 54,
+ "quality_warnings": [
+  "Artikkelteksten kunne ikke hentes ut (0 tegn etter fjerning av sidemal). Relevans, IOC-er og prioritet bygger bare på tittel og feed-utdrag. Les primærkilden."
+ ]
+}

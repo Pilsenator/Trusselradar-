@@ -1,0 +1,91 @@
+{
+ "id": "89404dfa1511",
+ "url": "https://www.tu.no/sikkerhet/pst-etterforsker-hackerangrep-mot-norske-kjoleanlegg/7194010",
+ "title": "PST etterforsker hackerangrep mot norske kjøleanlegg",
+ "source_id": "tu",
+ "source_name": "Teknisk Ukeblad",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-12T08:41:24Z",
+ "first_seen": "2026-12-21T07:45:02Z",
+ "feed_excerpt": "Det innebærer at angrepene mistenkes å være utført på vegne av en fremmed stat.",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 9,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 7.0,
+    "keywords": [
+     "norske"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "thin",
+  "method": "html",
+  "chars": 0,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Forsvar og justis"
+  ],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "hackerangrep"
+   ],
+   "norway_terms": [
+    "norske"
+   ]
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Teknisk Ukeblad melder om et cyberangrep mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Forsvar og justis"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 51,
+ "quality_warnings": [
+  "Artikkelteksten kunne ikke hentes ut (0 tegn etter fjerning av sidemal). Relevans, IOC-er og prioritet bygger bare på tittel og feed-utdrag. Les primærkilden."
+ ]
+}

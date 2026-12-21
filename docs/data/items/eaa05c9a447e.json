@@ -1,0 +1,84 @@
+{
+ "id": "eaa05c9a447e",
+ "url": "https://www.aftenposten.no/norge/i/kMRr7j/datainnbrudd-hos-thon-info-fra-8000-bookinger-paa-avveie",
+ "title": "Datainnbrudd hos Thon – info fra 8000 bookinger på avveie",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-08T10:22:00Z",
+ "first_seen": "2026-12-21T07:45:05Z",
+ "feed_excerpt": "Thon-hotellene er rammet av et datainnbrudd, og e-postadresser fra 8000 bookinger er på avveie. – Vi ber alle være oppmerksomme på uventede e-poster som ber om betaling eller kortopplysninger, sier ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 3,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "Norge"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 1893,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "datainnbrudd"
+   ],
+   "norway_terms": [
+    "Norge"
+   ]
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 38
+}

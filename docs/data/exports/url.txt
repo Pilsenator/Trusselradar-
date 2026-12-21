@@ -1,4 +1,4 @@
-# Trusselradar – generert 2026-12-21T07:36:56Z – siste 180 dager – konfidens >= high
+# Trusselradar – generert 2026-12-21T07:45:11Z – siste 180 dager – konfidens >= high
 # Kontroller mot egen allowlist før automatisk blokkering.
 http://ai104xrppc.smartrelease.jp/wcnnp/wp-content/plugins/advanced-custom-fields-pro/acd.php
 https://%s/ui/saml/websso/sso

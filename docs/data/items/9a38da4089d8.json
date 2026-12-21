@@ -1,0 +1,93 @@
+{
+ "id": "9a38da4089d8",
+ "url": "https://www.dagens.no/nyheter/bank-rammet-av-alvorlig-hackerangrep-over-1-300-kunders-opplysninger-pa-avveie",
+ "title": "Bank rammet av alvorlig hackerangrep: Over 1.300 kunders opplysninger på avveie",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-14T11:43:00Z",
+ "first_seen": "2026-12-21T07:45:01Z",
+ "feed_excerpt": "Tidligere har blant andre Nordea, Jyske Bank og Sydbank vært utsatt for hackerangrep. Også norske banker har tidligere vært utsatt for hackerangrep. Blant annet har DNB ved flere anledninger blitt ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 9,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 7.0,
+    "keywords": [
+     "Norge",
+     "norske"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 3290,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "stikkord: kriminelle",
+  "claimed": false,
+  "groups": [],
+  "methods": [
+   "DDoS/tjenestenekt"
+  ],
+  "vectors": [
+   "Stjålne påloggingsdata"
+  ],
+  "sectors": [
+   "Finans og forsikring"
+  ],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "hackerangrep"
+   ],
+   "norway_terms": [
+    "Norge",
+    "norske"
+   ]
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om ddos/tjenestenekt mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Finans og forsikring"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt.",
+   "Kontroller DDoS-beskyttelse for egne publikumstjenester."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 47
+}

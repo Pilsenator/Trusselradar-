@@ -1,0 +1,93 @@
+{
+ "id": "5f5b19fa78cb",
+ "url": "https://www.aftenposten.no/norge/i/GPQryq/datainnbrudd-hos-forskningsraadet-28000-personer-beroert",
+ "title": "Datainnbrudd hos Forskningsrådet: 28.000 personer berørt",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-16T07:53:00Z",
+ "first_seen": "2026-12-21T07:45:00Z",
+ "feed_excerpt": "Ifølge Forskningsrådet er data fra om lag 28.000 personer stjålet. «De stjålne dataene omfatter prosjektinformasjon og personopplysninger. I tillegg er det registrert flere epostadresser i systemet, ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 3,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "Norge"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 4322,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [
+   "Datatyveri/lekkasje",
+   "Phishing/svindel-e-post"
+  ],
+  "vectors": [
+   "Phishing/e-post",
+   "Leverandør/tredjepart",
+   "Sosial manipulering"
+  ],
+  "sectors": [
+   "Utdanning og forskning"
+  ],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "datainnbrudd"
+   ],
+   "norway_terms": [
+    "Norge"
+   ]
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje og phishing/svindel-e-post mot norsk virksomhet innen utdanning og forskning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: phishing/e-post, leverandør/tredjepart, sosial manipulering.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Utdanning og forskning"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 38
+}

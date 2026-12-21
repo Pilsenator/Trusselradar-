@@ -1,0 +1,102 @@
+{
+ "id": "91cc4bf39f5f",
+ "url": "https://www.ransomware.live/group/everest?victim=Vizrt",
+ "title": "Løsepengegruppen everest hevder angrep på Vizrt",
+ "source_id": "ransomware-live-no",
+ "source_name": "ransomware.live – norske ofre",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-11-20T20:59:33Z",
+ "first_seen": "2026-12-21T07:45:11Z",
+ "feed_excerpt": "[AI generated] Vizrt is a Norwegian technology company specializing in real-time graphics, video production, and broadcast solutions for media and entertainment organizations. It provides software for news graphics, virtual studios, augmented reality, sports analysis, and content",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 5,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 4.0,
+    "keywords": [
+     "Norway",
+     "Norwegian"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "api",
+  "chars": 621,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "løsepengegruppe på egen lekkasjeside: everest",
+  "claimed": true,
+  "groups": [
+   "everest"
+  ],
+  "methods": [
+   "Datatyveri/lekkasje",
+   "Løsepengevirus"
+  ],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Telekom og IT"
+  ],
+  "victim": {
+   "name": "Vizrt",
+   "website": "vizrt.com",
+   "group": "everest",
+   "activity": "Technology",
+   "data_size": "219.3 GB"
+  },
+  "scope": {
+   "basis": "ransomware.live: norsk offer på lekkasjeside",
+   "attack_terms": [
+    "ransomware"
+   ],
+   "norway_terms": [
+    "NO"
+   ]
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Vizrt innen telekom og it. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: everest). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Telekom og IT"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt.",
+   "Sjekk om virksomheten er leverandør eller kunde, og om delte data kan være lekket."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 61
+}

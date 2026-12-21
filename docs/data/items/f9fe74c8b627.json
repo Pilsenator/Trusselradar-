@@ -1,0 +1,93 @@
+{
+ "id": "f9fe74c8b627",
+ "url": "https://www.ransomware.live/group/safepay?victim=hauglandgruppen.no",
+ "title": "Løsepengegruppen safepay hevder angrep på hauglandgruppen.no",
+ "source_id": "ransomware-live-no",
+ "source_name": "ransomware.live – norske ofre",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-08T07:58:12Z",
+ "first_seen": "2026-12-21T07:45:05Z",
+ "feed_excerpt": "Established in 2005, the company originated in Austevoll and focuses primarily on developing and managing businesses within the aquaculture, seafood …",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "api",
+  "chars": 309,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "løsepengegruppe på egen lekkasjeside: safepay",
+  "claimed": true,
+  "groups": [
+   "safepay"
+  ],
+  "methods": [
+   "Datatyveri/lekkasje",
+   "Løsepengevirus"
+  ],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Industri og produksjon"
+  ],
+  "victim": {
+   "name": "hauglandgruppen.no",
+   "website": "hauglandgruppen.no",
+   "group": "safepay",
+   "activity": "Manufacturing",
+   "data_size": null
+  },
+  "scope": {
+   "basis": "ransomware.live: norsk offer på lekkasjeside",
+   "attack_terms": [
+    "ransomware"
+   ],
+   "norway_terms": [
+    "NO"
+   ]
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot hauglandgruppen.no innen industri og produksjon. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: safepay). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Industri og produksjon"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt.",
+   "Sjekk om virksomheten er leverandør eller kunde, og om delte data kan være lekket."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 48
+}

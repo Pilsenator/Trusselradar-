@@ -1,0 +1,81 @@
+{
+ "id": "932f25f8f1dd",
+ "url": "https://www.tu.no/sikkerhet/hackere-truer-eviny/7191161",
+ "title": "Hackere truer Vestlandets største kraftselskap",
+ "source_id": "tu",
+ "source_name": "Teknisk Ukeblad",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-04T09:17:48Z",
+ "first_seen": "2026-12-21T07:45:06Z",
+ "feed_excerpt": "Vestlandets største kraftselskap oppført på lekkasjeside. De har politianmeldt forholdet.",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "thin",
+  "method": "html",
+  "chars": 0,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "stikkord: lekkasjeside",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Energi og kraft"
+  ],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "hackere"
+   ],
+   "norway_terms": []
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Teknisk Ukeblad melder om et cyberangrep mot norsk virksomhet innen energi og kraft. Antatt aktørtype: kriminell (stikkord: lekkasjeside). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Energi og kraft"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 58,
+ "quality_warnings": [
+  "Artikkelteksten kunne ikke hentes ut (0 tegn etter fjerning av sidemal). Relevans, IOC-er og prioritet bygger bare på tittel og feed-utdrag. Les primærkilden."
+ ]
+}

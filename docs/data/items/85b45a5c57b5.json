@@ -1,0 +1,86 @@
+{
+ "id": "85b45a5c57b5",
+ "url": "https://www.nrk.no/nyheter/dataangrep-og-hacking-1.11351804",
+ "title": "Dataangrep og hacking",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-02T08:28:00Z",
+ "first_seen": "2026-12-21T07:44:57Z",
+ "feed_excerpt": "Kinesiske og russiske hackere er mistenkt for å stå bak flere dataangrep mot norske offentlige etater og firmaer, opplyser PST. Hackerne krever i mange tilfeller løsepenger for å returnere stjålne ell ...",
+ "attribution": {
+  "state_score": 2.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "mønster: russisk aktør"
+  ]
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 1208,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "stikkord: løsepenger",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Energi og kraft",
+   "Forsvar og justis"
+  ],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "dataangrep",
+    "hackere",
+    "hacking"
+   ],
+   "norway_terms": [
+    "norske"
+   ]
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft, forsvar og justis. Antatt aktørtype: kriminell (stikkord: løsepenger). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Energi og kraft",
+   "Forsvar og justis"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 58
+}

@@ -1,0 +1,91 @@
+{
+ "id": "dded7e68f7e8",
+ "url": "https://www.nrk.no/artikkel/tidobling-av-dataangrep-pa-noen-maneder-700-i-november-1536017",
+ "title": "Tidobling av dataangrep på noen måneder: 700 i november",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-14T23:34:00Z",
+ "first_seen": "2026-12-21T07:45:01Z",
+ "feed_excerpt": "Antallet registrerte dataangrep har økt fra 70 i august og september til 700 bare i november, ifølge Datatilsynet.",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 11,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 8.0,
+    "keywords": [
+     "Norge",
+     "norske"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 3227,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "stikkord: kriminelle",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Stjålne påloggingsdata",
+   "Feilkonfigurasjon"
+  ],
+  "sectors": [
+   "Media"
+  ],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "dataangrep"
+   ],
+   "norway_terms": [
+    "Norge",
+    "norske"
+   ]
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen media. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata, feilkonfigurasjon.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Media"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 48
+}

@@ -1,0 +1,307 @@
+{
+ "id": "85687e72b8a4",
+ "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
+ "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
+ "source_id": "securelist",
+ "source_name": "Kaspersky Securelist (GReAT)",
+ "source_kind": "vendor",
+ "source_tier": 2,
+ "published": "2026-12-03T07:00:00Z",
+ "first_seen": "2026-12-21T07:45:08Z",
+ "feed_excerpt": "How the PhantomNet, EAGERBEE, and ShadowRelay modular backdoors are connected to each other and to the HelloNet campaign. We break down the architecture of new plugins, previously undocumented loaders, and attack chains in Russia.",
+ "attribution": {
+  "state_score": 6.5,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [
+   {
+    "name": "APT27",
+    "country": "china",
+    "sponsor": "MSS-kontraktør",
+    "telecom_focus": false,
+    "mentions": 2,
+    "in_title": false,
+    "source": "katalog",
+    "matched": [
+     "LuckyMouse"
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "name": "APT27",
+    "country": "china",
+    "sponsor": "MSS-kontraktør",
+    "telecom_focus": false,
+    "mentions": 2,
+    "matched": [
+     "LuckyMouse"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "mønster: kinesisk aktør"
+  ]
+ },
+ "relevance": {
+  "score": 10,
+  "categories": {
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 3.6,
+    "keywords": [
+     "supply chain"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 2.0,
+    "keywords": [
+     "remote code execution"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "European"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [
+  {
+   "type": "ipv4",
+   "value": "107.148.37.48",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "wing format: <renamed plink> -C -N -R 8291:<local_ip>:8291 <username>@107.148.37.48 -P 58311 -pw <password> Lateral movement The attackers tried to remot"
+  },
+  {
+   "type": "ipv4",
+   "value": "176.32.39.195",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "uration from C:\\Windows\\Fonts\\HOTTOWER.TTF : the port, the IP address 176.32.39.195 , and API function hashes calculated with a modified djb2 algorithm."
+  },
+  {
+   "type": "ipv4",
+   "value": "38.180.38.218",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "t.glongtim.com PhantomNet C2 45.89.229.19 ShadowRelay C2 5.39.253.206 38.180.38.218 Plink SSH Servers 5.39.253.206 107.148.37.48"
+  },
+  {
+   "type": "ipv4",
+   "value": "45.89.229.19",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "nalysis easier to follow: Configuration field Value Description host1 45.89.229.19 C2 server IP address port1 80 C2 server port password 3edc#EDC Initia"
+  },
+  {
+   "type": "ipv4",
+   "value": "5.39.253.206",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "is shown below. { \"mode\": \"client\", \"proto\": \"tcp\", \"svri\": \"5.39.253.206\", \"svrp\": 443, \"reconnintv\": 456, \"enctype\": \"aes\", \"aesk"
+  },
+  {
+   "type": "ipv4",
+   "value": "82.25.35.104",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ":\\Windows\\puh.exe Network Typhoon Loader C2 176.32.39.195 EAGERBEE C2 82.25.35.104 top.argshipgis.com top.glongtim.com seat.glongtim.com PhantomNet C2 4"
+  },
+  {
+   "type": "domain",
+   "value": "mscoree.cab",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "PUBLIC%\\Libraries\\clrver.exe File contents unknown %PUBLIC%\\Libraries\\mscoree.cab HideNet shellcode (file contents unknown) %PUBLIC%\\Libraries\\*.ext En"
+  },
+  {
+   "type": "domain",
+   "value": "seat.glongtim.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "2.39.195 EAGERBEE C2 82.25.35.104 top.argshipgis.com top.glongtim.com seat.glongtim.com PhantomNet C2 45.89.229.19 ShadowRelay C2 5.39.253.206 38.180.38.218"
+  },
+  {
+   "type": "domain",
+   "value": "top.argshipgis.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "UTC. It appeared on the infected hosts in November 2025 and used the top.argshipgis.com domain as its C2 server. The library exports the ServiceMain function"
+  },
+  {
+   "type": "domain",
+   "value": "top.glongtim.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "n Loader C2 176.32.39.195 EAGERBEE C2 82.25.35.104 top.argshipgis.com top.glongtim.com seat.glongtim.com PhantomNet C2 45.89.229.19 ShadowRelay C2 5.39.253."
+  },
+  {
+   "type": "md5",
+   "value": "05f52c204d17e8e77c49307b20ed51f0",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "ne 2026, the attackers launched an unknown malware, vmtools.exe (MD5: 05F52C204D17E8E77C49307B20ED51F0): C:\\Windows\\cursors\\vmtools.exe --dat_file ig.tp --dat_key \"Pd+RYq9k"
+  },
+  {
+   "type": "md5",
+   "value": "1bfe2b9493128574907a8279256a8bcc",
+   "confidence": "high",
+   "origin": "article",
+   "context": "oor ( C:\\Program Files (x86)\\InfoTeCS\\ViPNet CSP\\Rngsdkcfg.Exe , MD5: 1BFE2B9493128574907A8279256A8BCC ) on the system, which the attackers used to execute all further acti"
+  },
+  {
+   "type": "md5",
+   "value": "24425b8093a62f0dd6146433c1512da8",
+   "confidence": "high",
+   "origin": "article",
+   "context": "\\Program Files\\Sobol\\SblUpdate64.exe 3FC2E5595DB5FD940064055400BA0B89 24425B8093A62F0DD6146433C1512DA8 HelloBackdoor 1BFE2B9493128574907A8279256A8BCC C:\\Program Files (x86)"
+  },
+  {
+   "type": "md5",
+   "value": "3fc2e5595db5fd940064055400ba0b89",
+   "confidence": "high",
+   "origin": "article",
+   "context": "A4FA22E28B65AA5ABCAF6DDCB10623 C:\\Program Files\\Sobol\\SblUpdate64.exe 3FC2E5595DB5FD940064055400BA0B89 24425B8093A62F0DD6146433C1512DA8 HelloBackdoor 1BFE2B9493128574907A82"
+  },
+  {
+   "type": "md5",
+   "value": "43f77c670bd24663463f169a533d749c",
+   "confidence": "high",
+   "origin": "article",
+   "context": "n.dll D7078D00009D85CC42AA367635D4DDC4 C:\\Windows\\System32\\zomnet.dll 43F77C670BD24663463F169A533D749C C:\\Windows\\System32\\ntmsvers.dll ShadowRelay loader A73F0FA21E7F895D6"
+  },
+  {
+   "type": "md5",
+   "value": "49d010bce681df8d560184e5aaa3cfe2",
+   "confidence": "high",
+   "origin": "article",
+   "context": "C C:\\Program Files (x86)\\InfoTeCS\\ViPNet CSP\\Rngsdkcfg.Exe WasmLoader 49D010BCE681DF8D560184E5AAA3CFE2 8EBEF026EDB03188C032074521584F67 A435B2A7B224FA96A614A12350200D59 Typ"
+  },
+  {
+   "type": "md5",
+   "value": "6001829a128fe264b4403138700c11a8",
+   "confidence": "high",
+   "origin": "article",
+   "context": "copied the required files to the victim’s host and used puh.exe (MD5: 6001829A128FE264B4403138700C11A8) to add the autoit3.exe interpreter to the exclusion list of ViPNet A"
+  },
+  {
+   "type": "md5",
+   "value": "6a63d036581e091260e959f2821a7baf",
+   "confidence": "high",
+   "origin": "article",
+   "context": "tackers deployed a previously undocumented loader, tsvipsrv.dll (MD5: 6A63D036581E091260E959F2821A7BAF) , which we named Typhoon Loader – more on this in the next section."
+  },
+  {
+   "type": "md5",
+   "value": "8ebef026edb03188c032074521584f67",
+   "confidence": "high",
+   "origin": "article",
+   "context": "\\ViPNet CSP\\Rngsdkcfg.Exe WasmLoader 49D010BCE681DF8D560184E5AAA3CFE2 8EBEF026EDB03188C032074521584F67 A435B2A7B224FA96A614A12350200D59 Typhoon Loader 6A63D036581E091260E95"
+  },
+  {
+   "type": "md5",
+   "value": "9466aa6a33ee07d0b3cb4189d439a3ca",
+   "confidence": "high",
+   "origin": "article",
+   "context": "nd the HelloNet campaign We found a ShadowRelay backdoor sample (MD5: 9466AA6A33EE07D0B3CB4189D439A3CA) that was used from January through May 2026 and had the following co"
+  },
+  {
+   "type": "md5",
+   "value": "a435b2a7b224fa96a614a12350200d59",
+   "confidence": "high",
+   "origin": "article",
+   "context": "der 49D010BCE681DF8D560184E5AAA3CFE2 8EBEF026EDB03188C032074521584F67 A435B2A7B224FA96A614A12350200D59 Typhoon Loader 6A63D036581E091260E959F2821A7BAF C:\\Windows\\System32\\t"
+  },
+  {
+   "type": "md5",
+   "value": "a73f0fa21e7f895d6182aaa0290d889e",
+   "confidence": "high",
+   "origin": "article",
+   "context": "3463F169A533D749C C:\\Windows\\System32\\ntmsvers.dll ShadowRelay loader A73F0FA21E7F895D6182AAA0290D889E ShadowRelay backdoor 9466AA6A33EE07D0B3CB4189D439A3CA C:\\ProgramData\\"
+  },
+  {
+   "type": "md5",
+   "value": "c12f657efa3fa47e43e2b313a4e28d27",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "in late 2024 and May 2025 , the earliest known EAGERBEE sample (MD5: C12F657EFA3FA47E43E2B313A4E28D27 ) was deployed by the attackers as early as April 2022 – and it alrea"
+  },
+  {
+   "type": "md5",
+   "value": "ced9a1d9f49704d4fbc9a3b03d8610a1",
+   "confidence": "high",
+   "origin": "article",
+   "context": "e Reporting service. Contact for more details. File EAGERBEE backdoor CED9A1D9F49704D4FBC9A3B03D8610A1 C:\\Windows\\System32\\imsman.dll D7078D00009D85CC42AA367635D4DDC4 C:\\Wi"
+  },
+  {
+   "type": "md5",
+   "value": "d7078d00009d85cc42aa367635d4ddc4",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ant on the compromised system at C:\\Windows\\System32\\zomnet.dll (MD5: D7078D00009D85CC42AA367635D4DDC4) and registered it as a service with the following commands: sc creat"
+  },
+  {
+   "type": "md5",
+   "value": "e2a4fa22e28b65aa5abcaf6ddcb10623",
+   "confidence": "high",
+   "origin": "article",
+   "context": "A33EE07D0B3CB4189D439A3CA C:\\ProgramData\\Microsoft\\Search\\EventMg.exe E2A4FA22E28B65AA5ABCAF6DDCB10623 C:\\Program Files\\Sobol\\SblUpdate64.exe 3FC2E5595DB5FD940064055400BA0B"
+  }
+ ],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 54867,
+  "template_lines_removed": 2
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {
+  "ipv4": 6,
+  "domain": 4,
+  "md5": 16
+ },
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "APT27"
+  ],
+  "executive_summary": "Kaspersky Securelist (GReAT) rapporterer aktivitet knyttet til Kina: APT27 (Kina, MSS-kontraktør). Relevansområder for oss: leverandørkjede og it-tjenester, aktiv utnyttelse, norden og europa. Det er trukket ut 10 nettverksindikatorer og 16 filhasher.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Søk etter filhashene i EDR og legg dem inn i blokkeringslister.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "lav",
+ "priority_score": 28
+}

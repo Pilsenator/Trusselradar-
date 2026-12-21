@@ -1,0 +1,102 @@
+{
+ "id": "d0118d5f645d",
+ "url": "https://www.ransomware.live/group/thegentlemen?victim=Langset",
+ "title": "Løsepengegruppen thegentlemen hevder angrep på Langset",
+ "source_id": "ransomware-live-no",
+ "source_name": "ransomware.live – norske ofre",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-11T10:49:36Z",
+ "first_seen": "2026-12-21T07:45:03Z",
+ "feed_excerpt": "langset.no Revenue $104.2 Million Langset Group AS (Molde, Norway) is a Norwegian industrial holding founded by Odd Arne Langset in 1987, owned via OA Langset (54.3%), A Langset (30.3%) and Søskenbarnene Langset (15.4%), chaired by Anders Langset. After a crisis it shrank from ~2",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 7,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 5.0,
+    "keywords": [
+     "Norway",
+     "Norwegian"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "api",
+  "chars": 1100,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "løsepengegruppe på egen lekkasjeside: thegentlemen",
+  "claimed": true,
+  "groups": [
+   "thegentlemen"
+  ],
+  "methods": [
+   "Datatyveri/lekkasje",
+   "Løsepengevirus"
+  ],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Telekom og IT"
+  ],
+  "victim": {
+   "name": "Langset",
+   "website": "langset.no",
+   "group": "thegentlemen",
+   "activity": "Technology",
+   "data_size": null
+  },
+  "scope": {
+   "basis": "ransomware.live: norsk offer på lekkasjeside",
+   "attack_terms": [
+    "ransomware"
+   ],
+   "norway_terms": [
+    "NO"
+   ]
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Langset innen telekom og it. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: thegentlemen). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Telekom og IT"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt.",
+   "Sjekk om virksomheten er leverandør eller kunde, og om delte data kan være lekket."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 61
+}

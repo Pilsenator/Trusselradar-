@@ -1,0 +1,82 @@
+{
+ "id": "954929438bc5",
+ "url": "https://www.an.no/sykehuset-setter-gul-beredskap-jobber-med-a-fa-oversikt/s/80-4-87740",
+ "title": "Utsatt for omfattende IT-problemer: – Ingenting som tyder på dataangrep",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-15T07:13:00Z",
+ "first_seen": "2026-12-21T07:45:00Z",
+ "feed_excerpt": "- På grunn av omfattende nettverksproblemer i hele Helse Nord, har Nordlandssykehuset satt gul beredskap og etablert beredskapsledelse. Vi jobber for å få oversikt over situasjonen og konsekvenser det ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 2068,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Helse",
+   "Media"
+  ],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "dataangrep"
+   ],
+   "norway_terms": [
+    "Helse Nord"
+   ]
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen helse, media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Helse",
+   "Media"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 50
+}

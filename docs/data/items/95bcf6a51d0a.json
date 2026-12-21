@@ -1,0 +1,80 @@
+{
+ "id": "95bcf6a51d0a",
+ "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b044ca2b889fa7d588cb64f/nytt-dataangrep-mot-idporten-tilbake-i-normal-drift",
+ "title": "Nytt dataangrep mot ID-porten – tilbake i normal drift",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-11-23T06:24:00Z",
+ "first_seen": "2026-12-21T07:45:11Z",
+ "feed_excerpt": "Et nytt dataangrep rammet ID-Porten og MinID mandag ettermiddag. Nå er driften tilbake til normal. Pressevakt Linda Meskestad hos Digitaliseringsdirektoratet sa til NTB at dataangrepet førte til ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 1308,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Offentlig forvaltning"
+  ],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "dataangrep"
+   ],
+   "norway_terms": [
+    "kommune"
+   ]
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Offentlig forvaltning"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 50
+}

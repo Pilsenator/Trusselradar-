@@ -2689,32 +2689,3485 @@
    "status": "included",
    "ts": "2026-12-18T19:51:09Z",
    "id": "cd999295a3b5"
+  },
+  "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years": {
+   "status": "old",
+   "ts": "2026-12-21T07:37:52Z"
+  },
+  "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion": {
+   "status": "old",
+   "ts": "2026-12-21T07:37:52Z"
+  },
+  "https://nsm.no/aktuelt/norske-dagligvarebutikker-er-godt-sikret-mot-digitale-angrep-pa-kjoleanlegg": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:22Z"
+  },
+  "https://nsm.no/aktuelt/nsm-er-nytt-medlem-i-digital-norway": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:22Z"
+  },
+  "https://nsm.no/aktuelt/ber-befolkningen-forberede-seg-pa-cyberangrep": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:22Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:24Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:24Z"
+  },
+  "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:24Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/when-confusion-reigns-trusted-vendors-guide-smb-customers/": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:25Z"
+  },
+  "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-october-2026/": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:25Z"
+  },
+  "https://www.welivesecurity.com/en/malware/amatera-how-prolific-infostealer-works-spreads/": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:25Z"
+  },
+  "https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:25Z"
+  },
+  "https://www.recordedfuture.com/blog/october-2026-cve-landscape": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:26Z"
+  },
+  "https://www.recordedfuture.com/blog/the-shift-rethinking-human-in-the-loop": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:26Z"
+  },
+  "https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:26Z"
+  },
+  "https://www.sekoia.com/blog/the-future-of-soc-deployment-freedom": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:29Z"
+  },
+  "https://www.sekoia.com/blog/php2shell-was-exploited-before-the-patch-expect-more-of-it": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:29Z"
+  },
+  "https://www.elastic.co/security-labs/blog/ai-agent-session-monitoring-embedding-models": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:33Z"
+  },
+  "https://www.elastic.co/security-labs/reports/threats-etc-report-november-2026-trouble-with-trust": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:33Z"
+  },
+  "https://www.aftenposten.no/norge/i/zLyyQq/loesepengevirus-er-blitt-en-industri-paa-det-moerke-nettet": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://www.mynewsdesk.com/no/trend-micro-norge/pressreleases/hver-eneste-utbetaling-av-loesepengevirus-subsidierer-ni-nye-loesepengeangrep-3235774": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://e24.no/teknologi/i/Opgly1/loesepengevirus-stadig-mer-utbredt": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://www.nrk.no/nyheter/losepengevirus-rammer-verden-1.13578726": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://e24.no/boers-og-finans/i/56d6jK/dnb-frykter-mer-profesjonelle-hackere-loesepengevirus-er-farligst": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://news.microsoft.com/europe/2025/10/21/utpressing-og-losepengevirus-driver-over-halvparten-av-dataangrepene/": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://www.mynewsdesk.com/no/trend-micro-norge/pressreleases/hvert-fjerde-helseforetak-som-har-blitt-angrepet-av-loesepengevirus-har-maattet-stoppe-driften-3209966": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://www.digi.no/ddos/funksjonalitet-for-sikrere-dns-utnyttes-hyppig-i-ddos-angrep/2898592": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://e24.no/teknologi/i/awOw92/angrepet-foer-helgen-naa-er-nordea-nede-igjen": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://www.digi.no/ddos/avverget-tidenes-storste-ddos-angrep/3591267": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://www.dn.no/slik-skjer-angrepene/1-1-5146587": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://www.adressa.no/nyheter/innenriks/i/oEo3nj/russland-melder-om-store-dataangrep-mot-valginfrastruktur": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://cybernews.com/cybercrime/norway-blames-russian-hackers-dam-cyberattack-bremanger/": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://www.thelocal.no/20260904/norways-udi-immigration-authority-website-hit-by-cyberattack": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://www.newsmax.com/world/globaltalk/norway-cyberattack/2022/06/29/id/1076611/": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:39Z"
+  },
+  "https://www.ransomware.live/group/thegentlemen?victim=Serit+CC": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/thegentlemen?victim=Conax+Technologies": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/everest?victim=Laerdal": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/settra?victim=konsis.no": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/settra?victim=vestfrostsolutions.com": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/thegentlemen?victim=Aquasea": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/Deadlock?victim=JOSO": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/cmdorganization?victim=L%C3%B8renskog+kommune": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/m3rx?victim=fasadeconsult.no": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/pear?victim=Alpha+IT": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/nova?victim=Nordfjord+Hotell": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/dragonforce?victim=Apply+Capnor": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/everest?victim=Evaluate+a+Norstella+company": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/AiLock?victim=Demanor": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/play?victim=T+a+Solberg": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/lockbit5?victim=wilhelmsen.com": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/clop?victim=DCSNORWAY.COM": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/clop?victim=BR-ALSETH.NO": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/payoutsking?victim=Telia+Norge+AS": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/devman?victim=arko.no": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/arcusmedia?victim=Tunad": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/direwolf?victim=ksubsea-group": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/everest?victim=Viking+Automation": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/qilin?victim=norsk.global": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/dragonforce?victim=coBuilder": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/sarcoma?victim=Norgeshus": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/nightspire?victim=Lars+Myhre+Ostfold+AS": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/nightspire?victim=Datatrykk": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/rhysida?victim=Acos+Favorit": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/nova?victim=ARRCO+LSM": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/ralord?victim=ARRCO+LSM": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/termite?victim=Bj%C3%B8rklund": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/teamxxx?victim=narvikhavn.no": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/fog?victim=Fligno": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/dragonforce?victim=Accelerator": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/lynx?victim=lofotenseafood.com": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/babuk2?victim=www.avantit.no": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/akira?victim=Ship+Services": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/ransomhub?victim=jergenspiping.com": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/ransomhub?victim=sundt.com": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/meow?victim=Astero": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/medusa?victim=%C3%98ster%C3%A5s+Bygg": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/medusa?victim=Istrail": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/medusa?victim=Isola": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/medusa?victim=R%C3%B8ros+Hotell": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/ElDorado?victim=seaglesafety.com": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/medusa?victim=Hairstore": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/medusa?victim=Fritz%C3%B8e+Engros": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/meow?victim=NOBI+AS": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/arcusmedia?victim=Total+Revisjon+DA": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/8base?victim=Sigmund+Espeland+AS": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/spacebears?victim=Fifisystems": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/lockbit3?victim=eurosko.com": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/ransomhub?victim=Avant+IT+Norway": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/ransomhub?victim=www.avantit.no": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/8base?victim=Nbbl": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/qilin?victim=hotelcontinental.no": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/akira?victim=Ito+Pallpack+Gruppen": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/lockbit3?victim=martinique.no": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/akira?victim=Inventum+%C3%98st": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/alphv?victim=IKM": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/play?victim=Stavanger+Municipality": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/clop?victim=digitalinsight.no": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/alphv?victim=EA+SMITH": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/clop?victim=PRAGROUP.NO": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/play?victim=UECC": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/lockbit3?victim=egas.no": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/lockbit3?victim=elementnor.no": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/lockbit2?victim=agenilsen.no": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/hive?victim=GK.NO": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.ransomware.live/group/lockergoga?victim=Norsk+Hydro": {
+   "status": "old",
+   "ts": "2026-12-21T07:39:42Z"
+  },
+  "https://www.finansavisen.no/teknologi/2026/12/18/8404729/sor-korea-vil-doble-straffen-for-hackere-etter-massiv-okning-i-angrep": {
+   "status": "error",
+   "ts": "2026-12-21T07:40:27Z",
+   "error": "Exceeded 30 redirects.",
+   "tries": 1
+  },
+  "https://www.finansavisen.no/teknologi/2026/12/17/8404425/hackerne-herjer-kan-koste-mange-hundre-millioner": {
+   "status": "error",
+   "ts": "2026-12-21T07:40:53Z",
+   "error": "Exceeded 30 redirects.",
+   "tries": 1
+  },
+  "https://www.finansavisen.no/teknologi/2026/12/17/8404305/forsvarsgigant-satser-millioner-vil-gjore-kampfly-immune-mot-dataangrep": {
+   "status": "error",
+   "ts": "2026-12-21T07:40:57Z",
+   "error": "Exceeded 30 redirects.",
+   "tries": 1
+  },
+  "https://www.vg.no/nyheter/i/qORp2z/storbritannia-russland-nesten-sikkert-bak-cyberangrep": {
+   "status": "error",
+   "ts": "2026-12-21T07:42:03Z",
+   "error": "429 Client Error: Too Many Requests for url: https://www.vg.no/nyheter/i/qORp2z/storbritannia-russland-nesten-sikkert-bak-cyberangrep",
+   "tries": 1
+  },
+  "https://www.finansavisen.no/teknologi/2026/11/21/8397645/id-porten-har-problemer-pa-grunn-av-dataangrep": {
+   "status": "error",
+   "ts": "2026-12-21T07:44:56Z",
+   "error": "Exceeded 30 redirects.",
+   "tries": 1
+  },
+  "https://www.abcnyheter.no/nyheter/storaksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/1763273": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:57Z",
+   "id": "a159519248e2"
+  },
+  "https://www.msn.com/nb-no/nyheter/other/storaksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/ar-AA2jwBmL": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:57Z",
+   "id": "3eb2d9029a0d"
+  },
+  "https://www.nrk.no/nyheter/stor-internasjonal-aksjon-mot-russisk-hackergruppe-1.18096800": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:57Z",
+   "id": "b67f7c636e23"
+  },
+  "https://www.nrk.no/nyheter/dataangrep-og-hacking-1.11351804": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:57Z",
+   "id": "85b45a5c57b5"
+  },
+  "https://www.tu.no/sikkerhet/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/7196619": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:57Z",
+   "id": "0777e6b5a514"
+  },
+  "https://www.tu.no/forsvar/krever-a-fa-utlevert-radar-prototyp-fra-gruenderselskap/7195153": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Krever å få utlevert radar-prototyp",
+   "score": 0.0,
+   "source": "tu"
+  },
+  "https://www.tu.no/digitalisering-og-offentlig-it/mener-micaelsen-kaster-dem-under-bussen-it-avdelingene-holdes-som-gissel/7194790": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "– IT-avdelingene holdes som gissel",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/forste-nye-radar-loftet-pa-plass-pa-vagsoy/7196259": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Første nye radar løftet på plass på Vågsøy",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.msn.com/nb-no/okonomi/generelt/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/ar-AA2k1AOY": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:57Z",
+   "id": "d527de2bfdb8"
+  },
+  "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://www.adressa.no/nyheter/innenriks/i/Lo1q31/microsoft-vil-at-bransjen-tilbyr-billigere-ki-verktoey-i-kampen-for-aa-hindre-dataangrep": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:57Z",
+   "id": "d861bd57ee41"
+  },
+  "https://www.nrk.no/nyheter/ikea-rammet-av-datalekkasje-1.18097865": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:57Z",
+   "id": "a87557f2c8bd"
+  },
+  "https://www.tu.no/energi/fire-ting-du-ikke-visste-om-vann/7191355": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Fire ting du ikke visste om vann",
+   "score": 0.0,
+   "source": "tu"
+  },
+  "https://www.tu.no/debatt/atomkraft-er-galskap-i-en-fredelig-verden/7193887": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Atomkraft er galskap i en fredelig verden",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/kunstig-intelligens/hva-har-brygging-av-ol-gjenbruk-av-motorsykkeldeler-og-maskinering-til-felles/7190145": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Hva har brygging av øl, gjenbruk av motor­sykkeldeler og maskinering til felles?",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/brasil-kjoper-enda-flere-svenske-gripen/7196321": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Brasil får ikke nok av svenske Gripen",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/industri/hvert-minutt-far-vi-24-pakker-fra-kina-na-mot-jul-far-vi-enda-flere/7195230": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Hvert minutt får vi 24 pakker fra Kina – nå mot jul får vi enda flere",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.msn.com/nb-no/nyheter/norge/advarer-rammet-av-datainnbrudd/ar-AA2jXiZp": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:57Z",
+   "id": "097b47b6f7c3"
+  },
+  "https://www.tu.no/industri/stor-brann-ved-fransk-flydelfabrikk/7196527": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Stor brann ved fransk flydelfabrikk",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.vg.no/nyheter/i/0v4WnA/banker-under-dataangrep-garanterer-betaling-i-minst-syv-doegn": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:57Z",
+   "id": "b68dce9c5076"
+  },
+  "https://www.tu.no/elbil/smart-teknologi-kan-gjore-en-liten-bil-til-en-skikkelig-trekkvogn/7193662": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Smart teknologi kan gjøre en liten bil til en skikkelig trekkvogn",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/maritim/balladen-om-dronningen-som-druknet/7187260": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Forliset altfor mange vet altfor mye om",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1227": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Mitel security advisory (AV26-1227) – Update 2",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Acronis security advisory (AV26-1281) - Update 1",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1289": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "SonicWall security advisory (AV26-1289)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/spring-security-advisory-av26-1288": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Spring security advisory (AV26-1288)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1287": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Google security advisory (AV26-1287)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://therecord.media/italy-social-media-ban-children": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://www.adressa.no/nyheter/innenriks/i/ezP6X9/flere-hackerangrep-mot-dagligvarekjeder-i-australia": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:57Z",
+   "id": "5e78f8ef0fa1"
+  },
+  "https://therecord.media/british-tax-agency-hacked-and-never-told-victims": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://www.sekoia.com/blog/stop-sending-smes-questionnaires-help-them-defend-themselves": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:57Z",
+   "title": "G7 SME Cybersecurity: Fewer Questionnaires, More Defense",
+   "score": 0.0,
+   "source": "sekoia"
+  },
+  "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.tu.no/energi/krafttilgangen-kan-avgjore-morrow-salget/7195696": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Krafttilgangen kan avgjøre Morrow-salget",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/samferdsel/minst-135-kommuner-har-fatt-anonymt-innsynskrav-om-vanninfrastruktur-flere-har-svart/7196378": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Minst 135 kommuner har fått anonymt innsynskrav om vanninfrastruktur – flere har svart",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://nsm.no/aktuelt/vaer-forberedt-pa-cyberoperasjoner-i-julen": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Vær forberedt på cyberoperasjoner i julen",
+   "score": 0.0,
+   "source": "nsm"
+  },
+  "https://www.tu.no/it/hoster-data-for-a-fylle-skibakken-og-gjore-den-lonnsom/7195643": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Høster data for å fylle skibakken og gjøre den lønnsom",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Nodejs security advisory (AV26-1286)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://www.tu.no/energi/storinnkjop-av-russisk-lng-til-eu-rett-for-forbud-det-er-naturlig/7196325": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Storinnkjøp av russisk LNG til EU rett før forbud: – Det er naturlig",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "ServiceNow security advisory (AV26-1285)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1284": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Progress security advisory (AV26-1284)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://www.tu.no/samferdsel/bane-nor-vil-bygge-14-meter-hoy-jernbanebru-over-naturreservat/7196238": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Bane Nor vil bygge 14 meter høy jernbanebru over naturreservat",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/vil-produsere-langtrekkende-luftvernmissiler-i-danmark/7196020": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Vil produsere langtrekkende luftvern-missiler i Danmark",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/vil-bygge-ut-wisting-feltet-med-produksjonsskip-og-gassturbin/7196095": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Vil bygge ut Wisting-feltet med produksjonsskip og gassturbin",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/her-fant-hafslund-arsaken-til-rustskadene-pa-fjernvarmerorene/7196049": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Her fant Hafslund årsaken til fjernvarme-lekkasjene",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/finland-skroter-den-nye-nordiske-uniformen/7196034": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Finland skroter den nye nordiske uniformen – Norge fortsetter",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/sikkerhet/disse-600-virksomhetene-meldte-avvik-i-rekordmaneden/7195542": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Disse 600 virksomhetene meldte avvik i rekordmåneden",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/teknologiradet-vil-vrake-dagens-stromko-ma-prioritere-det-viktigste/7195075": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Vil vrake dagens strømkø og innføre ny datasenteravgift",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.khrono.no/advokat-forskere-kan-ha-krav-pa-erstatning-etter-hackerangrep/1109500": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:58Z",
+   "id": "ae07e2a1a707"
+  },
+  "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "A new Rekoobe variant seen in the wild",
+   "score": 3.0,
+   "source": "securelist"
+  },
+  "https://www.tu.no/industri/regjeringen-vurderer-stotte-til-gruvecomeback-i-sydvaranger/7195985": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Vurderer støtte til gruvecomeback i Sydvaranger",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/samferdsel/12000-togpendlere-ma-ta-buss-usikkert-om-det-er-nok-busser/7195955": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Usikkerhet om busstilgang når 12.000 togpendlere må bytte reisemåte",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/hafslund-mener-korrosjon-er-arsaken-til-fjernvarme-bruddene/7195948": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Mener rustne rør er årsaken",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.dn.no/magasinet/dokumentar/den-ufortalte-historien-om-operasjon-det-femte-element-jakten-pa-hydro-hackerne/2-1-2088425": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Den ufortalte historien om «Operasjon det femte element»: Jakten på Hydro-hackerne",
+   "score": 0.0,
+   "source": "no-nyheter"
+  },
+  "https://www.tu.no/energi/oljeselskaper-kan-fa-lete-nord-for-den-nye-iskantgrensen-allerede-i-januar/7195937": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Oljeselskaper kan få lete nord for den nye iskantgrensen allerede i januar",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.banett.no/nyheter/n/Qrx94x/gavekortleverandoer-er-rammet-av-hackerangrep-paavirker-hele-skandinavia": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:58Z",
+   "id": "05197bf3e5e2"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/tenable-security-advisory-av26-1283": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Tenable security advisory (AV26-1283)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/zimbra-security-advisory-av26-1282": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Zimbra security advisory (AV26-1282)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://www.tu.no/energi/nve-kaller-hafslund-inn-pa-teppet-etter-fjernvarmebrudd/7195820": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "NVE kaller Hafslund inn på teppet etter fjernvarmebrudd",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Apache Software Foundation security advisory (AV26-1280)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1279": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "VMware security advisory (AV26-1279)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Pour one out for our incident response friends",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1276": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Drupal security advisory (AV26-1276) – Update 1",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://www.aftenposten.no/brandstudio/feature/v/visma/ble-utsatt-for-dataangrep/": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:58Z",
+   "id": "8910d0f54363"
+  },
+  "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Agentic telemetry is evolving; are your security detections keeping up?",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/php-security-advisory-av26-1278": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "PHP security advisory (AV26-1278)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/sonicwall-security-advisory-av26-1277": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "SonicWall security advisory (AV26-1277)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/barracuda-security-advisory-av26-1275": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Barracuda security advisory (AV26-1275) – Update 1",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://www.tu.no/debatt/pa-tide-med-et-avgiftsfritak-for-mekkebiler/7193540": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "På tide med et avgiftsfritak for «mekkebiler»",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/dansk-etterretning-russland-har-planlagt-likvideringer/7195700": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Dansk etterretning: Russland har planlagt likvideringer",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://securelist.com/industrial-threat-report-q3-2026/122383/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Threat landscape for industrial automation systems. Q3 2026",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://www.tu.no/samferdsel/etter-krandramaet-har-satt-opp-ny-kran-midt-pa-byggetomten/7195673": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:58Z",
+   "title": "Etter dramaet: Har satt opp ny kran midt på byggetomten",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign",
+   "score": 0.0,
+   "source": "fortiguard"
+  },
+  "https://www.tu.no/energi/celsio-sjefen-etter-nytt-fjernvarmebrudd-sjekker-na-alle-ror-fra-samme-tidsperiode/7195628": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "– Sjekker nå alle rør fra samme tidsperiode",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/norske-bedrifter-far-milliardkontrakter-pa-nye-cv90/7195540": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Norske bedrifter får milliardkontrakter på nye CV90",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.unite.ai/no/chai-hospital-ai-cybersecurity-playbooks/": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:59Z",
+   "id": "4a69a8a7254c"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Veeam security advisory (AV26-777) – Update 2",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 2",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://www.tu.no/industri/krabbeselskap-dropper-datasenterplaner/7194851": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Krabbeselskap dropper datasenterplaner",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.vg.no/nyheter/i/53nLdE/kundedata-paa-avveie-etter-angrep-mot-tripletex": {
+   "status": "included",
+   "ts": "2026-12-21T07:44:59Z",
+   "id": "fb46a610db00"
+  },
+  "https://www.vg.no/nyheter/i/ezPMwR/fortsatt-gavekorttroebbel": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Fortsatt gavekorttrøbbel: –⁠ Uheldig",
+   "score": 0.0,
+   "source": "no-nyheter"
+  },
+  "https://www.vg.no/nyheter/i/4Ez3dV/naa-gaar-alarmen": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Nå går alarmen",
+   "score": 0.0,
+   "source": "no-nyheter",
+   "thin": true
+  },
+  "https://nsm.no/aktuelt/styrker-arbeidet-med-sensitive-teknologier": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Styrker arbeidet med sensitive teknologier",
+   "score": 0.0,
+   "source": "nsm"
+  },
+  "https://www.tu.no/forsvar/norsk-p8-poseidon-fly-matte-snu-etter-roykutvikling/7195479": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Norsk P-8 Poseidon-fly måtte snu etter røykutvikling",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/fjernvarmebruddene-naturlig-a-se-de-i-sammenheng/7195458": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "– Naturlig å se dem i sammenheng",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/anklager-regjeringen-for-a-lure-endringer-inn-bakveien-kan-skade-norsk-forsvarsindustri/7194565": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Anklager regjeringen for å lure endringer inn bakveien: – Kan skade norsk forsvarsindustri",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.recordedfuture.com/blog/ctem-threat-intelligence": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "CTEM is Only as Good as the Intelligence Behind it",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://unit42.paloaltonetworks.com/future-of-oauth-threats/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "The Future of OAuth Threats",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.sekoia.com/blog/nis2-is-now-law-in-france-the-real-question-is-who-controls-your-security-operations": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "France adopts NIS2: who controls your security operations?",
+   "score": 0.0,
+   "source": "sekoia"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/nokia-security-advisory-av26-1274": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Nokia security advisory (AV26-1274)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Cisco security advisory (AV26-1273) – Update 1",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/sap-security-advisory-november-2026-monthly-rollup-av26-1137": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "SAP security advisory – November 2026 monthly rollup (AV26-1137) – Update 1",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-461": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "F5 security advisory (AV26-461) - Update 1",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Fortinet security advisory (AV26-1256) – Update 2",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Killing Me Softly: TA393 Hackers-for-Hire Cultivate Gulf Targets for Credential Phishing",
+   "score": 0.0,
+   "source": "proofpoint"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1272": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "JetBrains security advisory (AV26-1272)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.tu.no/forsvar/danmark-kjoper-norske-missiler-til-f-35-flyene/7195271": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Danmark kjøper norske missiler til F-35-flyene",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1271": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Google security advisory (AV26-1271)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/oracle-corporation-security-advisory-av26-1270": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Oracle Corporation security advisory (AV26-1270)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1269": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "SolarWinds security advisory (AV26-1269)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "VMware security advisory (AV26-1203) – Update 2",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://www.tu.no/energi/morrow-salget-ber-om-hastemote-med-aasland/7195255": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:44:59Z",
+   "title": "Ber om hastemøte med Aasland",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://samsungmagazine.eu/no/2026/12/16/ai-hackers-tetris/": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:00Z",
+   "id": "7164f6c59170"
+  },
+  "https://www.tu.no/industri/slutt-for-europeisk-industri-slik-vil-eu-redde-stumpene/7195056": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Slutt for europeisk industri? Slik vil EU redde stumpene",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/forsvaret-bestiller-nytt-utstyr-som-skal-redde-liv-i-felt/7195093": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Nytt utstyr skal redde liv i felt",
+   "score": 0.0,
+   "source": "tu"
+  },
+  "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Supporting the UK through the migration to post-quantum cryptography",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://www.tu.no/forsvar/haeren-fikk-nye-overvakingsdroner-pa-rekordtid/7194840": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Hæren fikk nye overvåkingsdroner på rekordtid",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/nettleien-kan-bli-40-prosent-hoyere-i-midt-norge-enn-pa-vestlandet/7194883": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Nettleien skal opp – det skal også prisforskjellene",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.banett.no/nyheter/n/Wmqg3a/stanser-salg-av-gavekort-etter-datainnbrudd": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:00Z",
+   "id": "ffde97abcfec"
+  },
+  "https://securelist.com/python-pickle-exploitation/122317/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://www.aftenposten.no/norge/i/GPQryq/datainnbrudd-hos-forskningsraadet-28000-personer-beroert": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:00Z",
+   "id": "5f5b19fa78cb"
+  },
+  "https://www.tu.no/energi/prisfrys-pa-nettleie-fikk-ikke-flertall-pa-stortinget-kan-ha-uante-konsekvenser/7195036": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Prisfrys på nettleie fikk ikke flertall på Stortinget",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.msn.com/nb-no/nyheter/norge/norgesgruppen-stanser-gavekortsalg-etter-datainnbrudd/ar-AA2jH55c": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:00Z",
+   "id": "cd6b11cdaf68"
+  },
+  "https://www.tv2.no/direkte/jpybz/siste-nytt/6b22a16dabbe57b9f37e2350/e24-har-stanset-salg-av-gavekort-etter-datainnbrudd": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:00Z",
+   "id": "b1cb583d4853"
+  },
+  "https://www.tu.no/samferdsel/norge-takket-nei-til-svensk-toghjelp-ikke-behov/7195027": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Norge takket nei til svensk toghjelp: – Ikke behov",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/maritim/saltmangel-kan-bremse-utviklingen-av-skip-med-kjernekraft/7194519": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Utviklingen av skip med kjernekraft bremses av saltmangel – og Google",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.recordedfuture.com/blog/nemesiis-vulnerability-fix": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "HashWhisker: A New Windows RAT with 22 Commands",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/mozilla-security-advisory-av26-1268": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Mozilla security advisory (AV26-1268)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1267": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "GitLab security advisory (AV26-1267)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1266": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Apple security advisory (AV26-1266)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/sverige-har-fatt-en-helt-ny-stridsbat/7194617": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Sverige har fått en helt ny stridsbåt",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/datasenter/110-millioner-til-forskning-pa-datasenter-spillvarme/7194826": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "110 millioner til forskning på datasenter-spillvarme",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.tu.no/debatt/derfor-redder-ikke-elektrifisering-klimaet/7193423": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Derfor redder ikke elektrifisering klimaet",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/f-35-familien-kan-snart-bli-utvidet-med-to-land/7194615": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "F-35-familien kan snart bli utvidet med to land",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/elbil/gront-lys-for-delvis-selvkjorende-teslaer-i-eu/7194855": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Grønt lys for delvis selv-kjørende Teslaer i EU",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/britisk-energi-ble-hacket-av-russland-nato-oppretter-nytt-nettverk/7194805": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:00Z",
+   "id": "791536ad0164"
+  },
+  "https://www.tu.no/kommentar/nei-datasentrene-dytter-ikke-mengder-av-industriprosjekter-ned-i-bunnen-av-stromkoen/7192424": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Nei, datasentrene dytter ikke mengder av industriprosjekter ned i bunnen av strømkøen",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/sikkerhet/data-fra-forskningsradet-pa-avveie/7194769": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Data fra Forskningsrådet på avveie: – Vi er dypt fortvilet",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://securelist.com/tr/valleyrat-targets-belarus/122281/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://www.tu.no/energi/norge-gir-200-millioner-til-atomsikkerhet-i-ukraina/7194712": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Norge gir 200 millioner til atomsikkerhet i Ukraina",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.an.no/sykehuset-setter-gul-beredskap-jobber-med-a-fa-oversikt/s/80-4-87740": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:00Z",
+   "id": "954929438bc5"
+  },
+  "https://www.tu.no/sikkerhet/regjeringen-alle-skal-vaere-pa-vei-til-kvantesikker-kryptografi-i-lopet-av-2027/7194692": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Alle skal være på vei til kvantesikker kryptografi i løpet av 2027",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.tu.no/energi/nettleia-oker-med-70-prosent-pa-fem-ar-gir-uten-tvil-lavere-konkurransekraft/7194485": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Nettleia skal opp 70 prosent: – En stor bekymring",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/telekom/sverige-har-ovd-pa-fiberreparasjon-i-krig-i-21-ar-norge-har-ikke-hatt-sin-forste-ovelse/7193729": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:00Z",
+   "title": "Sverige har øvd på fiberreparasjon i krise i 21 år – Norge har ikke hatt sin første øvelse",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://itavisen.no/2026/12/15/ai-drevne-dataangrep-eksploderer-norge-datatilsynet/": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:00Z",
+   "id": "fd770f048014"
+  },
+  "https://www.tek.no/nyheter/nyhet/i/Lo11qJ/datatilsynet-advarer-tidobling-i-meldinger-om-dataangrep": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:00Z",
+   "id": "2d33488472bf"
+  },
+  "https://www.recordedfuture.com/blog/ai-attack-tools-pattern-based-detection": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:01Z",
+   "title": "How AI Complicates Pattern-Based Detection",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://www.nrk.no/artikkel/tidobling-av-dataangrep-pa-noen-maneder-700-i-november-1536017": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:01Z",
+   "id": "dded7e68f7e8"
+  },
+  "https://energiwatch.no/nyheter/politikk_marked/article19926271.ece": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:01Z",
+   "id": "a6405baf68d9"
+  },
+  "https://unit42.paloaltonetworks.com/booba-project-extortion/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:01Z",
+   "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.dolen.no/nyheter/n/xJ44RG/dataangrep-mot-kommunene-vil-ha-penger-ikke-raad": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:01Z",
+   "id": "63a65580adcf"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:01Z",
+   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/progress-security-advisory-av26-1265": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:01Z",
+   "title": "Progress security advisory (AV26-1265)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:01Z",
+   "title": "14th December– Threat Intelligence Report",
+   "score": 0.0,
+   "source": "checkpoint"
+  },
+  "https://www.elastic.co/security-labs/threat-command/aws-healthomics-mcp-code-execution-cve-2026-142134": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:01Z",
+   "title": "One extra file turns AWS HealthOmics MCP linting into code execution",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.tu.no/samferdsel/usa-vil-trolig-apne-for-supersonisk-sivilflyging-over-land/7194531": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:01Z",
+   "title": "USA vil trolig åpne for supersonisk sivilflyging over land",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1264": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:01Z",
+   "title": "Red Hat security advisory (AV26-1264)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/dell-security-advisory-av26-1263": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:01Z",
+   "title": "Dell security advisory (AV26-1263)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://www.tu.no/debatt/det-er-noe-rattent-i-den-norske-klimapolitikken/7193053": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:01Z",
+   "title": "Det er noe råttent i den norske klimapolitikken",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.dagens.no/nyheter/bank-rammet-av-alvorlig-hackerangrep-over-1-300-kunders-opplysninger-pa-avveie": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:01Z",
+   "id": "9a38da4089d8"
+  },
+  "https://www.tu.no/forsvar/sjoforsvaret-skal-fa-disse-fartoyene/7194459": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:01Z",
+   "title": "Utenlandsk verft skal bygge for Sjøforsvaret",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/titalls-milliarder-kroner-i-spill-oljefeltet-star-fortsatt-uten-tillatelse/7191392": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:01Z",
+   "title": "Equinor-oljefelt står fortsatt uten tillatelse til oppstart",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:01Z",
+   "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://www.aftenposten.no/okonomi/i/g30Pp1/ti-dager-til-jul-gavekorttroebbelet-fortsetter": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:01Z",
+   "title": "Fortsatt gavekorttrøbbel hos flere store butikkjeder",
+   "score": 0.0,
+   "source": "no-nyheter"
+  },
+  "https://www.tu.no/industri/fabrikkdirektor-varslet-om-sikkerhetsbekymringer-flere-ar-for-eksplosjonen-i-serbia/7194202": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Varslet om sikkerhetsbekymringer flere år før eksplosjonen",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.tu.no/samferdsel/ineffektive-hjemmekontor-kan-ha-kostet-fornebubanen-200-millioner/7194139": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Ineffektive hjemmekontor kan ha kostet Fornebubanen 200 mill.",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/luftfart/roykutvikling-i-wideroe-fly-58-til-sykehus/7194121": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Røykutvikling på Widerøe-fly",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.avisenagder.no/kunder-varslet-etter-datainnbrudd-hos-kondomeriet-kan-ha-fatt-ordrehistorikk-stjalet/s/80-99-34505": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:02Z",
+   "id": "624750889550"
+  },
+  "https://www.tu.no/karriere/vil-forlenge-ingeniorstudiet-pa-grunn-av-ki/7179968": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Professor vil holde studentene lenger på skolen – på grunn av KI",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/samferdsel/krever-38-mill-etter-verkstednekt-jernbaneselskapene-peker-pa-hverandre/7193741": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Jernbaneselskapene peker på hverandre",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/helse/renseanlegg-kan-spre-resistente-bakterier/7192632": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Renseanlegg kan spre resistente bakterier",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/samferdsel/mindre-ko-nar-ki-far-styre-trafikklysene/7193314": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Mindre kø når KI får styre trafikklysene",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/universet/i-kveld-bor-du-se-opp-arets-flotteste-meteorsverm/7194051": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Fikk du det med deg? – Årets flotteste meteorsverm",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/industri/chemring-nobel-ulykken-i-serbia-er-en-paminnelse/7194042": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Chemring Nobel: – Ulykken i Serbia er en påminnelse",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/vil-opprette-egen-innsatsstyrke-for-teknologi/7192616": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Vil opprette egen innsatsstyrke for teknologi",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://no.martincid.com/technology-no/ki-agenter-stoppet-et-hackerangrep-i-skyen-for-a-spille-tetris/": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:02Z",
+   "id": "8ed4bdbce36e"
+  },
+  "https://www.tu.no/debatt/fylkene-trenger-bedre-verktoy-for-a-vedlikeholde-veiene/7192750": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Fylkene trenger bedre verktøy for å vedlikeholde veiene",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/sikkerhet/pst-etterforsker-hackerangrep-mot-norske-kjoleanlegg/7194010": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:02Z",
+   "id": "89404dfa1511"
+  },
+  "https://www.tu.no/industri/datasentre-stortinget-med-lang-kravliste-til-regjeringen/7194003": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Datasentre: Stortinget med lang kravliste til regjeringen",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/ammunisjonsfabrikk-eksploderte-i-serbia/7193990": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Minst 11 døde og 1772 skadede",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/bygg/kilometervis-med-kabler-og-ror-skal-sikre-forskning-i-verdensklasse/7193000": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Kilometervis med kabler og rør skal sikre forskning i verdensklasse",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/kunstig-intelligens/slik-er-det-danske-alternativet-til-facebook-bygget-opp/7192963": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Slik er det danske Facebook-alternativet bygget opp",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/postgresql-security-advisory-av26-1262": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:02Z",
+   "title": "PostgreSQL security advisory (AV26-1262)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.adressa.no/nyheter/innenriks/i/r8gBG0/pst-etterforsker-hackerangrep-mot-norske-kjoeleanlegg": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:03Z",
+   "id": "a73cff8c94da"
+  },
+  "https://www.tu.no/bygg/brannvesenets-interne-krokstadelva-rapport-har-ikke-avdekket-alvorlige-feil/7193943": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Ingen alvorlige feil",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/bygg/det-var-ingen-sprinkler-i-hallen-som-brant-ned/7193762": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Det var ingen sprinkler i hallen som brant ned",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/kunstig-intelligens/meta-muse-kan-kjenne-deg-uten-at-du-vet-det/7193564": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Meta Muse kan kjenne deg uten at du vet det",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1261": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "MongoDB security advisory (AV26-1261)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-av26-1260": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Microsoft security advisory (AV26-1260) – Update 1",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://www.tu.no/energi/krever-innsyn-i-morrows-milliardlan/7193140": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Kontrollkomiteen krever innsyn i Morrows milliardlån",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.elastic.co/security-labs/threat-command/agentic-attack-endpoint-telemetry-detection": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "36 hours, no isolation: Automating containment for agentic attacks",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.ransomware.live/group/thegentlemen?victim=Langset": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:03Z",
+   "id": "d0118d5f645d"
+  },
+  "https://www.tu.no/forsvar/ukraina-portal-mister-oremerkede-nansen-midler/7192271": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Ukraina-portal mister øremerkede Nansen-midler",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "How we use ML tools to detect lateral movement",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://www.tu.no/energi/borer-2000-meter-dyp-energibronn-pa-rennesoy/7193697": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Borer 2000 meter dyp energibrønn på Rennesøy",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/eu-land-sier-nei-til-lavere-stromavgift/7193684": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "EU-land sier nei til lavere strømavgift",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/bygg/det-meste-av-trondheim-spektrum-totalskadet-i-brann/7193667": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Totalskadet i brann",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/samferdsel/togkrisen-pa-ostlandet-kan-bli-buss-for-tog-i-nesten-ett-ar/7193634": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Kan bli buss for tog i nesten ett år",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/bygg/dette-mener-statsraden-er-stilig-arkitektur/7193447": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Dette mener statsråden er stilig arkitektur",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/samferdsel/walkietalkie-kan-sla-ut-forerskjermen-pa-norske-lokomotiver/7193078": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Walkietalkie kan slå ut førerskjermen på norske tog",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/kommentar/jeg-kan-bruke-fem-dollar-og-to-timer-pa-a-hacke-en-windows-maskin/7192436": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Jeg kan bruke fem dollar og to timer på å hacke en Windows-maskin",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Microsoft Releases Update to Address CVE-2026-105519",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/al26-031-vulnerability-impacting-microsoft-internet-information-services-iis-cve-2026-105519": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "AL26-031 - Vulnerability impacting Microsoft Internet Information Services (IIS) - CVE-2026-105519",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/solarwinds-security-advisory-av26-1259": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "SolarWinds security advisory (AV26-1259)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Planning for the holidays, and your next cybersecurity event",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/palo-alto-networks-security-advisory-av26-1253": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Palo Alto Networks security advisory (AV26-1253) – Update 1",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/jetbrains-security-advisory-av26-1224": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "JetBrains security advisory (AV26-1224) – Update 2",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
+   "score": 0.0,
+   "source": "checkpoint"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/atlassian-security-advisory-av26-1258": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Atlassian security advisory (AV26-1258)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/citrix-security-advisory-av26-1257": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Citrix security advisory (AV26-1257)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://www.tu.no/elbil/ville-ikke-kjopt-en-bil-uten-en-velfungerende-lidar/7190973": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "– Ville ikke kjøpt en bil uten en velfungerende lidar",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/statnett-girer-opp-utbyggingen-slik-pavirker-det-nettleia/7193323": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Statnett girer opp utbyggingen – slik påvirker det nettleia",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Apache security advisory (AV26-1255)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/gitlab-security-advisory-av26-1254": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "GitLab security advisory (AV26-1254)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://www.tu.no/energi/analytiker-den-nye-iskanten-kan-inneholde-27-milliarder-fat-olje/7193533": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Den nye iskanten kan inneholde 2,7 milliarder fat olje",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/industri/ife-mener-ny-patentserie-kan-bli-veiskille-for-aluminium/7192198": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Gammel idé kan endre aluminiums-produksjon slik vi kjenner den",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/kunstig-intelligens/open-ai-sier-modellen-deres-viste-tegn-pa-bevissthet/7193060": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "Open AI sier modell viste tegn på «bevissthet»",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.sekoia.com/blog/artex-and-the-rise-of-autonomous-attacks-what-i-saw-and-what-we-should-do": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:03Z",
+   "title": "ARTEX and Agentic Attacks: What Defenders Must Change",
+   "score": 3.0,
+   "source": "sekoia"
+  },
+  "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT",
+   "score": 0.0,
+   "source": "fortiguard"
+  },
+  "https://www.tu.no/debatt/fra-aluminium-til-regnekraft-hva-far-norge-igjen/7192353": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Fra aluminium til regnekraft: Hva får Norge igjen?",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/sikkerhet/frykt-for-atomvapen-i-rommet-russland-vil-ikke-si-hva-slags-satellitter-de-skyter-opp/7192277": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Russland vil ikke si hva slags satellitter de skyter opp",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.tu.no/forsvar/sjef-for-maskeselskap-vi-foler-oss-spedalske/7193290": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "– Vi føler oss spedalske",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/telekom/konkurransetilsynet-stanser-midlertidig-telia-og-lyses-samarbeid/7193285": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Vurderer å stanse Telia og Lyses mobilsamarbeid",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/datasenter/nscale-stanser-arbeid-pa-datasenter-etter-manglende-finansiering/7193229": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Nscale stanser arbeid på gigantisk datasenter i USA",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/frp-vil-apne-vernede-vassdrag-onsker-ny-vannkraft/7193240": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Frp vil åpne vernede vassdrag – ønsker ny vannkraft",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/samferdsel/rapport-vedtatte-tiltak-for-gods-pa-jernbanen-folges-ikke-opp-med-penger/7193233": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Rapport: Vedtatte tiltak for gods på jernbanen følges ikke opp med penger",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/kunstig-intelligens/ett-sporsmal-til-chatgpt-bruker-like-mye-strom-som-to-minutter-tv-titting/7193223": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Ett spørsmål til Chat GPT bruker like mye strøm som to minutter TV-titting",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.tu.no/forsvar/vil-skille-dronekjop-fra-programvare/7187492": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "– Det du kjøper i dag, kan bli bedre i morgen",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/digitalisering-og-offentlig-it/tieto-danket-ut-konkurrent-pa-115-millioners-kontrakt-det-som-vippa-det-var-prisen/7193036": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Tieto danket ut norsk konkurrent på IT-system for 32 kommuner",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "When the web shell never lands: Detecting NemesIIS and iis2bleed",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Grafana security advisory (AV26-1252)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Fortra security advisory (AV26-1251)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Cisco security advisory (AV26-1250)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "F5 security advisory (AV26-1249)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Adobe security advisory (AV26-1248)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.tu.no/forsvar/watchbird-star-igjen-med-32879-masker-som-er-produsert-for-ukraina/7192708": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "– Watchbird står igjen med 32.879 masker som er produsert for Ukraina",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/elbil/eu-vil-hindre-spionasje-fra-biler/7193162": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Vil hindre spionasje fra biler",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/vard-og-kongsberg-vil-samarbeide-om-standardiserte-fartoy/7193132": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Vard og Kongsberg-samarbeid: – Et sterkt utgangspunkt for å levere moderne militærfartøy",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/kunstig-intelligens/studie-ki-bruken-okte-arbeidsmengden-i-stedet-for-a-redusere-den/7192725": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "KI-bruken økte arbeidsmengden i stedet for å redusere den",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/slar-alarm-om-nye-fartoy-mister-kampkraft/7191204": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Slår alarm om nye fartøy: – Ganske hjelpeløst",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://www.tu.no/forsvar/norge-kjoper-artilleri-simulatorer/7192955": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Norge kjøper artilleri-simulatorer til halv milliard",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/romfart/staten-overtar-styringen-av-rombasen-pa-andoya/7192917": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Staten overtar styringen av rombasen på Andøya",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/samferdsel/stenger-romeriksporten-igjen-skal-bytte-26-kilometer-kontaktledning-pa-16-dogn/7192926": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Stenges igjen: Skal bytte 26 km kontaktledning på 16 døgn",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/industri/maling-over-halvparten-sier-nei-til-nye-datasentre/7192909": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Måling: Over halvparten sier nei til nye datasentre",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/varsler-klimasoksmal-mot-equinor/7192882": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Varsler klimasøksmål mot Equinor",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.tu.no/forsvar/kampen-om-forsvarets-gigantkontrakt-krevende/7189159": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Rykende uenighet i verftsmiljøet om de nye forsvarsfartøyene",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/sikkerhet/nsm-varslet-om-kritisk-sarbarhet-men-nesten-ingen-folger-radene/7192695": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:04Z",
+   "title": "Nesten ingen følger rådene",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "ClickFix campaign targets crypto users with AI coding agent",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://www.proofpoint.com/us/blog/threat-insight/2026-year-ai-slop": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:05Z",
+   "id": "346608930479"
+  },
+  "https://www.tu.no/energi/eu-onsker-utvidelse-av-iskantsonen-velkommen/7192699": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "– Nye fossilutviklinger i Arktis er ikke nødvendige",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/industri/ressursestimatet-spratt-opp-da-kobber-begravet-i-lava-ble-tatt-med/7192737": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "Det er nesten fire ganger mer kobber på sokkelen enn man har trodd",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/kunstig-intelligens/sikkerhetsorganisasjon-ki-modellene-blir-vanskeligere-a-overvake/7192332": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "– KI-modellene blir vanskeligere å overvåke",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/norsk-leverandoreksport-mot-ny-rekord/7192776": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "Norsk leverandør-eksport mot ny rekord",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/riksrevisjonen-om-ubrukte-f-16-donasjoner-i-trad-med-ukrainske-behov/7192741": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "Riksrevisjonen om ubrukte F-16-donasjoner: – I tråd med ukrainske behov",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/industri/fensfeltet-blir-strategisk-prosjekt-i-eu/7192705": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "Fensfeltet blir strategisk prosjekt i EU: – Dette er en kjempenyhet",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/debatt/lokale-losninger-kan-gjore-stromnettet-sikrere/7192394": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "Lokale løsninger kan gjøre strømnettet sikrere",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://www.tu.no/forsvar/russisk-militaerkonvoi-pa-vei-mot-skagerrak/7192679": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "Russisk militærkonvoi på vei mot Skagerrak",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/samferdsel/oslo-togene-kom-oftere-til-riktig-tid-fordi-togtilbudet-ble-darligere/7192098": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "Oslo-togene kom oftere til riktig tid – fordi togtilbudet ble dårligere",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.sekoia.com/blog/what-cisos-should-ask-before-handing-work-to-ai-agents": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "What CISOs Must Ask Before Handing Work To AI Agents",
+   "score": 0.0,
+   "source": "sekoia"
+  },
+  "https://www.aftenposten.no/norge/i/kMRr7j/datainnbrudd-hos-thon-info-fra-8000-bookinger-paa-avveie": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:05Z",
+   "id": "eaa05c9a447e"
+  },
+  "https://www.elastic.co/security-labs/blog/machine-learning-threat-detection": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "Machine learning threat detection in Elastic Security",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.tu.no/industri/equinor-har-betalt-2400-milliarder-kroner-i-skatt-til-norge-siden-2001/7192608": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "Equinor har betalt 2400 milliarder kroner i skatt til Norge siden 2001",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.sekoia.com/blog/when-intelligence-becomes-the-threat-cyber-defense-must-evolve": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "MI6 Warns On AI Warfare: What It Means For Cyber Defense",
+   "score": 0.0,
+   "source": "sekoia"
+  },
+  "https://www.ransomware.live/group/safepay?victim=hauglandgruppen.no": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:05Z",
+   "id": "f9fe74c8b627"
+  },
+  "https://www.tu.no/energi/lyse-og-time-energipark-vil-utrede-milliardplan-for-overskuddsvarme/7192576": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "Vil utrede milliardplan for overskuddsvarme fra datasentre",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "Kaspersky Security Bulletin 2026. Statistics",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://www.tu.no/politikk/frp-vil-ha-bedre-stromavtaler-for-naeringslivet/7192564": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "Frp vil ha bedre strømavtaler for næringslivet",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:05Z",
+   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
+   "score": 0.0,
+   "source": "crowdstrike"
+  },
+  "https://www.tu.no/energi/mer-tritium-til-fusjonskraft-kan-gi-atombombeproblem/7191467": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Fusjonskraft kan gi atombombeproblem",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/digitalisering-og-offentlig-it/ibm-dropper-millionkrav-mot-statlig-it-leverandor/7191555": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Dropper millionkrav mot statlig IT-leverandør",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.recordedfuture.com/blog/insikt-group-agent": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Same Playbooks, Greater Scale: Introducing the Insikt Group Agent",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "30 new rules for GitHub attacks that start with a stolen identity",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "7th December– Threat Intelligence Report",
+   "score": 0.0,
+   "source": "checkpoint"
+  },
+  "https://www.tu.no/energi/1500-russiske-angrep-pa-ukrainsk-infrastruktur-siden-september/7192407": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "1500 russiske angrep på ukrainsk infrastruktur siden september",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/kommentar/kjenner-du-igjen-russisk-desinformasjon-om-svalbard-nar-du-ser-den/7190800": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Kjenner du igjen russisk desinformasjon om Svalbard når du ser den?",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/samferdsel/vil-utbedre-over-50-tunneler-med-brannfarlig-skum-innen-2030/7192310": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Vil utbedre over 50 tunneler med brannfarlig skum innen 2030",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/klima/reagerer-kraftig-pa-mdg-gjennomslag-direkte-useriost/7192295": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "– Dette er direkte useriøst",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/strommen-koster-fabrikken-40-mill-mer-i-aret/7191396": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "– Realiteten er jo at flere må gå under for at noe skal skje",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/verner-100-oljeblokker-i-arktis-dette-er-iskanten/7191702": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Verner 100 oljeblokker i Arktis: Dette er iskanten",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/medier-erfarer-enighet-om-statsbudsjettet/7192134": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Dette fikk MDG gjennomslag for",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/samferdsel/tomt-for-penger-stanser-arbeidet-med-ringeriksbanen-og-e16/7192118": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Tomt for penger – stanser arbeidet med Ringeriksbanen og E16",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/sverige-sier-stopp-til-store-nettilknytninger/7192084": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Sverige sier stopp til store nettilknytninger",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/luftfart/f-16-fly-ble-trolig-skutt-ned-av-annet-amerikansk-fly-i-hormuzstredet/7192090": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "F-16-fly ble trolig skutt ned av annet amerikansk fly i Hormuzstredet",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/vindmollevinge-knakk-i-nederland/7192072": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Vindmøllevinge knakk i Nederland",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/samferdsel/alstom-risikerer-milliardboter-for-forsinkede-tog/7190395": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Risikerer milliardbøter for forsinkede tog",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/sikkerhet/sto-skrur-opp-tempoet-for-kvantesikker-bankid/7191853": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Stø skrur opp tempoet for kvantesikker BankID",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.recordedfuture.com/blog/threat-intelligence-analyst": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "What Is a Threat Intelligence Analyst? Skills, Salary, and Career Path",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://www.tu.no/helse/vil-bruke-nanomedisin-for-a-lose-antibiotikakrisen/7186114": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Vil bruke nanomedisin for å løse antibiotikakrisen",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/debatt/island-over-pa-det-utenkelige-er-norge-forberedt/7190878": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Island øver på det utenkelige – er Norge forberedt?",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/bygg/osebergskipet-far-ny-mast-klar-for-siste-seilas-i-nytt-museum/7191993": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Osebergskipet får ny mast – klar for siste seilas i nytt museum",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/historie/atomkanonen/7185814": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Den dristigste kreasjonen på 50-tallet?",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/industri/mercedes-ansatte-vil-jobbe-25-timer-ekstra-gratis-for-a-beholde-fabrikkene/7191976": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Vil jobbe 2,5 timer gratis for å beholde bilfabrikkene",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/kunstig-intelligens/britisk-etterretningssjef-advarer-om-okte-trusler-fra-ki/7191961": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Advarer om økte trusler fra KI",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/klima/hvorfor-er-is-sa-glatt/7190020": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Hvorfor er is så glatt?",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/scatec-vant-kontrakt-for-batterilagring-i-brasil/7191948": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Scatec vant kontrakt for batterilagring i Brasil",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/helseteknologi/det-er-ikke-ren-science-fiction-sier-lege-om-bedrageridomts-blodproveteknologi/7190828": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "– Det er ikke ren science fiction",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/sikkerhet/vil-gjore-det-ulovlig-a-betale-losepenger-etter-utpressingsvirus-angrep/7191519": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:06Z",
+   "id": "1e59d121d9ab"
+  },
+  "https://www.tu.no/maritim/na-ligger-alle-hemmelighetene-til-gunnerus-ute-pa-nett/7190445": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Nå ligger alle hemmelighetene til «Gunnerus» ute på nett",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Four AWS containment workflows that run on one analyst approval",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+   "score": 0.0,
+   "source": "checkpoint"
+  },
+  "https://www.tu.no/debatt/vi-har-ikke-rad-til-at-talent-eller-ressurser-gar-til-spille/7191166": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Vi har ikke råd til at talent eller ressurser går til spille",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/kunstig-intelligens/utvikler-jeg-vet-ikke-om-jeg-trengs-om-fem-ar/7190629": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "– Jeg vet ikke om jeg skal råde ham til det",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/endelig-far-de-over-60-ar-gamle-bombeflyene-helt-nye-motorer/7191632": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Endelig får de over 60 år gamle bombeflyene helt nye motorer",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/maritim/maersk-nye-containerskip-far-plass-til-24000-containere/7188994": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Nye skip får plass til 24.000 containere",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/kommentar/teknologi-stacken-er-det-nye-maktkartet/7191024": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Teknologi-stacken er det nye maktkartet",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/karriere/ap-gjor-helomvending-i-plan-for-ingeniorutdanningen-viktig-a-lytte/7191149": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Ap gjør helomvending i omstridt plan for ingeniørutdanningen",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/sikkerhet/hackere-truer-eviny/7191161": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:06Z",
+   "id": "932f25f8f1dd"
+  },
+  "https://www.tu.no/sikkerhet/nsm-advarer-om-ki-utvikling-arbeidet-ma-starte-umiddelbart/7191527": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "Virksomheter har mye dårligere tid enn antatt",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/forsvar/skal-utruste-de-nye-fregattene-med-merlin-helikoptre/7191537": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:06Z",
+   "title": "De nye fregattenes forlengede arm i kamp mot ubåter",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.nrk.no/buskerud/okning-i-cyberangrep-og-fremmede-rundt-anleggene_-_-pakker-sakene-fort-og-forsvinner-1.18093270": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:07Z",
+   "id": "f9e281545135"
+  },
+  "https://www.tu.no/forsvar/appgruendere-far-35-mill-fra-forsvarsdepartementet-i-forlik/7191277": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "Appgründere får 3,5 mill. fra Forsvarsdepartementet",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/digitalisering-og-offentlig-it/analyse-total-microsoft-avhengighet-gjor-norge-sarbart/7189418": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "– Alle i Norge stoler på Microsoft. Ingen snakker om alternative programmer",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://nsm.no/aktuelt/nsm-anbefaler-en-rask-overgang-til-kvantesikker-kryptografi": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "NSM anbefaler en rask overgang til kvantesikker kryptografi",
+   "score": 0.0,
+   "source": "nsm"
+  },
+  "https://blog.talosintelligence.com/the-good-chocolate/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "The Good Chocolate",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://www.tu.no/energi/eu-venter-nye-angrep-mot-energisystemet-innforer-nye-beredskapsplaner/7191155": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "EU venter nye angrep mot energi­systemet – innfører nye beredskaps­planer",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/samferdsel/vil-endre-jernbaneloven-og-fa-plass-til-flere-tog/7191458": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "Vil endre jernbaneloven – og få plass til flere tog",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/industri/datasenter-forlik-pa-stortinget/7191426": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "Datasenter-forlik på Stortinget: Dette ble de enige om",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/podkast/han-er-huaweis-bil-mann-i-europa/7190806": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "– Flere og flere bilaktører fra Kina kommer til å produsere her i Europa",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/debatt/nar-veien-blir-kommunal-ma-pengene-folge-med/7190125": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "Når veien blir kommunal, må pengene følge med",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "Cryptographic agility: part of your PQC migration",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://www.tu.no/energi/skattelistene-2025-kraftig-olje-dominans-i-inntektstoppen-i-energibransjen/7190773": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "Kraftig olje-dominans i inntektstoppen i energibransjen",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://www.tu.no/kunstig-intelligens/sopra-steria-innrommer-ki-feil-ga-ansatte-claude-tilgang-uten-en-plan/7191129": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "Sopra Steria innrømmer KI-feil: Ga ansatte Claude-tilgang uten en plan",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "How Elastic’s SOC decided to let AI close 12% of cases on its own",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.tu.no/energi/morrow-sjefens-inntekt-okte-med-34-mill-for-konkursen/7189096": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:07Z",
+   "title": "Sjefens inntekt økte med 3,4 mill før konkursen",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:08Z",
+   "id": "85687e72b8a4"
+  },
+  "https://www.tu.no/industri/kameraprodusent-fikk-nok-av-tungrodd-eksportkontroll-mener-norsk-teknologi-taper/7188534": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:08Z",
+   "title": "Venter på eksportlisens: – Provoserer meg helt inn i kjernen",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/kunstig-intelligens/teodor-tomter-frykter-ki-supervirus/7190303": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:08Z",
+   "title": "– Man kan ikke lenger utelukke at ikke-fagpersoner utvikler biovåpen",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:08Z",
+   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://www.recordedfuture.com/research/post-quantum-cryptography-migration": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:08Z",
+   "title": "Quantum Risk: What Security Leaders Need to Know",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:08Z",
+   "title": "Perspectives on the Cryptographic Threat Horizon",
+   "score": 3.0,
+   "source": "unit42"
+  },
+  "https://www.sekoia.com/blog/the-foundation-that-we-feel-is-behind-sekoias-inclusion-in-the-first-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:08Z",
+   "title": "Sekoia in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+   "score": 0.0,
+   "source": "sekoia"
+  },
+  "https://www.tu.no/kunstig-intelligens/leserne-har-talt-ki-frykten-er-stor-men-ikke-alt-er-morkt/7190780": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:08Z",
+   "title": "TU-lesere frykter at KI vil utslette dem – les svarene her",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:08Z",
+   "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:08Z",
+   "title": "Outsourced IT? Make Cyber Essentials easier",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:08Z",
+   "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://www.tu.no/forsvar/nektet-a-ta-i-mot-radar-til-under-halv-pris-ender-i-retten/7186050": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:08Z",
+   "title": "Nektet å ta imot radar til under halv pris – ender i retten",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:09Z",
+   "title": "94% noise and 20 silent rules: What our first automated detection tuning run found",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:09Z",
+   "title": "Threat Intelligence Lifecycle: 6 Phases",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:09Z",
+   "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:09Z",
+   "title": "Threat actors use AI-assisted framework to target Linux systems",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://unit42.paloaltonetworks.com/incident-response-tipping-point/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:09Z",
+   "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.tu.no/forsvar/lynrask-propelldrone-skal-kunne-sla-ut-russiske-jetdroner/7189552": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:09Z",
+   "title": "Lynrask propelldrone skal kunne slå ut russiske jetdroner",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/it-bransjen/bjorvika-city-lagde-gta-for-konsulentbransjen/7189390": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:09Z",
+   "title": "Bjørvika City: Lagde GTA for konsulentbransjen",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:09Z",
+   "title": "A major step change in AI's offensive cyber capability demands a response",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:09Z",
+   "title": "NCSC statement on recent post-quantum cryptography research",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:09Z",
+   "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:09Z",
+   "title": "Exploits and vulnerabilities in Q3 2026",
+   "score": 0.0,
+   "source": "securelist"
+  },
+  "https://www.tu.no/datasenter/nkom-rapport-naer-halvparten-av-datasenter-strommen-gikk-til-kryptoutvinning/7189876": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:09Z",
+   "title": "– Bruker for mye av strømmen vår, gir lite tilbake",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:09Z",
+   "title": "Tracking the Evolving Infrastructure Behind AI-Assisted Attacks",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "30th November – Threat Intelligence Report",
+   "score": 0.0,
+   "source": "checkpoint"
+  },
+  "https://www.tu.no/forsvar/ukraina-kan-fa-enda-en-jagerflytype/7189084": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "Ukraina kan få enda en jagerflytype",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.recordedfuture.com/blog/digital-organizational-risk": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://www.recordedfuture.com/blog/strategic-threat-intelligence-explained": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "What is Strategic Threat Intelligence? | Recorded Future",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://unit42.paloaltonetworks.com/ai-threat-horizon/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://www.ransomware.live/group/N0n?victim=Eviny": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:10Z",
+   "id": "9f6e93414342"
+  },
+  "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "The Great Escape: Tradecraft insights from an agentic swarm",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "Securing Grandma's groceries with Pierre Cadieux",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
+   "score": 0.0,
+   "source": "unit42"
+  },
+  "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "Volant Manticore: Flying Under the Radar",
+   "score": 0.0,
+   "source": "checkpoint",
+   "thin": true
+  },
+  "https://feeds.fortinet.com/~/973907930/0/fortinet/blog/threat-research~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers",
+   "score": 0.0,
+   "source": "fortiguard"
+  },
+  "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "Introducing CORNERSTONE: delivering external services for the NCSC",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+   "score": 0.0,
+   "source": "ncsc-uk"
+  },
+  "https://www.recordedfuture.com/blog/cyber-threats-space-race": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "The Cyber Threats Behind Space Race 2.0",
+   "score": 3.0,
+   "source": "recorded-future"
+  },
+  "https://research.checkpoint.com/2026/23rd-november-threat-intelligence-report/": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:10Z",
+   "title": "23rd November – Threat Intelligence Report",
+   "score": 0.0,
+   "source": "checkpoint",
+   "thin": true
+  },
+  "https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:11Z",
+   "title": "Press play on Elastic Security 9.6, banger after banger",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.elastic.co/security-labs/blog/ai-soc-agents-alertzero-workers": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:11Z",
+   "title": "AlertZero in Elastic Security: Every alert answered. Every decision yours",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:11Z",
+   "title": "Elastic ships 143 detection rules for AI agents and LLM platforms",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://therecord.media/norway-microsoft-cyberattack-equinor": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:11Z",
+   "id": "bcc6ff74f523"
+  },
+  "https://www.elastic.co/security-labs/blog/prompt-injection-detection-ai-agents": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:11Z",
+   "title": "Thinking fast about prompt injection: New System 1 models in Elastic",
+   "score": 0.0,
+   "source": "elastic"
+  },
+  "https://www.tv2.no/direkte/jpybz/siste-nytt/6b044ca2b889fa7d588cb64f/nytt-dataangrep-mot-idporten-tilbake-i-normal-drift": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:11Z",
+   "id": "95bcf6a51d0a"
+  },
+  "https://www.recordedfuture.com/blog/what-are-threat-intelligence-feeds": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:11Z",
+   "title": "What are threat intelligence feeds?",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://www.aftenposten.no/verden/i/nLaJ7n/problemer-med-id-porten-loest": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:11Z",
+   "id": "d7b58bd80369"
+  },
+  "https://www.dagsavisen.no/notice/10645565": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:11Z",
+   "id": "e2f7c720bda8"
+  },
+  "https://www.ransomware.live/group/everest?victim=Vizrt": {
+   "status": "included",
+   "ts": "2026-12-21T07:45:11Z",
+   "id": "91cc4bf39f5f"
+  },
+  "https://www.elastic.co/security-labs/blog/mitre-atlas-elastic-security-detection-coverage": {
+   "status": "excluded",
+   "ts": "2026-12-21T07:45:11Z",
+   "title": "Mapping the AI threat landscape: MITRE ATLAS comes to Elastic Security",
+   "score": 0.0,
+   "source": "elastic"
   }
  },
- "http_cache": {},
+ "http_cache": {
+  "https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml": {
+   "etag": "W/\"1797612144\"",
+   "last_modified": "Fri, 18 Dec 2026 16:42:24 GMT"
+  },
+  "https://cert.cyber.gouv.fr/cti/feed/": {
+   "etag": "\"d83665388ec0cdfce12d44ef58927944\"",
+   "last_modified": "Fri, 18 Dec 2026 15:42:54 GMT"
+  },
+  "https://cert.europa.eu/publications/threat-intelligence-rss": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://nsm.no/rss/nyheter-fra-nsm/": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/": {
+   "etag": "\"ae1de9c9422cb829630d1c95bf48a21f-gzip\"",
+   "last_modified": "Fri, 18 Dec 2026 17:46:39 GMT"
+  },
+  "https://blog.talosintelligence.com/rss/": {
+   "etag": "W/\"9035b-RmRgaITLSJlK/CPy6L5mq5F03Ds\"",
+   "last_modified": null
+  },
+  "https://unit42.paloaltonetworks.com/feed/": {
+   "etag": "\"88c626105ea846032a01d55354f1e2c0-gzip\"",
+   "last_modified": "Fri, 18 Dec 2026 19:40:08 GMT"
+  },
+  "https://www.welivesecurity.com/en/rss/feed/": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.crowdstrike.com/en-us/blog/feed": {
+   "etag": "\"14dd-6631fc4f643c1-gzip\"",
+   "last_modified": "Mon, 21 Dec 2026 07:25:59 GMT"
+  },
+  "https://www.recordedfuture.com/feed": {
+   "etag": "\"c02c6d79b2058995b03c28fc43fefdef\"",
+   "last_modified": "Fri, 18 Dec 2026 18:07:38 GMT"
+  },
+  "https://www.sentinelone.com/labs/feed/": {
+   "etag": "W/\"f79e27a4a9581e1e5bad9d22d8308419\"",
+   "last_modified": null
+  },
+  "https://research.checkpoint.com/feed/": {
+   "etag": "W/\"9ea2511dbc09d9323c125140447f9236\"",
+   "last_modified": "Sun, 20 Dec 2026 12:56:16 GMT"
+  },
+  "https://securelist.com/feed/": {
+   "etag": "W/\"8948e770720f5ba2a9248006070be766\"",
+   "last_modified": "Fri, 18 Dec 2026 14:53:30 GMT"
+  },
+  "https://www.volexity.com/feed/": {
+   "etag": "\"10322a350d79467294861195ed7bb419-gzip\"",
+   "last_modified": "Fri, 18 Dec 2026 19:06:59 GMT"
+  },
+  "https://www.proofpoint.com/us/threat-insight-blog.xml": {
+   "etag": "\"1797838769\"",
+   "last_modified": "Mon, 21 Dec 2026 07:39:29 GMT"
+  },
+  "https://www.sekoia.com/blog/rss.xml": {
+   "etag": null,
+   "last_modified": "Fri, 18 Dec 2026 17:19:02 GMT"
+  },
+  "https://feeds.fortinet.com/fortinet/blog/threat-research": {
+   "etag": "\"4378b1a5ca7734dad487ab36d8393e09\"",
+   "last_modified": "Thu, 17 Dec 2026 14:00:48 GMT"
+  },
+  "https://www.elastic.co/security-labs/rss/feed.xml": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://therecord.media/feed/": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.bing.com/news/search?q=dataangrep&format=rss&setlang=nb&cc=NO": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.bing.com/news/search?q=l%C3%B8sepengevirus&format=rss&setlang=nb&cc=NO": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.bing.com/news/search?q=hackerangrep&format=rss&setlang=nb&cc=NO": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.bing.com/news/search?q=cyberangrep&format=rss&setlang=nb&cc=NO": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.bing.com/news/search?q=datainnbrudd&format=rss&setlang=nb&cc=NO": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.bing.com/news/search?q=DDoS-angrep&format=rss&setlang=nb&cc=NO": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.bing.com/news/search?q=Norway+cyberattack&format=rss": {
+   "etag": null,
+   "last_modified": null
+  },
+  "https://www.tu.no/?lab_viewport=rss": {
+   "etag": null,
+   "last_modified": null
+  }
+ },
  "sources": {
   "cisa": {
-   "last_checked": "2026-12-21T00:27:43Z",
+   "last_checked": "2026-12-21T07:37:52Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T00:27:43Z"
+   "last_ok": "2026-12-21T07:37:52Z"
   },
   "ncsc-uk": {
-   "last_checked": "2026-12-21T00:27:43Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T07:37:52Z",
+   "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-21T00:27:43Z",
+   "last_ok": "2026-12-21T07:37:52Z",
    "extraction": {
-    "checked": "2026-12-17T10:00:54Z",
-    "articles": 2,
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 10,
     "thin": 0
    }
   },
   "cert-fr": {
-   "last_checked": "2026-12-21T00:27:43Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T07:37:52Z",
+   "entries": 40,
    "ok": true,
-   "last_ok": "2026-12-21T00:27:43Z",
+   "last_ok": "2026-12-21T07:37:52Z",
    "extraction": {
     "checked": "2026-12-16T21:13:33Z",
     "articles": 1,
@@ -2722,46 +6175,45 @@
    }
   },
   "cert-eu": {
-   "last_checked": "2026-12-21T00:27:54Z",
-   "entries": 0,
-   "ok": false,
-   "last_ok": "2026-12-20T05:12:39Z",
-   "last_error": "feed: 502 Server Error: Bad Gateway for url: https://cert.europa.eu/publications/threat-intelligence-rss"
+   "last_checked": "2026-12-21T07:37:53Z",
+   "entries": 10,
+   "ok": true,
+   "last_ok": "2026-12-21T07:37:53Z"
   },
   "cccs": {
-   "last_checked": "2026-12-21T00:27:55Z",
+   "last_checked": "2026-12-21T07:37:54Z",
    "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-21T00:27:55Z",
+   "last_ok": "2026-12-21T07:37:54Z",
    "extraction": {
-    "checked": "2026-12-18T19:51:09Z",
-    "articles": 6,
-    "thin": 4
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 50,
+    "thin": 34
    },
-   "extraction_warning": "4 av 6 artikler ga for lite tekst etter fjerning av sidemal. Tekstuttrekket for kilden må sjekkes."
+   "extraction_warning": "34 av 50 artikler ga for lite tekst etter fjerning av sidemal. Tekstuttrekket for kilden må sjekkes."
   },
   "asd-acsc": {
-   "last_checked": "2026-12-21T00:29:22Z",
+   "last_checked": "2026-12-21T07:39:21Z",
    "entries": 0,
-   "last_error": "feed: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
+   "last_error": "feed: https://www.cyber.gov.au/rss/advisories: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
    "ok": false
   },
   "nsm": {
-   "last_checked": "2026-12-21T00:29:23Z",
+   "last_checked": "2026-12-21T07:39:22Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:23Z",
+   "last_ok": "2026-12-21T07:39:22Z",
    "extraction": {
-    "checked": "2026-12-18T19:51:09Z",
-    "articles": 1,
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 3,
     "thin": 0
    }
   },
   "google-gtig": {
-   "last_checked": "2026-12-21T00:29:26Z",
+   "last_checked": "2026-12-21T07:39:24Z",
    "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:26Z"
+   "last_ok": "2026-12-21T07:39:24Z"
   },
   "google-tag": {
    "last_checked": "2026-12-11T11:50:11Z",
@@ -2770,100 +6222,106 @@
    "ok": false
   },
   "microsoft": {
-   "last_checked": "2026-12-21T00:29:26Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T07:39:24Z",
+   "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:26Z",
+   "last_ok": "2026-12-21T07:39:24Z",
    "extraction": {
-    "checked": "2026-12-16T21:13:33Z",
-    "articles": 4,
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 6,
     "thin": 0
    }
   },
   "talos": {
-   "last_checked": "2026-12-21T00:29:26Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T07:39:25Z",
+   "entries": 15,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:26Z",
+   "last_ok": "2026-12-21T07:39:25Z",
    "extraction": {
-    "checked": "2026-12-17T22:13:42Z",
-    "articles": 1,
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 12,
     "thin": 0
    }
   },
   "unit42": {
-   "last_checked": "2026-12-21T00:29:26Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T07:39:25Z",
+   "entries": 15,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:26Z",
+   "last_ok": "2026-12-21T07:39:25Z",
    "extraction": {
-    "checked": "2026-12-18T19:51:09Z",
-    "articles": 1,
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 15,
     "thin": 0
    }
   },
   "eset": {
-   "last_checked": "2026-12-21T00:29:27Z",
+   "last_checked": "2026-12-21T07:39:25Z",
    "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:27Z"
+   "last_ok": "2026-12-21T07:39:25Z"
   },
   "lumen-bll": {
-   "last_checked": "2026-12-21T00:29:27Z",
+   "last_checked": "2026-12-21T07:39:25Z",
    "entries": 1,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:27Z"
+   "last_ok": "2026-12-21T07:39:25Z"
   },
   "crowdstrike": {
-   "last_checked": "2026-12-21T00:29:27Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T07:39:25Z",
+   "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:27Z",
+   "last_ok": "2026-12-21T07:39:25Z",
    "extraction": {
-    "checked": "2026-12-19T00:38:03Z",
-    "articles": 1,
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 8,
     "thin": 0
    }
   },
   "recorded-future": {
-   "last_checked": "2026-12-21T00:29:27Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T07:39:26Z",
+   "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:27Z",
+   "last_ok": "2026-12-21T07:39:26Z",
    "extraction": {
-    "checked": "2026-12-17T17:57:39Z",
-    "articles": 1,
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 14,
     "thin": 0
    }
   },
   "sentinellabs": {
-   "last_checked": "2026-12-21T00:29:28Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T07:39:26Z",
+   "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:28Z"
+   "last_ok": "2026-12-21T07:39:26Z"
   },
   "checkpoint": {
-   "last_checked": "2026-12-21T00:29:28Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T07:39:26Z",
+   "entries": 15,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:28Z"
+   "last_ok": "2026-12-21T07:39:26Z",
+   "extraction": {
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 7,
+    "thin": 2
+   },
+   "extraction_warning": "2 av 7 artikler ga for lite tekst etter fjerning av sidemal. Tekstuttrekket for kilden må sjekkes."
   },
   "securelist": {
-   "last_checked": "2026-12-21T00:29:29Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T07:39:28Z",
+   "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:29Z",
+   "last_ok": "2026-12-21T07:39:28Z",
    "extraction": {
-    "checked": "2026-12-18T12:57:21Z",
-    "articles": 1,
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 10,
     "thin": 0
    }
   },
   "symantec": {
-   "last_checked": "2026-12-21T00:29:29Z",
+   "last_checked": "2026-12-21T07:39:28Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:29Z",
+   "last_ok": "2026-12-21T07:39:28Z",
    "extraction": {
     "checked": "2026-12-17T17:57:39Z",
     "articles": 1,
@@ -2871,69 +6329,110 @@
    }
   },
   "volexity": {
-   "last_checked": "2026-12-21T00:29:30Z",
+   "last_checked": "2026-12-21T07:39:28Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:30Z"
+   "last_ok": "2026-12-21T07:39:28Z"
   },
   "proofpoint": {
-   "last_checked": "2026-12-21T00:29:30Z",
+   "last_checked": "2026-12-21T07:39:29Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:30Z",
+   "last_ok": "2026-12-21T07:39:29Z",
    "extraction": {
-    "checked": "2026-12-16T11:49:56Z",
-    "articles": 1,
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 2,
     "thin": 0
    }
   },
   "sekoia": {
-   "last_checked": "2026-12-21T00:29:30Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T07:39:29Z",
+   "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:30Z",
+   "last_ok": "2026-12-21T07:39:29Z",
    "extraction": {
-    "checked": "2026-12-18T19:51:09Z",
-    "articles": 1,
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 6,
     "thin": 0
    }
   },
   "trendmicro": {
-   "last_checked": "2026-12-21T00:29:30Z",
+   "last_checked": "2026-12-21T07:39:29Z",
    "entries": 12,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:30Z"
+   "last_ok": "2026-12-21T07:39:29Z"
   },
   "fortiguard": {
-   "last_checked": "2026-12-21T00:29:31Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T07:39:30Z",
+   "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:31Z",
+   "last_ok": "2026-12-21T07:39:30Z",
    "extraction": {
-    "checked": "2026-12-17T17:57:39Z",
-    "articles": 4,
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 3,
     "thin": 0
    }
   },
   "elastic": {
-   "last_checked": "2026-12-21T00:29:34Z",
+   "last_checked": "2026-12-21T07:39:33Z",
    "entries": 334,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:34Z",
+   "last_ok": "2026-12-21T07:39:33Z",
    "extraction": {
-    "checked": "2026-12-18T19:51:09Z",
-    "articles": 1,
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 19,
     "thin": 0
    }
   },
   "the-record": {
-   "last_checked": "2026-12-21T00:29:34Z",
+   "last_checked": "2026-12-21T07:39:33Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-21T00:29:34Z",
+   "last_ok": "2026-12-21T07:39:33Z",
    "extraction": {
-    "checked": "2026-12-20T19:23:24Z",
-    "articles": 2,
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 4,
+    "thin": 0
+   }
+  },
+  "no-nyheter": {
+   "last_checked": "2026-12-21T07:39:39Z",
+   "entries": 67,
+   "ok": true,
+   "last_ok": "2026-12-21T07:39:39Z",
+   "extraction": {
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 40,
+    "thin": 9
+   },
+   "extraction_warning": "9 av 40 artikler ga for lite tekst etter fjerning av sidemal. Tekstuttrekket for kilden må sjekkes."
+  },
+  "digi": {
+   "last_checked": "2026-12-21T07:39:40Z",
+   "entries": 0,
+   "last_error": "feed: https://www.digi.no/rss: ugyldig feed: <unknown>:8:22: not well-formed (invalid token)",
+   "ok": false
+  },
+  "tu": {
+   "last_checked": "2026-12-21T07:39:41Z",
+   "entries": 185,
+   "ok": true,
+   "last_ok": "2026-12-21T07:39:41Z",
+   "extraction": {
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 182,
+    "thin": 179
+   },
+   "extraction_warning": "179 av 182 artikler ga for lite tekst etter fjerning av sidemal. Tekstuttrekket for kilden må sjekkes."
+  },
+  "ransomware-live-no": {
+   "last_checked": "2026-12-21T07:39:42Z",
+   "entries": 75,
+   "ok": true,
+   "last_ok": "2026-12-21T07:39:42Z",
+   "extraction": {
+    "checked": "2026-12-21T07:45:11Z",
+    "articles": 4,
     "thin": 0
    }
   }

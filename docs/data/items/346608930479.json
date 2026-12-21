@@ -1,0 +1,76 @@
+{
+ "id": "346608930479",
+ "url": "https://www.proofpoint.com/us/blog/threat-insight/2026-year-ai-slop",
+ "title": "2026: The Year of AI Slop",
+ "source_id": "proofpoint",
+ "source_name": "Proofpoint Threat Insight",
+ "source_kind": "vendor",
+ "source_tier": 2,
+ "published": "2026-12-08T16:27:35Z",
+ "first_seen": "2026-12-21T07:45:05Z",
+ "feed_excerpt": "Despite warnings and hype about how AI and LLM tools make threat actors better at social engineering and email threat campaigns, the reality is much sloppier.AI is genuinely transforming the security landscape. As a productivity tool, it’s enabled people – hackers included – to d",
+ "attribution": {
+  "state_score": 4.0,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "Chinese state sponsored",
+   "Chinese state-sponsored"
+  ]
+ },
+ "relevance": {
+  "score": 6,
+  "categories": {
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 2.4,
+    "keywords": [
+     "source code"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "Europe"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 17646,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "Proofpoint Threat Insight omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, norden og europa.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "weak_attribution": true,
+ "priority": "lav",
+ "priority_score": 18
+}

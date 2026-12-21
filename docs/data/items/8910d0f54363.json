@@ -1,0 +1,86 @@
+{
+ "id": "8910d0f54363",
+ "url": "https://www.aftenposten.no/brandstudio/feature/v/visma/ble-utsatt-for-dataangrep/",
+ "title": "Valgte åpenhet om dataangrep:",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-17T18:31:00Z",
+ "first_seen": "2026-12-21T07:44:58Z",
+ "feed_excerpt": "Visma var aldri i tvil at de skulle fortelle verden om angrepet. Det avslørte at flere var rammet av den samme hackerkampanjen.",
+ "attribution": {
+  "state_score": 6.0,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "kinesisk etterretning",
+   "mønster: kinesisk aktør"
+  ]
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 10050,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "statlig",
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "stikkord: kriminelle",
+  "claimed": false,
+  "groups": [],
+  "methods": [
+   "Spionasje"
+  ],
+  "vectors": [
+   "VPN/brannmur/edge-enhet",
+   "Stjålne påloggingsdata"
+  ],
+  "sectors": [
+   "Media"
+  ],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "dataangrep"
+   ],
+   "norway_terms": []
+  }
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Saken gjelder også norske virksomheter (media); oppgitt inngangsvektor: vpn/brannmur/edge-enhet, stjålne påloggingsdata.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "weak_attribution": true,
+ "priority": "høy",
+ "priority_score": 54
+}
