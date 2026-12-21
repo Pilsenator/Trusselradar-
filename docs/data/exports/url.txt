@@ -1,4 +1,4 @@
-# Trusselradar – generert 2026-12-21T08:07:15Z – siste 180 dager – konfidens >= high
+# Trusselradar – generert 2026-12-21T10:48:15Z – siste 180 dager – konfidens >= high
 # Kontroller mot egen allowlist før automatisk blokkering.
 http://ai104xrppc.smartrelease.jp/wcnnp/wp-content/plugins/advanced-custom-fields-pro/acd.php
 https://%s/ui/saml/websso/sso
@@ -6,6 +6,7 @@ https://a.plerdy.com/public/js/click/main.js
 https://ad.starx-net.com/api/
 https://ad.starx-net.com:8881/telemetry/v12
 https://blog.tibetanmonasteries.com:443
+https://c-pdf.net/c-pdf.apk
 https://c.statcounter.com/13178005/0/7f3c2735/1/
 https://cdn.cloudshare.sbs/?dsfds=15559
 https://cdn.cloudshare.sbs/cdn/adjust_static_windows.js
@@ -23,4 +24,7 @@ https://slack.com/api/files.completeUploadExternal
 https://slack.com/api/files.getUploadURLExternal
 https://static.flux-telemetry.com/module/5b4c8fea5cbcee273e8d830f52-temfp.js
 https://suspilne.media/972237‑court‑trials‑absentia‑ukraine‑prosecutes‑russian‑occupiers‑war‑crimes/
+https://syriadefensemap.com/
+https://t.me/liveuamap_
 https://www.bbc.com/news/articles/cp8ylx534j0o
+https://www.facebook.com/

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-21T08:07:15Z</updated>
+<updated>2026-12-21T10:48:15Z</updated>
 <entry>
 <title>[MIDDELS] Datalekkasje fra Ikea – nordmenn rammet</title>
 <id>urn:trusselradar:item:0777e6b5a514</id>
@@ -11,6 +11,15 @@
 <updated>2026-12-21T06:11:20Z</updated>
 <author><name>Teknisk Ukeblad</name></author>
 <summary>Teknisk Ukeblad melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
+<title>[MIDDELS] Advarer kundene: – Forstår at dette er ubehagelig</title>
+<id>urn:trusselradar:item:d80e4cbc1ad1</id>
+<link href="https://www.dt.no/advarer-kundene-forstar-at-dette-er-ubehagelig/s/80-57-89124"/>
+<link rel="related" href="https://www.dt.no/advarer-kundene-forstar-at-dette-er-ubehagelig/s/80-57-89124"/>
+<updated>2026-12-20T23:12:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.</summary>
 </entry>
 <entry>
 <title>[LAV] Banker om dataangrep: Garanterer betaling i minst syv døgn</title>
@@ -31,6 +40,15 @@
 <summary>The Record omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: norden og europa, aktiv utnyttelse.</summary>
 </entry>
 <entry>
+<title>[MIDDELS] Advokat: Forskere kan ha krav på erstatning etter hackerangrep</title>
+<id>urn:trusselradar:item:ae07e2a1a707</id>
+<link href="https://www.khrono.no/advokat-forskere-kan-ha-krav-pa-erstatning-etter-hackerangrep/1109500"/>
+<link rel="related" href="https://www.khrono.no/advokat-forskere-kan-ha-krav-pa-erstatning-etter-hackerangrep/1109500"/>
+<updated>2026-12-18T08:41:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.</summary>
+</entry>
+<entry>
 <title>[MIDDELS] Gavekortleverandør er rammet av hackerangrep – påvirker hele Skandinavia</title>
 <id>urn:trusselradar:item:05197bf3e5e2</id>
 <link href="https://www.banett.no/nyheter/n/Qrx94x/gavekortleverandoer-er-rammet-av-hackerangrep-paavirker-hele-skandinavia"/>
@@ -47,6 +65,15 @@
 <updated>2026-12-17T18:31:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Saken gjelder også norske virksomheter; oppgitt inngangsvektor: vpn/brannmur/edge-enhet, stjålne påloggingsdata.</summary>
+</entry>
+<entry>
+<title>[MIDDELS] Tripletex utsatt for hackerangrep: –⁠ Svært alvorlig</title>
+<id>urn:trusselradar:item:fb46a610db00</id>
+<link href="https://www.vg.no/nyheter/i/53nLdE/kundedata-paa-avveie-etter-angrep-mot-tripletex"/>
+<link rel="related" href="https://www.vg.no/nyheter/i/53nLdE/kundedata-paa-avveie-etter-angrep-mot-tripletex"/>
+<updated>2026-12-17T09:12:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
 <title>[MIDDELS] Datainnbrudd hos Forskningsrådet: 28.000 personer berørt</title>
@@ -148,6 +175,15 @@
 <summary>Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Saken gjelder også norske virksomheter.</summary>
 </entry>
 <entry>
+<title>[LAV] Storbritannia: Russland utførte massivt cyberangrep</title>
+<id>urn:trusselradar:item:584afd688fd5</id>
+<link href="https://www.vg.no/nyheter/i/qORp2z/storbritannia-russland-nesten-sikkert-bak-cyberangrep"/>
+<link rel="related" href="https://www.vg.no/nyheter/i/qORp2z/storbritannia-russland-nesten-sikkert-bak-cyberangrep"/>
+<updated>2026-12-14T06:12:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: norden og europa.</summary>
+</entry>
+<entry>
 <title>[MIDDELS] Kunder varslet etter datainnbrudd hos Kondomeriet – kan ha fått ordrehistorikk stjålet</title>
 <id>urn:trusselradar:item:624750889550</id>
 <link href="https://www.avisenagder.no/kunder-varslet-etter-datainnbrudd-hos-kondomeriet-kan-ha-fatt-ordrehistorikk-stjalet/s/80-99-34505"/>
@@ -155,6 +191,15 @@
 <updated>2026-12-14T06:12:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: kriminelle). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor: stjålne påloggingsdata.</summary>
+</entry>
+<entry>
+<title>[LAV] Russland sto bak cyberangrep på Storbritannia</title>
+<id>urn:trusselradar:item:9cceac4c0882</id>
+<link href="https://www.nettavisen.no/nyheter/andy-burnham-sier-russland-sto-bak-cyberangrep-pa-storbritannia/s/80-95-334877"/>
+<link rel="related" href="https://www.nettavisen.no/nyheter/andy-burnham-sier-russland-sto-bak-cyberangrep-pa-storbritannia/s/80-95-334877"/>
+<updated>2026-12-14T06:12:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: norden og europa.</summary>
 </entry>
 <entry>
 <title>[MIDDELS] PST etterforsker hackerangrep mot norske kjøleanlegg</title>
@@ -445,6 +490,15 @@
 <summary>Kaspersky Securelist (GReAT) rapporterer aktivitet knyttet til Kina: Salt Typhoon (Kina, MSS-tilknyttede selskaper). Relevansområder for oss: sky og identitet, telekom-kjerne, leverandørkjede og it-tjenester. Det er trukket ut 31 nettverksindikatorer og 10 filhasher. Aktører: Salt Typhoon</summary>
 </entry>
 <entry>
+<title>[MIDDELS] 16th November – Threat Intelligence Report</title>
+<id>urn:trusselradar:item:487e61f1d80c</id>
+<link href="https://research.checkpoint.com/2026/16th-november-threat-intelligence-report/"/>
+<link rel="related" href="https://research.checkpoint.com/2026/16th-november-threat-intelligence-report/"/>
+<updated>2026-11-16T14:44:36Z</updated>
+<author><name>Check Point Research</name></author>
+<summary>Check Point Research omtaler statlig aktivitet knyttet til Kina og Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, norden og europa, sky og identitet. Sårbarheter som nevnes: CVE-2026-116928, CVE-2026-119618, CVE-2026-123039, CVE-2026-124194, CVE-2026-125350.</summary>
+</entry>
+<entry>
 <title>[HØY] GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold</title>
 <id>urn:trusselradar:item:b5e1ece521f3</id>
 <link href="https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"/>
@@ -463,6 +517,24 @@
 <summary>Cisco Talos rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: leverandørkjede og it-tjenester, sky og identitet, telekom-kjerne. Aktører: VAPOR PANDA</summary>
 </entry>
 <entry>
+<title>[HØY] PHP2Shell Exploitation on Check Point Gateway</title>
+<id>urn:trusselradar:item:f57a9b027fa7</id>
+<link href="https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/"/>
+<link rel="related" href="https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/"/>
+<updated>2026-11-12T13:56:37Z</updated>
+<author><name>Check Point Research</name></author>
+<summary>Check Point Research rapporterer aktivitet knyttet til Kina: UNC5221 (Kina, Kina-nexus). Relevansområder for oss: nettverksutstyr og edge, aktiv utnyttelse, sky og identitet. Det er trukket ut 24 nettverksindikatorer og 9 filhasher. Sårbarheter som nevnes: CVE-2024-26229, CVE-2025-0282, CVE-2025-6218, CVE-2025-8088, CVE-2026-109618, CVE-2026-109619. Aktører: UNC5221</summary>
+</entry>
+<entry>
+<title>[KRITISK] Not All That Glitters Is Gold: Tracking CopperDragon’s Sparrow Framework Around the Globe</title>
+<id>urn:trusselradar:item:8cf8fd987045</id>
+<link href="https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/"/>
+<link rel="related" href="https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/"/>
+<updated>2026-11-10T14:01:14Z</updated>
+<author><name>Check Point Research</name></author>
+<summary>Check Point Research rapporterer aktivitet knyttet til Kina: Salt Typhoon (Kina, MSS-tilknyttede selskaper). Relevansområder for oss: nettverksutstyr og edge, telekom-kjerne, norden og europa. Det er trukket ut 108 nettverksindikatorer og 54 filhasher. Aktører: Salt Typhoon</summary>
+</entry>
+<entry>
 <title>[KRITISK] Exchange for breakfast: Turla’s Cereal tricks are not for kids</title>
 <id>urn:trusselradar:item:a731319ae302</id>
 <link href="https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"/>
@@ -470,50 +542,5 @@
 <updated>2026-11-10T09:57:00Z</updated>
 <author><name>ESET Research (WeLiveSecurity)</name></author>
 <summary>ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Russland: Turla (Russland, FSB Senter 16). Relevansområder for oss: norden og europa, sky og identitet, nettverksutstyr og edge. Det er trukket ut 69 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2025-8088. Aktører: Turla</summary>
-</entry>
-<entry>
-<title>[KRITISK] Cyber Brief 26-11 - October 2026</title>
-<id>urn:trusselradar:item:db830ff79d37</id>
-<link href="https://cert.europa.eu/publications/threat-intelligence/cb26-11/"/>
-<link rel="related" href="https://cert.europa.eu/publications/threat-intelligence/cb26-11/"/>
-<updated>2026-11-06T15:00:00Z</updated>
-<author><name>CERT-EU – Threat Intelligence</name></author>
-<summary>CERT-EU – Threat Intelligence rapporterer aktivitet knyttet til Kina og Russland: Flax Typhoon (Kina, Integrity Technology Group), Star Blizzard (Russland, FSB Senter 18). Relevansområder for oss: nettverksutstyr og edge, norden og europa, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-0257, CVE-2026-104286, CVE-2026-111497, CVE-2026-21589, CVE-2026-46300, CVE-2026-76519. Aktører: Flax Typhoon, Star Blizzard</summary>
-</entry>
-<entry>
-<title>[HØY] Poisoned Source: APT29 Watering Holes Targets Mobile Devices</title>
-<id>urn:trusselradar:item:0a281e08dc87</id>
-<link href="https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"/>
-<link rel="related" href="https://www.sekoia.com/blog/poisoned-source-apt29-watering-holes-targets-mobile-devices-with-n-day-exploits"/>
-<updated>2026-11-04T17:33:00Z</updated>
-<author><name>Sekoia TDR</name></author>
-<summary>Sekoia TDR rapporterer aktivitet knyttet til Russland: APT29 (Russland, SVR). Relevansområder for oss: leverandørkjede og it-tjenester, norden og europa, nettverksutstyr og edge. Det er trukket ut 25 nettverksindikatorer og 13 filhasher. Sårbarheter som nevnes: CVE-2024-27808, CVE-2024-27833, CVE-2024-27834, CVE-2025-14174, CVE-2025-24201, CVE-2025-27038. Aktører: APT29</summary>
-</entry>
-<entry>
-<title>[HØY] SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware</title>
-<id>urn:trusselradar:item:a9c6a0863b5f</id>
-<link href="https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/"/>
-<link rel="related" href="https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/"/>
-<updated>2026-11-04T09:55:00Z</updated>
-<author><name>ESET Research (WeLiveSecurity)</name></author>
-<summary>ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Kina: Mustang Panda (Kina, Kina-nexus). Relevansområder for oss: nettverksutstyr og edge, leverandørkjede og it-tjenester, norden og europa. Det er trukket ut 10 nettverksindikatorer og 2 filhasher. Sårbarheter som nevnes: CVE-2026-120422. Aktører: Mustang Panda</summary>
-</entry>
-<entry>
-<title>[HØY] Gorbag: Orcs at the border harvesting intelligence from Ukraine</title>
-<id>urn:trusselradar:item:9327bd5edc12</id>
-<link href="https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/"/>
-<link rel="related" href="https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/"/>
-<updated>2026-11-03T09:50:00Z</updated>
-<author><name>ESET Research (WeLiveSecurity)</name></author>
-<summary>ESET Research (WeLiveSecurity) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: nettverksutstyr og edge, kritisk infrastruktur, leverandørkjede og it-tjenester. Det er trukket ut 17 nettverksindikatorer og 3 filhasher. Sårbarheter som nevnes: CVE-2025-8088.</summary>
-</entry>
-<entry>
-<title>[HØY] ESET APT Activity Report Q2 2026–Q3 2026</title>
-<id>urn:trusselradar:item:4400201e3866</id>
-<link href="https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"/>
-<link rel="related" href="https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"/>
-<updated>2026-10-28T09:45:00Z</updated>
-<author><name>ESET Research (WeLiveSecurity)</name></author>
-<summary>ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Russland: Gamaredon (Russland, FSB). Relevansområder for oss: leverandørkjede og it-tjenester, norden og europa, aktiv utnyttelse. Det er trukket ut 14 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2020-7845, CVE-2025-8088. Aktører: Gamaredon</summary>
 </entry>
 </feed>

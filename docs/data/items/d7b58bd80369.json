@@ -76,5 +76,19 @@
   "generated_by": "regelbasert"
  },
  "priority": "lav",
- "priority_score": 20
+ "priority_score": 20,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Nytt dataangrep mot ID-porten – tilbake i normal drift",
+   "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b044ca2b889fa7d588cb64f/nytt-dataangrep-mot-idporten-tilbake-i-normal-drift",
+   "published": "2026-11-23T06:24:00Z"
+  },
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "ID-porten er oppe igjen",
+   "url": "https://www.dagsavisen.no/notice/10645565",
+   "published": "2026-11-21T06:20:00Z"
+  }
+ ]
 }

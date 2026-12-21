@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:07:15Z",
+ "generated_at": "2026-12-21T10:48:15Z",
  "weeks": [
   {
    "week": "2026-W52",
@@ -45,17 +45,20 @@
    "week": "2026-W51",
    "start": "2026-12-14",
    "end": "2026-12-20",
-   "total": 16,
+   "total": 21,
    "iocs_network": 0,
    "iocs_hashes": 0,
    "no_claimed": 1,
-   "no_incidents": 7,
+   "no_incidents": 10,
    "no_context": 7,
    "item_ids": [
+    "d80e4cbc1ad1",
     "b68dce9c5076",
     "cd999295a3b5",
+    "ae07e2a1a707",
     "05197bf3e5e2",
     "8910d0f54363",
+    "fb46a610db00",
     "5f5b19fa78cb",
     "b1cb583d4853",
     "14febf13ae1e",
@@ -67,22 +70,24 @@
     "9a38da4089d8",
     "3eb2d9029a0d",
     "b67f7c636e23",
-    "624750889550"
+    "584afd688fd5",
+    "624750889550",
+    "9cceac4c0882"
    ],
    "tracks": {
-    "norge": 14,
-    "statlig": 5
+    "norge": 17,
+    "statlig": 7
    },
    "priority": {
-    "lav": 9,
-    "middels": 7
+    "lav": 11,
+    "middels": 10
    },
    "countries": {
-    "russia": 4,
+    "russia": 6,
     "china": 1
    },
    "no_actor_types": {
-    "Ukjent": 4,
+    "Ukjent": 7,
     "Kriminell": 3
    },
    "no_methods": {
@@ -92,11 +97,11 @@
     "DDoS/tjenestenekt": 1
    },
    "no_vectors": {
-    "Ikke oppgitt": 3,
+    "Ikke oppgitt": 4,
+    "Leverandør/tredjepart": 3,
     "Stjålne påloggingsdata": 3,
     "VPN/brannmur/edge-enhet": 1,
     "Phishing/e-post": 1,
-    "Leverandør/tredjepart": 1,
     "Sosial manipulering": 1
    },
    "no_sectors": {
@@ -111,7 +116,7 @@
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
-     13
+     18
     ],
     [
      "The Record",
@@ -463,7 +468,7 @@
    "week": "2026-W47",
    "start": "2026-11-16",
    "end": "2026-11-22",
-   "total": 9,
+   "total": 10,
    "iocs_network": 73,
    "iocs_hashes": 11,
    "no_claimed": 1,
@@ -478,21 +483,22 @@
     "f2cd3341b495",
     "db23bb79b942",
     "e8de38078dda",
+    "487e61f1d80c",
     "b5e1ece521f3"
    ],
    "tracks": {
-    "statlig": 5,
+    "statlig": 6,
     "norge": 4
    },
    "priority": {
     "høy": 5,
     "kritisk": 2,
-    "lav": 1,
-    "middels": 1
+    "middels": 2,
+    "lav": 1
    },
    "countries": {
-    "china": 4,
-    "russia": 1
+    "china": 5,
+    "russia": 2
    },
    "no_actor_types": {
     "Kriminell": 2,
@@ -548,6 +554,10 @@
     [
      "Kaspersky Securelist (GReAT)",
      1
+    ],
+    [
+     "Check Point Research",
+     1
     ]
    ],
    "cves": [
@@ -568,23 +578,27 @@
      1
     ],
     [
+     "CVE-2026-116928",
+     1
+    ],
+    [
+     "CVE-2026-119618",
+     1
+    ],
+    [
+     "CVE-2026-123039",
+     1
+    ],
+    [
+     "CVE-2026-124194",
+     1
+    ],
+    [
+     "CVE-2026-125350",
+     1
+    ],
+    [
      "CVE-2026-109618",
-     1
-    ],
-    [
-     "CVE-2026-109619",
-     1
-    ],
-    [
-     "CVE-2026-40217",
-     1
-    ],
-    [
-     "CVE-2026-81578",
-     1
-    ],
-    [
-     "CVE-2026-82078",
      1
     ]
    ],
@@ -599,25 +613,28 @@
    "week": "2026-W46",
    "start": "2026-11-09",
    "end": "2026-11-15",
-   "total": 2,
-   "iocs_network": 69,
-   "iocs_hashes": 0,
+   "total": 4,
+   "iocs_network": 201,
+   "iocs_hashes": 63,
    "no_claimed": 0,
    "no_incidents": 0,
    "no_context": 0,
    "item_ids": [
     "3c3eab5ceb3d",
+    "f57a9b027fa7",
+    "8cf8fd987045",
     "a731319ae302"
    ],
    "tracks": {
-    "statlig": 2
+    "statlig": 4
    },
    "priority": {
+    "kritisk": 2,
     "middels": 1,
-    "kritisk": 1
+    "høy": 1
    },
    "countries": {
-    "china": 1,
+    "china": 3,
     "russia": 1
    },
    "no_actor_types": {},
@@ -630,11 +647,23 @@
      1
     ],
     [
+     "UNC5221",
+     1
+    ],
+    [
+     "Salt Typhoon",
+     1
+    ],
+    [
      "Turla",
      1
     ]
    ],
    "sources": [
+    [
+     "Check Point Research",
+     2
+    ],
     [
      "Cisco Talos",
      1
@@ -647,6 +676,42 @@
    "cves": [
     [
      "CVE-2025-8088",
+     2
+    ],
+    [
+     "CVE-2024-26229",
+     1
+    ],
+    [
+     "CVE-2025-0282",
+     1
+    ],
+    [
+     "CVE-2025-6218",
+     1
+    ],
+    [
+     "CVE-2026-109618",
+     1
+    ],
+    [
+     "CVE-2026-109619",
+     1
+    ],
+    [
+     "CVE-2026-123039",
+     1
+    ],
+    [
+     "CVE-2026-1281",
+     1
+    ],
+    [
+     "CVE-2026-1340",
+     1
+    ],
+    [
+     "CVE-2026-21509",
      1
     ]
    ],

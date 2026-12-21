@@ -1,0 +1,68 @@
+{
+ "id": "9cceac4c0882",
+ "url": "https://www.nettavisen.no/nyheter/andy-burnham-sier-russland-sto-bak-cyberangrep-pa-storbritannia/s/80-95-334877",
+ "title": "Russland sto bak cyberangrep på Storbritannia",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-14T06:12:00Z",
+ "first_seen": "2026-12-21T10:48:11Z",
+ "feed_excerpt": "Storbritannias statsminister Andy Burnham sier de antar at Russland sto bak et cyberangrep åpå britisk energiinfrastruktur.",
+ "attribution": {
+  "state_score": 3.0,
+  "countries": [
+   "russia"
+  ],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "FSB"
+  ]
+ },
+ "relevance": {
+  "score": 3,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "Norge"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 2560,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "russia",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: norden og europa.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "weak_attribution": true,
+ "priority": "lav",
+ "priority_score": 10
+}

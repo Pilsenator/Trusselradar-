@@ -1,0 +1,164 @@
+{
+ "id": "487e61f1d80c",
+ "url": "https://research.checkpoint.com/2026/16th-november-threat-intelligence-report/",
+ "title": "16th November – Threat Intelligence Report",
+ "source_id": "checkpoint",
+ "source_name": "Check Point Research",
+ "source_kind": "vendor",
+ "source_tier": 2,
+ "published": "2026-11-16T14:44:36Z",
+ "first_seen": "2026-12-21T10:48:12Z",
+ "feed_excerpt": "For the latest discoveries in cyber research for the week of 16th November, please download our Threat Intelligence Bulletin.  TOP ATTACKS AND BREACHES TSMC, a major Taiwanese semiconductor manufacturer, has confirmed a data breach at an unnamed cloud provider that exposed inform",
+ "attribution": {
+  "state_score": 11.0,
+  "countries": [
+   "china",
+   "russia"
+  ],
+  "primary_actors": [],
+  "actors": [
+   {
+    "name": "Turla",
+    "country": "russia",
+    "sponsor": "FSB Senter 16",
+    "telecom_focus": true,
+    "mentions": 1,
+    "matched": [
+     "Turla"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "China nexus",
+   "China-linked",
+   "China-nexus",
+   "Russia-linked"
+  ]
+ },
+ "relevance": {
+  "score": 35,
+  "categories": {
+   "telecom_core": {
+    "label": "Telekom-kjerne",
+    "score": 3.6,
+    "keywords": [
+     "telecom"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 4.8,
+    "keywords": [
+     "VMware",
+     "ESXi"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 6.0,
+    "keywords": [
+     "managed service provider",
+     "semiconductor"
+    ]
+   },
+   "critical_infra": {
+    "label": "Kritisk infrastruktur",
+    "score": 1.6,
+    "keywords": [
+     "critical infrastructure"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 4.0,
+    "keywords": [
+     "actively exploited",
+     "sabotage"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 6.0,
+    "keywords": [
+     "NATO",
+     "European Union",
+     "European"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [
+  {
+   "type": "cve",
+   "value": "CVE-2026-116928",
+   "confidence": "high",
+   "origin": "article",
+   "context": "n. The release also fixes 48 critical code-execution flaws, including CVE-2026-116928, which could let malicious email attachments run code without being o"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-119618",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ns. (Google Chrome Use After Free (CVE-2026-125350)) Apache has fixed CVE-2026-119618, a critical vulnerability affecting HTTP Server versions 2.4.55 throu"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-123039",
+   "confidence": "high",
+   "origin": "article",
+   "context": "of unpatched Check Point Security Gateways. Attackers then exploited CVE-2026-123039 to escalate privileges, achieved persistence, and in some cases wiped"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-124194",
+   "confidence": "high",
+   "origin": "article",
+   "context": "1,000 vulnerabilities, including an actively exploited Outlook flaw, CVE-2026-124194, that can expose authentication data and enable user impersonation. T"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-125350",
+   "confidence": "high",
+   "origin": "article",
+   "context": "cious email attachments run code without being opened. Google patched CVE-2026-125350, a high-severity vulnerability affecting Chrome’s XML processing comp"
+  }
+ ],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 5684,
+  "template_lines_removed": 5
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {
+  "cve": 5
+ },
+ "summary": {
+  "state_nexus": "both",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "Check Point Research omtaler statlig aktivitet knyttet til Kina og Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, norden og europa, sky og identitet. Sårbarheter som nevnes: CVE-2026-116928, CVE-2026-119618, CVE-2026-123039, CVE-2026-124194, CVE-2026-125350.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Verifiser eksponering og patchstatus for CVE-2026-116928, CVE-2026-119618, CVE-2026-123039, CVE-2026-124194.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "weak_attribution": true,
+ "priority": "middels",
+ "priority_score": 47
+}

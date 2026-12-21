@@ -1,0 +1,425 @@
+{
+ "id": "f57a9b027fa7",
+ "url": "https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/",
+ "title": "PHP2Shell Exploitation on Check Point Gateway",
+ "source_id": "checkpoint",
+ "source_name": "Check Point Research",
+ "source_kind": "vendor",
+ "source_tier": 2,
+ "published": "2026-11-12T13:56:37Z",
+ "first_seen": "2026-12-21T10:48:14Z",
+ "feed_excerpt": "Key findings Introduction We have now confirmed that, in late October 2026, approximately one week after a security fix became available, activity originating from 130.94.19[.]204 targeted Israeli organizations through vulnerable Mobile Access portals on Check Point Security Gate",
+ "attribution": {
+  "state_score": 12.0,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [
+   {
+    "name": "UNC5221",
+    "country": "china",
+    "sponsor": "Kina-nexus",
+    "telecom_focus": true,
+    "mentions": 3,
+    "in_title": false,
+    "source": "katalog",
+    "matched": [
+     "UNC5221"
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "name": "UNC5221",
+    "country": "china",
+    "sponsor": "Kina-nexus",
+    "telecom_focus": true,
+    "mentions": 3,
+    "matched": [
+     "UNC5221"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "China nexus",
+   "China-nexus"
+  ]
+ },
+ "relevance": {
+  "score": 65,
+  "categories": {
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 12.6,
+    "keywords": [
+     "VPN",
+     "Ivanti",
+     "Palo Alto Networks"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 8.4,
+    "keywords": [
+     "VMware",
+     "ESXi"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 10.0,
+    "keywords": [
+     "wiper",
+     "destructive"
+    ]
+   }
+  },
+  "telecom_actor": true
+ },
+ "iocs": [
+  {
+   "type": "ipv4",
+   "value": "130.94.19.168",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "8bb85f17c9c2bde8ecb45b7a243a30ceadf26654da libdssafe.so 130.94.19.204 130.94.19.168 GO UP BACK TO ALL POSTS BLOGS AND PUBLICATIONS We value your privacy!"
+  },
+  {
+   "type": "ipv4",
+   "value": "130.94.19.204",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "week after a security fix became available, activity originating from 130.94.19.204 targeted Israeli organizations through vulnerable Mobile Access porta"
+  },
+  {
+   "type": "ipv4",
+   "value": "134.209.23.117",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "ipv4",
+   "value": "139.84.226.162",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "ipv4",
+   "value": "164.92.254.175",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "ipv4",
+   "value": "167.172.181.173",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "ipv4",
+   "value": "194.59.31.19",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.99.118",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "ipv4",
+   "value": "64.52.80.66",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "ipv4",
+   "value": "70.34.203.48",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "domain",
+   "value": "c-pdf.net",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "domain",
+   "value": "fatimabadr.top",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "domain",
+   "value": "govlens.net",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "domain",
+   "value": "live-war-map.com",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "domain",
+   "value": "login.sharecloudfiles.online",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "pdf-reader.help",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "domain",
+   "value": "syriadefensemap.com",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "domain",
+   "value": "t.me",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "domain",
+   "value": "www.facebook.com",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "url",
+   "value": "https://c-pdf.net/c-pdf.apk",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "url",
+   "value": "https://syriadefensemap.com/",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "url",
+   "value": "https://t.me/liveuamap_",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "url",
+   "value": "https://www.facebook.com/",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "email",
+   "value": "ifstap@proton.me",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "sha1",
+   "value": "45dd06206759855bbafa59d3869fdded3da059f9",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "sha256",
+   "value": "0522937c0c0337be54fe25493539e5f5f8ceb9742c980aaff1cfc9515f3a96f7",
+   "confidence": "high",
+   "origin": "article",
+   "context": "7309fac6c638a1128442056a242de086996add8cb49cd6496c36003237 destory_v6 0522937c0c0337be54fe25493539e5f5f8ceb9742c980aaff1cfc9515f3a96f7 DREAM_ANNEXATION.txt ee16e1695711b9d60c62925fcfb2fe1a29c18ae26565bc05"
+  },
+  {
+   "type": "sha256",
+   "value": "3b51080a909023f7d484e2443740b572307ce0054eb9e32d98f0a06bfcd2db90",
+   "confidence": "high",
+   "origin": "article",
+   "context": "189979f0624ec52dad9ea6a707d23146e3585ab8f8c4720eca0c63 CPconfigdaemon 3b51080a909023f7d484e2443740b572307ce0054eb9e32d98f0a06bfcd2db90 gogo c7d9477309fac6c638a1128442056a242de086996add8cb49cd6496c36003237"
+  },
+  {
+   "type": "sha256",
+   "value": "4171b521fa6441382aa2fa014a08e18ff9a6e0ab6096c9144072bf46b37a2ec8",
+   "confidence": "high",
+   "origin": "article",
+   "context": "b7bda7413a09edcc4b1ba3cbed4bcdf42808a8abce63b6e4c3fda2b3 tpl webshell 4171b521fa6441382aa2fa014a08e18ff9a6e0ab6096c9144072bf46b37a2ec8 slot_CPconfigdaemon d7549671c7189979f0624ec52dad9ea6a707d23146e3585ab"
+  },
+  {
+   "type": "sha256",
+   "value": "c7d9477309fac6c638a1128442056a242de086996add8cb49cd6496c36003237",
+   "confidence": "high",
+   "origin": "article",
+   "context": "3b51080a909023f7d484e2443740b572307ce0054eb9e32d98f0a06bfcd2db90 gogo c7d9477309fac6c638a1128442056a242de086996add8cb49cd6496c36003237 destory_v6 0522937c0c0337be54fe25493539e5f5f8ceb9742c980aaff1cfc9515f"
+  },
+  {
+   "type": "sha256",
+   "value": "d7549671c7189979f0624ec52dad9ea6a707d23146e3585ab8f8c4720eca0c63",
+   "confidence": "high",
+   "origin": "article",
+   "context": "82aa2fa014a08e18ff9a6e0ab6096c9144072bf46b37a2ec8 slot_CPconfigdaemon d7549671c7189979f0624ec52dad9ea6a707d23146e3585ab8f8c4720eca0c63 CPconfigdaemon 3b51080a909023f7d484e2443740b572307ce0054eb9e32d98f0a0"
+  },
+  {
+   "type": "sha256",
+   "value": "edb3e92eb7bda7413a09edcc4b1ba3cbed4bcdf42808a8abce63b6e4c3fda2b3",
+   "confidence": "high",
+   "origin": "article",
+   "context": "t the destructive activity served as a smoke screen. IOCs sha256 name edb3e92eb7bda7413a09edcc4b1ba3cbed4bcdf42808a8abce63b6e4c3fda2b3 tpl webshell 4171b521fa6441382aa2fa014a08e18ff9a6e0ab6096c9144072bf46"
+  },
+  {
+   "type": "sha256",
+   "value": "ee16e1695711b9d60c62925fcfb2fe1a29c18ae26565bc05410a14e16d2a39d7",
+   "confidence": "high",
+   "origin": "article",
+   "context": "54fe25493539e5f5f8ceb9742c980aaff1cfc9515f3a96f7 DREAM_ANNEXATION.txt ee16e1695711b9d60c62925fcfb2fe1a29c18ae26565bc05410a14e16d2a39d7 philistine fb1a6235eb6bce8c9ec8cd8bb85f17c9c2bde8ecb45b7a243a30ceadf2"
+  },
+  {
+   "type": "sha256",
+   "value": "fb1a6235eb6bce8c9ec8cd8bb85f17c9c2bde8ecb45b7a243a30ceadf26654da",
+   "confidence": "high",
+   "origin": "article",
+   "context": "695711b9d60c62925fcfb2fe1a29c18ae26565bc05410a14e16d2a39d7 philistine fb1a6235eb6bce8c9ec8cd8bb85f17c9c2bde8ecb45b7a243a30ceadf26654da libdssafe.so 130.94.19.204 130.94.19.168 GO UP BACK TO ALL POSTS BLOG"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2024-26229",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-0282",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-6218",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-8088",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-109618",
+   "confidence": "high",
+   "origin": "article",
+   "context": "with exploitation activity consistent with PHP2Shell, associated with CVE-2026-109618 and CVE-2026-109619. Following initial access, the attacker escalated"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-109619",
+   "confidence": "high",
+   "origin": "article",
+   "context": "tivity consistent with PHP2Shell, associated with CVE-2026-109618 and CVE-2026-109619. Following initial access, the attacker escalated privileges from the"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-123039",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ng Mobile Access portals with PHP2Shell as initial access followed by CVE-2026-123039. The first wave, on October 30, targeted Israeli organizations and in"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-1281",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-1340",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-21509",
+   "confidence": "high",
+   "origin": "attachment"
+  }
+ ],
+ "attachments": [
+  {
+   "url": "https://web-assets.esetstatic.com/wls/en/papers/threat-reports/eset-apt-activity-report-q4-2025-q1-2026.pdf",
+   "iocs": 30
+  }
+ ],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 10786,
+  "template_lines_removed": 1
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {
+  "ipv4": 10,
+  "domain": 9,
+  "url": 4,
+  "email": 1,
+  "sha1": 1,
+  "sha256": 8,
+  "cve": 10
+ },
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "UNC5221"
+  ],
+  "executive_summary": "Check Point Research rapporterer aktivitet knyttet til Kina: UNC5221 (Kina, Kina-nexus). Relevansområder for oss: nettverksutstyr og edge, aktiv utnyttelse, sky og identitet. Det er trukket ut 24 nettverksindikatorer og 9 filhasher. Sårbarheter som nevnes: CVE-2024-26229, CVE-2025-0282, CVE-2025-6218, CVE-2025-8088, CVE-2026-109618, CVE-2026-109619.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Verifiser eksponering og patchstatus for CVE-2024-26229, CVE-2025-0282, CVE-2025-6218, CVE-2025-8088.",
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Søk etter filhashene i EDR og legg dem inn i blokkeringslister.",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 61
+}

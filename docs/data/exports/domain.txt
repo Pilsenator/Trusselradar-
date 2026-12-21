@@ -1,10 +1,11 @@
-# Trusselradar – generert 2026-12-21T08:07:15Z – siste 180 dager – konfidens >= high
+# Trusselradar – generert 2026-12-21T10:48:15Z – siste 180 dager – konfidens >= high
 # Kontroller mot egen allowlist før automatisk blokkering.
 20details.zip
 3utilities.com
 7tnzsgp4-80.use.dev
 a.plerdy.com
 a.read
+aauctioneer.com
 ab3.army
 ab3army.in
 ab3army.info
@@ -13,12 +14,17 @@ ad.starx-net.com
 ads-it-assets.com
 adsprism-stat.com
 ai104xrppc.smartrelease.jp
+aistei.com
+amelicen.com
 america250.holiday
 are.com
+artfingo.com
 assets-int.com
+astorialaza.com
 blog.tibetanmonasteries.com
 bore.pub
 buildersemp.sharepoint.com
+c-pdf.net
 c.statcounter.com
 cdn.adv-static.com
 cdn.cloudshare.sbs
@@ -49,6 +55,8 @@ edge-ord.clouds-stacks.com
 ekmt.tw
 ers.dev
 estaca.ru
+faceorkut.com
+fatimabadr.top
 file.tibetanmonasteries.com
 flare.com
 fra.i3storage.com
@@ -58,10 +66,12 @@ fried.backyardchickens.top
 g-cdn.com
 gfun.top
 gotdns.ch
+govlens.net
 holdmyspice.ru
 hopto.org
 hr.aiimsraipur.edu.in
 intent.press
+jamvybez.com
 jsonbin.io
 kanreki.net
 kers.dev
@@ -69,10 +79,15 @@ lantern.it.com
 lesma.eu
 lettinggo.ru
 litanq.ru
+live-war-map.com
 loca.lt
+login.sharecloudfiles.online
 loophole.site
 mastodon.social
 maybefallout.ru
+microscoft.vip
+microsfot.vip
+microupdate.me
 micsinfy.eu
 mipb.ikn.army.mil
 ms.twnic.top
@@ -87,12 +102,14 @@ orkers.dev
 oxy.net
 paste.ee
 pastee.dev
+pdf-reader.help
 psw.agent.ma
 redirectme.net
 regiontoday.com
 rentry.co
 rkers.dev
 seat.glongtim.com
+seosnskorea.com
 servebeer.com
 serveftp.com
 servehttp.com
@@ -104,7 +121,9 @@ srkwk.3742eddi.work
 static.flux-telemetry.com
 supabase.co
 suspilne.media
+syriadefensemap.com
 sytes.net
+t.me
 tebi.io
 telegra.ph
 telegram.me
@@ -122,10 +141,14 @@ veryinappropriate.ru
 wasabisys.com
 webhop.me
 whatsmydns.net
+windefender.net
+windowsdefender.it.com
+windowsupdates.us
 workers.dev
 wpvortex-mod.com
 write.as
 www.bbc.com
+www.facebook.com
 www.virusbulletin.com
 zalupka.net
 zapto.org

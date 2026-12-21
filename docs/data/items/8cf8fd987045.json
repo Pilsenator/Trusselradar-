@@ -1,0 +1,1388 @@
+{
+ "id": "8cf8fd987045",
+ "url": "https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/",
+ "title": "Not All That Glitters Is Gold: Tracking CopperDragon’s Sparrow Framework Around the Globe",
+ "source_id": "checkpoint",
+ "source_name": "Check Point Research",
+ "source_kind": "vendor",
+ "source_tier": 2,
+ "published": "2026-11-10T14:01:14Z",
+ "first_seen": "2026-12-21T10:48:15Z",
+ "feed_excerpt": "Key Points Introduction Over the past year, Check Point Research investigated a series of intrusion campaigns targeting several dozens of high-profile organizations across Latin America, Asia, and Europe. These campaigns initially appeared to be independent operations, each using",
+ "attribution": {
+  "state_score": 19.0,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [
+   {
+    "name": "Salt Typhoon",
+    "country": "china",
+    "sponsor": "MSS-tilknyttede selskaper",
+    "telecom_focus": true,
+    "mentions": 14,
+    "in_title": false,
+    "source": "katalog",
+    "matched": [
+     "Salt Typhoon",
+     "FamousSparrow",
+     "Earth Estries"
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "name": "Salt Typhoon",
+    "country": "china",
+    "sponsor": "MSS-tilknyttede selskaper",
+    "telecom_focus": true,
+    "mentions": 14,
+    "matched": [
+     "Salt Typhoon",
+     "FamousSparrow",
+     "Earth Estries"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "China nexus",
+   "China-nexus"
+  ]
+ },
+ "relevance": {
+  "score": 79,
+  "categories": {
+   "telecom_core": {
+    "label": "Telekom-kjerne",
+    "score": 12.6,
+    "keywords": [
+     "telecommunications",
+     "telecom"
+    ]
+   },
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 15.4,
+    "keywords": [
+     "firewall",
+     "firewalls",
+     "VPN"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 2.4,
+    "keywords": [
+     "VMware"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 3.6,
+    "keywords": [
+     "code signing"
+    ]
+   },
+   "critical_infra": {
+    "label": "Kritisk infrastruktur",
+    "score": 2.4,
+    "keywords": [
+     "critical infrastructure"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 5.0,
+    "keywords": [
+     "Europe"
+    ]
+   }
+  },
+  "telecom_actor": true
+ },
+ "iocs": [
+  {
+   "type": "ipv4",
+   "value": "103.141.235.123",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "icrosfot.vip microscoft.vip aistei.com astorialaza.com 135.136.135.54 103.141.235.123 109.205.195.131 158.255.213.189 165.154.227.16 45.197.12.11 91.210.16"
+  },
+  {
+   "type": "ipv4",
+   "value": "103.215.216.116",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".com windowsupdates.us microupdate.me windefender.net 103.215.216.117 103.215.216.116 103.215.216.125 103.215.216.197 103.215.216.27 103.215.216.75 103.215"
+  },
+  {
+   "type": "ipv4",
+   "value": "103.215.216.117",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ndowsdefender.it.com windowsupdates.us microupdate.me windefender.net 103.215.216.117 103.215.216.116 103.215.216.125 103.215.216.197 103.215.216.27 103.21"
+  },
+  {
+   "type": "ipv4",
+   "value": "103.215.216.123",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "216.197 103.215.216.27 103.215.216.75 103.215.216.186 103.215.216.162 103.215.216.123 149.104.90.200 151.242.188.220 180.149.44.43 180.149.44.115 194.213.1"
+  },
+  {
+   "type": "ipv4",
+   "value": "103.215.216.125",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "tes.us microupdate.me windefender.net 103.215.216.117 103.215.216.116 103.215.216.125 103.215.216.197 103.215.216.27 103.215.216.75 103.215.216.186 103.215"
+  },
+  {
+   "type": "ipv4",
+   "value": "103.215.216.162",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "216.125 103.215.216.197 103.215.216.27 103.215.216.75 103.215.216.186 103.215.216.162 103.215.216.123 149.104.90.200 151.242.188.220 180.149.44.43 180.149."
+  },
+  {
+   "type": "ipv4",
+   "value": "103.215.216.186",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "216.116 103.215.216.125 103.215.216.197 103.215.216.27 103.215.216.75 103.215.216.186 103.215.216.162 103.215.216.123 149.104.90.200 151.242.188.220 180.14"
+  },
+  {
+   "type": "ipv4",
+   "value": "103.215.216.197",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "te.me windefender.net 103.215.216.117 103.215.216.116 103.215.216.125 103.215.216.197 103.215.216.27 103.215.216.75 103.215.216.186 103.215.216.162 103.215"
+  },
+  {
+   "type": "ipv4",
+   "value": "103.215.216.27",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "r.net 103.215.216.117 103.215.216.116 103.215.216.125 103.215.216.197 103.215.216.27 103.215.216.75 103.215.216.186 103.215.216.162 103.215.216.123 149.10"
+  },
+  {
+   "type": "ipv4",
+   "value": "103.215.216.75",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "16.117 103.215.216.116 103.215.216.125 103.215.216.197 103.215.216.27 103.215.216.75 103.215.216.186 103.215.216.162 103.215.216.123 149.104.90.200 151.24"
+  },
+  {
+   "type": "ipv4",
+   "value": "103.9.77.116",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "205.154.70 37.122.150.133 109.205.195.131 38.60.195.184 38.60.209.227 103.9.77.116 134.255.211.224 87.236.37.185 92.118.127.23 130.94.91.53 45.39.103.5"
+  },
+  {
+   "type": "ipv4",
+   "value": "108.61.161.250",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "152 64.176.10.7 64.176.6.27 45.76.215.17 185.93.173.30 188.214.157.51 108.61.161.250 167.179.109.141 216.238.106.177 216.238.113.122 216.238.121.254 216.2"
+  },
+  {
+   "type": "ipv4",
+   "value": "109.205.195.131",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "roscoft.vip aistei.com astorialaza.com 135.136.135.54 103.141.235.123 109.205.195.131 158.255.213.189 165.154.227.16 45.197.12.11 91.210.164.5 OceanGate Ca"
+  },
+  {
+   "type": "ipv4",
+   "value": "130.94.91.53",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "8.60.209.227 103.9.77.116 134.255.211.224 87.236.37.185 92.118.127.23 130.94.91.53 45.39.103.5 91.210.164.5 151.242.188.220 DarkWire Campaign Files Malw"
+  },
+  {
+   "type": "ipv4",
+   "value": "134.255.211.224",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "02 47.81.8.145 89.223.91.91 89.44.193.140 160.16.83.208 153.127.55.77 134.255.211.224 207.189.10.188 91.227.77.172 165.154.226.247 165.154.243.24 165.154.2"
+  },
+  {
+   "type": "ipv4",
+   "value": "135.136.135.54",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "nfrastructure microsfot.vip microscoft.vip aistei.com astorialaza.com 135.136.135.54 103.141.235.123 109.205.195.131 158.255.213.189 165.154.227.16 45.197"
+  },
+  {
+   "type": "ipv4",
+   "value": "149.104.12.128",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "38.60.242.182 38.60.241.65 38.60.214.237 149.104.87.222 156.244.2.26 149.104.12.128 149.104.12.128 181.41.201.244 38.60.241.193 149.104.87.228 77.111.101"
+  },
+  {
+   "type": "ipv4",
+   "value": "149.104.87.222",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "55 38.60.206.85 38.60.209.65 38.60.242.182 38.60.241.65 38.60.214.237 149.104.87.222 156.244.2.26 149.104.12.128 149.104.12.128 181.41.201.244 38.60.241.1"
+  },
+  {
+   "type": "ipv4",
+   "value": "149.104.87.228",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "6.244.2.26 149.104.12.128 149.104.12.128 181.41.201.244 38.60.241.193 149.104.87.228 77.111.101.153 77.111.101.227 77.111.101.11 216.238.110.120 216.238.7"
+  },
+  {
+   "type": "ipv4",
+   "value": "149.104.90.200",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "216.27 103.215.216.75 103.215.216.186 103.215.216.162 103.215.216.123 149.104.90.200 151.242.188.220 180.149.44.43 180.149.44.115 194.213.18.178 2.56.222."
+  },
+  {
+   "type": "ipv4",
+   "value": "151.242.188.220",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "216.75 103.215.216.186 103.215.216.162 103.215.216.123 149.104.90.200 151.242.188.220 180.149.44.43 180.149.44.115 194.213.18.178 2.56.222.28 2.56.222.49 2"
+  },
+  {
+   "type": "ipv4",
+   "value": "153.127.55.77",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".60 45.90.58.202 47.81.8.145 89.223.91.91 89.44.193.140 160.16.83.208 153.127.55.77 134.255.211.224 207.189.10.188 91.227.77.172 165.154.226.247 165.154."
+  },
+  {
+   "type": "ipv4",
+   "value": "154.205.154.70",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".118.179 216.238.123.242 64.190.113.170 154.223.21.194 154.205.154.82 154.205.154.70 37.122.150.133 109.205.195.131 38.60.195.184 38.60.209.227 103.9.77.1"
+  },
+  {
+   "type": "ipv4",
+   "value": "154.205.154.82",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "209.227 216.238.118.179 216.238.123.242 64.190.113.170 154.223.21.194 154.205.154.82 154.205.154.70 37.122.150.133 109.205.195.131 38.60.195.184 38.60.209"
+  },
+  {
+   "type": "ipv4",
+   "value": "154.223.21.194",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "4.227.16 38.60.209.227 216.238.118.179 216.238.123.242 64.190.113.170 154.223.21.194 154.205.154.82 154.205.154.70 37.122.150.133 109.205.195.131 38.60.19"
+  },
+  {
+   "type": "ipv4",
+   "value": "156.244.2.26",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "38.60.209.65 38.60.242.182 38.60.241.65 38.60.214.237 149.104.87.222 156.244.2.26 149.104.12.128 149.104.12.128 181.41.201.244 38.60.241.193 149.104.87"
+  },
+  {
+   "type": "ipv4",
+   "value": "158.255.213.189",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ei.com astorialaza.com 135.136.135.54 103.141.235.123 109.205.195.131 158.255.213.189 165.154.227.16 45.197.12.11 91.210.164.5 OceanGate Campaign Files Mal"
+  },
+  {
+   "type": "ipv4",
+   "value": "160.16.83.208",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "8.66 45.86.230.60 45.90.58.202 47.81.8.145 89.223.91.91 89.44.193.140 160.16.83.208 153.127.55.77 134.255.211.224 207.189.10.188 91.227.77.172 165.154.22"
+  },
+  {
+   "type": "ipv4",
+   "value": "165.154.226.247",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".16.83.208 153.127.55.77 134.255.211.224 207.189.10.188 91.227.77.172 165.154.226.247 165.154.243.24 165.154.227.16 38.60.209.227 216.238.118.179 216.238.1"
+  },
+  {
+   "type": "ipv4",
+   "value": "165.154.227.16",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "za.com 135.136.135.54 103.141.235.123 109.205.195.131 158.255.213.189 165.154.227.16 45.197.12.11 91.210.164.5 OceanGate Campaign Files Malware Name Hash"
+  },
+  {
+   "type": "ipv4",
+   "value": "165.154.243.24",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "27.55.77 134.255.211.224 207.189.10.188 91.227.77.172 165.154.226.247 165.154.243.24 165.154.227.16 38.60.209.227 216.238.118.179 216.238.123.242 64.190.1"
+  },
+  {
+   "type": "ipv4",
+   "value": "167.179.109.141",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "64.176.6.27 45.76.215.17 185.93.173.30 188.214.157.51 108.61.161.250 167.179.109.141 216.238.106.177 216.238.113.122 216.238.121.254 216.238.120.8 GO UP B"
+  },
+  {
+   "type": "ipv4",
+   "value": "180.149.44.115",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".216.162 103.215.216.123 149.104.90.200 151.242.188.220 180.149.44.43 180.149.44.115 194.213.18.178 2.56.222.28 2.56.222.49 216.185.57.152 217.69.13.77 38"
+  },
+  {
+   "type": "ipv4",
+   "value": "180.149.44.43",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "16.186 103.215.216.162 103.215.216.123 149.104.90.200 151.242.188.220 180.149.44.43 180.149.44.115 194.213.18.178 2.56.222.28 2.56.222.49 216.185.57.152"
+  },
+  {
+   "type": "ipv4",
+   "value": "181.41.201.244",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".60.214.237 149.104.87.222 156.244.2.26 149.104.12.128 149.104.12.128 181.41.201.244 38.60.241.193 149.104.87.228 77.111.101.153 77.111.101.227 77.111.101"
+  },
+  {
+   "type": "ipv4",
+   "value": "185.93.173.30",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "216.238.107.140 216.238.115.152 64.176.10.7 64.176.6.27 45.76.215.17 185.93.173.30 188.214.157.51 108.61.161.250 167.179.109.141 216.238.106.177 216.238"
+  },
+  {
+   "type": "ipv4",
+   "value": "188.214.157.51",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "40 216.238.115.152 64.176.10.7 64.176.6.27 45.76.215.17 185.93.173.30 188.214.157.51 108.61.161.250 167.179.109.141 216.238.106.177 216.238.113.122 216.23"
+  },
+  {
+   "type": "ipv4",
+   "value": "194.213.18.178",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "5.216.123 149.104.90.200 151.242.188.220 180.149.44.43 180.149.44.115 194.213.18.178 2.56.222.28 2.56.222.49 216.185.57.152 217.69.13.77 38.54.71.107 38.5"
+  },
+  {
+   "type": "ipv4",
+   "value": "2.56.222.28",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "04.90.200 151.242.188.220 180.149.44.43 180.149.44.115 194.213.18.178 2.56.222.28 2.56.222.49 216.185.57.152 217.69.13.77 38.54.71.107 38.54.71.56 38.5"
+  },
+  {
+   "type": "ipv4",
+   "value": "2.56.222.49",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "1.242.188.220 180.149.44.43 180.149.44.115 194.213.18.178 2.56.222.28 2.56.222.49 216.185.57.152 217.69.13.77 38.54.71.107 38.54.71.56 38.54.71.160 45."
+  },
+  {
+   "type": "ipv4",
+   "value": "207.189.10.188",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "9.223.91.91 89.44.193.140 160.16.83.208 153.127.55.77 134.255.211.224 207.189.10.188 91.227.77.172 165.154.226.247 165.154.243.24 165.154.227.16 38.60.209"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.185.57.152",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "0 180.149.44.43 180.149.44.115 194.213.18.178 2.56.222.28 2.56.222.49 216.185.57.152 217.69.13.77 38.54.71.107 38.54.71.56 38.54.71.160 45.80.208.195 45.8"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.106.177",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "76.215.17 185.93.173.30 188.214.157.51 108.61.161.250 167.179.109.141 216.238.106.177 216.238.113.122 216.238.121.254 216.238.120.8 GO UP BACK TO ALL POSTS"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.107.140",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "38.73.14 216.238.111.30 216.238.119.130 216.238.90.160 216.238.85.243 216.238.107.140 216.238.115.152 64.176.10.7 64.176.6.27 45.76.215.17 185.93.173.30 18"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.110.120",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "60.241.193 149.104.87.228 77.111.101.153 77.111.101.227 77.111.101.11 216.238.110.120 216.238.71.215 216.238.73.14 216.238.111.30 216.238.119.130 216.238.9"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.111.30",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "11.101.227 77.111.101.11 216.238.110.120 216.238.71.215 216.238.73.14 216.238.111.30 216.238.119.130 216.238.90.160 216.238.85.243 216.238.107.140 216.238"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.113.122",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".173.30 188.214.157.51 108.61.161.250 167.179.109.141 216.238.106.177 216.238.113.122 216.238.121.254 216.238.120.8 GO UP BACK TO ALL POSTS BLOGS AND PUBLI"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.115.152",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".111.30 216.238.119.130 216.238.90.160 216.238.85.243 216.238.107.140 216.238.115.152 64.176.10.7 64.176.6.27 45.76.215.17 185.93.173.30 188.214.157.51 108"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.118.179",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "27.77.172 165.154.226.247 165.154.243.24 165.154.227.16 38.60.209.227 216.238.118.179 216.238.123.242 64.190.113.170 154.223.21.194 154.205.154.82 154.205."
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.119.130",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "11.101.11 216.238.110.120 216.238.71.215 216.238.73.14 216.238.111.30 216.238.119.130 216.238.90.160 216.238.85.243 216.238.107.140 216.238.115.152 64.176."
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.120.8",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "1.250 167.179.109.141 216.238.106.177 216.238.113.122 216.238.121.254 216.238.120.8 GO UP BACK TO ALL POSTS BLOGS AND PUBLICATIONS We value your privacy!"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.121.254",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "157.51 108.61.161.250 167.179.109.141 216.238.106.177 216.238.113.122 216.238.121.254 216.238.120.8 GO UP BACK TO ALL POSTS BLOGS AND PUBLICATIONS We value"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.123.242",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "4.226.247 165.154.243.24 165.154.227.16 38.60.209.227 216.238.118.179 216.238.123.242 64.190.113.170 154.223.21.194 154.205.154.82 154.205.154.70 37.122.15"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.71.215",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "04.87.228 77.111.101.153 77.111.101.227 77.111.101.11 216.238.110.120 216.238.71.215 216.238.73.14 216.238.111.30 216.238.119.130 216.238.90.160 216.238.8"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.73.14",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "1.101.153 77.111.101.227 77.111.101.11 216.238.110.120 216.238.71.215 216.238.73.14 216.238.111.30 216.238.119.130 216.238.90.160 216.238.85.243 216.238."
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.85.243",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "38.71.215 216.238.73.14 216.238.111.30 216.238.119.130 216.238.90.160 216.238.85.243 216.238.107.140 216.238.115.152 64.176.10.7 64.176.6.27 45.76.215.17"
+  },
+  {
+   "type": "ipv4",
+   "value": "216.238.90.160",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "8.110.120 216.238.71.215 216.238.73.14 216.238.111.30 216.238.119.130 216.238.90.160 216.238.85.243 216.238.107.140 216.238.115.152 64.176.10.7 64.176.6.2"
+  },
+  {
+   "type": "ipv4",
+   "value": "217.69.13.77",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "180.149.44.115 194.213.18.178 2.56.222.28 2.56.222.49 216.185.57.152 217.69.13.77 38.54.71.107 38.54.71.56 38.54.71.160 45.80.208.195 45.80.208.232 45."
+  },
+  {
+   "type": "ipv4",
+   "value": "37.122.150.133",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "8.123.242 64.190.113.170 154.223.21.194 154.205.154.82 154.205.154.70 37.122.150.133 109.205.195.131 38.60.195.184 38.60.209.227 103.9.77.116 134.255.211."
+  },
+  {
+   "type": "ipv4",
+   "value": "38.54.45.155",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "m jamvybez.com artfingo.com faceorkut.com aauctioneer.com 38.54.57.12 38.54.45.155 38.60.206.85 38.60.209.65 38.60.242.182 38.60.241.65 38.60.214.237 14"
+  },
+  {
+   "type": "ipv4",
+   "value": "38.54.57.12",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "amelicen.com jamvybez.com artfingo.com faceorkut.com aauctioneer.com 38.54.57.12 38.54.45.155 38.60.206.85 38.60.209.65 38.60.242.182 38.60.241.65 38."
+  },
+  {
+   "type": "ipv4",
+   "value": "38.54.71.107",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "15 194.213.18.178 2.56.222.28 2.56.222.49 216.185.57.152 217.69.13.77 38.54.71.107 38.54.71.56 38.54.71.160 45.80.208.195 45.80.208.232 45.80.208.66 45."
+  },
+  {
+   "type": "ipv4",
+   "value": "38.54.71.160",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "2.28 2.56.222.49 216.185.57.152 217.69.13.77 38.54.71.107 38.54.71.56 38.54.71.160 45.80.208.195 45.80.208.232 45.80.208.66 45.86.230.60 45.90.58.202 47"
+  },
+  {
+   "type": "ipv4",
+   "value": "38.54.71.56",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".178 2.56.222.28 2.56.222.49 216.185.57.152 217.69.13.77 38.54.71.107 38.54.71.56 38.54.71.160 45.80.208.195 45.80.208.232 45.80.208.66 45.86.230.60 45"
+  },
+  {
+   "type": "ipv4",
+   "value": "38.60.195.184",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "3.21.194 154.205.154.82 154.205.154.70 37.122.150.133 109.205.195.131 38.60.195.184 38.60.209.227 103.9.77.116 134.255.211.224 87.236.37.185 92.118.127.2"
+  },
+  {
+   "type": "ipv4",
+   "value": "38.60.206.85",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "m artfingo.com faceorkut.com aauctioneer.com 38.54.57.12 38.54.45.155 38.60.206.85 38.60.209.65 38.60.242.182 38.60.241.65 38.60.214.237 149.104.87.222"
+  },
+  {
+   "type": "ipv4",
+   "value": "38.60.209.227",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "89.10.188 91.227.77.172 165.154.226.247 165.154.243.24 165.154.227.16 38.60.209.227 216.238.118.179 216.238.123.242 64.190.113.170 154.223.21.194 154.205"
+  },
+  {
+   "type": "ipv4",
+   "value": "38.60.209.65",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "m faceorkut.com aauctioneer.com 38.54.57.12 38.54.45.155 38.60.206.85 38.60.209.65 38.60.242.182 38.60.241.65 38.60.214.237 149.104.87.222 156.244.2.26"
+  },
+  {
+   "type": "ipv4",
+   "value": "38.60.214.237",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".12 38.54.45.155 38.60.206.85 38.60.209.65 38.60.242.182 38.60.241.65 38.60.214.237 149.104.87.222 156.244.2.26 149.104.12.128 149.104.12.128 181.41.201."
+  },
+  {
+   "type": "ipv4",
+   "value": "38.60.241.193",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".104.87.222 156.244.2.26 149.104.12.128 149.104.12.128 181.41.201.244 38.60.241.193 149.104.87.228 77.111.101.153 77.111.101.227 77.111.101.11 216.238.11"
+  },
+  {
+   "type": "ipv4",
+   "value": "38.60.241.65",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".com 38.54.57.12 38.54.45.155 38.60.206.85 38.60.209.65 38.60.242.182 38.60.241.65 38.60.214.237 149.104.87.222 156.244.2.26 149.104.12.128 149.104.12.1"
+  },
+  {
+   "type": "ipv4",
+   "value": "38.60.242.182",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "om aauctioneer.com 38.54.57.12 38.54.45.155 38.60.206.85 38.60.209.65 38.60.242.182 38.60.241.65 38.60.214.237 149.104.87.222 156.244.2.26 149.104.12.128"
+  },
+  {
+   "type": "ipv4",
+   "value": "45.197.12.11",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "135.54 103.141.235.123 109.205.195.131 158.255.213.189 165.154.227.16 45.197.12.11 91.210.164.5 OceanGate Campaign Files Malware Name Hash CopperList fi"
+  },
+  {
+   "type": "ipv4",
+   "value": "45.39.103.5",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "103.9.77.116 134.255.211.224 87.236.37.185 92.118.127.23 130.94.91.53 45.39.103.5 91.210.164.5 151.242.188.220 DarkWire Campaign Files Malware Name Has"
+  },
+  {
+   "type": "ipv4",
+   "value": "45.76.215.17",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "16.238.85.243 216.238.107.140 216.238.115.152 64.176.10.7 64.176.6.27 45.76.215.17 185.93.173.30 188.214.157.51 108.61.161.250 167.179.109.141 216.238.1"
+  },
+  {
+   "type": "ipv4",
+   "value": "45.80.208.195",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".49 216.185.57.152 217.69.13.77 38.54.71.107 38.54.71.56 38.54.71.160 45.80.208.195 45.80.208.232 45.80.208.66 45.86.230.60 45.90.58.202 47.81.8.145 89.2"
+  },
+  {
+   "type": "ipv4",
+   "value": "45.80.208.232",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".152 217.69.13.77 38.54.71.107 38.54.71.56 38.54.71.160 45.80.208.195 45.80.208.232 45.80.208.66 45.86.230.60 45.90.58.202 47.81.8.145 89.223.91.91 89.44"
+  },
+  {
+   "type": "ipv4",
+   "value": "45.80.208.66",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".77 38.54.71.107 38.54.71.56 38.54.71.160 45.80.208.195 45.80.208.232 45.80.208.66 45.86.230.60 45.90.58.202 47.81.8.145 89.223.91.91 89.44.193.140 160."
+  },
+  {
+   "type": "ipv4",
+   "value": "45.86.230.60",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "107 38.54.71.56 38.54.71.160 45.80.208.195 45.80.208.232 45.80.208.66 45.86.230.60 45.90.58.202 47.81.8.145 89.223.91.91 89.44.193.140 160.16.83.208 153"
+  },
+  {
+   "type": "ipv4",
+   "value": "45.90.58.202",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "56 38.54.71.160 45.80.208.195 45.80.208.232 45.80.208.66 45.86.230.60 45.90.58.202 47.81.8.145 89.223.91.91 89.44.193.140 160.16.83.208 153.127.55.77 13"
+  },
+  {
+   "type": "ipv4",
+   "value": "47.81.8.145",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "60 45.80.208.195 45.80.208.232 45.80.208.66 45.86.230.60 45.90.58.202 47.81.8.145 89.223.91.91 89.44.193.140 160.16.83.208 153.127.55.77 134.255.211.22"
+  },
+  {
+   "type": "ipv4",
+   "value": "64.176.10.7",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "119.130 216.238.90.160 216.238.85.243 216.238.107.140 216.238.115.152 64.176.10.7 64.176.6.27 45.76.215.17 185.93.173.30 188.214.157.51 108.61.161.250"
+  },
+  {
+   "type": "ipv4",
+   "value": "64.176.6.27",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "238.90.160 216.238.85.243 216.238.107.140 216.238.115.152 64.176.10.7 64.176.6.27 45.76.215.17 185.93.173.30 188.214.157.51 108.61.161.250 167.179.109."
+  },
+  {
+   "type": "ipv4",
+   "value": "64.190.113.170",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "4.243.24 165.154.227.16 38.60.209.227 216.238.118.179 216.238.123.242 64.190.113.170 154.223.21.194 154.205.154.82 154.205.154.70 37.122.150.133 109.205.1"
+  },
+  {
+   "type": "ipv4",
+   "value": "77.111.101.11",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "41.201.244 38.60.241.193 149.104.87.228 77.111.101.153 77.111.101.227 77.111.101.11 216.238.110.120 216.238.71.215 216.238.73.14 216.238.111.30 216.238.1"
+  },
+  {
+   "type": "ipv4",
+   "value": "77.111.101.153",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "104.12.128 149.104.12.128 181.41.201.244 38.60.241.193 149.104.87.228 77.111.101.153 77.111.101.227 77.111.101.11 216.238.110.120 216.238.71.215 216.238.7"
+  },
+  {
+   "type": "ipv4",
+   "value": "77.111.101.227",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "104.12.128 181.41.201.244 38.60.241.193 149.104.87.228 77.111.101.153 77.111.101.227 77.111.101.11 216.238.110.120 216.238.71.215 216.238.73.14 216.238.11"
+  },
+  {
+   "type": "ipv4",
+   "value": "8.8.8.8",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "e2602dcc36447ddda4b3a230a473d575 ) across multiple nodes. Subject: CN=8.8.8.8 Issuer: CN=8.8.8.8 Serial Number: 0x20a61422b0352cfc9ef688dc800bcdf81"
+  },
+  {
+   "type": "ipv4",
+   "value": "87.236.37.185",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".205.195.131 38.60.195.184 38.60.209.227 103.9.77.116 134.255.211.224 87.236.37.185 92.118.127.23 130.94.91.53 45.39.103.5 91.210.164.5 151.242.188.220 D"
+  },
+  {
+   "type": "ipv4",
+   "value": "89.223.91.91",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": ".195 45.80.208.232 45.80.208.66 45.86.230.60 45.90.58.202 47.81.8.145 89.223.91.91 89.44.193.140 160.16.83.208 153.127.55.77 134.255.211.224 207.189.10."
+  },
+  {
+   "type": "ipv4",
+   "value": "89.44.193.140",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "8.232 45.80.208.66 45.86.230.60 45.90.58.202 47.81.8.145 89.223.91.91 89.44.193.140 160.16.83.208 153.127.55.77 134.255.211.224 207.189.10.188 91.227.77."
+  },
+  {
+   "type": "ipv4",
+   "value": "91.210.164.5",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "1.235.123 109.205.195.131 158.255.213.189 165.154.227.16 45.197.12.11 91.210.164.5 OceanGate Campaign Files Malware Name Hash CopperList filst2.exe 1cd0"
+  },
+  {
+   "type": "ipv4",
+   "value": "91.227.77.172",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "44.193.140 160.16.83.208 153.127.55.77 134.255.211.224 207.189.10.188 91.227.77.172 165.154.226.247 165.154.243.24 165.154.227.16 38.60.209.227 216.238.1"
+  },
+  {
+   "type": "ipv4",
+   "value": "92.118.127.23",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "8.60.195.184 38.60.209.227 103.9.77.116 134.255.211.224 87.236.37.185 92.118.127.23 130.94.91.53 45.39.103.5 91.210.164.5 151.242.188.220 DarkWire Campai"
+  },
+  {
+   "type": "domain",
+   "value": "aauctioneer.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "seosnskorea.com amelicen.com jamvybez.com artfingo.com faceorkut.com aauctioneer.com 38.54.57.12 38.54.45.155 38.60.206.85 38.60.209.65 38.60.242.182 38.6"
+  },
+  {
+   "type": "domain",
+   "value": "aistei.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "8 SilentDelivery Campaign Infrastructure microsfot.vip microscoft.vip aistei.com astorialaza.com 135.136.135.54 103.141.235.123 109.205.195.131 158.25"
+  },
+  {
+   "type": "domain",
+   "value": "amelicen.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "cture link to a previous report on FamousSparrow activity. The domain amelicen.com was reported as a SparrowDoor C2 server, and our telemetry showed tha"
+  },
+  {
+   "type": "domain",
+   "value": "artfingo.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ire Campaign Infrastructure seosnskorea.com amelicen.com jamvybez.com artfingo.com faceorkut.com aauctioneer.com 38.54.57.12 38.54.45.155 38.60.206.85 3"
+  },
+  {
+   "type": "domain",
+   "value": "astorialaza.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ivery Campaign Infrastructure microsfot.vip microscoft.vip aistei.com astorialaza.com 135.136.135.54 103.141.235.123 109.205.195.131 158.255.213.189 165.15"
+  },
+  {
+   "type": "domain",
+   "value": "faceorkut.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "Infrastructure seosnskorea.com amelicen.com jamvybez.com artfingo.com faceorkut.com aauctioneer.com 38.54.57.12 38.54.45.155 38.60.206.85 38.60.209.65 38"
+  },
+  {
+   "type": "domain",
+   "value": "jamvybez.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "19ceffc DarkWire Campaign Infrastructure seosnskorea.com amelicen.com jamvybez.com artfingo.com faceorkut.com aauctioneer.com 38.54.57.12 38.54.45.155 3"
+  },
+  {
+   "type": "domain",
+   "value": "microscoft.vip",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "920f0f338f561f18 SilentDelivery Campaign Infrastructure microsfot.vip microscoft.vip aistei.com astorialaza.com 135.136.135.54 103.141.235.123 109.205.195"
+  },
+  {
+   "type": "domain",
+   "value": "microsfot.vip",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "63cf94870c82a5920f0f338f561f18 SilentDelivery Campaign Infrastructure microsfot.vip microscoft.vip aistei.com astorialaza.com 135.136.135.54 103.141.235."
+  },
+  {
+   "type": "domain",
+   "value": "microupdate.me",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "Gate Campaign Infrastructure windowsdefender.it.com windowsupdates.us microupdate.me windefender.net 103.215.216.117 103.215.216.116 103.215.216.125 103.2"
+  },
+  {
+   "type": "domain",
+   "value": "seosnskorea.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "b63ff15cb9b417f4f02cb8086552c19ceffc DarkWire Campaign Infrastructure seosnskorea.com amelicen.com jamvybez.com artfingo.com faceorkut.com aauctioneer.com"
+  },
+  {
+   "type": "domain",
+   "value": "windefender.net",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "nfrastructure windowsdefender.it.com windowsupdates.us microupdate.me windefender.net 103.215.216.117 103.215.216.116 103.215.216.125 103.215.216.197 103.2"
+  },
+  {
+   "type": "domain",
+   "value": "windowsdefender.it.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "97f796fcf38877344f17f85651b21e33427 OceanGate Campaign Infrastructure windowsdefender.it.com windowsupdates.us microupdate.me windefender.net 103.215.216.117 103."
+  },
+  {
+   "type": "domain",
+   "value": "windowsupdates.us",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "651b21e33427 OceanGate Campaign Infrastructure windowsdefender.it.com windowsupdates.us microupdate.me windefender.net 103.215.216.117 103.215.216.116 103.21"
+  },
+  {
+   "type": "sha1",
+   "value": "760be920fad07881b8ce9d94e074a35b4f806717",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "23-04-28 11:13:39 Not After: 2024-04-27 11:13:39 Fingerprint SHA-1: 760be920fad07881b8ce9d94e074a35b4f806717 TLS certificate reused across SilentDelivery and OceanGate C2 infrast"
+  },
+  {
+   "type": "sha1",
+   "value": "de32c58a8087cc4f24b9eb65c8ff4516f0f65f13",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "2025-07-16T03:10:29 Not After: 2026-07-16T03:10:29 Fingerprint SHA-1: de32c58a8087cc4f24b9eb65c8ff4516f0f65f13 An additional pattern we observed across both infrastructures is geog"
+  },
+  {
+   "type": "sha256",
+   "value": "054c0ffb08eb7830de1ff2356af4d2ed696f01111a8c2e78e3a4ddc940287e48",
+   "confidence": "high",
+   "origin": "article",
+   "context": "31c7da37bf1540a4e7ec3d80870f8d6bd1f5d4cecbb SquadC Loader dtfbase.dll 054c0ffb08eb7830de1ff2356af4d2ed696f01111a8c2e78e3a4ddc940287e48 SquadC Loader WTSAPI32.dll b60404c1299e69df029d9817dcf69f9fe325ecc990"
+  },
+  {
+   "type": "sha256",
+   "value": "125525a38abc45e855f848d499582a8100f1428938d4bd3d3eba957072e64e7a",
+   "confidence": "high",
+   "origin": "article",
+   "context": "1b6feb8e4d5ad75c886fbf8a5889d3d36971a083681 CopperLoader libeay32.dll 125525a38abc45e855f848d499582a8100f1428938d4bd3d3eba957072e64e7a CopperLoader zCrashReport64.dll 4b1fea3265492ad1d272428447fb5919bbe31"
+  },
+  {
+   "type": "sha256",
+   "value": "129349a221e6efcc9a047efdfd81197f796fcf38877344f17f85651b21e33427",
+   "confidence": "high",
+   "origin": "article",
+   "context": "bbcbb171d29df290207007d004cf75d133dd9aa475f4 SparrowShell Plugin 4000 129349a221e6efcc9a047efdfd81197f796fcf38877344f17f85651b21e33427 OceanGate Campaign Infrastructure windowsdefender.it.com windowsupdat"
+  },
+  {
+   "type": "sha256",
+   "value": "12b6d5ca7aca7134032721b6feb8e4d5ad75c886fbf8a5889d3d36971a083681",
+   "confidence": "high",
+   "origin": "article",
+   "context": "b71575054cc71c14b6496ac55f7ff43efdcb6d97a01 CopperLoader libeay32.dll 12b6d5ca7aca7134032721b6feb8e4d5ad75c886fbf8a5889d3d36971a083681 CopperLoader libeay32.dll 125525a38abc45e855f848d499582a8100f1428938d"
+  },
+  {
+   "type": "sha256",
+   "value": "1b365975f9ad8a4748b2bbfb36de3be171aeadeb59d497192a8b4d9560b37173",
+   "confidence": "high",
+   "origin": "article",
+   "context": "222d542e7cb544ee48074ed2e46607e31f9410c17bf223 Copperlogger In memory 1b365975f9ad8a4748b2bbfb36de3be171aeadeb59d497192a8b4d9560b37173 SparrowDoor loader hha.dll d1da8e2389f48d1d1c0e127f3417e3d3e0dbf54691"
+  },
+  {
+   "type": "sha256",
+   "value": "1cd0c608418cca80149ef3077e54969f24cd7ef3f22707cb280fa4b378ffa76b",
+   "confidence": "high",
+   "origin": "article",
+   "context": "64.5 OceanGate Campaign Files Malware Name Hash CopperList filst2.exe 1cd0c608418cca80149ef3077e54969f24cd7ef3f22707cb280fa4b378ffa76b CopperAdu adu.exe 40880b6fce6f83df4e902cd29d7abb303ffa3f37c429c382f2a"
+  },
+  {
+   "type": "sha256",
+   "value": "2ea96ea398e9254706ff2761b86302372c149ef090536ad76231e51d7c810a2a",
+   "confidence": "high",
+   "origin": "article",
+   "context": "04961f5ca80f590259a27743a8aa327c606fb51452b840f SparrowShell xfs_rudp 2ea96ea398e9254706ff2761b86302372c149ef090536ad76231e51d7c810a2a SparrowShell aplk 50daadd49b8df4f0190d0badfde89f8e6a6e61af664ef144498"
+  },
+  {
+   "type": "sha256",
+   "value": "3317789219e9b3e48fbb8f7af23359a37539597fc4d84649086aec71a21553ee",
+   "confidence": "high",
+   "origin": "article",
+   "context": "b6d0687cc3f8890585210806b03082d11fb4fa40b57de CopperLoader libvlc.dll 3317789219e9b3e48fbb8f7af23359a37539597fc4d84649086aec71a21553ee CopperLoader winfsp.dll c049e5e03a04cf54f8aa089c65861342d3fb4aa8d6a2b"
+  },
+  {
+   "type": "sha256",
+   "value": "3637f4f804cffc3b25222d542e7cb544ee48074ed2e46607e31f9410c17bf223",
+   "confidence": "high",
+   "origin": "article",
+   "context": "5b0dddd596e82cfd3b08347a91d63f9e88d8718d0 Copperlogger loader STI.DLL 3637f4f804cffc3b25222d542e7cb544ee48074ed2e46607e31f9410c17bf223 Copperlogger In memory 1b365975f9ad8a4748b2bbfb36de3be171aeadeb59d497"
+  },
+  {
+   "type": "sha256",
+   "value": "3a1b7ec461d656524e612b228ce969bfa612c799fb7117bb066352ff776d88da",
+   "confidence": "high",
+   "origin": "article",
+   "context": "b3885c37168929f976e3a0ecacc7e02c6b07936ac58a9fc CopperProxy In memory 3a1b7ec461d656524e612b228ce969bfa612c799fb7117bb066352ff776d88da PyProxy sqlmap.exe ee8c148518c5a416fc7d9b33246e9c98d955f2379aa9c82225"
+  },
+  {
+   "type": "sha256",
+   "value": "3e4eef1a641d6060f6144ceba6757df6085d475eedb8b9e61b5feb84e9fb989e",
+   "confidence": "high",
+   "origin": "article",
+   "context": "7cc35c48d19c6b1990a03ebdd19321005ce08d5a98acd168fda55a92d946 FRP frpc 3e4eef1a641d6060f6144ceba6757df6085d475eedb8b9e61b5feb84e9fb989e Trojanized ssh ssh cc3544ac194a4ab5f3a60dbedd270192bc01afd2a365b3b136"
+  },
+  {
+   "type": "sha256",
+   "value": "40880b6fce6f83df4e902cd29d7abb303ffa3f37c429c382f2aaeea34f7be074",
+   "confidence": "high",
+   "origin": "article",
+   "context": "a80149ef3077e54969f24cd7ef3f22707cb280fa4b378ffa76b CopperAdu adu.exe 40880b6fce6f83df4e902cd29d7abb303ffa3f37c429c382f2aaeea34f7be074 CopperLsa g.exe 9fa421adb5c5dac3b2fc1165b0dddd596e82cfd3b08347a91d63f"
+  },
+  {
+   "type": "sha256",
+   "value": "417664cc34360d8519adc7a019408cf8f37f59c95a44e50092d73e38b7889a21",
+   "confidence": "high",
+   "origin": "article",
+   "context": "39838dcc9e99756830ef5175bc9e03d615adf979dc85ed052 CopperDns In memory 417664cc34360d8519adc7a019408cf8f37f59c95a44e50092d73e38b7889a21 CopperLsass – RPC Lsass injector In memory fd0861a8269f2bb2fe0adfb4b4"
+  },
+  {
+   "type": "sha256",
+   "value": "46407cc35c48d19c6b1990a03ebdd19321005ce08d5a98acd168fda55a92d946",
+   "confidence": "high",
+   "origin": "article",
+   "context": "0db2f976b8ab513926ed972c968fae1c8aeb77056 AnnobinDoor containerd-demo 46407cc35c48d19c6b1990a03ebdd19321005ce08d5a98acd168fda55a92d946 FRP frpc 3e4eef1a641d6060f6144ceba6757df6085d475eedb8b9e61b5feb84e9fb"
+  },
+  {
+   "type": "sha256",
+   "value": "48dcc07d9f87129e937f5ca2ad5ba56975600efb8a7280a170b2aeeff503f595",
+   "confidence": "high",
+   "origin": "article",
+   "context": "5ed864c501279796254709c86ca236be1cf74a8643f CopperLoader ncpmif32.dll 48dcc07d9f87129e937f5ca2ad5ba56975600efb8a7280a170b2aeeff503f595 CopperLoader libjpeg-62.dll a47279e4ee703092263e7030c43c61533146c0068"
+  },
+  {
+   "type": "sha256",
+   "value": "4b1fea3265492ad1d272428447fb5919bbe3184131b12a0ae84caf3bc442718e",
+   "confidence": "high",
+   "origin": "article",
+   "context": "82a8100f1428938d4bd3d3eba957072e64e7a CopperLoader zCrashReport64.dll 4b1fea3265492ad1d272428447fb5919bbe3184131b12a0ae84caf3bc442718e Shellcode loader (CopperLoader shellcode version) DukeQt.dll 4e50f53b"
+  },
+  {
+   "type": "sha256",
+   "value": "4cafda69af3179ceb4a1f5ed864c501279796254709c86ca236be1cf74a8643f",
+   "confidence": "high",
+   "origin": "article",
+   "context": "0 DarkWire Campaign Files Malware Name Hash CopperLoader ncpmif32.dll 4cafda69af3179ceb4a1f5ed864c501279796254709c86ca236be1cf74a8643f CopperLoader ncpmif32.dll 48dcc07d9f87129e937f5ca2ad5ba56975600efb8a7"
+  },
+  {
+   "type": "sha256",
+   "value": "4e50f53b5294a6dbd601fc20a607ae85725162b596119f4867311ef0b3f75a6a",
+   "confidence": "high",
+   "origin": "article",
+   "context": "c442718e Shellcode loader (CopperLoader shellcode version) DukeQt.dll 4e50f53b5294a6dbd601fc20a607ae85725162b596119f4867311ef0b3f75a6a CopperSplity zCrashReport64.dll f42461c386834d61780da13760a130ed2ea62"
+  },
+  {
+   "type": "sha256",
+   "value": "4f9d9a6cba88832fcb7cfb845472b63ff15cb9b417f4f02cb8086552c19ceffc",
+   "confidence": "high",
+   "origin": "article",
+   "context": "7d9b33246e9c98d955f2379aa9c82225e045322c97a043 SoftEther vmtoolsd.exe 4f9d9a6cba88832fcb7cfb845472b63ff15cb9b417f4f02cb8086552c19ceffc DarkWire Campaign Infrastructure seosnskorea.com amelicen.com jamvybe"
+  },
+  {
+   "type": "sha256",
+   "value": "50daadd49b8df4f0190d0badfde89f8e6a6e61af664ef1444984028a005f40d8",
+   "confidence": "high",
+   "origin": "article",
+   "context": "54706ff2761b86302372c149ef090536ad76231e51d7c810a2a SparrowShell aplk 50daadd49b8df4f0190d0badfde89f8e6a6e61af664ef1444984028a005f40d8 SparrowShell Plugin 2000 cbce7dc8649b37c5db411dfee3a74e8cace2b48fdc83"
+  },
+  {
+   "type": "sha256",
+   "value": "675a44c679dea8d40b3885c37168929f976e3a0ecacc7e02c6b07936ac58a9fc",
+   "confidence": "high",
+   "origin": "article",
+   "context": "5312725e5cb146995a3cbcdf42fa8b9bebaa51b1 CopperLsass – Helper dep.dll 675a44c679dea8d40b3885c37168929f976e3a0ecacc7e02c6b07936ac58a9fc CopperProxy In memory 3a1b7ec461d656524e612b228ce969bfa612c799fb7117b"
+  },
+  {
+   "type": "sha256",
+   "value": "715c206629f59ff5b0134a33362162ce7a40a9b25aa17f0543dc9648d51a67cf",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ivery Campaign Files Malware Name Hash SquadC Installer CertFixer.msi 715c206629f59ff5b0134a33362162ce7a40a9b25aa17f0543dc9648d51a67cf SquadC Installer CertFixer.msi b379d07ba81d4190490d9893b2d6d830ff594e"
+  },
+  {
+   "type": "sha256",
+   "value": "8bbc395a7a0faff074c6e31c7da37bf1540a4e7ec3d80870f8d6bd1f5d4cecbb",
+   "confidence": "high",
+   "origin": "article",
+   "context": "6faa25033e1151060cd3482ad4439754440d6c4c01 SquadC Loader MSVCR110.dll 8bbc395a7a0faff074c6e31c7da37bf1540a4e7ec3d80870f8d6bd1f5d4cecbb SquadC Loader dtfbase.dll 054c0ffb08eb7830de1ff2356af4d2ed696f01111a8"
+  },
+  {
+   "type": "sha256",
+   "value": "916a16a4a1eb7393b17574835312725e5cb146995a3cbcdf42fa8b9bebaa51b1",
+   "confidence": "high",
+   "origin": "article",
+   "context": "e68474503598f83e87c29b88906f99 CopperLsass – Lsass MiniDump slave.dll 916a16a4a1eb7393b17574835312725e5cb146995a3cbcdf42fa8b9bebaa51b1 CopperLsass – Helper dep.dll 675a44c679dea8d40b3885c37168929f976e3a0e"
+  },
+  {
+   "type": "sha256",
+   "value": "9332f9cd283d69e9a2a2bb71575054cc71c14b6496ac55f7ff43efdcb6d97a01",
+   "confidence": "high",
+   "origin": "article",
+   "context": "e4c50c63ed365a41e4187aaf0a5ab34cd21154046 CopperLoader winfsp-x64.dll 9332f9cd283d69e9a2a2bb71575054cc71c14b6496ac55f7ff43efdcb6d97a01 CopperLoader libeay32.dll 12b6d5ca7aca7134032721b6feb8e4d5ad75c886fbf"
+  },
+  {
+   "type": "sha256",
+   "value": "9d01724193d9570a6c75bbcbb171d29df290207007d004cf75d133dd9aa475f4",
+   "confidence": "high",
+   "origin": "article",
+   "context": "1dfee3a74e8cace2b48fdc8350bfa5b4846c5d9ed2ae SparrowShell Plugin 3000 9d01724193d9570a6c75bbcbb171d29df290207007d004cf75d133dd9aa475f4 SparrowShell Plugin 4000 129349a221e6efcc9a047efdfd81197f796fcf388773"
+  },
+  {
+   "type": "sha256",
+   "value": "9fa421adb5c5dac3b2fc1165b0dddd596e82cfd3b08347a91d63f9e88d8718d0",
+   "confidence": "high",
+   "origin": "article",
+   "context": "f83df4e902cd29d7abb303ffa3f37c429c382f2aaeea34f7be074 CopperLsa g.exe 9fa421adb5c5dac3b2fc1165b0dddd596e82cfd3b08347a91d63f9e88d8718d0 Copperlogger loader STI.DLL 3637f4f804cffc3b25222d542e7cb544ee48074ed"
+  },
+  {
+   "type": "sha256",
+   "value": "a47279e4ee703092263e7030c43c61533146c00689e7cb8f2080f18e57d5cf7f",
+   "confidence": "high",
+   "origin": "article",
+   "context": "2ad5ba56975600efb8a7280a170b2aeeff503f595 CopperLoader libjpeg-62.dll a47279e4ee703092263e7030c43c61533146c00689e7cb8f2080f18e57d5cf7f CopperLoader libvlccore.dll d4e4a3f55b875673cfdb6d0687cc3f88905852108"
+  },
+  {
+   "type": "sha256",
+   "value": "b379d07ba81d4190490d9893b2d6d830ff594e042dce26053ef07794d0403787",
+   "confidence": "high",
+   "origin": "article",
+   "context": "2162ce7a40a9b25aa17f0543dc9648d51a67cf SquadC Installer CertFixer.msi b379d07ba81d4190490d9893b2d6d830ff594e042dce26053ef07794d0403787 SquadC Installer CertFixer.msi e5f7bbfc187264336dea5dfebfb5a7dd1e7fcd"
+  },
+  {
+   "type": "sha256",
+   "value": "b60404c1299e69df029d9817dcf69f9fe325ecc990e16bc7758f56ce5714184b",
+   "confidence": "high",
+   "origin": "article",
+   "context": "356af4d2ed696f01111a8c2e78e3a4ddc940287e48 SquadC Loader WTSAPI32.dll b60404c1299e69df029d9817dcf69f9fe325ecc990e16bc7758f56ce5714184b SquadC Loader MSVCR110.dll f23e5391656b178bc0ab510b0fca6ffbd963cf9487"
+  },
+  {
+   "type": "sha256",
+   "value": "b7060cf7955a1f1caac2bc3d0918c9b1d9daa315c5d82b329acd3bbddb413948",
+   "confidence": "high",
+   "origin": "article",
+   "context": "a13760a130ed2ea620627b5eebf97b56237058ea380d CopperSplity tempdir.dll b7060cf7955a1f1caac2bc3d0918c9b1d9daa315c5d82b329acd3bbddb413948 CopperSplity Helper asinteg.dll cb714decdcabe30008546e6fb71bb28e390c9"
+  },
+  {
+   "type": "sha256",
+   "value": "c049e5e03a04cf54f8aa089c65861342d3fb4aa8d6a2b1c9484637c46ddc3882",
+   "confidence": "high",
+   "origin": "article",
+   "context": "b8f7af23359a37539597fc4d84649086aec71a21553ee CopperLoader winfsp.dll c049e5e03a04cf54f8aa089c65861342d3fb4aa8d6a2b1c9484637c46ddc3882 CopperLoader winfsp.dll f01a73f651f8113bf9672dbe4c50c63ed365a41e4187a"
+  },
+  {
+   "type": "sha256",
+   "value": "cb714decdcabe30008546e6fb71bb28e390c9bd186bf2549aaa8fe5b999200a5",
+   "confidence": "high",
+   "origin": "article",
+   "context": "8c9b1d9daa315c5d82b329acd3bbddb413948 CopperSplity Helper asinteg.dll cb714decdcabe30008546e6fb71bb28e390c9bd186bf2549aaa8fe5b999200a5 CopperDoor In memory de6a3140797f7c00a48b2068127965c3994f92867466259e"
+  },
+  {
+   "type": "sha256",
+   "value": "cbce7dc8649b37c5db411dfee3a74e8cace2b48fdc8350bfa5b4846c5d9ed2ae",
+   "confidence": "high",
+   "origin": "article",
+   "context": "0badfde89f8e6a6e61af664ef1444984028a005f40d8 SparrowShell Plugin 2000 cbce7dc8649b37c5db411dfee3a74e8cace2b48fdc8350bfa5b4846c5d9ed2ae SparrowShell Plugin 3000 9d01724193d9570a6c75bbcbb171d29df290207007d0"
+  },
+  {
+   "type": "sha256",
+   "value": "cc3544ac194a4ab5f3a60dbedd270192bc01afd2a365b3b136b35d40d8dd3ff0",
+   "confidence": "high",
+   "origin": "article",
+   "context": "60f6144ceba6757df6085d475eedb8b9e61b5feb84e9fb989e Trojanized ssh ssh cc3544ac194a4ab5f3a60dbedd270192bc01afd2a365b3b136b35d40d8dd3ff0 Trojanized ssh ssh ea25b021f90dbd1c53cd3490274c5c92856d4f815d85f3ec68"
+  },
+  {
+   "type": "sha256",
+   "value": "d08e09a17df22fb39838dcc9e99756830ef5175bc9e03d615adf979dc85ed052",
+   "confidence": "high",
+   "origin": "article",
+   "context": "a48b2068127965c3994f92867466259e69c861880e6ec2d8 CopperDoor In memory d08e09a17df22fb39838dcc9e99756830ef5175bc9e03d615adf979dc85ed052 CopperDns In memory 417664cc34360d8519adc7a019408cf8f37f59c95a44e5009"
+  },
+  {
+   "type": "sha256",
+   "value": "d1da8e2389f48d1d1c0e127f3417e3d3e0dbf54691e22d6d0c863d28b9e7a812",
+   "confidence": "high",
+   "origin": "article",
+   "context": "fb36de3be171aeadeb59d497192a8b4d9560b37173 SparrowDoor loader hha.dll d1da8e2389f48d1d1c0e127f3417e3d3e0dbf54691e22d6d0c863d28b9e7a812 SparrowDoor variant In memory dbdaa8a52246b1e3f9285820db2f976b8ab5139"
+  },
+  {
+   "type": "sha256",
+   "value": "d4e4a3f55b875673cfdb6d0687cc3f8890585210806b03082d11fb4fa40b57de",
+   "confidence": "high",
+   "origin": "article",
+   "context": "0c43c61533146c00689e7cb8f2080f18e57d5cf7f CopperLoader libvlccore.dll d4e4a3f55b875673cfdb6d0687cc3f8890585210806b03082d11fb4fa40b57de CopperLoader libvlc.dll 3317789219e9b3e48fbb8f7af23359a37539597fc4d84"
+  },
+  {
+   "type": "sha256",
+   "value": "dbdaa8a52246b1e3f9285820db2f976b8ab513926ed972c968fae1c8aeb77056",
+   "confidence": "high",
+   "origin": "article",
+   "context": "417e3d3e0dbf54691e22d6d0c863d28b9e7a812 SparrowDoor variant In memory dbdaa8a52246b1e3f9285820db2f976b8ab513926ed972c968fae1c8aeb77056 AnnobinDoor containerd-demo 46407cc35c48d19c6b1990a03ebdd19321005ce08"
+  },
+  {
+   "type": "sha256",
+   "value": "de6a3140797f7c00a48b2068127965c3994f92867466259e69c861880e6ec2d8",
+   "confidence": "high",
+   "origin": "article",
+   "context": "08546e6fb71bb28e390c9bd186bf2549aaa8fe5b999200a5 CopperDoor In memory de6a3140797f7c00a48b2068127965c3994f92867466259e69c861880e6ec2d8 CopperDoor In memory d08e09a17df22fb39838dcc9e99756830ef5175bc9e03d61"
+  },
+  {
+   "type": "sha256",
+   "value": "e5f7bbfc187264336dea5dfebfb5a7dd1e7fcdcc9692db55fbe6eb4d28f027bc",
+   "confidence": "high",
+   "origin": "article",
+   "context": "d6d830ff594e042dce26053ef07794d0403787 SquadC Installer CertFixer.msi e5f7bbfc187264336dea5dfebfb5a7dd1e7fcdcc9692db55fbe6eb4d28f027bc SquadC Installer CertFixer.msi e9f2f42ea3611096879f4152a7d78bb3a78a4d"
+  },
+  {
+   "type": "sha256",
+   "value": "e9f2f42ea3611096879f4152a7d78bb3a78a4dbead1c3b7e366dce485207551f",
+   "confidence": "high",
+   "origin": "article",
+   "context": "b5a7dd1e7fcdcc9692db55fbe6eb4d28f027bc SquadC Installer CertFixer.msi e9f2f42ea3611096879f4152a7d78bb3a78a4dbead1c3b7e366dce485207551f SquadC Installer CertFixer.msi f44159bec1d4d3f340652cd3c6e250dcf2bdb2"
+  },
+  {
+   "type": "sha256",
+   "value": "ea25b021f90dbd1c53cd3490274c5c92856d4f815d85f3ec68600facab2c952f",
+   "confidence": "high",
+   "origin": "article",
+   "context": "b5f3a60dbedd270192bc01afd2a365b3b136b35d40d8dd3ff0 Trojanized ssh ssh ea25b021f90dbd1c53cd3490274c5c92856d4f815d85f3ec68600facab2c952f Trojanized sshd sshd fa28bc5dfc2c37c3104961f5ca80f590259a27743a8aa327"
+  },
+  {
+   "type": "sha256",
+   "value": "ee4a8b81fe3864582efc27a77f806990e2602dcc36447ddda4b3a230a473d575",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "st commonly 6532), and reused a distinctive TLS certificate (SHA-256: ee4a8b81fe3864582efc27a77f806990e2602dcc36447ddda4b3a230a473d575 ) across multiple nodes. Subject: CN=8.8.8.8 Issuer: CN=8.8.8.8 Seria"
+  },
+  {
+   "type": "sha256",
+   "value": "ee8c148518c5a416fc7d9b33246e9c98d955f2379aa9c82225e045322c97a043",
+   "confidence": "high",
+   "origin": "article",
+   "context": "524e612b228ce969bfa612c799fb7117bb066352ff776d88da PyProxy sqlmap.exe ee8c148518c5a416fc7d9b33246e9c98d955f2379aa9c82225e045322c97a043 SoftEther vmtoolsd.exe 4f9d9a6cba88832fcb7cfb845472b63ff15cb9b417f4f0"
+  },
+  {
+   "type": "sha256",
+   "value": "f01a73f651f8113bf9672dbe4c50c63ed365a41e4187aaf0a5ab34cd21154046",
+   "confidence": "high",
+   "origin": "article",
+   "context": "a089c65861342d3fb4aa8d6a2b1c9484637c46ddc3882 CopperLoader winfsp.dll f01a73f651f8113bf9672dbe4c50c63ed365a41e4187aaf0a5ab34cd21154046 CopperLoader winfsp-x64.dll 9332f9cd283d69e9a2a2bb71575054cc71c14b649"
+  },
+  {
+   "type": "sha256",
+   "value": "f23e5391656b178bc0ab510b0fca6ffbd963cf94870c82a5920f0f338f561f18",
+   "confidence": "high",
+   "origin": "article",
+   "context": "17dcf69f9fe325ecc990e16bc7758f56ce5714184b SquadC Loader MSVCR110.dll f23e5391656b178bc0ab510b0fca6ffbd963cf94870c82a5920f0f338f561f18 SilentDelivery Campaign Infrastructure microsfot.vip microscoft.vip a"
+  },
+  {
+   "type": "sha256",
+   "value": "f42461c386834d61780da13760a130ed2ea620627b5eebf97b56237058ea380d",
+   "confidence": "high",
+   "origin": "article",
+   "context": "7ae85725162b596119f4867311ef0b3f75a6a CopperSplity zCrashReport64.dll f42461c386834d61780da13760a130ed2ea620627b5eebf97b56237058ea380d CopperSplity tempdir.dll b7060cf7955a1f1caac2bc3d0918c9b1d9daa315c5d8"
+  },
+  {
+   "type": "sha256",
+   "value": "f44159bec1d4d3f340652cd3c6e250dcf2bdb266e5400d3e267f0466d290dda0",
+   "confidence": "high",
+   "origin": "article",
+   "context": "d78bb3a78a4dbead1c3b7e366dce485207551f SquadC Installer CertFixer.msi f44159bec1d4d3f340652cd3c6e250dcf2bdb266e5400d3e267f0466d290dda0 SquadC Installer CertFixer.msi f51dc5e1848daee4e607d46faa25033e115106"
+  },
+  {
+   "type": "sha256",
+   "value": "f51dc5e1848daee4e607d46faa25033e1151060cd3482ad4439754440d6c4c01",
+   "confidence": "high",
+   "origin": "article",
+   "context": "e250dcf2bdb266e5400d3e267f0466d290dda0 SquadC Installer CertFixer.msi f51dc5e1848daee4e607d46faa25033e1151060cd3482ad4439754440d6c4c01 SquadC Loader MSVCR110.dll 8bbc395a7a0faff074c6e31c7da37bf1540a4e7ec3"
+  },
+  {
+   "type": "sha256",
+   "value": "fa28bc5dfc2c37c3104961f5ca80f590259a27743a8aa327c606fb51452b840f",
+   "confidence": "high",
+   "origin": "article",
+   "context": "53cd3490274c5c92856d4f815d85f3ec68600facab2c952f Trojanized sshd sshd fa28bc5dfc2c37c3104961f5ca80f590259a27743a8aa327c606fb51452b840f SparrowShell xfs_rudp 2ea96ea398e9254706ff2761b86302372c149ef090536ad"
+  },
+  {
+   "type": "sha256",
+   "value": "fd0861a8269f2bb2fe0adfb4b4610d9675e68474503598f83e87c29b88906f99",
+   "confidence": "high",
+   "origin": "article",
+   "context": "c95a44e50092d73e38b7889a21 CopperLsass – RPC Lsass injector In memory fd0861a8269f2bb2fe0adfb4b4610d9675e68474503598f83e87c29b88906f99 CopperLsass – Lsass MiniDump slave.dll 916a16a4a1eb7393b1757483531272"
+  }
+ ],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 41197,
+  "template_lines_removed": 1
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {
+  "ipv4": 94,
+  "domain": 14,
+  "sha1": 2,
+  "sha256": 52
+ },
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "Salt Typhoon"
+  ],
+  "executive_summary": "Check Point Research rapporterer aktivitet knyttet til Kina: Salt Typhoon (Kina, MSS-tilknyttede selskaper). Relevansområder for oss: nettverksutstyr og edge, telekom-kjerne, norden og europa. Det er trukket ut 108 nettverksindikatorer og 54 filhasher.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Søk etter filhashene i EDR og legg dem inn i blokkeringslister.",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "kritisk",
+ "priority_score": 75
+}

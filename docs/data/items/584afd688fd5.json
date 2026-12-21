@@ -1,0 +1,70 @@
+{
+ "id": "584afd688fd5",
+ "url": "https://www.vg.no/nyheter/i/qORp2z/storbritannia-russland-nesten-sikkert-bak-cyberangrep",
+ "title": "Storbritannia: Russland utførte massivt cyberangrep",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-14T06:12:00Z",
+ "first_seen": "2026-12-21T10:48:11Z",
+ "feed_excerpt": "Storbritannia sier at Russland angrep landets strømforsyning i sommer. Nyheten kommer samtidig som G20-møtet begynner i USA.",
+ "attribution": {
+  "state_score": 6.0,
+  "countries": [
+   "russia"
+  ],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "FSB",
+   "mønster: russisk aktør"
+  ]
+ },
+ "relevance": {
+  "score": 5,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 4.0,
+    "keywords": [
+     "Norge",
+     "norske"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 3259,
+  "template_lines_removed": 5
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "russia",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: norden og europa.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "weak_attribution": true,
+ "priority": "lav",
+ "priority_score": 14
+}
