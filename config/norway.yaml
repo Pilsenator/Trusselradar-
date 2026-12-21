@@ -1,0 +1,249 @@
+# Norge-sporet: cyberangrep mot norske virksomheter, uansett aktørtype.
+#
+# En sak tas inn i sporet når en setning (eller tittel/ingress i norske kilder) inneholder
+# både et norsk stikkord og et angrepsord. Deretter klassifiseres aktørtype, angrepsmetode,
+# inngangsvektor og bransje med stikkordene under. Klassifiseringen er regelbasert og grov;
+# den daglige briefen (Claude leser primærkilden) gir den kvalitative vurderingen.
+
+norway_terms:
+  - Norge
+  - Noreg
+  - norsk
+  - norske
+  - nordmenn
+  - Norway
+  - Norwegian
+  - Norwegians
+  - Oslo
+  - Bergen
+  - Trondheim
+  - Stavanger
+  - Tromsø
+  - Kristiansand
+  - Drammen
+  - Bodø
+  - Stortinget
+  - kommune
+  - fylkeskommune
+  - Helse Sør-Øst
+  - Helse Vest
+  - Helse Nord
+  - Helse Midt-Norge
+
+attack_terms:
+  # Termer som slutter på * matches som prefiks (dataangrep*, dataangrepet, dataangrepene …)
+  # norsk
+  - dataangrep*
+  - cyberangrep*
+  - hackerangrep*
+  - nettangrep*
+  - løsepengevirus*
+  - løsepengeangrep*
+  - datainnbrudd*
+  - tjenestenektangrep*
+  - DDoS*
+  - hacket
+  - hackere*
+  - hackergruppe*
+  - dataangriper*
+  - datalekkasje*
+  - utpressing*
+  - sikkerhetsbrudd*
+  - sikkerhetshendelse*
+  - IT-angrep*
+  # engelsk
+  - cyberattack*
+  - cyber attack*
+  - cyber-attack*
+  - ransomware
+  - data breach*
+  - hacked
+  - hackers
+  - hacking
+  - intrusion*
+  - extortion
+  - sabotage
+  - espionage
+
+# Utenlandske land i norske titler: hindrer at «Franske dagligvarekjeder rammet av dataangrep»
+# regnes som et norsk angrep når det ikke er norsk tilknytning.
+foreign_terms:
+  - fransk
+  - franske
+  - svensk
+  - svenske
+  - dansk
+  - danske
+  - finsk
+  - finske
+  - tysk
+  - tyske
+  - britisk
+  - britiske
+  - amerikansk
+  - amerikanske
+  - nederlandsk
+  - italiensk
+  - italienske
+  - spansk
+  - spanske
+  - polsk
+  - polske
+  - ukrainsk
+  - ukrainske
+  - tsjekkisk
+  - tsjekkiske
+  - japansk
+  - japanske
+  - australsk
+  - kanadisk
+  - belgisk
+  - østerriksk
+  - sveitsisk
+  - islandsk
+
+actor_types:
+  statlig:
+    label: Statlig/statsstøttet
+    terms:
+      - statlig aktør
+      - statlige aktører
+      - statsstøttet
+      - state-sponsored
+      - state sponsored
+      - nation-state
+      - etterretningstjeneste
+      - spionasje
+      - espionage
+  hacktivist:
+    label: Hacktivist
+    terms:
+      - hacktivist
+      - hacktivists
+      - hacktivister
+      - aktivistgruppe
+      - pro-russisk
+      - prorussisk
+      - pro-russiske
+      - prorussiske
+      - pro-Russian
+    groups:
+      - NoName057(16)
+      - NoName057
+      - Killnet
+      - Cyber Army of Russia
+      - Z-Pentest
+      - Server Killers
+      - Anonymous Sudan
+      - Holy League
+      - Mr Hamza
+      - Dark Storm Team
+      - DieNet
+      - Keymous+
+      - TwoNet
+  kriminell:
+    label: Kriminell
+    terms:
+      - løsepengevirus
+      - løsepengeangrep
+      - løsepenger
+      - ransomware
+      - utpressing
+      - extortion
+      - kriminelle
+      - cybercriminals
+      - cyberkriminelle
+      - infostealer
+      - lekkasjeside
+      - leak site
+    # Kjente løsepengegrupper. Navn fra ransomware.live legges til automatisk.
+    groups:
+      - Akira
+      - LockBit
+      - Qilin
+      - BlackBasta
+      - Black Basta
+      - 8Base
+      - Medusa
+      - RansomHub
+      - ALPHV
+      - BlackCat
+      - Cl0p
+      - Clop
+      - Rhysida
+      - Hunters International
+      - INC Ransom
+      - BianLian
+      - Cactus
+      - Lynx
+      - SafePay
+      - Everest
+      - The Gentlemen
+      - DragonForce
+      - Interlock
+      - Kairos
+      - Sinobi
+      - Warlock
+      - Scattered Spider
+      - ShinyHunters
+      - Lapsus$
+
+methods:
+  ransomware: { label: Løsepengevirus, terms: [løsepengevirus, løsepengeangrep, ransomware, kryptert, krypterte, encrypted] }
+  ddos: { label: DDoS/tjenestenekt, terms: [DDoS, tjenestenektangrep, tjenestenekt, overbelastningsangrep, overbelastet, denial-of-service] }
+  datatyveri: { label: Datatyveri/lekkasje, terms: [datalekkasje, lekket, lekkasje, stjålet data, data stjålet, exfiltrat*, data breach, data leak, stole data, stolen data, publisert på] }
+  phishing: { label: Phishing/svindel-e-post, terms: [phishing, nettfiske, svindel-e-post, falske e-poster, BEC, direktørsvindel] }
+  kontoovertakelse: { label: Kontoovertakelse, terms: [kontoovertakelse, overtok kontoen, account takeover, kompromittert konto, compromised account] }
+  sabotasje: { label: Sabotasje/destruktivt, terms: [sabotasje, sabotage, wiper, slettet data, destruktiv, destructive, styringssystem, OT-system, kontrollsystem] }
+  spionasje: { label: Spionasje, terms: [spionasje, espionage, etterretning, cyberspionasje] }
+  defacement: { label: Nettside-vandalisme, terms: [defacement, defaced, endret nettsiden, vandalisert] }
+
+vectors:
+  phishing: { label: Phishing/e-post, terms: [phishing, nettfiske, e-post med lenke, ondsinnet vedlegg, malicious attachment, spear-phishing, spearphishing] }
+  sarbarhet: { label: Utnyttet sårbarhet, terms: [sårbarhet, sikkerhetshull, zero-day, nulldagssårbarhet, CVE-*, vulnerability, exploited, unpatched, upatchet, utnyttet en] }
+  edge: { label: VPN/brannmur/edge-enhet, terms: [VPN, brannmur, firewall, Fortinet, FortiGate, Ivanti, Citrix, NetScaler, Cisco ASA, SonicWall, Palo Alto, edge-enhet, ruter, router] }
+  credentials: { label: Stjålne påloggingsdata, terms: [passord, påloggingsinformasjon, brukernavn og passord, credentials, stjålne innloggingsdetaljer, stolen credentials, infostealer, brute force, brute-force, password spraying, passordangrep] }
+  leverandor: { label: Leverandør/tredjepart, terms: [leverandør, underleverandør, tredjepart, third-party, third party, supply chain, leverandørkjede, IT-leverandør, driftsleverandør, MSP] }
+  rdp: { label: Fjerntilgang (RDP), terms: [RDP, fjernskrivebord, remote desktop, fjerntilgang, TeamViewer, AnyDesk] }
+  konfig: { label: Feilkonfigurasjon, terms: [feilkonfigur*, misconfigur*, åpen database, eksponert, exposed database, offentlig tilgjengelig] }
+  innsider: { label: Innsider, terms: [innsider, insider, tidligere ansatt, former employee] }
+  sosial: { label: Sosial manipulering, terms: [sosial manipulering, social engineering, vishing, telefon til brukerstøtte, helpdesk, MFA-tretthet, MFA fatigue] }
+
+sectors:
+  offentlig: { label: Offentlig forvaltning, terms: [kommune, kommunen, fylkeskommune, departement, direktorat, etat, Stortinget, statlig virksomhet, NAV, Skatteetaten] }
+  helse: { label: Helse, terms: [sykehus, helseforetak, Helse Sør-Øst, Helse Vest, Helse Nord, Helse Midt, legekontor, helsetjeneste, hospital] }
+  energi: { label: Energi og kraft, terms: [kraftselskap, energiselskap, nettselskap, vannkraft, Statkraft, Equinor, olje, gass, demning, energy, utility] }
+  telekom: { label: Telekom og IT, terms: [Telenor, Telia, Lyse, Altibox, Globalconnect, teleoperatør, mobiloperatør, internettleverandør, IT-selskap, IT-leverandør, datasenter, telecom] }
+  finans: { label: Finans og forsikring, terms: [bank, banken, DNB, Sparebank, forsikring, finans, Vipps, betalingstjeneste] }
+  transport: { label: Transport og logistikk, terms: [Avinor, flyplass, Vy, jernbane, Bane NOR, havn, rederi, logistikk, shipping, transport] }
+  utdanning: { label: Utdanning og forskning, terms: [universitet, høgskole, skole, NTNU, UiO, UiB, forskning] }
+  industri: { label: Industri og produksjon, terms: [industri, produksjon, fabrikk, Norsk Hydro, Hydro, verft, manufacturing] }
+  handel: { label: Handel og tjenester, terms: [dagligvare, butikk, kjede, netthandel, hotell, restaurant, retail] }
+  media: { label: Media, terms: [avis, mediehus, NRK, TV 2, Schibsted, Amedia] }
+  forsvar: { label: Forsvar og justis, terms: [Forsvaret, forsvar, politiet, Politidirektoratet, PST, domstol, justis] }
+
+# ransomware.live oppgir bransje på engelsk; disse kobles til våre bransjenavn.
+ransomware_live_activity:
+  Construction: Bygg og anlegg
+  Manufacturing: Industri og produksjon
+  Healthcare: Helse
+  Health: Helse
+  Technology: Telekom og IT
+  Telecommunication: Telekom og IT
+  Government: Offentlig forvaltning
+  Public Sector: Offentlig forvaltning
+  Education: Utdanning og forskning
+  Financial: Finans og forsikring
+  Insurance: Finans og forsikring
+  Transportation: Transport og logistikk
+  Logistics: Transport og logistikk
+  Energy: Energi og kraft
+  Utilities: Energi og kraft
+  Retail: Handel og tjenester
+  Hospitality: Handel og tjenester
+  Business Services: Tjenesteyting
+  Consumer Services: Tjenesteyting
+  Legal: Tjenesteyting
+  Media: Media
+  Agriculture: Primærnæring
+  Real Estate: Eiendom

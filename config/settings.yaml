@@ -9,11 +9,13 @@ max_age_days: 45
 
 # Maks antall nye artikler som behandles fullt (henting + IOC + oppsummering) per kjøring.
 # Begrenser kjøretid og LLM-kostnad. Resten tas i neste kjøring.
-max_new_items_per_run: 40
+max_new_items_per_run: 80
 
 # Terskel for at en artikkel regnes som knyttet til russisk/kinesisk statlig aktør.
-# Ett spesifikt aktørnavn nevnt 3+ ganger, eller én gang i tittelen, er nok.
-state_score_threshold: 5
+# I tillegg må saken ha en hovedaktør eller en attribusjonsfrase (en enkelt forbigående omtale
+# av et aktørnavn er ikke nok). Saker uten navngitt aktør («russiske hackere») merkes
+# «svak tilknytning» og får maks prioritet «middels», slik at den daglige briefen vurderer dem.
+state_score_threshold: 3
 
 # Artikler med mindre tekst enn dette (tegn, etter fjerning av sidemal) regnes som «tynne»:
 # tekstuttrekket har bommet, typisk fordi kilden har endret sidemalen. Tynne saker merkes i

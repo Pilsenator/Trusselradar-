@@ -196,6 +196,27 @@ sammen via aliaskatalogen i [`config/actors.yaml`](config/actors.yaml).
 
 ---
 
+## 5b. Norge-sporet: cyberangrep mot norske virksomheter
+
+Fra desember 2026 har Trusselradar et eget spor for **alle** cyberangrep mot norske virksomheter, uansett om
+aktøren er statlig, kriminell eller hacktivist. Her er behovet bredde og hastighet. Mange hendelser rammer mindre
+virksomheter og kommuner og omtales bare i norske medier. Kildene er derfor av en annen type enn i
+CTI-sporet.
+
+| Kilde | Hvorfor | Begrensning |
+|---|---|---|
+| **Norske nyheter via Bing News-søk** (dataangrep, løsepengevirus, hackerangrep, cyberangrep, datainnbrudd, DDoS-angrep, «Norway cyberattack») | Samler NRK, VG, Dagbladet, E24, Nettavisen og lokalaviser i én strøm, med lenke direkte til mediehuset. Fanger hendelser som aldri når internasjonale CTI-kilder. | Søkemotorens utvalg og rekkefølge er ikke transparent. Lokalaviser ligger ofte bak betalingsmur, så bare tittel og ingress er tilgjengelig. |
+| **Digi.no** | Norges største IT-fagmedium. Gir ofte tekniske detaljer om angrepsvektor og omfang. | Delvis betalingsmur. Feeden har også mye annet IT-stoff, som filteret luker bort. |
+| **Teknisk Ukeblad** | Dekker industri, energi og kritisk infrastruktur. | Lavt volum på sikkerhet. |
+| **ransomware.live – norske ofre** | Overvåker løsepengegruppenes egne lekkasjesider og gir offernavn, gruppe, bransje og påstått datamengde. Gir ofte varsel før saken er kjent i media. | **Påstander, ikke bekreftede hendelser.** Grupper overdriver, gjenbruker gamle data eller lister feil virksomhet. Merkes alltid som påstand og trekkes ned i prioritet. |
+| **NSM** og internasjonale kilder (fra CTI-sporet) | Tas med i Norge-sporet når en setning knytter et angrep til Norge eller en norsk virksomhet. | Internasjonale rapporter nevner ofte Norge i en liste over land. Kravet om at angrep og norsk tilknytning står i samme setning reduserer, men fjerner ikke, slik støy. |
+
+**Klassifisering:** Hver norsk hendelse får aktørtype (statlig, kriminell, hacktivist eller ukjent), med det
+konkrete grunnlaget fra teksten. Den får også angrepsmetode, inngangsvektor, rammet bransje og eventuelle
+navngitte grupper. Klassifiseringen er regelbasert og konservativ: står det ikke noe om inngangsvektor, blir den
+oppgitt som «ikke oppgitt», ikke gjettet. Den daglige briefen, der Claude leser primærkilden, gir den kvalitative
+vurderingen.
+
 ## 6. Kilder som er vurdert, men ikke tatt med
 
 | Kilde/kategori | Hvorfor den ikke er med |

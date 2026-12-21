@@ -36,6 +36,9 @@ def _compact(item: dict) -> dict:
         "countries": item["attribution"]["countries"],
         "actors": primary_names(item),
         "quality_warnings": len(item.get("quality_warnings", [])),
+        "tracks": item.get("tracks", ["statlig"]),
+        "weak_attribution": bool(item.get("weak_attribution")),
+        "norway": _norway_compact(item.get("norway")),
         "priority": item["priority"],
         "priority_score": item["priority_score"],
         "relevance_score": item["relevance"]["score"],
@@ -45,6 +48,85 @@ def _compact(item: dict) -> dict:
         "ioc_counts": item.get("ioc_counts", {}),
         "cves": [i["value"] for i in item.get("iocs", []) if i["type"] == "cve"][:12],
     }
+
+
+def _norway_compact(n: dict | None) -> dict | None:
+    if not n:
+        return None
+    return {
+        "actor_type": n.get("actor_type"), "actor_type_label": n.get("actor_type_label"),
+        "claimed": bool(n.get("claimed")), "groups": n.get("groups", []), "methods": n.get("methods", []),
+        "vectors": n.get("vectors", []), "sectors": n.get("sectors", []),
+        "victim": (n.get("victim") or {}).get("name"),
+    }
+
+
+def iso_week(iso: str | None) -> str | None:
+    dt = parse_iso(iso)
+    if not dt:
+        return None
+    y, w, _ = dt.isocalendar()
+    return f"{y}-W{w:02d}"
+
+
+def weekly_stats(items: list[dict], weeks: int = 26) -> dict:
+    """Per ISO week: volume per track, priority, country, Norwegian actor types, methods,
+    initial access vectors, sectors, most active actors/groups and IOC volume."""
+    from collections import Counter, defaultdict
+
+    buckets: dict[str, dict] = defaultdict(lambda: {
+        "total": 0, "tracks": Counter(), "priority": Counter(), "countries": Counter(), "actors": Counter(),
+        "sources": Counter(), "iocs_network": 0, "iocs_hashes": 0, "cves": Counter(),
+        "no_actor_types": Counter(), "no_methods": Counter(), "no_vectors": Counter(), "no_sectors": Counter(),
+        "no_groups": Counter(), "no_claimed": 0, "item_ids": [],
+    })
+    for it in items:
+        wk = iso_week(it.get("published") or it.get("first_seen"))
+        if not wk:
+            continue
+        b = buckets[wk]
+        b["total"] += 1
+        b["item_ids"].append(it["id"])
+        for t in it.get("tracks", ["statlig"]):
+            b["tracks"][t] += 1
+        b["priority"][it["priority"]] += 1
+        for c in it["attribution"].get("countries", []):
+            b["countries"][c] += 1
+        for a in primary_names(it):
+            b["actors"][a] += 1
+        b["sources"][it["source_name"]] += 1
+        c = it.get("ioc_counts", {})
+        b["iocs_network"] += sum(c.get(k, 0) for k in ("ipv4", "ipv6", "domain", "url", "email"))
+        b["iocs_hashes"] += sum(c.get(k, 0) for k in ("md5", "sha1", "sha256", "sha512"))
+        for i in it.get("iocs", []):
+            if i["type"] == "cve":
+                b["cves"][i["value"]] += 1
+        n = it.get("norway")
+        if n:
+            b["no_actor_types"][n.get("actor_type_label") or "Ukjent"] += 1
+            for m in n.get("methods", []):
+                b["no_methods"][m] += 1
+            for v in n.get("vectors", []):
+                b["no_vectors"][v] += 1
+            for sct in n.get("sectors", []):
+                b["no_sectors"][sct] += 1
+            for g in n.get("groups", []):
+                b["no_groups"][g] += 1
+            b["no_claimed"] += int(bool(n.get("claimed")))
+    out = []
+    for wk in sorted(buckets, reverse=True)[:weeks]:
+        b = buckets[wk]
+        y, w = wk.split("-W")
+        monday = datetime.fromisocalendar(int(y), int(w), 1).date()
+        row = {"week": wk, "start": monday.isoformat(), "end": (monday + timedelta(days=6)).isoformat(),
+               "total": b["total"], "iocs_network": b["iocs_network"], "iocs_hashes": b["iocs_hashes"],
+               "no_claimed": b["no_claimed"], "item_ids": b["item_ids"]}
+        for k in ("tracks", "priority", "countries", "no_actor_types", "no_methods", "no_vectors", "no_sectors"):
+            row[k] = dict(b[k].most_common())
+        for k, n_top in (("actors", 10), ("sources", 10), ("cves", 10), ("no_groups", 10)):
+            row[k] = b[k].most_common(n_top)
+        out.append(row)
+    return {"generated_at": now_iso(), "weeks": out}
 
 
 def primary_actors(item: dict) -> list[dict]:
@@ -205,6 +287,7 @@ def export_all(cfg: Config, store: Store) -> dict:
         "sources": [s.to_public() | {"status": store.state["sources"].get(s.id, {})} for s in cfg.sources],
     })
     write_json(data / "actors.json", {"actors": actors_cfg})
+    write_json(data / "stats.json", weekly_stats(items))
 
     # IOC CSV (all confidence levels) + blocklists (high confidence only)
     exp = data / "exports"

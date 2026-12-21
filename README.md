@@ -1,7 +1,7 @@
 # Trusselradar
 
 **Løpende oversikt over cyberoperasjoner fra russiske og kinesiske statlige aktører, med vekt på
-teknologi og telekom.**
+teknologi og telekom, og over alle cyberangrep mot norske virksomheter.**
 
 Trusselradar overvåker 27 kuraterte kilder: myndigheter, ledende trusseletterretningsteam og
 fagjournalistikk. Den filtrerer ut saker om russiske og kinesiske statlige og statsnære aktører og
@@ -64,6 +64,17 @@ flowchart LR
    for ≥5 IOC-er med høy konfidens. Resultatet er **kritisk / høy / middels / lav**.
 
 ---
+
+## To spor
+
+| Spor | Hva tas med | Klassifisering |
+|---|---|---|
+| **Statlige aktører (RU/CN)** | Saker der en russisk eller kinesisk statlig eller statsnær aktør er navngitt eller tydelig attribuert, fra CTI-leverandører og myndigheter | Aktør, land, relevans for teknologi og telekom, IOC-er |
+| **Norge** | Alle cyberangrep mot norske virksomheter, uansett aktør, fra norske medier, ransomware.live, NSM og internasjonale kilder som omtaler Norge | Aktørtype (statlig, kriminell, hacktivist, ukjent) med grunnlag, angrepsmetode, inngangsvektor, bransje, navngitte grupper og om det er en påstand fra aktøren selv |
+
+En sak kan høre til begge sporene, for eksempel et prorussisk DDoS-angrep mot norske kraftselskaper.
+Fanen **Statistikk** i dashboardet viser tall per uke: volum per spor, land, aktører, og for norske hendelser
+aktørtype, metode, inngangsvektor og bransje. Den daglige briefen og den ukentlige rapporten leveres som samtaler i Claude.
 
 ## Kom i gang på GitHub
 

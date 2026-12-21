@@ -1,2 +1,2 @@
-# Trusselradar – generert 2026-12-21T00:29:34Z – siste 180 dager – konfidens >= high
+# Trusselradar – generert 2026-12-21T07:36:56Z – siste 180 dager – konfidens >= high
 # Kontroller mot egen allowlist før automatisk blokkering.

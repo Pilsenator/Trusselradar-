@@ -16,7 +16,7 @@
       <span class="mark" aria-hidden="true"></span>
       <div>
         <h1>Trusselradar</h1>
-        <p class="sub">Russiske og kinesiske statlige cyberaktører · teknologi og telekom</p>
+        <p class="sub">Russiske og kinesiske statlige cyberaktører · angrep mot norske virksomheter</p>
       </div>
     </div>
     <div class="top-meta">
@@ -28,6 +28,7 @@
   </div>
   <nav class="tabs" role="tablist">
     <button role="tab" data-tab="items" aria-selected="true">Saker</button>
+    <button role="tab" data-tab="stats" aria-selected="false">Statistikk</button>
     <button role="tab" data-tab="iocs" aria-selected="false">IOC-er</button>
     <button role="tab" data-tab="sources" aria-selected="false">Kilder</button>
     <button role="tab" data-tab="about" aria-selected="false">Metode</button>
@@ -40,6 +41,7 @@
     <div class="kpis" id="kpis"></div>
     <div class="filters">
       <input id="q" type="search" placeholder="Søk i tittel, aktør, CVE, sammendrag …" aria-label="Søk">
+      <select id="f-track" aria-label="Spor"><option value="">Alle spor</option><option value="statlig">Statlige aktører RU/CN</option><option value="norge">Angrep mot norske virksomheter</option></select>
       <select id="f-country" aria-label="Land"><option value="">Alle land</option><option value="russia">Russland</option><option value="china">Kina</option></select>
       <select id="f-priority" aria-label="Prioritet"><option value="">Alle prioriteter</option><option value="kritisk">Kritisk</option><option value="høy">Høy og over</option><option value="middels">Middels og over</option></select>
       <select id="f-source" aria-label="Kilde"><option value="">Alle kilder</option></select>
@@ -49,6 +51,14 @@
     <div class="split">
       <div class="list" id="list" aria-live="polite"></div>
       <aside class="detail" id="detail"><div class="empty">Velg en sak for detaljer, IOC-er og anbefalte tiltak.</div></aside>
+    </div>
+  </section>
+
+  <!-- ======================= STATISTIKK ======================= -->
+  <section id="tab-stats" class="tab" hidden>
+    <div class="panel">
+      <div class="stathead"><h2>Ukestatistikk</h2><select id="s-week" aria-label="Uke"></select></div>
+      <div id="stats"></div>
     </div>
   </section>
 
@@ -95,6 +105,10 @@
         <li><strong>Attribusjonsfilter.</strong> Hver artikkel hentes i sin helhet og sjekkes mot en katalog med over 35 russiske og kinesiske
           aktører og deres aliaser hos ulike leverandører. I tillegg brukes leverandørenes navnekonvensjoner (Typhoon/Blizzard, PANDA/BEAR, Taurus/Ursa, CASTLE/RELIC)
           og attribusjonsfraser (f.eks. «PRC state-sponsored», «GRU»). Saker under terskelverdien forkastes.</li>
+        <li><strong>Norge-sporet.</strong> I tillegg tas alle cyberangrep mot norske virksomheter med, uansett aktør. Kildene er norske
+          medier (via Bing News, Digi.no, Teknisk Ukeblad), NSM, ransomware.live (løsepengegruppers egne lekkasjesider) og omtale av Norge i
+          internasjonale kilder. Hver hendelse klassifiseres etter aktørtype (statlig, kriminell, hacktivist, ukjent), angrepsmetode,
+          inngangsvektor og rammet bransje. Påstander fra aktøren selv markeres som påstand.</li>
         <li><strong>Relevans.</strong> Hver sak scores for telekom-kjerne, nettverksutstyr og edge, sky og identitet, leverandørkjede,
           kritisk infrastruktur, aktiv utnyttelse og nordisk relevans. Aktører med kjent telekomfokus gir ekstra vekt.</li>
         <li><strong>IOC-uttrekk.</strong> Verdier gjøres om fra defanget form, valideres og filtreres mot allowlister. Lenkede IOC-filer

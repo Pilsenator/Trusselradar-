@@ -61,8 +61,17 @@ Returner JSON med nøyaktig disse feltene:
   "relevance_rationale": "1–2 setninger om relevans for en stor nordisk teknologi- og telekomaktør",
   "recommended_actions": ["2–5 konkrete tiltak: patching, jakt, deteksjon, konfigurasjon"],
   "confidence": "høy" | "middels" | "lav",
-  "benign_iocs": ["verdier fra kandidatlisten som ikke er ondsinnede"]
-}}"""
+  "benign_iocs": ["verdier fra kandidatlisten som ikke er ondsinnede"],
+  "incident": {{
+    "victim": "navngitt offer, eller null",
+    "actor_type": "statlig" | "kriminell" | "hacktivist" | "ukjent",
+    "actor_type_rationale": "hva i kilden som tilsier aktørtypen, og om det er en påstand fra aktøren selv",
+    "attack_method": "hvordan angrepet ble utført, kort",
+    "initial_access": "inngangsvektor slik kilden beskriver den, eller «ikke oppgitt»"
+  }}
+}}
+Feltet "incident" fylles bare ut når saken gjelder et konkret angrep; ellers null.
+Gjelder saken et angrep mot en norsk virksomhet uten statlig aktør, sett "state_nexus" til "unclear", ikke "none"."""
 
 
 def _truncate(text: str, limit: int) -> str:
@@ -128,8 +137,40 @@ TYPE_NO = {
 }
 
 
+def norway_rule_summary(item: dict) -> dict[str, Any]:
+    """Norwegian incident: what, who (type + basis), how (method, initial access), sector."""
+    n = item["norway"]
+    victim = (n.get("victim") or {}).get("name")
+    methods = [m.lower() for m in n.get("methods", [])]
+    method_txt = " og ".join(methods[:2]) if methods else "et cyberangrep"
+    sector_txt = f" innen {', '.join(s.lower() for s in n['sectors'][:2])}" if n.get("sectors") else ""
+    target = f"{victim}" if victim else "norsk virksomhet"
+    claimed = " Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert)." if n.get("claimed") else ""
+    vectors = [v for v in n.get("vectors", []) if v != "Ikke oppgitt"]
+    parts = [
+        f"{item['source_name']} melder om {method_txt} mot {target}{sector_txt}.",
+        f"Antatt aktørtype: {n['actor_type_label'].lower()} ({n['actor_type_basis']}).{claimed}",
+        f"Inngangsvektor: {', '.join(vectors).lower()}." if vectors else "Inngangsvektor er ikke oppgitt i kilden.",
+    ]
+    actions = ["Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."]
+    if "Løsepengevirus" in n.get("methods", []):
+        actions.append("Sjekk om virksomheten er leverandør eller kunde, og om delte data kan være lekket.")
+    if "VPN/brannmur/edge-enhet" in vectors or "Utnyttet sårbarhet" in vectors:
+        actions.append("Kontroller patchstatus på tilsvarende edge-utstyr i eget miljø.")
+    if "DDoS/tjenestenekt" in n.get("methods", []):
+        actions.append("Kontroller DDoS-beskyttelse for egne publikumstjenester.")
+    return {
+        "state_nexus": "unclear", "state_nexus_rationale": "", "actors": [p["name"] for p in item["attribution"].get("primary_actors", [])],
+        "executive_summary": " ".join(parts), "key_points": [], "targeted_sectors": n.get("sectors", []),
+        "telecom_tech_relevance": None, "relevance_rationale": "", "recommended_actions": actions,
+        "confidence": "lav", "benign_iocs": [], "generated_by": "regelbasert",
+    }
+
+
 def rule_summary(item: dict) -> dict[str, Any]:
     """Deterministic Norwegian summary built from extracted metadata only."""
+    if item.get("norway") and "statlig" not in item.get("tracks", ["statlig"]):
+        return norway_rule_summary(item)
     attr = item["attribution"]
     rel = item["relevance"]
     primary = attr.get("primary_actors", [])
@@ -171,6 +212,12 @@ def rule_summary(item: dict) -> dict[str, Any]:
         actions.append("Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.")
     actions.append("Les primærkilden for TTP-er og deteksjonslogikk.")
 
+    if item.get("norway"):
+        n = item["norway"]
+        vectors = [v for v in n.get("vectors", []) if v != "Ikke oppgitt"]
+        parts.append("Saken gjelder også norske virksomheter"
+                     + (f" ({', '.join(n['sectors'][:2]).lower()})" if n.get("sectors") else "")
+                     + (f"; oppgitt inngangsvektor: {', '.join(vectors).lower()}" if vectors else "") + ".")
     return {
         "state_nexus": "both" if len(attr["countries"]) > 1 else (attr["countries"][0] if attr["countries"] else "unclear"),
         "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",

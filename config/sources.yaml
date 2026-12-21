@@ -11,6 +11,9 @@
 #   feed        RSS/Atom-adresse (prøves først)
 #   html        valgfri: listeside som skrapes hvis feed mangler/feiler
 #   link_pattern  regex for artikkellenker på listesiden (påkrevd med html)
+#   feed        kan også være en liste med flere adresser (f.eks. flere søk)
+#   lang        språk (en/nb); påvirker Norge-sporet
+#   type        rss (standard) eller ransomware_live (JSON-API med ofre per land)
 #   extract_iocs  false for kilder som sjelden har IOC-er (nyheter)
 #   enabled     true/false
 #   rationale   kort begrunnelse (vises i dashboardet; full begrunnelse i KILDER.md)
@@ -334,3 +337,66 @@ sources:
     rationale: >-
       Fagjournalistikk for tidlig varsling om offentlige attribusjoner, sanksjoner og tiltaler
       før primærrapporten er sporbar. Merkes som sekundærkilde og prioriteres lavere.
+
+  # ------------------------------------------------- Norge-sporet (nivå 3)
+  # Kilder for cyberangrep mot norske virksomheter, uansett aktørtype. Nyhetskilder gir
+  # bredde; den daglige briefen leser primærkildene og vurderer troverdighet.
+  - id: no-nyheter
+    name: Norske nyheter (Bing News-søk)
+    org: Bing News – samler NRK, VG, Dagbladet, E24, lokalaviser m.fl.
+    kind: news
+    tier: 3
+    lang: nb
+    feed:
+      - https://www.bing.com/news/search?q=dataangrep&format=rss&setlang=nb&cc=NO
+      - https://www.bing.com/news/search?q=l%C3%B8sepengevirus&format=rss&setlang=nb&cc=NO
+      - https://www.bing.com/news/search?q=hackerangrep&format=rss&setlang=nb&cc=NO
+      - https://www.bing.com/news/search?q=cyberangrep&format=rss&setlang=nb&cc=NO
+      - https://www.bing.com/news/search?q=datainnbrudd&format=rss&setlang=nb&cc=NO
+      - https://www.bing.com/news/search?q=DDoS-angrep&format=rss&setlang=nb&cc=NO
+      - https://www.bing.com/news/search?q=Norway+cyberattack&format=rss
+    extract_iocs: false
+    enabled: true
+    rationale: >-
+      Bred dekning av angrep mot norske virksomheter i riks- og lokalmedier, også mindre hendelser
+      som aldri når internasjonale CTI-kilder. Søkene peker direkte til mediehusenes artikler.
+
+  - id: digi
+    name: Digi.no
+    org: Teknisk Ukeblad Media
+    kind: news
+    tier: 3
+    lang: nb
+    feed: https://www.digi.no/rss
+    extract_iocs: false
+    enabled: true
+    rationale: >-
+      Norges største IT-fagmedium, med egen sikkerhetsseksjon. Dekker hendelser i norsk næringsliv og
+      offentlig sektor, ofte med tekniske detaljer om angrepsvektor. Noen artikler ligger bak betalingsmur.
+
+  - id: tu
+    name: Teknisk Ukeblad
+    org: Teknisk Ukeblad Media
+    kind: news
+    tier: 3
+    lang: nb
+    feed: https://www.tu.no/?lab_viewport=rss
+    extract_iocs: false
+    enabled: true
+    rationale: >-
+      Dekker angrep mot industri, energi og kritisk infrastruktur i Norge.
+
+  - id: ransomware-live-no
+    name: ransomware.live – norske ofre
+    org: ransomware.live (overvåker lekkasjesidene til løsepengegrupper)
+    kind: news
+    tier: 3
+    lang: nb
+    type: ransomware_live
+    feed: https://api.ransomware.live/v2/countryvictims/NO
+    extract_iocs: false
+    enabled: true
+    rationale: >-
+      Påstander fra løsepengegruppenes egne lekkasjesider om norske ofre. Gir tidlig varsel, ofte før
+      saken er kjent i media. Påstandene er ikke verifisert, og noen grupper overdriver eller gjenbruker
+      gamle data.

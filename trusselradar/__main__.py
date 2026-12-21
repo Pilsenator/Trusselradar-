@@ -128,8 +128,8 @@ def cmd_requeue(cfg, args) -> int:
         p.store.state["seen"].pop(F.canonical_url(it["url"]), None)
         # Without this, a 304 Not Modified from the feed would hide the article from the next run
         src = cfg.source(it["source_id"])
-        if src and src.feed:
-            p.store.state["http_cache"].pop(src.feed, None)
+        for url in (src.feed_urls if src else []):
+            p.store.state["http_cache"].pop(url, None)
     p.store.save_state()
     export_all(cfg, p.store)
     print(f"{len(chosen)} sak(er) hentes og analyseres på nytt ved neste kjøring.")
@@ -144,11 +144,14 @@ def cmd_reset_excluded(cfg, args) -> int:
             and (not args.source or v.get("source") in args.source)]
     for k in keys:
         del seen[k]
-    if args.source:  # a 304 Not Modified from the feed would otherwise hide the articles
+    # A 304 Not Modified from the feed would otherwise hide the articles
+    if not args.source:
+        p.store.state["http_cache"] = {}
+    else:
         for sid in args.source:
             src = cfg.source(sid)
-            if src and src.feed:
-                p.store.state.get("http_cache", {}).pop(src.feed, None)
+            for url in (src.feed_urls if src else []):
+                p.store.state.get("http_cache", {}).pop(url, None)
     p.store.save_state()
     print(f"{len(keys)} forkastede artikler vurderes på nytt ved neste kjøring.")
     return 0

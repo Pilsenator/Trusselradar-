@@ -20,11 +20,23 @@ class Source:
     kind: str
     tier: int
     rationale: str = ""
-    feed: str | None = None
+    feed: str | list | None = None
     html: str | None = None
+    lang: str = "en"
+    type: str = "rss"
     link_pattern: str | None = None
     extract_iocs: bool = True
     enabled: bool = True
+
+    @property
+    def feed_urls(self) -> list[str]:
+        if not self.feed:
+            return []
+        return list(self.feed) if isinstance(self.feed, (list, tuple)) else [self.feed]
+
+    @property
+    def track(self) -> str:
+        return "norge" if self.lang == "nb" else "statlig"
 
     def to_public(self) -> dict[str, Any]:
         return {
@@ -33,7 +45,8 @@ class Source:
             "org": self.org,
             "kind": self.kind,
             "tier": self.tier,
-            "feed": self.feed,
+            "feed": self.feed_urls[0] if self.feed_urls else None,
+            "lang": self.lang,
             "html": self.html,
             "enabled": self.enabled,
             "rationale": " ".join(self.rationale.split()),
@@ -46,6 +59,7 @@ class Config:
     sources: list[Source]
     actors: dict[str, Any]
     keywords: dict[str, Any]
+    norway: dict[str, Any] = field(default_factory=dict)
     root: Path = ROOT
 
     @property
@@ -93,6 +107,7 @@ def load_config(config_dir: Path | None = None, root: Path | None = None) -> Con
         settings=settings,
         sources=sources,
         actors=_load_yaml(cdir / "actors.yaml"),
+        norway=_load_yaml(cdir / "norway.yaml") if (cdir / "norway.yaml").exists() else {},
         keywords=_load_yaml(cdir / "keywords.yaml"),
         root=Path(root) if root else ROOT,
     )

@@ -60,6 +60,7 @@
     document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === name)));
     document.querySelectorAll(".tab").forEach((s) => (s.hidden = s.id !== "tab-" + name));
     if (name === "iocs") loadIocs();
+    if (name === "stats") loadStats();
   }
   document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => {
     history.replaceState(null, "", b.dataset.tab === "items" ? location.pathname : "#tab=" + b.dataset.tab);
@@ -75,15 +76,18 @@
   function filtered() {
     const q = $("#q").value.trim().toLowerCase();
     const country = $("#f-country").value, prio = $("#f-priority").value, src = $("#f-source").value;
-    const actor = $("#f-actor").value, days = +$("#f-days").value;
+    const actor = $("#f-actor").value, days = +$("#f-days").value, track = $("#f-track").value;
     return state.items.filter((it) => {
+      if (track && !(it.tracks || ["statlig"]).includes(track)) return false;
       if (days && daysAgo(when(it)) > days) return false;
       if (country && !it.countries.includes(country)) return false;
       if (prio && PRIO_RANK[it.priority] > PRIO_RANK[prio]) return false;
       if (src && it.source_id !== src) return false;
       if (actor && !it.actors.includes(actor)) return false;
       if (q) {
-        const hay = [it.title, it.source_name, it.executive_summary, ...it.actors, ...it.cves].join(" ").toLowerCase();
+        const n = it.norway || {};
+        const hay = [it.title, it.source_name, it.executive_summary, ...it.actors, ...it.cves, n.victim || "",
+          ...(n.groups || []), ...(n.methods || []), ...(n.sectors || [])].join(" ").toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -98,10 +102,12 @@
     const ok = state.sources.filter((s) => s.enabled && s.status && s.status.ok).length;
     const en = state.sources.filter((s) => s.enabled).length;
     const ru = in30.filter((i) => i.countries.includes("russia")).length, cn = in30.filter((i) => i.countries.includes("china")).length;
+    const no7 = in7.filter((i) => (i.tracks || []).includes("norge")).length, no30 = in30.filter((i) => (i.tracks || []).includes("norge")).length;
     const kpi = (v, l, s) => h("div", { class: "kpi" }, h("div", { class: "v" }, v), h("div", { class: "l" }, l), s ? h("div", { class: "s" }, s) : null);
     $("#kpis").replaceChildren(
       kpi(in7.length, "Saker siste 7 dager", `${in30.length} siste 30 dager`),
       kpi(hi30.length, "Kritisk/høy siste 30 dager", `RU ${ru} · CN ${cn}`),
+      kpi(no7, "Angrep mot norske virksomheter, 7 dager", `${no30} siste 30 dager`),
       kpi(ioc30.toLocaleString("nb-NO"), "Nettverks- og filindikatorer, 30 dager", "IP, domene, URL, hash"),
       kpi(`${ok}/${en}`, "Kilder som svarte ved siste kjøring", ok < en ? "Se fanen Kilder" : "Alle kilder OK"),
     );
@@ -120,11 +126,17 @@
       onclick: () => select(it.id), onkeydown: (e) => { if (e.key === "Enter") select(it.id); },
     },
       h("div", { class: "meta" }, pill(it.priority), ...it.countries.map(cc),
+        (it.tracks || []).includes("norge") ? h("span", { class: "cc no", title: "Angrep mot norsk virksomhet" }, "NO") : null,
+        it.weak_attribution ? h("span", { class: "tier", title: "Bare attribusjonsfrase, ingen navngitt aktør" }, "svak tilknytning") : null,
         it.quality_warnings ? h("span", { class: "warn", title: "Kvalitetsavvik – se detaljer" }, "⚠ kontroller") : null,
         h("span", {}, fmtDate(when(it))), "·",
         h("span", {}, it.source_name), h("span", { class: "tier" }, TIER_NAME[it.source_tier] || "")),
       h("h3", {}, it.title),
       it.actors.length ? h("div", {}, ...it.actors.map((a) => h("span", { class: "chip" }, a))) : null,
+      it.norway ? h("div", {},
+        h("span", { class: "chip at-" + it.norway.actor_type }, it.norway.actor_type_label + (it.norway.claimed ? " (påstand)" : "")),
+        ...(it.norway.groups || []).filter((g) => !it.actors.includes(g)).map((g) => h("span", { class: "chip" }, g)),
+        ...(it.norway.methods || []).slice(0, 2).map((m) => h("span", { class: "chip m" }, m))) : null,
       h("p", { class: "sum" }, it.executive_summary),
       h("div", { class: "foot-row" },
         h("span", { title: "Relevans for teknologi og telekom" }, "Relevans ", h("span", { class: "bar" }, h("i", { style: `width:${it.relevance_score}%` })), " ", it.relevance_score),
@@ -165,6 +177,26 @@
       : "Regelbasert sammendrag (ingen LLM-nøkkel konfigurert). Les primærkilden for detaljer."));
 
     if (s.key_points && s.key_points.length) { out.push(h("h4", {}, "Nøkkelpunkter")); out.push(h("ul", {}, s.key_points.map((p) => h("li", {}, p)))); }
+
+    if (it.norway) {
+      const n = it.norway, inc = s.incident || {};
+      const v = n.victim || {};
+      out.push(h("h4", {}, "Norsk hendelse"));
+      const row = (k, val) => val ? h("tr", {}, h("th", {}, k), h("td", {}, val)) : null;
+      out.push(h("table", { class: "kv" }, h("tbody", {},
+        row("Offer", inc.victim || v.name ? `${inc.victim || v.name}${v.website ? " (" + v.website + ")" : ""}` : "Ikke navngitt i kilden"),
+        row("Bransje", (n.sectors || []).join(", ") || v.activity || "Ikke fastslått"),
+        row("Hvem står bak", `${n.actor_type_label}${n.claimed ? " – aktøren har selv tatt på seg angrepet (påstand)" : ""}`),
+        row("Grunnlag", inc.actor_type_rationale || n.actor_type_basis),
+        row("Grupper", (n.groups || []).join(", ")),
+        row("Angrepsmetode", inc.attack_method || (n.methods || []).join(", ") || "Ikke oppgitt"),
+        row("Inngangsvektor", inc.initial_access || (n.vectors || []).join(", ")),
+        row("Datamengde (påstått)", v.data_size),
+      )));
+      out.push(h("div", { class: "note" }, s.generated_by && s.generated_by.startsWith("llm")
+        ? "Vurdert av språkmodell ut fra primærkilden."
+        : "Klassifisert automatisk ut fra stikkord i kilden. Den daglige briefen gir en manuell vurdering."));
+    }
 
     out.push(h("h4", {}, "Relevans for teknologi og telekom"));
     out.push(h("div", {}, h("span", { class: "bar" }, h("i", { style: `width:${rel.score}%` })), ` ${rel.score}/100`,
@@ -286,6 +318,64 @@
   ["#iq", "#i-type", "#i-conf", "#i-country"].forEach((s) => $(s).addEventListener("input", renderIocs));
   $("#i-copy").addEventListener("click", (e) => copy([...new Set(iocFiltered().map((r) => r.value))].join("\n"), e.target));
 
+
+  // ------------------------------------------------------------------ statistics tab
+  async function loadStats() {
+    if (!state.stats) {
+      try { state.stats = await getJSON("stats.json"); } catch { state.stats = { weeks: [] }; }
+      const sel = $("#s-week");
+      const today = new Date().toISOString().slice(0, 10);
+      sel.replaceChildren(...state.stats.weeks.map((w, i) => h("option", { value: String(i) },
+        `Uke ${w.week.split("-W")[1]} (${fmtDate(w.start)}–${fmtDate(w.end)})${w.start <= today && today <= w.end ? " – inneværende" : ""}`)));
+      const lastComplete = state.stats.weeks.findIndex((w) => w.end < today); // default: last complete week
+      sel.value = String(lastComplete >= 0 ? lastComplete : 0);
+      sel.addEventListener("input", renderStats);
+    }
+    renderStats();
+  }
+  function bars(title, obj, total) {
+    const entries = Array.isArray(obj) ? obj : Object.entries(obj || {});
+    if (!entries.length) return h("div", { class: "statbox" }, h("h4", {}, title), h("div", { class: "note" }, "Ingen data"));
+    const max = Math.max(...entries.map(([, v]) => v));
+    return h("div", { class: "statbox" }, h("h4", {}, title), ...entries.map(([k, v]) => h("div", { class: "brow" },
+      h("span", { class: "bl", title: k }, k), h("span", { class: "bb" }, h("i", { style: `width:${Math.round((v / max) * 100)}%` })),
+      h("span", { class: "bv" }, total ? `${v} (${Math.round((v / total) * 100)} %)` : String(v)))));
+  }
+  function renderStats() {
+    const weeks = state.stats.weeks || [];
+    const box = $("#stats");
+    if (!weeks.length) { box.replaceChildren(h("div", { class: "empty" }, "Ingen statistikk ennå.")); return; }
+    const w = weeks[+$("#s-week").value || 0];
+    const tr = w.tracks || {}, pr = w.priority || {};
+    const nNo = tr.norge || 0;
+    const kpi = (v, l, sub) => h("div", { class: "kpi" }, h("div", { class: "v" }, v), h("div", { class: "l" }, l), sub ? h("div", { class: "s" }, sub) : null);
+    const label = { russia: "Russland", china: "Kina", statlig: "Statlige RU/CN", norge: "Norske virksomheter" };
+    const relabel = (o) => Object.fromEntries(Object.entries(o || {}).map(([k, v]) => [label[k] || k, v]));
+    box.replaceChildren(
+      h("div", { class: "kpis" },
+        kpi(w.total, "Saker totalt", `${tr.statlig || 0} statlige RU/CN · ${nNo} mot norske virksomheter`),
+        kpi((pr.kritisk || 0) + (pr["høy"] || 0), "Kritisk eller høy", `${pr.kritisk || 0} kritisk`),
+        kpi(nNo, "Angrep mot norske virksomheter", `${w.no_claimed} med påstand fra aktøren selv`),
+        kpi((w.iocs_network + w.iocs_hashes).toLocaleString("nb-NO"), "IOC-er", `${w.iocs_network} nettverk · ${w.iocs_hashes} hasher`)),
+      h("h3", { class: "sh" }, "Statlige aktører (Russland og Kina)"),
+      h("div", { class: "statgrid" },
+        bars("Land", relabel(w.countries)), bars("Mest omtalte aktører", w.actors), bars("Prioritet", w.priority),
+        bars("Mest nevnte CVE-er", w.cves)),
+      h("h3", { class: "sh" }, "Cyberangrep mot norske virksomheter"),
+      h("div", { class: "statgrid" },
+        bars("Hvem står bak (aktørtype)", w.no_actor_types, nNo), bars("Angrepsmetode", w.no_methods, nNo),
+        bars("Inngangsvektor", w.no_vectors, nNo), bars("Rammet bransje", w.no_sectors, nNo),
+        bars("Navngitte grupper", w.no_groups)),
+      h("h3", { class: "sh" }, "Utvikling, siste 12 uker"),
+      h("div", { class: "table-wrap" }, h("table", {}, h("thead", {}, h("tr", {}, ...["Uke", "Totalt", "Statlige RU/CN", "Russland", "Kina", "Norge", "Kritisk/høy", "IOC-er"].map((x) => h("th", {}, x)))),
+        h("tbody", {}, ...weeks.slice(0, 12).map((x) => h("tr", {},
+          h("td", {}, `${x.week.split("-W")[1]} (${fmtDate(x.start)})`), h("td", {}, x.total), h("td", {}, (x.tracks || {}).statlig || 0),
+          h("td", {}, (x.countries || {}).russia || 0), h("td", {}, (x.countries || {}).china || 0), h("td", {}, (x.tracks || {}).norge || 0),
+          h("td", {}, ((x.priority || {}).kritisk || 0) + ((x.priority || {})["høy"] || 0)), h("td", {}, x.iocs_network + x.iocs_hashes)))))),
+      h("p", { class: "note" }, "Ukene følger ISO-standard (mandag–søndag) og bygger på publiseringsdato. Klassifiseringen av norske hendelser er automatisk; se den ukentlige rapporten for vurdering."),
+    );
+  }
+
   // ------------------------------------------------------------------ sources tab
   function renderSources() {
     const byTier = [...state.sources].sort((a, b) => a.tier - b.tier || a.name.localeCompare(b.name));
@@ -316,7 +406,7 @@
     $("#f-source").append(...state.sources.filter((s) => srcIds.includes(s.id)).map((s) => h("option", { value: s.id }, s.name)));
     const actors = [...new Set(state.items.flatMap((i) => i.actors))].sort();
     $("#f-actor").append(...actors.map((a) => h("option", { value: a }, a)));
-    ["#q", "#f-country", "#f-priority", "#f-source", "#f-actor", "#f-days"].forEach((s) => $(s).addEventListener("input", renderList));
+    ["#q", "#f-track", "#f-country", "#f-priority", "#f-source", "#f-actor", "#f-days"].forEach((s) => $(s).addEventListener("input", renderList));
     renderKpis(); renderList(); renderSources();
     route();
     window.addEventListener("hashchange", route);

@@ -1,0 +1,577 @@
+{
+ "generated_at": "2026-12-21T07:36:56Z",
+ "weeks": [
+  {
+   "week": "2026-W51",
+   "start": "2026-12-14",
+   "end": "2026-12-20",
+   "total": 2,
+   "iocs_network": 0,
+   "iocs_hashes": 0,
+   "no_claimed": 0,
+   "item_ids": [
+    "cd999295a3b5",
+    "14febf13ae1e"
+   ],
+   "tracks": {
+    "statlig": 2
+   },
+   "priority": {
+    "lav": 2
+   },
+   "countries": {
+    "russia": 2
+   },
+   "no_actor_types": {},
+   "no_methods": {},
+   "no_vectors": {},
+   "no_sectors": {},
+   "actors": [
+    [
+     "APT28",
+     1
+    ]
+   ],
+   "sources": [
+    [
+     "The Record",
+     1
+    ],
+    [
+     "Recorded Future Insikt Group",
+     1
+    ]
+   ],
+   "cves": [],
+   "no_groups": []
+  },
+  {
+   "week": "2026-W50",
+   "start": "2026-12-07",
+   "end": "2026-12-13",
+   "total": 9,
+   "iocs_network": 58,
+   "iocs_hashes": 67,
+   "no_claimed": 0,
+   "item_ids": [
+    "374d4439d3e6",
+    "b0150ee01dbc",
+    "d967a6322b9c",
+    "70cdbce553f2",
+    "ddd1c90d5303",
+    "39c517c1fc19",
+    "15343638158a",
+    "83ee99f12297",
+    "bd3eefd83606"
+   ],
+   "tracks": {
+    "statlig": 9
+   },
+   "priority": {
+    "høy": 4,
+    "middels": 3,
+    "kritisk": 1,
+    "lav": 1
+   },
+   "countries": {
+    "china": 7,
+    "russia": 4
+   },
+   "no_actor_types": {},
+   "no_methods": {},
+   "no_vectors": {},
+   "no_sectors": {},
+   "actors": [
+    [
+     "VAPOR PANDA",
+     2
+    ],
+    [
+     "Turla",
+     1
+    ],
+    [
+     "APT10",
+     1
+    ],
+    [
+     "StormBamboo / Evasive Panda",
+     1
+    ],
+    [
+     "PLUME CASTLE",
+     1
+    ],
+    [
+     "APT28",
+     1
+    ]
+   ],
+   "sources": [
+    [
+     "CrowdStrike Blog",
+     2
+    ],
+    [
+     "Recorded Future Insikt Group",
+     2
+    ],
+    [
+     "Microsoft Threat Intelligence",
+     1
+    ],
+    [
+     "Symantec / Carbon Black Threat Hunter Team",
+     1
+    ],
+    [
+     "Volexity",
+     1
+    ],
+    [
+     "Google Threat Intelligence Group (Mandiant)",
+     1
+    ],
+    [
+     "Check Point Research",
+     1
+    ]
+   ],
+   "cves": [
+    [
+     "CVE-2026-56164",
+     1
+    ],
+    [
+     "CVE-2020-1472",
+     1
+    ],
+    [
+     "CVE-2021-21972",
+     1
+    ],
+    [
+     "CVE-2021-26855",
+     1
+    ],
+    [
+     "CVE-2021-34473",
+     1
+    ],
+    [
+     "CVE-2021-35394",
+     1
+    ],
+    [
+     "CVE-2021-42235",
+     1
+    ],
+    [
+     "CVE-2023-25914",
+     1
+    ],
+    [
+     "CVE-2023-25915",
+     1
+    ],
+    [
+     "CVE-2023-34048",
+     1
+    ]
+   ],
+   "no_groups": []
+  },
+  {
+   "week": "2026-W49",
+   "start": "2026-11-30",
+   "end": "2026-12-06",
+   "total": 1,
+   "iocs_network": 0,
+   "iocs_hashes": 0,
+   "no_claimed": 0,
+   "item_ids": [
+    "6818089c22e1"
+   ],
+   "tracks": {
+    "statlig": 1
+   },
+   "priority": {
+    "kritisk": 1
+   },
+   "countries": {
+    "china": 1
+   },
+   "no_actor_types": {},
+   "no_methods": {},
+   "no_vectors": {},
+   "no_sectors": {},
+   "actors": [],
+   "sources": [
+    [
+     "CERT-EU – Threat Intelligence",
+     1
+    ]
+   ],
+   "cves": [
+    [
+     "CVE-2026-123890",
+     1
+    ],
+    [
+     "CVE-2026-132165",
+     1
+    ],
+    [
+     "CVE-2026-90436",
+     1
+    ]
+   ],
+   "no_groups": []
+  },
+  {
+   "week": "2026-W48",
+   "start": "2026-11-23",
+   "end": "2026-11-29",
+   "total": 1,
+   "iocs_network": 1,
+   "iocs_hashes": 0,
+   "no_claimed": 0,
+   "item_ids": [
+    "fc1fe5cb80de"
+   ],
+   "tracks": {
+    "statlig": 1
+   },
+   "priority": {
+    "høy": 1
+   },
+   "countries": {
+    "china": 1
+   },
+   "no_actor_types": {},
+   "no_methods": {},
+   "no_vectors": {},
+   "no_sectors": {},
+   "actors": [],
+   "sources": [
+    [
+     "Microsoft Threat Intelligence",
+     1
+    ]
+   ],
+   "cves": [],
+   "no_groups": []
+  },
+  {
+   "week": "2026-W47",
+   "start": "2026-11-16",
+   "end": "2026-11-22",
+   "total": 5,
+   "iocs_network": 73,
+   "iocs_hashes": 11,
+   "no_claimed": 0,
+   "item_ids": [
+    "fd0ccfc83548",
+    "f2cd3341b495",
+    "db23bb79b942",
+    "e8de38078dda",
+    "b5e1ece521f3"
+   ],
+   "tracks": {
+    "statlig": 5
+   },
+   "priority": {
+    "høy": 3,
+    "kritisk": 1,
+    "middels": 1
+   },
+   "countries": {
+    "china": 4,
+    "russia": 1
+   },
+   "no_actor_types": {},
+   "no_methods": {},
+   "no_vectors": {},
+   "no_sectors": {},
+   "actors": [
+    [
+     "ARMORY CASTLE",
+     1
+    ],
+    [
+     "Star Blizzard",
+     1
+    ],
+    [
+     "Mustang Panda",
+     1
+    ],
+    [
+     "Salt Typhoon",
+     1
+    ]
+   ],
+   "sources": [
+    [
+     "Google Threat Intelligence Group (Mandiant)",
+     3
+    ],
+    [
+     "Sekoia TDR",
+     1
+    ],
+    [
+     "Kaspersky Securelist (GReAT)",
+     1
+    ]
+   ],
+   "cves": [
+    [
+     "CVE-2025-22457",
+     1
+    ],
+    [
+     "CVE-2026-102764",
+     1
+    ],
+    [
+     "CVE-2026-123890",
+     1
+    ],
+    [
+     "CVE-2026-59309",
+     1
+    ],
+    [
+     "CVE-2026-109618",
+     1
+    ],
+    [
+     "CVE-2026-109619",
+     1
+    ],
+    [
+     "CVE-2026-40217",
+     1
+    ],
+    [
+     "CVE-2026-81578",
+     1
+    ],
+    [
+     "CVE-2026-82078",
+     1
+    ]
+   ],
+   "no_groups": []
+  },
+  {
+   "week": "2026-W46",
+   "start": "2026-11-09",
+   "end": "2026-11-15",
+   "total": 2,
+   "iocs_network": 69,
+   "iocs_hashes": 0,
+   "no_claimed": 0,
+   "item_ids": [
+    "3c3eab5ceb3d",
+    "a731319ae302"
+   ],
+   "tracks": {
+    "statlig": 2
+   },
+   "priority": {
+    "middels": 1,
+    "kritisk": 1
+   },
+   "countries": {
+    "china": 1,
+    "russia": 1
+   },
+   "no_actor_types": {},
+   "no_methods": {},
+   "no_vectors": {},
+   "no_sectors": {},
+   "actors": [
+    [
+     "VAPOR PANDA",
+     1
+    ],
+    [
+     "Turla",
+     1
+    ]
+   ],
+   "sources": [
+    [
+     "Cisco Talos",
+     1
+    ],
+    [
+     "ESET Research (WeLiveSecurity)",
+     1
+    ]
+   ],
+   "cves": [
+    [
+     "CVE-2025-8088",
+     1
+    ]
+   ],
+   "no_groups": []
+  },
+  {
+   "week": "2026-W45",
+   "start": "2026-11-02",
+   "end": "2026-11-08",
+   "total": 4,
+   "iocs_network": 52,
+   "iocs_hashes": 18,
+   "no_claimed": 0,
+   "item_ids": [
+    "db830ff79d37",
+    "0a281e08dc87",
+    "a9c6a0863b5f",
+    "9327bd5edc12"
+   ],
+   "tracks": {
+    "statlig": 4
+   },
+   "priority": {
+    "høy": 3,
+    "kritisk": 1
+   },
+   "countries": {
+    "russia": 3,
+    "china": 2
+   },
+   "no_actor_types": {},
+   "no_methods": {},
+   "no_vectors": {},
+   "no_sectors": {},
+   "actors": [
+    [
+     "Flax Typhoon",
+     1
+    ],
+    [
+     "Star Blizzard",
+     1
+    ],
+    [
+     "APT29",
+     1
+    ],
+    [
+     "Mustang Panda",
+     1
+    ]
+   ],
+   "sources": [
+    [
+     "ESET Research (WeLiveSecurity)",
+     2
+    ],
+    [
+     "CERT-EU – Threat Intelligence",
+     1
+    ],
+    [
+     "Sekoia TDR",
+     1
+    ]
+   ],
+   "cves": [
+    [
+     "CVE-2026-0257",
+     1
+    ],
+    [
+     "CVE-2026-104286",
+     1
+    ],
+    [
+     "CVE-2026-111497",
+     1
+    ],
+    [
+     "CVE-2026-21589",
+     1
+    ],
+    [
+     "CVE-2026-46300",
+     1
+    ],
+    [
+     "CVE-2026-76519",
+     1
+    ],
+    [
+     "CVE-2026-97229",
+     1
+    ],
+    [
+     "CVE-2024-27808",
+     1
+    ],
+    [
+     "CVE-2024-27833",
+     1
+    ],
+    [
+     "CVE-2024-27834",
+     1
+    ]
+   ],
+   "no_groups": []
+  },
+  {
+   "week": "2026-W44",
+   "start": "2026-10-26",
+   "end": "2026-11-01",
+   "total": 1,
+   "iocs_network": 14,
+   "iocs_hashes": 0,
+   "no_claimed": 0,
+   "item_ids": [
+    "4400201e3866"
+   ],
+   "tracks": {
+    "statlig": 1
+   },
+   "priority": {
+    "høy": 1
+   },
+   "countries": {
+    "russia": 1
+   },
+   "no_actor_types": {},
+   "no_methods": {},
+   "no_vectors": {},
+   "no_sectors": {},
+   "actors": [
+    [
+     "Gamaredon",
+     1
+    ]
+   ],
+   "sources": [
+    [
+     "ESET Research (WeLiveSecurity)",
+     1
+    ]
+   ],
+   "cves": [
+    [
+     "CVE-2020-7845",
+     1
+    ],
+    [
+     "CVE-2025-8088",
+     1
+    ]
+   ],
+   "no_groups": []
+  }
+ ]
+}

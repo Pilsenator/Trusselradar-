@@ -60,7 +60,7 @@ main { max-width: 1440px; margin: 0 auto; padding: 20px 24px 40px; }
 .foot { max-width: 1440px; margin: 0 auto; padding: 0 24px 32px; color: var(--muted); font-size: 12px; }
 
 /* ---------- KPIs */
-.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 16px; }
 .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
 .kpi .v { font-size: 24px; font-weight: 650; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
 .kpi .l { color: var(--muted); font-size: 12.5px; }
@@ -99,6 +99,25 @@ main { max-width: 1440px; margin: 0 auto; padding: 20px 24px 40px; }
 .cc { font-size: 11px; font-weight: 650; padding: 1px 6px; border-radius: 4px; }
 .cc.russia { color: var(--ru); background: var(--ru-bg); }
 .cc.china { color: var(--cn); background: var(--cn-bg); }
+.cc.no { color: var(--kritisk); background: var(--kritisk-bg); }
+.chip.m { border-style: dashed; }
+.chip.at-statlig { color: var(--ru); border-color: var(--ru); }
+.chip.at-kriminell { color: var(--hoy); border-color: var(--hoy); }
+.chip.at-hacktivist { color: var(--middels); border-color: var(--middels); }
+table.kv { width: 100%; font-size: 13px; }
+table.kv th { position: static; background: none; width: 34%; padding: 4px 8px 4px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.kv td { padding: 4px 0; }
+.stathead { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+.stathead select { font: 13.5px var(--sans); color: var(--ink); background: var(--panel); border: 1px solid var(--line-2); border-radius: 6px; padding: 7px 10px; }
+.sh { font-size: 15px; margin: 22px 0 10px; }
+.statgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+.statbox { border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+.statbox h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 8px; }
+.brow { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto; gap: 8px; align-items: center; font-size: 13px; margin: 4px 0; }
+.bl { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bb { height: 8px; background: var(--lav-bg); border-radius: 4px; position: relative; overflow: hidden; }
+.bb > i { position: absolute; inset: 0 auto 0 0; background: var(--accent-2); border-radius: 4px; }
+.bv { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12px; white-space: nowrap; }
 .chip { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--ink-2); margin: 2px 4px 2px 0; }
 .warn { font-size: 11px; font-weight: 650; color: var(--kritisk); }
 .warnbox { border: 1px solid var(--kritisk); background: var(--kritisk-bg); border-radius: 6px; padding: 10px 12px; margin: 12px 0; font-size: 13px; }

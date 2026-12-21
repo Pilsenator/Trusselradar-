@@ -8,7 +8,8 @@ from datetime import datetime, timedelta, timezone
 
 from . import boilerplate
 from . import fetch as F
-from .classify import attribute, build_matcher, countries_for, priority, relevance, select_primary_actors
+from .classify import attribute, build_matcher, countries_for, priority, qualifies, relevance, select_primary_actors
+from .norway import build_norway_matcher, classify_incident, in_scope, sector_from_activity
 from .config import Config, Source
 from .extract import extract_iocs, find_ioc_links, html_to_article, merge_iocs, registered_domain
 from .store import Store, now_iso, parse_iso
@@ -26,7 +27,8 @@ class Pipeline:
         self.store = store or Store(cfg.data_dir)
         self.http = http or F.Http(cfg)
         self.matcher = build_matcher(cfg.actors)
-        self.threshold = float(cfg.setting("state_score_threshold", default=5))
+        self.threshold = float(cfg.setting("state_score_threshold", default=3))
+        self.nm = build_norway_matcher(cfg.norway, self._known_ransomware_groups())
         self.max_age = int(cfg.setting("max_age_days", default=45))
         self.allow_sub = {d.lower() for d in cfg.setting("domain_allowlist", default=[]) or []}
         self.allow_exact = {d.lower() for d in cfg.setting("exact_allowlist", default=[]) or []}
@@ -69,7 +71,24 @@ class Pipeline:
         return [(e, s) for e, s, _ in cands]
 
     # ------------------------------------------------------------------ processing
+    def _known_ransomware_groups(self) -> list[str]:
+        groups = set()
+        for it in self.store.iter_items():
+            g = (it.get("norway") or {}).get("victim", {}).get("group")
+            if g:
+                groups.add(g)
+        return sorted(groups)
+
     def fetch_article(self, entry: F.Entry) -> dict:
+        if entry.data is not None:  # structured record (ransomware.live): nothing to fetch
+            d = entry.data
+            text = "\n".join(x for x in [
+                entry.title,
+                f"Gruppe: {d.get('group_name', '')}. Offer: {d.get('post_title', '')}. Nettsted: {d.get('website', '')}.",
+                f"Bransje: {d.get('activity', '')}." if d.get("activity") else "",
+                d.get("description") or "",
+            ] if x)
+            return {"text": text, "title": entry.title, "links": [], "published": None, "final_url": entry.url}
         resp = self.http.get(entry.url)
         resp.raise_for_status()
         ctype = resp.headers.get("Content-Type", "").lower()
@@ -88,6 +107,8 @@ class Pipeline:
         silently computed from the title alone.
         """
         min_chars = int(self.cfg.setting("min_article_chars", default=600))
+        if src.kind == "news":  # news articles are short, and many Norwegian ones are paywalled after the lead
+            min_chars = min(min_chars, 250)
         raw = fetched["text"]
         text, removed = boilerplate.strip(self.store.boilerplate, src.id, iid, raw)
         method = "html"
@@ -108,7 +129,11 @@ class Pipeline:
         fetched = fetched or self.fetch_article(entry)
         iid = F.item_id(entry.url)
         boilerplate.register(self.store.boilerplate, src.id, iid, fetched["text"])
-        text, extraction = self._article_text(src, iid, fetched)
+        if entry.data is not None:  # structured API record: there is no article body to extract
+            text, extraction = fetched["text"], {"status": "ok", "method": "api", "chars": len(fetched["text"]),
+                                                 "template_lines_removed": 0}
+        else:
+            text, extraction = self._article_text(src, iid, fetched)
         art_title, art_links, art_pub = fetched["title"], fetched["links"], fetched["published"]
         final_url = fetched["final_url"]
         # Listing pages often give generic anchor text ("Read more"); prefer the page title then
@@ -121,12 +146,23 @@ class Pipeline:
             return None
 
         self.extraction_log.append((src.id, extraction["status"]))
-        attr = attribute(self.matcher, title, text)
-        if not force and attr.score < self.threshold:
+        lead = entry.summary or ""
+        attr = attribute(self.matcher, title, f"{text}\n{lead}")
+        state_ok = qualifies(attr, self.threshold)
+        if entry.data is not None:
+            scope = {"basis": "ransomware.live: norsk offer på lekkasjeside", "attack_terms": ["ransomware"], "norway_terms": ["NO"]}
+        else:
+            scope = in_scope(self.nm, title, lead, text, src.lang)
+        tracks = (["statlig"] if state_ok else []) + (["norge"] if scope else [])
+        if force and not tracks:
+            tracks = ["statlig"]
+        if not tracks:
             extra = {"thin": True} if extraction["status"] == "thin" else {}
             self.store.mark_seen(canon, "excluded", title=title[:200], score=round(attr.score, 1), source=src.id, **extra)
             log.info("  utenfor scope (%.1f): %s", attr.score, title)
             return None
+        if "statlig" not in tracks:
+            attr.countries = []  # Norway-only item: no state attribution beyond what the text names
 
         thin = extraction["status"] == "thin"
         # With no usable body, the feed excerpt is the only other text about the article
@@ -136,8 +172,8 @@ class Pipeline:
         iocs, attachments = [], []
         if src.extract_iocs:
             allow_sub = self.allow_sub | {registered_domain(entry.url), registered_domain(final_url)}
-            if src.feed:
-                allow_sub.add(registered_domain(src.feed))
+            for furl in src.feed_urls:
+                allow_sub.add(registered_domain(furl))
             iocs = extract_iocs(text, allow_sub=allow_sub, allow_exact=self.allow_exact)
             if self.cfg.setting("follow_ioc_links", default=True):
                 from .extract import Article
@@ -172,7 +208,12 @@ class Pipeline:
             "iocs": ioc_dicts,
             "attachments": attachments,
             "extraction": extraction,
+            "tracks": tracks,
         }
+        if scope:
+            incident = self._incident(entry, title, f"{text}\n{lead}", attr)
+            incident["scope"] = scope
+            item["norway"] = incident
         item["ioc_counts"] = dict(Counter(i["type"] for i in ioc_dicts))
 
         # Summary
@@ -188,6 +229,7 @@ class Pipeline:
         item["summary"] = summary
 
         if (not force and summary.get("generated_by", "").startswith("llm")
+                and tracks == ["statlig"]
                 and summary.get("state_nexus") == "none"
                 and self.cfg.setting("llm", "allow_llm_exclusion", default=True)):
             self.store.mark_seen(canon, "excluded_by_llm", title=title[:200], source=src.id,
@@ -209,6 +251,15 @@ class Pipeline:
         )
         if thin:
             level, score = thin_priority_floor(self.cfg.settings, level, score, src.tier)
+        if "statlig" in tracks and not attr.primary:
+            item["weak_attribution"] = True  # only a phrase, no named actor: capped and flagged
+            level, score = cap_priority(self.cfg.settings, level, score, "middels")
+        if "statlig" not in tracks:
+            level, score = norway_priority(self.cfg.settings, item["norway"], rel["score"])
+        elif "norge" in tracks:
+            n_level, n_score = norway_priority(self.cfg.settings, item["norway"], rel["score"])
+            if n_score > score:
+                level, score = n_level, n_score
         item["priority"], item["priority_score"] = level, score
 
         finalize_quality(item, self.matcher)
@@ -225,6 +276,22 @@ class Pipeline:
         self.new_items.append(item)
         log.info("  ✔ [%s %d] %s – %d IOC-er", level, score, title, len(item["iocs"]))
         return item
+
+    def _incident(self, entry: F.Entry, title: str, text: str, attr) -> dict:
+        if entry.data is None:
+            return classify_incident(self.nm, title, text, attr)
+        d = entry.data
+        inc = classify_incident(self.nm, title, text, attr)
+        inc.update({
+            "actor_type": "kriminell", "actor_type_label": "Kriminell",
+            "actor_type_basis": f"løsepengegruppe på egen lekkasjeside: {d.get('group_name')}",
+            "claimed": True, "groups": [d.get("group_name")],
+            "methods": sorted(set(inc["methods"]) | {"Løsepengevirus", "Datatyveri/lekkasje"}),
+            "sectors": sorted(set(inc["sectors"]) | set(sector_from_activity(self.cfg.norway, d.get("activity")))),
+            "victim": {"name": d.get("post_title"), "website": d.get("website"), "group": d.get("group_name"),
+                       "activity": d.get("activity"), "data_size": d.get("data_size")},
+        })
+        return inc
 
     def _template_leakage(self, source_id: str, url: str, iocs: list[dict]) -> set[tuple[str, str]]:
         """(value, context) pairs that also occur in another stored item from the same source.
@@ -344,3 +411,41 @@ def rebuild_items(store: Store, matcher) -> dict:
         stats["warnings" if item.get("quality_warnings") else "ok"] += 1
         store.save_item(item)
     return dict(stats)
+
+
+PRIORITY_ORDER = ["lav", "middels", "høy", "kritisk"]
+
+
+def _level(settings: dict, score: int) -> str:
+    th = settings.get("priority_thresholds", {})
+    if score >= th.get("kritisk", 72):
+        return "kritisk"
+    if score >= th.get("høy", 52):
+        return "høy"
+    if score >= th.get("middels", 32):
+        return "middels"
+    return "lav"
+
+
+def cap_priority(settings: dict, level: str, score: int, max_level: str) -> tuple[str, int]:
+    if PRIORITY_ORDER.index(level) <= PRIORITY_ORDER.index(max_level):
+        return level, score
+    th = settings.get("priority_thresholds", {})
+    ceiling = {"middels": th.get("høy", 52) - 1, "høy": th.get("kritisk", 72) - 1, "lav": th.get("middels", 32) - 1}[max_level]
+    return max_level, min(score, ceiling)
+
+
+CRITICAL_SECTORS = {"Telekom og IT", "Energi og kraft", "Forsvar og justis", "Helse", "Offentlig forvaltning"}
+
+
+def norway_priority(settings: dict, incident: dict, relevance_score: int) -> tuple[str, int]:
+    """Norwegian incidents: who is behind it, which sector is hit, and how damaging the method is."""
+    base = {"statlig": 62, "kriminell": 46, "hacktivist": 40, "ukjent": 38}.get(incident.get("actor_type"), 38)
+    if set(incident.get("sectors", [])) & CRITICAL_SECTORS:
+        base += 12
+    if set(incident.get("methods", [])) & {"Sabotasje/destruktivt", "Løsepengevirus", "Spionasje"}:
+        base += 8
+    if incident.get("victim"):  # leak-site claim only, not yet confirmed
+        base -= 6
+    score = int(min(100, round(base + 0.15 * relevance_score)))
+    return _level(settings, score), score

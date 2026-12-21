@@ -10,7 +10,7 @@ import time
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from typing import Iterable
-from urllib.parse import urljoin, urlparse, urlunparse, parse_qsl, urlencode
+from urllib.parse import parse_qs, quote, urljoin, urlparse, urlunparse, parse_qsl, urlencode
 
 import feedparser
 import requests
@@ -31,6 +31,7 @@ class Entry:
     title: str
     published: str | None  # ISO 8601 UTC
     summary: str = ""
+    data: dict | None = None  # structured record (e.g. ransomware.live) – no article fetch needed
 
 
 def canonical_url(url: str) -> str:
@@ -106,14 +107,37 @@ class Http:
         raise last_exc or RuntimeError(f"kunne ikke hente {url}")
 
 
+def unwrap_link(link: str) -> str:
+    """News aggregators wrap article links; return the publisher's own URL."""
+    p = urlparse(link)
+    if p.netloc.endswith("bing.com") and p.path.lower().endswith("apiclick.aspx"):
+        target = parse_qs(p.query).get("url", [""])[0]
+        if target.startswith("http"):
+            return target
+    return link
+
+
 def fetch_feed(http: Http, src: Source, state: dict) -> list[Entry]:
+    out: list[Entry] = []
+    errors = []
+    for url in src.feed_urls:
+        try:
+            out += _fetch_one_feed(http, src, url, state)
+        except Exception as exc:  # noqa: BLE001 – one failing query must not hide the others
+            errors.append(f"{url[:60]}: {exc}")
+    if errors and not out and len(errors) == len(src.feed_urls):
+        raise RuntimeError("; ".join(errors)[:400])
+    return out
+
+
+def _fetch_one_feed(http: Http, src: Source, feed_url: str, state: dict) -> list[Entry]:
     headers = {}
-    cache = state.setdefault("http_cache", {}).get(src.feed, {})
+    cache = state.setdefault("http_cache", {}).get(feed_url, {})
     if cache.get("etag"):
         headers["If-None-Match"] = cache["etag"]
     if cache.get("last_modified"):
         headers["If-Modified-Since"] = cache["last_modified"]
-    resp = http.get(src.feed, headers=headers, max_bytes=getattr(http, "max_feed", None))
+    resp = http.get(feed_url, headers=headers, max_bytes=getattr(http, "max_feed", None))
     if resp.status_code == 304:
         log.info("%s: uendret (304)", src.id)
         return []
@@ -121,19 +145,40 @@ def fetch_feed(http: Http, src: Source, state: dict) -> list[Entry]:
     parsed = feedparser.parse(resp.content)
     if parsed.bozo and not parsed.entries:
         raise ValueError(f"ugyldig feed: {parsed.bozo_exception}")
-    state["http_cache"][src.feed] = {
+    state["http_cache"][feed_url] = {
         "etag": resp.headers.get("ETag"),
         "last_modified": resp.headers.get("Last-Modified"),
     }
     out = []
     for e in parsed.entries:
-        link = e.get("link") or ""
+        link = unwrap_link(e.get("link") or "")
         if not link.startswith("http"):
             continue
         published = _iso(e.get("published_parsed") or e.get("updated_parsed")) or _iso(e.get("published") or e.get("updated"))
         summary = BeautifulSoup(e.get("summary", "") or "", "lxml").get_text(" ", strip=True)
         title = htmllib.unescape(htmllib.unescape(e.get("title") or "")).strip()
         out.append(Entry(src.id, link, title, published, summary[:600]))
+    return out
+
+
+def fetch_ransomware_live(http: Http, src: Source) -> list[Entry]:
+    """Victims claimed on ransomware leak sites, as tracked by ransomware.live (JSON API)."""
+    out = []
+    for url in src.feed_urls:
+        resp = http.get(url, headers={"Accept": "application/json"})
+        resp.raise_for_status()
+        records = resp.json()
+        if isinstance(records, dict):
+            records = records.get("victims") or records.get("data") or []
+        for r in records:
+            victim = (r.get("post_title") or r.get("website") or "").strip()
+            group = (r.get("group_name") or "").strip()
+            if not victim or not group:
+                continue
+            link = f"https://www.ransomware.live/group/{quote(group)}?victim={quote(victim)}"
+            published = _iso(r.get("published") or r.get("discovered"))
+            title = f"Løsepengegruppen {group} hevder angrep på {victim}"
+            out.append(Entry(src.id, link, title, published, (r.get("description") or "")[:600], data=r))
     return out
 
 
@@ -156,6 +201,11 @@ def fetch_listing(http: Http, src: Source) -> list[Entry]:
 def discover(http: Http, src: Source, state: dict) -> tuple[list[Entry], str | None]:
     """Return entries for a source, trying the feed first and the HTML listing second."""
     errors = []
+    if src.type == "ransomware_live":
+        try:
+            return fetch_ransomware_live(http, src), None
+        except Exception as exc:  # noqa: BLE001
+            return [], f"ransomware.live: {exc}"
     if src.feed:
         try:
             entries = fetch_feed(http, src, state)

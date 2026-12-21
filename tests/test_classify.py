@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from trusselradar.classify import attribute, build_matcher, priority, relevance
+from trusselradar.classify import attribute, build_matcher, priority, qualifies, relevance
 from trusselradar.config import load_config
 from trusselradar.extract import html_to_article
 
@@ -23,7 +23,7 @@ def test_salt_typhoon_article_attributed_to_china():
 def test_marketing_article_below_threshold():
     art = html_to_article((FIX / "article_marketing.html").read_text(), "https://vendor.example/x")
     a = attribute(M, art.title, art.text)
-    assert a.score < TH
+    assert not qualifies(a, TH)  # one passing mention of APT28 in marketing copy
     names = {x["name"] for x in a.actors}
     assert "APT44 / Sandworm" not in names  # "Iridium Communications" must not match IRIDIUM
     assert not a.unknown_names  # "Activision Blizzard" is not a Microsoft actor name

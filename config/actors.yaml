@@ -87,6 +87,21 @@ generic_phrases:
     - kinesiske statlige
     - kinesisk etterretning
 
+# Fleksible attribusjonsmønstre (regex, uten hensyn til store/små bokstaver). Fanger journalistiske
+# formuleringer som «suspected Chinese hackers», «Russian military hackers» og «russiske hackere».
+# Vekt 2 per treff, som generic_phrases. «Russian-speaking» (typisk kriminelle) er bevisst utelatt.
+generic_patterns:
+  russia:
+    - '\b(?:pro-)?(?:Russian|Russia-based|Russia-backed|Kremlin-(?:linked|backed))(?!-speaking)(?:\s+(?:state|military|government|intelligence|state-backed|state-linked|nation-state|suspected|alleged))*\s+(?:hackers?|hacking\s+(?:group|crew|unit|campaign)s?|hacker\s+groups?|threat\s+actors?|cyber\s*spies|spies|APTs?|cyber\s+(?:unit|operatives|actors?|operations?|espionage|attacks?)|hacktivists?|intelligence\s+(?:services?|agenc(?:y|ies)|officers?))\b'
+    - '\b(?:pro)?russiske?\s+(?:statlige\s+)?(?:hackere|hackergrupper?|hackergruppen|aktører?|etterretning(?:stjeneste)?|cyberaktører?|hacktivister)\b'
+    - '\b(?:attributed|linked|tied|traced)\s+(?:it\s+)?to\s+(?:the\s+)?(?:Russian|Russia)\b'
+    - '\b(?:knyttet|tilskrevet)\s+til\s+(?:russiske|Russland)\b'
+  china:
+    - '\b(?:Chinese|China-based|China-backed|Beijing-(?:linked|backed)|PRC)(?:\s+(?:state|military|government|intelligence|state-backed|state-linked|nation-state|suspected|alleged))*\s+(?:hackers?|hacking\s+(?:group|crew|unit|campaign)s?|hacker\s+groups?|threat\s+actors?|cyber\s*spies|spies|APTs?|cyber\s+(?:unit|operatives|actors?|operations?|espionage|attacks?)|intelligence\s+(?:services?|agenc(?:y|ies)|officers?))\b'
+    - '\bkinesiske?\s+(?:statlige\s+)?(?:hackere|hackergrupper?|hackergruppen|aktører?|etterretning(?:stjeneste)?|cyberaktører?)\b'
+    - '\b(?:attributed|linked|tied|traced)\s+(?:it\s+)?to\s+(?:the\s+)?(?:Chinese|China)\b'
+    - '\b(?:knyttet|tilskrevet)\s+til\s+(?:kinesiske|Kina)\b'
+
 actors:
   # ============================================================ RUSSLAND
   - name: APT28

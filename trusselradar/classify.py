@@ -43,6 +43,9 @@ def build_matcher(actor_cfg: dict) -> Matcher:
     for country, lst in (actor_cfg.get("generic_phrases") or {}).items():
         for ph in lst:
             phrases.append((_alias_regex(ph), country))
+    for country, lst in (actor_cfg.get("generic_patterns") or {}).items():
+        for pat in lst:
+            phrases.append((re.compile(pat, re.IGNORECASE), country))
     return Matcher(actor_cfg.get("actors", []), pats, convs, phrases, actor_cfg.get("countries", {}))
 
 
@@ -145,6 +148,12 @@ def attribute(m: Matcher, title: str, text: str) -> Attribution:
     )
 
 
+def qualifies(attr: "Attribution", threshold: float) -> bool:
+    """State-actor track: enough score AND either a primary actor or an explicit attribution phrase.
+    A single passing mention of an actor name (e.g. in marketing copy) is not enough."""
+    return attr.score >= threshold and bool(attr.primary or attr.phrases)
+
+
 # --------------------------------------------------------------------------- primary actors
 # ONE definition of "the actor(s) this item is about", used by every consumer (summary,
 # dashboard, STIX, Atom, notifications, digest). An actor mentioned in passing is never
@@ -198,6 +207,8 @@ def countries_for(primary: list[dict], country_score: dict[str, float]) -> list[
 
 def _pretty(rx: re.Pattern) -> str:
     p = rx.pattern
+    if len(p) > 80:  # flexible regex pattern
+        return "mønster: " + ("russisk aktør" if re.search(r"Russ|russ", p) else "kinesisk aktør")
     p = re.sub(r"^\(\?<!\[\\w-\]\)|\(\?!\[\\w-\]\)$", "", p)
     p = p.replace(r"[\s\-]+", " ").replace(r"[\s\-]?", "").replace("\\", "")
     return p
