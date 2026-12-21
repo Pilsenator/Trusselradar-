@@ -104,5 +104,19 @@
   "generated_by": "regelbasert"
  },
  "priority": "høy",
- "priority_score": 55
+ "priority_score": 55,
+ "also_reported": [
+  {
+   "source": "Digi.no",
+   "title": "NSM: Equinor-angrep var rettet mot Microsoft-tjeneste",
+   "url": "https://www.digi.no/sikkerhet/nsm-equinor-angrep-var-rettet-mot-microsoft-tjeneste/7187208",
+   "published": "2026-11-21T07:54:36Z"
+  },
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Equinor Says Cyberattack Stopped",
+   "url": "https://www.rigzone.com/news/equinor_says_cyberattack_stopped-20-nov-2026-185131-article/",
+   "published": "2026-11-20T00:58:00Z"
+  }
+ ]
 }

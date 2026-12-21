@@ -75,5 +75,13 @@
   "generated_by": "regelbasert"
  },
  "priority": "lav",
- "priority_score": 20
+ "priority_score": 20,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Microsoft vil ha billigere KI-verktøy i kampen mot dataangrep",
+   "url": "https://www.msn.com/nb-no/nyheter/norge/microsoft-vil-ha-billigere-ki-verkt%C3%B8y-i-kampen-mot-dataangrep/ar-AA2k1kzx",
+   "published": "2026-12-20T23:04:37Z"
+  }
+ ]
 }

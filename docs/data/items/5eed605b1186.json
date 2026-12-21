@@ -1,0 +1,102 @@
+{
+ "id": "5eed605b1186",
+ "url": "https://www.turkiyetoday.com/region/norway-data-breach-reports-jump-nearly-10-fold-amid-cyberattack-surge-3234586",
+ "title": "Norway data breach reports jump nearly 10-fold amid cyberattack surge",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-15T07:14:00Z",
+ "first_seen": "2026-12-21T07:55:29Z",
+ "feed_excerpt": "Norway's Data Protection Authority says cyberattacks on booking, payment and learning system providers drive a sharp rise in breach reports ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 23,
+  "categories": {
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 3.6,
+    "keywords": [
+     "supply chain"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 14.0,
+    "keywords": [
+     "Norway",
+     "Norwegian"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 2762,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [
+   "Datatyveri/lekkasje"
+  ],
+  "vectors": [
+   "Leverandør/tredjepart"
+  ],
+  "sectors": [
+   "Media"
+  ],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "cyberattack",
+    "data breach"
+   ],
+   "norway_terms": [
+    "Norway",
+    "Norwegian",
+    "Norwegians"
+   ]
+  },
+  "kind": "kontekst"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Media"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "lav",
+ "priority_score": 22
+}

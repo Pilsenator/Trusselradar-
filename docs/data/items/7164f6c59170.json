@@ -1,0 +1,76 @@
+{
+ "id": "7164f6c59170",
+ "url": "https://samsungmagazine.eu/no/2026/12/16/ai-hackers-tetris/",
+ "title": "AI-hackere gikk i fella og spilte Tetris i timevis i stedet for å angripe. Men vi er fortsatt i fare",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-16T12:41:00Z",
+ "first_seen": "2026-12-21T07:55:29Z",
+ "feed_excerpt": "Bruk av kunstig intelligens og AI-agenter til å planlegge hackerangrep har allerede blitt nærmest vanlig. Det gjør dagens forsøk på å trenge inn i privatlivet vårt farligere og ofte ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 3861,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "hackerangrep",
+    "hackere"
+   ],
+   "norway_terms": []
+  },
+  "kind": "kontekst"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "lav",
+ "priority_score": 20
+}

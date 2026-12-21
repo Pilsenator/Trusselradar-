@@ -1,0 +1,98 @@
+{
+ "id": "e46eb1dcd6c2",
+ "url": "https://organiser.org/2026/11/18/427027/international/equinor-hit-by-cyber-attack-norwegian-energy-giant-targeted-european-gas-markets-on-high-alert/",
+ "title": "Equinor hit by cyber attack: Norwegian Energy Giant targeted; European gas markets on high alert",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-11-17T13:34:00Z",
+ "first_seen": "2026-12-21T07:55:31Z",
+ "feed_excerpt": "OSLO: Norway’s state-controlled energy titan Equinor announced on Tuesday, November 17, that it had detected an ongoing cyber attack directed against specific administrative IT systems. The security ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 27,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 20.0,
+    "keywords": [
+     "Norway",
+     "Norwegian",
+     "European Union",
+     "Europe",
+     "European"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 3903,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Energi og kraft",
+   "Forsvar og justis"
+  ],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "cyber attack"
+   ],
+   "norway_terms": [
+    "Norway",
+    "Norwegian",
+    "Oslo",
+    "Stavanger"
+   ]
+  },
+  "kind": "hendelse"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft, forsvar og justis. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Energi og kraft",
+   "Forsvar og justis"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 54
+}

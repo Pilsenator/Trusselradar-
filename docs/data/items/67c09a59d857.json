@@ -1,0 +1,78 @@
+{
+ "id": "67c09a59d857",
+ "url": "https://www.bt.no/innenriks/i/M534z5/flere-flyselskaper-rammet-av-datainnbrudd",
+ "title": "Flere flyselskaper rammet av datainnbrudd",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-12T04:12:00Z",
+ "first_seen": "2026-12-21T07:55:30Z",
+ "feed_excerpt": "Lavprisflyselskapene Ryanair, Wizz Air og Jet2 melder alle om datainnbrudd som berører brukerkontoene til mange hundre tusen kunder.",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 1384,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [
+   "Datatyveri/lekkasje"
+  ],
+  "vectors": [
+   "Stjålne påloggingsdata",
+   "Leverandør/tredjepart"
+  ],
+  "sectors": [],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "datainnbrudd"
+   ],
+   "norway_terms": []
+  },
+  "kind": "hendelse"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: stjålne påloggingsdata, leverandør/tredjepart.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 38
+}

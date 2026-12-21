@@ -1,0 +1,61 @@
+{
+ "id": "7dc8bb167431",
+ "url": "https://www.digi.no/it-bransjen/nvidia-falt-til-ny-bunnotering-for-i-ar/7195018",
+ "title": "Nvidia falt til ny bunnotering",
+ "source_id": "digi",
+ "source_name": "Digi.no",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-16T06:24:00Z",
+ "first_seen": "2026-12-21T07:55:29Z",
+ "feed_excerpt": "Nvidia-aksjen falt 2,7 prosent tirsdag. Aksjen er nå på sitt laveste nivå hittil i år.",
+ "attribution": {
+  "state_score": 4.0,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "kinesisk etterretning",
+   "mønster: kinesisk aktør"
+  ]
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 2027,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "Digi.no omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "weak_attribution": true,
+ "priority": "lav",
+ "priority_score": 10
+}

@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--c25e9a9d-4151-56e0-b387-7a623290e611",
+ "id": "bundle--2bbf42ba-9cc7-5279-89d9-c57f798a0004",
  "objects": [
   {
    "type": "identity",
@@ -276,6 +276,58 @@
   {
    "type": "report",
    "spec_version": "2.1",
+   "id": "report--e11a7ec6-d7d9-5a0e-bad0-759c06d74870",
+   "created": "2026-12-16T20:37:00.000Z",
+   "modified": "2026-12-16T20:37:00.000Z",
+   "name": "Anthropic skal ha satt samarbeidet med Mercor på pause etter cyberangrep",
+   "published": "2026-12-16T20:37:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen utdanning og forskning, forsvar og justis. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: stjålne påloggingsdata, leverandør/tredjepart, feilkonfigurasjon.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.unite.ai/no/anthropic-reportedly-suspends-mercor-work-after-cyberattack/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--8c615a1e-8ab1-5bb8-b8db-0382dd115aca",
+   "created": "2026-12-16T12:41:00.000Z",
+   "modified": "2026-12-16T12:41:00.000Z",
+   "name": "AI-hackere gikk i fella og spilte Tetris i timevis i stedet for å angripe. Men vi er fortsatt i fare",
+   "published": "2026-12-16T12:41:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://samsungmagazine.eu/no/2026/12/16/ai-hackers-tetris/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
    "id": "report--41baef6d-eac7-58b5-beb1-54a43559a048",
    "created": "2026-12-16T07:53:00.000Z",
    "modified": "2026-12-16T07:53:00.000Z",
@@ -322,6 +374,33 @@
     {
      "source_name": "Norske nyheter (Bing News-søk)",
      "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b22a16dabbe57b9f37e2350/e24-har-stanset-salg-av-gavekort-etter-datainnbrudd"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--9fd2dcfb-e262-51c7-8ed5-c8becd942661",
+   "created": "2026-12-16T06:24:00.000Z",
+   "modified": "2026-12-16T06:24:00.000Z",
+   "name": "Nvidia falt til ny bunnotering",
+   "published": "2026-12-16T06:24:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Digi.no omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten.",
+   "labels": [
+    "prioritet:lav",
+    "land:china"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Digi.no",
+     "url": "https://www.digi.no/it-bransjen/nvidia-falt-til-ny-bunnotering-for-i-ar/7195018"
     }
    ]
   },
@@ -390,6 +469,32 @@
     {
      "source_name": "Teknisk Ukeblad",
      "url": "https://www.tu.no/energi/britisk-energi-ble-hacket-av-russland-nato-oppretter-nytt-nettverk/7194805"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--2d308707-b5fc-5671-b45f-99925beb0584",
+   "created": "2026-12-15T07:14:00.000Z",
+   "modified": "2026-12-15T07:14:00.000Z",
+   "name": "Norway data breach reports jump nearly 10-fold amid cyberattack surge",
+   "published": "2026-12-15T07:14:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.turkiyetoday.com/region/norway-data-breach-reports-jump-nearly-10-fold-amid-cyberattack-surge-3234586"
     }
    ]
   },
@@ -474,6 +579,32 @@
   {
    "type": "report",
    "spec_version": "2.1",
+   "id": "report--0c6da581-ff09-59b6-92e3-cac8f619c050",
+   "created": "2026-12-14T22:37:00.000Z",
+   "modified": "2026-12-14T22:37:00.000Z",
+   "name": "Kondomeriet utsatt for datainnbrudd – kundeopplysninger på avveie",
+   "published": "2026-12-14T22:37:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://handelswatch.no/nyheter/mote_velvaere/article19926189.ece"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
    "id": "report--c5c26fba-c297-5016-8b56-2cb6946ff88f",
    "created": "2026-12-14T22:26:00.000Z",
    "modified": "2026-12-14T22:26:00.000Z",
@@ -494,6 +625,32 @@
     {
      "source_name": "Norske nyheter (Bing News-søk)",
      "url": "https://www.dolen.no/nyheter/n/xJ44RG/dataangrep-mot-kommunene-vil-ha-penger-ikke-raad"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--349c4791-aefc-5004-8cb6-868329f8f182",
+   "created": "2026-12-14T13:00:49.000Z",
+   "modified": "2026-12-14T13:00:49.000Z",
+   "name": "Forskningsrådet utsatt for sikkerhetshendelse – har satt krisestab",
+   "published": "2026-12-14T13:00:49.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Digi.no melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Digi.no",
+     "url": "https://www.digi.no/sikkerhet/forskningsradet-utsatt-for-sikkerhetshendelse-har-satt-krisestab/7194555"
     }
    ]
   },
@@ -652,6 +809,32 @@
     {
      "source_name": "Teknisk Ukeblad",
      "url": "https://www.tu.no/sikkerhet/pst-etterforsker-hackerangrep-mot-norske-kjoleanlegg/7194010"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--0e76baad-c73e-5608-9c9d-3c9472eaa2a1",
+   "created": "2026-12-12T04:12:00.000Z",
+   "modified": "2026-12-12T04:12:00.000Z",
+   "name": "Flere flyselskaper rammet av datainnbrudd",
+   "published": "2026-12-12T04:12:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: stjålne påloggingsdata, leverandør/tredjepart.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.bt.no/innenriks/i/M534z5/flere-flyselskaper-rammet-av-datainnbrudd"
     }
    ]
   },
@@ -2090,6 +2273,33 @@
     {
      "source_name": "ransomware.live – norske ofre",
      "url": "https://www.ransomware.live/group/thegentlemen?victim=Langset"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--2316e3ca-a4fe-5064-bbb4-58c6cc035e0b",
+   "created": "2026-12-11T06:52:08.000Z",
+   "modified": "2026-12-11T06:52:08.000Z",
+   "name": "Nvidia-sjefen medgir å ha utvist dårlig dømmekraft",
+   "published": "2026-12-11T06:52:08.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Digi.no omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten.",
+   "labels": [
+    "prioritet:lav",
+    "land:china"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Digi.no",
+     "url": "https://www.digi.no/kunstig-intelligens/nvidia-sjefen-medgir-a-ha-utvist-darlig-dommekraft/7193701"
     }
    ]
   },
@@ -5325,6 +5535,32 @@
   {
    "type": "report",
    "spec_version": "2.1",
+   "id": "report--8a22035a-1b7f-51d9-9b33-75318cf9198a",
+   "created": "2026-12-09T02:00:00.000Z",
+   "modified": "2026-12-09T02:00:00.000Z",
+   "name": "Hackerangrep preger gavekortsalg",
+   "published": "2026-12-09T02:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://handelswatch.no/nyheter/kramhandel/article19909447.ece"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
    "id": "report--4e3cf046-aff2-50ce-97e3-6a89fb200f5a",
    "created": "2026-12-09T00:00:00.000Z",
    "modified": "2026-12-09T00:00:00.000Z",
@@ -6739,6 +6975,84 @@
   {
    "type": "report",
    "spec_version": "2.1",
+   "id": "report--bf0d00a0-509d-5c57-a82a-4b698c57dbae",
+   "created": "2026-12-08T06:59:33.000Z",
+   "modified": "2026-12-08T06:59:33.000Z",
+   "name": "Over 130 butikkjeder rammet av hackerangrep",
+   "published": "2026-12-08T06:59:33.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.msn.com/nb-no/nyheter/other/over-130-butikkjeder-rammet-av-hackerangrep/ar-AA2j7kNz"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--fa922128-21a9-5857-88f5-08fce72fd170",
+   "created": "2026-12-07T11:12:21.000Z",
+   "modified": "2026-12-07T11:12:21.000Z",
+   "name": "Han bygger Grønlands cyberberedskap fra bunnen av",
+   "published": "2026-12-07T11:12:21.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Digi.no melder om spionasje mot norsk virksomhet. Antatt aktørtype: statlig/statsstøttet (attribusjonsfrase: spionasje). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Digi.no",
+     "url": "https://www.digi.no/sikkerhet/han-bygger-gronlands-cyberberedskap-fra-bunnen-av/7191866"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--3f6bf9d0-9d59-5aae-80d5-675f5601ab78",
+   "created": "2026-12-07T02:42:00.000Z",
+   "modified": "2026-12-07T02:42:00.000Z",
+   "name": "Dataangrep mot booking-system: – Det er slitsomt både for oss og kundene",
+   "published": "2026-12-07T02:42:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.vol.no/nyheter/n/pMA5d6/dataangrep-mot-booking-system-det-er-slitsomt-baade-for-oss-og-kundene"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
    "id": "report--e2f12310-0380-5545-bb7e-ab47a600bf4e",
    "created": "2026-12-05T04:00:00.000Z",
    "modified": "2026-12-05T04:00:00.000Z",
@@ -6759,6 +7073,32 @@
     {
      "source_name": "Teknisk Ukeblad",
      "url": "https://www.tu.no/sikkerhet/vil-gjore-det-ulovlig-a-betale-losepenger-etter-utpressingsvirus-angrep/7191519"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--228be523-f758-5768-9384-ba2d68f5ce3f",
+   "created": "2026-12-05T04:00:00.000Z",
+   "modified": "2026-12-05T04:00:00.000Z",
+   "name": "– Vil bli det vanskeligste stedet i verden å utføre utpressingsangrep",
+   "published": "2026-12-05T04:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Digi.no melder om løsepengevirus mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: løsepengevirus, løsepenger). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Digi.no",
+     "url": "https://www.digi.no/sikkerhet/vil-gjore-det-ulovlig-a-betale-losepenger-etter-utpressingsvirus-angrep/7191519"
     }
    ]
   },
@@ -7767,6 +8107,32 @@
   {
    "type": "report",
    "spec_version": "2.1",
+   "id": "report--4e3fea78-7ff1-55a1-97d4-526d0de669a2",
+   "created": "2026-12-02T15:55:03.000Z",
+   "modified": "2026-12-02T15:55:03.000Z",
+   "name": "Bouvet anmelder datainnbrudd",
+   "published": "2026-12-02T15:55:03.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Digi.no melder om et cyberangrep mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Digi.no",
+     "url": "https://www.digi.no/sikkerhet/bouvet-anmelder-datainnbrudd/7191034"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
    "id": "report--36c2565a-8eff-5ccf-b145-5778a1d26c8f",
    "created": "2026-12-02T08:28:00.000Z",
    "modified": "2026-12-02T08:28:00.000Z",
@@ -7787,6 +8153,32 @@
     {
      "source_name": "Norske nyheter (Bing News-søk)",
      "url": "https://www.nrk.no/nyheter/dataangrep-og-hacking-1.11351804"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--96cd4e04-af17-5bc0-9d98-4f53cb56d130",
+   "created": "2026-12-02T04:00:00.000Z",
+   "modified": "2026-12-02T04:00:00.000Z",
+   "name": "– Noen vil ikke vite om deres informasjon er berørt",
+   "published": "2026-12-02T04:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Digi.no melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Digi.no",
+     "url": "https://www.digi.no/it-bransjen/jobber-fortsatt-med-a-kartlegge-filene-etter-dataangrepet/7190359"
     }
    ]
   },
@@ -7816,6 +8208,32 @@
     {
      "source_name": "CERT-EU – Threat Intelligence",
      "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-12/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--8cb26be5-f3d6-5a02-a575-f5ccc6ce0004",
+   "created": "2026-11-27T12:00:28.000Z",
+   "modified": "2026-11-27T12:00:28.000Z",
+   "name": "USAs luftforsvars skytjeneste hacket",
+   "published": "2026-11-27T12:00:28.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Digi.no melder om sabotasje/destruktivt mot norsk virksomhet innen transport og logistikk, forsvar og justis. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Digi.no",
+     "url": "https://www.digi.no/sikkerhet/reuters-usas-luftforsvars-skytjeneste-hacket/7189491"
     }
    ]
   },
@@ -7897,6 +8315,32 @@
   {
    "type": "report",
    "spec_version": "2.1",
+   "id": "report--50414ef1-1c50-539c-b488-b55553328c43",
+   "created": "2026-11-23T10:57:32.000Z",
+   "modified": "2026-11-23T10:57:32.000Z",
+   "name": "Utfører cyberangrep i enorm skala",
+   "published": "2026-11-23T10:57:32.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Digi.no melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Digi.no",
+     "url": "https://www.digi.no/kunstig-intelligens/lopsk-ki-verktoy-brukes-til-a-utfore-cyberangrep-i-enorm-skala/7185736"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
    "id": "report--d6683fe4-9e0e-51cf-8fd2-e273b397db3b",
    "created": "2026-11-23T10:00:00.000Z",
    "modified": "2026-11-23T10:00:00.000Z",
@@ -7943,6 +8387,32 @@
     {
      "source_name": "Norske nyheter (Bing News-søk)",
      "url": "https://www.tv2.no/direkte/jpybz/siste-nytt/6b044ca2b889fa7d588cb64f/nytt-dataangrep-mot-idporten-tilbake-i-normal-drift"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--8208e14a-a54b-52aa-9edd-84ab8a1fe46b",
+   "created": "2026-11-22T04:00:00.000Z",
+   "modified": "2026-11-22T04:00:00.000Z",
+   "name": "Bremset gigantprosjekt",
+   "published": "2026-11-22T04:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Digi.no melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Digi.no",
+     "url": "https://www.digi.no/sikkerhet/med-falsk-hjemmeside-og-20-dagers-overvakning-bremset-hackerne-gigantprosjektet/7185621"
     }
    ]
   },
@@ -8021,6 +8491,32 @@
     {
      "source_name": "ransomware.live – norske ofre",
      "url": "https://www.ransomware.live/group/everest?victim=Vizrt"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--a61075b2-a322-55b5-9ce5-6cf39067a808",
+   "created": "2026-11-20T04:30:00.000Z",
+   "modified": "2026-11-20T04:30:00.000Z",
+   "name": "Update: Norway security agency says cyber attack not likely a targeted strike on energy sector",
+   "published": "2026-11-20T04:30:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om løsepengevirus og spionasje mot norsk virksomhet innen energi og kraft, transport og logistikk. Antatt aktørtype: kriminell (stikkord: ransomware). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.rivieramm.com/news-content-hub/equinor-reports-cyber-attack-on-certain-it-systems-90605"
     }
    ]
   },
@@ -8776,6 +9272,84 @@
    ]
   },
   {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--a2503e29-9309-5ec2-8687-434710e5de7a",
+   "created": "2026-11-18T08:29:00.000Z",
+   "modified": "2026-11-18T08:29:00.000Z",
+   "name": "Cyberangrep hos Equinor: Pågår fortsatt",
+   "published": "2026-11-18T08:29:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.msn.com/nb-no/nyheter/norge/cyberangrep-hos-equinor-p%C3%A5g%C3%A5r-fortsatt/ar-AA2hIw3H"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--0ca4bd8e-e0b7-59fb-9989-a16e0093aced",
+   "created": "2026-11-18T05:29:00.000Z",
+   "modified": "2026-11-18T05:29:00.000Z",
+   "name": "Cyberattack hits Norwegian energy giant Equinor, disrupting internal services",
+   "published": "2026-11-18T05:29:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft, transport og logistikk. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://therecord.media/norway-equinor-cyberattack-energy"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--ed371dd0-6690-5c12-8f2b-1d5cb77048b8",
+   "created": "2026-11-17T15:11:00.000Z",
+   "modified": "2026-11-17T15:11:00.000Z",
+   "name": "Norway's Equinor detects cyberattack on IT systems; operations unaffected",
+   "published": "2026-11-17T15:11:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft, industri og produksjon. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://gulfnews.com/world/europe/norways-equinor-detects-cyberattack-on-it-systems-operations-unaffected-1.500751236"
+    }
+   ]
+  },
+  {
    "type": "intrusion-set",
    "spec_version": "2.1",
    "id": "intrusion-set--a124f8c5-535c-5a50-a2c8-6324ece39889",
@@ -8815,6 +9389,32 @@
     {
      "source_name": "Google Threat Intelligence Group (Mandiant)",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--823cd28d-ca96-537b-8ed7-b89598a4f6dd",
+   "created": "2026-11-17T13:34:00.000Z",
+   "modified": "2026-11-17T13:34:00.000Z",
+   "name": "Equinor hit by cyber attack: Norwegian Energy Giant targeted; European gas markets on high alert",
+   "published": "2026-11-17T13:34:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft, forsvar og justis. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://organiser.org/2026/11/18/427027/international/equinor-hit-by-cyber-attack-norwegian-energy-giant-targeted-european-gas-markets-on-high-alert/"
     }
    ]
   },

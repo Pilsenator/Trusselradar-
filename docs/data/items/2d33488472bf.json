@@ -74,5 +74,13 @@
  "priority_score": 20,
  "quality_warnings": [
   "Artikkelteksten kunne ikke hentes ut (0 tegn etter fjerning av sidemal). Relevans, IOC-er og prioritet bygger bare på tittel og feed-utdrag. Les primærkilden."
+ ],
+ "also_reported": [
+  {
+   "source": "Digi.no",
+   "title": "Tidobling i meldinger om dataangrep",
+   "url": "https://www.digi.no/sikkerhet/datatilsynet-advarer-tidobling-i-meldinger-om-dataangrep/7194725",
+   "published": "2026-12-15T08:32:22Z"
+  }
  ]
 }

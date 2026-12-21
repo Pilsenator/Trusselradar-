@@ -1,0 +1,112 @@
+{
+ "id": "58112a1964c6",
+ "url": "https://therecord.media/norway-equinor-cyberattack-energy",
+ "title": "Cyberattack hits Norwegian energy giant Equinor, disrupting internal services",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-11-18T05:29:00Z",
+ "first_seen": "2026-12-21T07:55:31Z",
+ "feed_excerpt": "The Norwegian energy giant Equinor said Wednesday it was working to contain a cyberattack on its IT systems. The company, one of Europe's largest natural gas suppliers, detected the attack on Tuesday ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 31,
+  "categories": {
+   "critical_infra": {
+    "label": "Kritisk infrastruktur",
+    "score": 4.0,
+    "keywords": [
+     "critical infrastructure",
+     "transportation"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 19.0,
+    "keywords": [
+     "Norway",
+     "Norwegian",
+     "Europe"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 3938,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Energi og kraft",
+   "Transport og logistikk",
+   "Handel og tjenester"
+  ],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "cyberattack"
+   ],
+   "norway_terms": [
+    "Norway",
+    "Norwegian"
+   ]
+  },
+  "kind": "kontekst"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft, transport og logistikk. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Energi og kraft",
+   "Transport og logistikk",
+   "Handel og tjenester"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "lav",
+ "priority_score": 23,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Pågående cyberangrep mot Equinor",
+   "url": "https://www.vg.no/nyheter/i/6Pjlb0/paagaaende-cyberangrep-mot-equinor",
+   "published": "2026-11-17T10:11:00Z"
+  }
+ ]
+}

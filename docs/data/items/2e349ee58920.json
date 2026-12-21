@@ -1,0 +1,130 @@
+{
+ "id": "2e349ee58920",
+ "url": "https://www.rivieramm.com/news-content-hub/equinor-reports-cyber-attack-on-certain-it-systems-90605",
+ "title": "Update: Norway security agency says cyber attack not likely a targeted strike on energy sector",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-11-20T04:30:00Z",
+ "first_seen": "2026-12-21T07:55:31Z",
+ "feed_excerpt": "Norwegian energy major Equinor says attack on its IT infrastructure did not affect operations or production, no data appears to have been stolen, and the attack is unlikely to have spread The ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 50,
+  "categories": {
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 2.8,
+    "keywords": [
+     "routers"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 8.4,
+    "keywords": [
+     "Microsoft 365",
+     "Exchange Online",
+     "SharePoint"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 2.4,
+    "keywords": [
+     "technology companies"
+    ]
+   },
+   "critical_infra": {
+    "label": "Kritisk infrastruktur",
+    "score": 7.2,
+    "keywords": [
+     "energy sector"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 17.0,
+    "keywords": [
+     "Norway",
+     "Norwegian",
+     "Denmark"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 7714,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "stikkord: ransomware",
+  "claimed": false,
+  "groups": [],
+  "methods": [
+   "Løsepengevirus",
+   "Spionasje"
+  ],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Energi og kraft",
+   "Transport og logistikk",
+   "Forsvar og justis"
+  ],
+  "scope": {
+   "basis": "norsk kilde",
+   "attack_terms": [
+    "cyber attack"
+   ],
+   "norway_terms": [
+    "Norway",
+    "Norwegian"
+   ]
+  },
+  "kind": "kontekst"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om løsepengevirus og spionasje mot norsk virksomhet innen energi og kraft, transport og logistikk. Antatt aktørtype: kriminell (stikkord: ransomware). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Energi og kraft",
+   "Transport og logistikk",
+   "Forsvar og justis"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt.",
+   "Sjekk om virksomheten er leverandør eller kunde, og om delte data kan være lekket."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "lav",
+ "priority_score": 25
+}
