@@ -1,0 +1,124 @@
+{
+ "id": "38946cff6cc6",
+ "url": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/",
+ "title": "21st December– Threat Intelligence Report",
+ "source_id": "checkpoint",
+ "source_name": "Check Point Research",
+ "source_kind": "vendor",
+ "source_tier": 2,
+ "published": "2026-12-21T17:23:50Z",
+ "first_seen": "2026-12-21T21:11:16Z",
+ "feed_excerpt": "For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 stat",
+ "attribution": {
+  "state_score": 5.0,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [],
+  "actors": [
+   {
+    "name": "StormBamboo / Evasive Panda",
+    "country": "china",
+    "sponsor": "Kina-nexus",
+    "telecom_focus": true,
+    "mentions": 1,
+    "matched": [
+     "StormBamboo"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "Chinese espionage"
+  ]
+ },
+ "relevance": {
+  "score": 20,
+  "categories": {
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 5.6,
+    "keywords": [
+     "firewall",
+     "VPN"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 7.2,
+    "keywords": [
+     "supply chain",
+     "supply-chain",
+     "GitHub"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 2.0,
+    "keywords": [
+     "authentication bypass"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [
+  {
+   "type": "cve",
+   "value": "CVE-2026-127507",
+   "confidence": "high",
+   "origin": "article",
+   "context": "affected devices or execute code with root privileges. Oracle patched CVE-2026-127507 (CVSS 9.8), a critical Oracle Database vulnerability that allows remo"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-131524",
+   "confidence": "high",
+   "origin": "article",
+   "context": "wnloads in the first 48 hours. Cisco disclosed active exploitation of CVE-2026-131524 (CVSS 10.0), a critical buffer overflow vulnerability in the VPN web"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-151084",
+   "confidence": "high",
+   "origin": "article",
+   "context": "updates for a critical vulnerability in the bundled ExifTool library (CVE-2026-151084). Under certain conditions, processing a specially crafted image coul"
+  }
+ ],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 5466,
+  "template_lines_removed": 5
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {
+  "cve": 3
+ },
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "Check Point Research omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, nettverksutstyr og edge, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-127507, CVE-2026-131524, CVE-2026-151084.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Verifiser eksponering og patchstatus for CVE-2026-127507, CVE-2026-131524, CVE-2026-151084.",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "weak_attribution": true,
+ "priority": "lav",
+ "priority_score": 26
+}

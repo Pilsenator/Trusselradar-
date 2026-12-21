@@ -1,57 +1,88 @@
 {
- "generated_at": "2026-12-21T10:48:15Z",
+ "generated_at": "2026-12-21T21:11:30Z",
  "weeks": [
   {
    "week": "2026-W52",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "total": 1,
+   "total": 3,
    "iocs_network": 0,
    "iocs_hashes": 0,
    "no_claimed": 0,
-   "no_incidents": 1,
+   "no_incidents": 2,
    "no_context": 0,
    "item_ids": [
+    "38946cff6cc6",
+    "006758bfd6c6",
     "0777e6b5a514"
    ],
    "tracks": {
-    "norge": 1
+    "norge": 2,
+    "statlig": 1
    },
    "priority": {
-    "middels": 1
+    "middels": 2,
+    "lav": 1
    },
-   "countries": {},
+   "countries": {
+    "china": 1
+   },
    "no_actor_types": {
-    "Ukjent": 1
+    "Ukjent": 2
    },
    "no_methods": {
     "Datatyveri/lekkasje": 1
    },
    "no_vectors": {
-    "Ikke oppgitt": 1
+    "Ikke oppgitt": 2
    },
-   "no_sectors": {},
+   "no_sectors": {
+    "Offentlig forvaltning": 1,
+    "Utdanning og forskning": 1
+   },
    "actors": [],
    "sources": [
+    [
+     "Check Point Research",
+     1
+    ],
+    [
+     "Digi.no",
+     1
+    ],
     [
      "Teknisk Ukeblad",
      1
     ]
    ],
-   "cves": [],
+   "cves": [
+    [
+     "CVE-2026-127507",
+     1
+    ],
+    [
+     "CVE-2026-131524",
+     1
+    ],
+    [
+     "CVE-2026-151084",
+     1
+    ]
+   ],
    "no_groups": []
   },
   {
    "week": "2026-W51",
    "start": "2026-12-14",
    "end": "2026-12-20",
-   "total": 21,
-   "iocs_network": 0,
+   "total": 23,
+   "iocs_network": 4,
    "iocs_hashes": 0,
    "no_claimed": 1,
    "no_incidents": 10,
-   "no_context": 7,
+   "no_context": 8,
    "item_ids": [
+    "c3e9e46d587f",
     "d80e4cbc1ad1",
     "b68dce9c5076",
     "cd999295a3b5",
@@ -59,6 +90,7 @@
     "05197bf3e5e2",
     "8910d0f54363",
     "fb46a610db00",
+    "259df4aa0e72",
     "5f5b19fa78cb",
     "b1cb583d4853",
     "14febf13ae1e",
@@ -75,16 +107,16 @@
     "9cceac4c0882"
    ],
    "tracks": {
-    "norge": 17,
-    "statlig": 7
+    "norge": 18,
+    "statlig": 8
    },
    "priority": {
-    "lav": 11,
-    "middels": 10
+    "lav": 12,
+    "middels": 11
    },
    "countries": {
     "russia": 6,
-    "china": 1
+    "china": 2
    },
    "no_actor_types": {
     "Ukjent": 7,
@@ -109,6 +141,10 @@
    },
    "actors": [
     [
+     "StormBamboo / Evasive Panda",
+     1
+    ],
+    [
      "APT28",
      1
     ]
@@ -116,10 +152,14 @@
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
-     18
+     19
     ],
     [
      "The Record",
+     1
+    ],
+    [
+     "ESET Research (WeLiveSecurity)",
      1
     ],
     [
@@ -131,15 +171,28 @@
      1
     ]
    ],
-   "cves": [],
+   "cves": [
+    [
+     "CVE-2026-105519",
+     1
+    ],
+    [
+     "CVE-2026-142748",
+     1
+    ],
+    [
+     "CVE-2026-145705",
+     1
+    ]
+   ],
    "no_groups": []
   },
   {
    "week": "2026-W50",
    "start": "2026-12-07",
    "end": "2026-12-13",
-   "total": 15,
-   "iocs_network": 58,
+   "total": 16,
+   "iocs_network": 72,
    "iocs_hashes": 67,
    "no_claimed": 2,
    "no_incidents": 5,
@@ -150,6 +203,7 @@
     "b0150ee01dbc",
     "d0118d5f645d",
     "d967a6322b9c",
+    "5913593d48b3",
     "70cdbce553f2",
     "ddd1c90d5303",
     "39c517c1fc19",
@@ -162,18 +216,18 @@
     "f9fe74c8b627"
    ],
    "tracks": {
-    "statlig": 10,
+    "statlig": 11,
     "norge": 5
    },
    "priority": {
-    "middels": 7,
+    "middels": 8,
     "høy": 5,
     "lav": 2,
     "kritisk": 1
    },
    "countries": {
     "china": 8,
-    "russia": 4
+    "russia": 5
    },
    "no_actor_types": {
     "Ukjent": 3,
@@ -250,53 +304,53 @@
      1
     ],
     [
-     "Google Threat Intelligence Group (Mandiant)",
+     "ESET Research (WeLiveSecurity)",
      1
     ],
     [
-     "Check Point Research",
+     "Google Threat Intelligence Group (Mandiant)",
      1
     ]
    ],
    "cves": [
     [
-     "CVE-2026-56164",
+     "CVE-2015-1635",
      1
     ],
     [
-     "CVE-2020-1472",
+     "CVE-2017-0199",
      1
     ],
     [
-     "CVE-2021-21972",
+     "CVE-2017-11882",
      1
     ],
     [
-     "CVE-2021-26855",
+     "CVE-2017-5638",
      1
     ],
     [
-     "CVE-2021-34473",
+     "CVE-2020-7845",
      1
     ],
     [
-     "CVE-2021-35394",
+     "CVE-2021-44228",
      1
     ],
     [
-     "CVE-2021-42235",
+     "CVE-2022-22963",
      1
     ],
     [
-     "CVE-2023-25914",
+     "CVE-2024-4577",
      1
     ],
     [
-     "CVE-2023-25915",
+     "CVE-2025-50165",
      1
     ],
     [
-     "CVE-2023-34048",
+     "CVE-2025-55182",
      1
     ]
    ],
@@ -613,9 +667,9 @@
    "week": "2026-W46",
    "start": "2026-11-09",
    "end": "2026-11-15",
-   "total": 4,
-   "iocs_network": 201,
-   "iocs_hashes": 63,
+   "total": 6,
+   "iocs_network": 286,
+   "iocs_hashes": 86,
    "no_claimed": 0,
    "no_incidents": 0,
    "no_context": 0,
@@ -623,25 +677,31 @@
     "3c3eab5ceb3d",
     "f57a9b027fa7",
     "8cf8fd987045",
-    "a731319ae302"
+    "01a75f1db932",
+    "a731319ae302",
+    "868cfd663524"
    ],
    "tracks": {
-    "statlig": 4
+    "statlig": 6
    },
    "priority": {
-    "kritisk": 2,
-    "middels": 1,
-    "høy": 1
+    "kritisk": 3,
+    "høy": 2,
+    "middels": 1
    },
    "countries": {
     "china": 3,
-    "russia": 1
+    "russia": 3
    },
    "no_actor_types": {},
    "no_methods": {},
    "no_vectors": {},
    "no_sectors": {},
    "actors": [
+    [
+     "Turla",
+     2
+    ],
     [
      "VAPOR PANDA",
      1
@@ -655,11 +715,19 @@
      1
     ],
     [
-     "Turla",
+     "APT44 / Sandworm",
+     1
+    ],
+    [
+     "Cadet Blizzard / Unit 29155",
      1
     ]
    ],
    "sources": [
+    [
+     "ESET Research (WeLiveSecurity)",
+     3
+    ],
     [
      "Check Point Research",
      2
@@ -667,16 +735,12 @@
     [
      "Cisco Talos",
      1
-    ],
-    [
-     "ESET Research (WeLiveSecurity)",
-     1
     ]
    ],
    "cves": [
     [
      "CVE-2025-8088",
-     2
+     3
     ],
     [
      "CVE-2024-26229",

@@ -1,0 +1,163 @@
+{
+ "id": "259df4aa0e72",
+ "url": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
+ "title": "IIS servers under siege: Inside a week of mass NemesIIS exploitation",
+ "source_id": "eset",
+ "source_name": "ESET Research (WeLiveSecurity)",
+ "source_kind": "vendor",
+ "source_tier": 1,
+ "published": "2026-12-16T18:51:30Z",
+ "first_seen": "2026-12-21T21:11:18Z",
+ "feed_excerpt": "ESET blocks millions of attempts to exploit the critical flaw as cybercriminals and state-aligned actors alike race to compromise vulnerable IIS servers.",
+ "attribution": {
+  "state_score": 7.5,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [
+   {
+    "name": "StormBamboo / Evasive Panda",
+    "country": "china",
+    "sponsor": "Kina-nexus",
+    "telecom_focus": true,
+    "mentions": 2,
+    "in_title": false,
+    "source": "katalog",
+    "matched": [
+     "Evasive Panda"
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "name": "StormBamboo / Evasive Panda",
+    "country": "china",
+    "sponsor": "Kina-nexus",
+    "telecom_focus": true,
+    "mentions": 2,
+    "matched": [
+     "Evasive Panda"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "China-aligned"
+  ]
+ },
+ "relevance": {
+  "score": 33,
+  "categories": {
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 2.8,
+    "keywords": [
+     "operational relay box"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 4.0,
+    "keywords": [
+     "known exploited vulnerabilities",
+     "KEV"
+    ]
+   }
+  },
+  "telecom_actor": true
+ },
+ "iocs": [
+  {
+   "type": "domain",
+   "value": "ftp.jiancai008.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "008.com/sys/iis.exe i.zhzy999.net/sys/iis.exe x.trustx.cc/sys/iis.exe ftp.jiancai008.com i.jiancai008.com x.trustx.cc/iispost.php"
+  },
+  {
+   "type": "domain",
+   "value": "i.jiancai008.com",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "ts.exe 9F958B7BC46E3F8CBF64 A56523D261524F4F1D6E iis.exe Network C&Cs i.jiancai008.com/sys/iis.exe i.zhzy999.net/sys/iis.exe x.trustx.cc/sys/iis.exe ftp.jia"
+  },
+  {
+   "type": "domain",
+   "value": "i.zhzy999.net",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "56523D261524F4F1D6E iis.exe Network C&Cs i.jiancai008.com/sys/iis.exe i.zhzy999.net/sys/iis.exe x.trustx.cc/sys/iis.exe ftp.jiancai008.com i.jiancai008.c"
+  },
+  {
+   "type": "domain",
+   "value": "x.trustx.cc",
+   "confidence": "high",
+   "origin": "article",
+   "defanged": true,
+   "context": "e Network C&Cs i.jiancai008.com/sys/iis.exe i.zhzy999.net/sys/iis.exe x.trustx.cc/sys/iis.exe ftp.jiancai008.com i.jiancai008.com x.trustx.cc/iispost.p"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-105519",
+   "confidence": "high",
+   "origin": "article",
+   "context": "t-of-band Windows update for yet another critical IIS vulnerability ( CVE-2026-105519 ). On affected servers, this update supersedes the December 8 Windows"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-142748",
+   "confidence": "high",
+   "origin": "article",
+   "context": "ations in sensitive sectors around the world. At a glance: NemesIIS ( CVE-2026-142748 , CVSS score 9.8/10 ) lets an unauthenticated attacker run arbitrary"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2026-145705",
+   "confidence": "high",
+   "origin": "article",
+   "context": "patch right away. On December 8 th , Microsoft also fixed IIS2Bleed (CVE-2026-145705) , an information disclosure vulnerability in the Windows HTTP driver"
+  }
+ ],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 6926,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {
+  "domain": 4,
+  "cve": 3
+ },
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "StormBamboo / Evasive Panda"
+  ],
+  "executive_summary": "ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Kina: StormBamboo / Evasive Panda (Kina, Kina-nexus). Relevansområder for oss: aktiv utnyttelse, nettverksutstyr og edge. Det er trukket ut 4 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2026-105519, CVE-2026-142748, CVE-2026-145705.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Verifiser eksponering og patchstatus for CVE-2026-105519, CVE-2026-142748, CVE-2026-145705.",
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 39
+}

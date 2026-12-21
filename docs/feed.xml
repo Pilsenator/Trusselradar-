@@ -2,7 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-21T10:48:15Z</updated>
+<updated>2026-12-21T21:11:30Z</updated>
+<entry>
+<title>[LAV] 21st December– Threat Intelligence Report</title>
+<id>urn:trusselradar:item:38946cff6cc6</id>
+<link href="https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/"/>
+<link rel="related" href="https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/"/>
+<updated>2026-12-21T17:23:50Z</updated>
+<author><name>Check Point Research</name></author>
+<summary>Check Point Research omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, nettverksutstyr og edge, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-127507, CVE-2026-131524, CVE-2026-151084.</summary>
+</entry>
+<entry>
+<title>[MIDDELS] Cyberangrep mot offentlig sektor er ikke et IT-problem</title>
+<id>urn:trusselradar:item:006758bfd6c6</id>
+<link href="https://www.digi.no/debatt/cyberangrep-mot-offentlig-sektor-er-ikke-et-it-problem/7196480"/>
+<link rel="related" href="https://www.digi.no/debatt/cyberangrep-mot-offentlig-sektor-er-ikke-et-it-problem/7196480"/>
+<updated>2026-12-21T13:24:09Z</updated>
+<author><name>Digi.no</name></author>
+<summary>Digi.no melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning, utdanning og forskning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
 <entry>
 <title>[MIDDELS] Datalekkasje fra Ikea – nordmenn rammet</title>
 <id>urn:trusselradar:item:0777e6b5a514</id>
@@ -11,6 +29,15 @@
 <updated>2026-12-21T06:11:20Z</updated>
 <author><name>Teknisk Ukeblad</name></author>
 <summary>Teknisk Ukeblad melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
+<title>[LAV] Microsoft vil ha billigere KI-verktøy i kampen mot dataangrep</title>
+<id>urn:trusselradar:item:c3e9e46d587f</id>
+<link href="https://www.nettavisen.no/nyheter/microsoft-vil-at-bransjen-tilbyr-billigere-ki-verktoy-i-kampen-for-a-hindre-dataangrep/s/80-95-355114"/>
+<link rel="related" href="https://www.nettavisen.no/nyheter/microsoft-vil-at-bransjen-tilbyr-billigere-ki-verktoy-i-kampen-for-a-hindre-dataangrep/s/80-95-355114"/>
+<updated>2026-12-20T23:12:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: statlig/statsstøttet (attribusjonsfrase: statlig aktør). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
 <title>[MIDDELS] Advarer kundene: – Forstår at dette er ubehagelig</title>
@@ -74,6 +101,15 @@
 <updated>2026-12-17T09:12:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
+<title>[MIDDELS] IIS servers under siege: Inside a week of mass NemesIIS exploitation</title>
+<id>urn:trusselradar:item:259df4aa0e72</id>
+<link href="https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/"/>
+<link rel="related" href="https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/"/>
+<updated>2026-12-16T18:51:30Z</updated>
+<author><name>ESET Research (WeLiveSecurity)</name></author>
+<summary>ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Kina: StormBamboo / Evasive Panda (Kina, Kina-nexus). Relevansområder for oss: aktiv utnyttelse, nettverksutstyr og edge. Det er trukket ut 4 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2026-105519, CVE-2026-142748, CVE-2026-145705. Aktører: StormBamboo / Evasive Panda</summary>
 </entry>
 <entry>
 <title>[MIDDELS] Datainnbrudd hos Forskningsrådet: 28.000 personer berørt</title>
@@ -245,6 +281,15 @@
 <updated>2026-12-10T17:49:55Z</updated>
 <author><name>Volexity</name></author>
 <summary>Volexity rapporterer aktivitet knyttet til Kina: StormBamboo / Evasive Panda (Kina, Kina-nexus). Relevansområder for oss: nettverksutstyr og edge, telekom-kjerne, leverandørkjede og it-tjenester. Det er trukket ut 25 nettverksindikatorer og 27 filhasher. Aktører: StormBamboo / Evasive Panda</summary>
+</entry>
+<entry>
+<title>[MIDDELS] A glimpse into the crystal ball: Cybersecurity predictions for 2027</title>
+<id>urn:trusselradar:item:5913593d48b3</id>
+<link href="https://www.eset.com/blog/en/research/predictions-2027/"/>
+<link rel="related" href="https://www.eset.com/blog/en/research/predictions-2027/"/>
+<updated>2026-12-10T13:37:53Z</updated>
+<author><name>ESET Research (WeLiveSecurity)</name></author>
+<summary>ESET Research (WeLiveSecurity) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, kritisk infrastruktur, aktiv utnyttelse. Det er trukket ut 14 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2015-1635, CVE-2017-0199, CVE-2017-11882, CVE-2017-5638, CVE-2020-7845, CVE-2021-44228.</summary>
 </entry>
 <entry>
 <title>[KRITISK] From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework</title>
@@ -497,50 +542,5 @@
 <updated>2026-11-16T14:44:36Z</updated>
 <author><name>Check Point Research</name></author>
 <summary>Check Point Research omtaler statlig aktivitet knyttet til Kina og Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, norden og europa, sky og identitet. Sårbarheter som nevnes: CVE-2026-116928, CVE-2026-119618, CVE-2026-123039, CVE-2026-124194, CVE-2026-125350.</summary>
-</entry>
-<entry>
-<title>[HØY] GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold</title>
-<id>urn:trusselradar:item:b5e1ece521f3</id>
-<link href="https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"/>
-<link rel="related" href="https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"/>
-<updated>2026-11-16T14:00:00Z</updated>
-<author><name>Google Threat Intelligence Group (Mandiant)</name></author>
-<summary>Google Threat Intelligence Group (Mandiant) omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, aktiv utnyttelse, norden og europa. Det er trukket ut 22 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2026-109618, CVE-2026-109619, CVE-2026-40217, CVE-2026-81578, CVE-2026-82078.</summary>
-</entry>
-<entry>
-<title>[MIDDELS] ARTEX and beyond: AI-enabled penetration testing platforms</title>
-<id>urn:trusselradar:item:3c3eab5ceb3d</id>
-<link href="https://blog.talosintelligence.com/artex-and-beyond/"/>
-<link rel="related" href="https://blog.talosintelligence.com/artex-and-beyond/"/>
-<updated>2026-11-13T20:57:13Z</updated>
-<author><name>Cisco Talos</name></author>
-<summary>Cisco Talos rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: leverandørkjede og it-tjenester, sky og identitet, telekom-kjerne. Aktører: VAPOR PANDA</summary>
-</entry>
-<entry>
-<title>[HØY] PHP2Shell Exploitation on Check Point Gateway</title>
-<id>urn:trusselradar:item:f57a9b027fa7</id>
-<link href="https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/"/>
-<link rel="related" href="https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/"/>
-<updated>2026-11-12T13:56:37Z</updated>
-<author><name>Check Point Research</name></author>
-<summary>Check Point Research rapporterer aktivitet knyttet til Kina: UNC5221 (Kina, Kina-nexus). Relevansområder for oss: nettverksutstyr og edge, aktiv utnyttelse, sky og identitet. Det er trukket ut 24 nettverksindikatorer og 9 filhasher. Sårbarheter som nevnes: CVE-2024-26229, CVE-2025-0282, CVE-2025-6218, CVE-2025-8088, CVE-2026-109618, CVE-2026-109619. Aktører: UNC5221</summary>
-</entry>
-<entry>
-<title>[KRITISK] Not All That Glitters Is Gold: Tracking CopperDragon’s Sparrow Framework Around the Globe</title>
-<id>urn:trusselradar:item:8cf8fd987045</id>
-<link href="https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/"/>
-<link rel="related" href="https://research.checkpoint.com/2026/not-all-that-glitters-is-gold-tracking-copperdragons-sparrow-framework-around-the-globe/"/>
-<updated>2026-11-10T14:01:14Z</updated>
-<author><name>Check Point Research</name></author>
-<summary>Check Point Research rapporterer aktivitet knyttet til Kina: Salt Typhoon (Kina, MSS-tilknyttede selskaper). Relevansområder for oss: nettverksutstyr og edge, telekom-kjerne, norden og europa. Det er trukket ut 108 nettverksindikatorer og 54 filhasher. Aktører: Salt Typhoon</summary>
-</entry>
-<entry>
-<title>[KRITISK] Exchange for breakfast: Turla’s Cereal tricks are not for kids</title>
-<id>urn:trusselradar:item:a731319ae302</id>
-<link href="https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"/>
-<link rel="related" href="https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"/>
-<updated>2026-11-10T09:57:00Z</updated>
-<author><name>ESET Research (WeLiveSecurity)</name></author>
-<summary>ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Russland: Turla (Russland, FSB Senter 16). Relevansområder for oss: norden og europa, sky og identitet, nettverksutstyr og edge. Det er trukket ut 69 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2025-8088. Aktører: Turla</summary>
 </entry>
 </feed>

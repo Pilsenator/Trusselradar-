@@ -1,0 +1,622 @@
+{
+ "id": "868cfd663524",
+ "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/",
+ "title": "What is wiper malware and why is it so dangerous?",
+ "source_id": "eset",
+ "source_name": "ESET Research (WeLiveSecurity)",
+ "source_kind": "vendor",
+ "source_tier": 1,
+ "published": "2026-11-09T10:00:00Z",
+ "first_seen": "2026-12-21T21:11:30Z",
+ "feed_excerpt": "Some cyberattacks leave nothing to chance.",
+ "attribution": {
+  "state_score": 13.0,
+  "countries": [
+   "russia"
+  ],
+  "primary_actors": [
+   {
+    "name": "APT44 / Sandworm",
+    "country": "russia",
+    "sponsor": "GRU enhet 74455",
+    "telecom_focus": true,
+    "mentions": 2,
+    "in_title": false,
+    "source": "katalog",
+    "matched": [
+     "Sandworm"
+    ]
+   },
+   {
+    "name": "Cadet Blizzard / Unit 29155",
+    "country": "russia",
+    "sponsor": "GRU enhet 29155",
+    "telecom_focus": false,
+    "mentions": 2,
+    "in_title": false,
+    "source": "katalog",
+    "matched": [
+     "WhisperGate"
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "name": "APT44 / Sandworm",
+    "country": "russia",
+    "sponsor": "GRU enhet 74455",
+    "telecom_focus": true,
+    "mentions": 2,
+    "matched": [
+     "Sandworm"
+    ],
+    "in_title": false,
+    "weak_only": false
+   },
+   {
+    "name": "Cadet Blizzard / Unit 29155",
+    "country": "russia",
+    "sponsor": "GRU enhet 29155",
+    "telecom_focus": false,
+    "mentions": 2,
+    "matched": [
+     "WhisperGate"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "Russia-aligned",
+   "mønster: russisk aktør"
+  ]
+ },
+ "relevance": {
+  "score": 68,
+  "categories": {
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 4.8,
+    "keywords": [
+     "supply chain",
+     "MSPs"
+    ]
+   },
+   "critical_infra": {
+    "label": "Kritisk infrastruktur",
+    "score": 7.2,
+    "keywords": [
+     "critical infrastructure",
+     "energy sector"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 19.0,
+    "keywords": [
+     "wiper",
+     "destructive",
+     "sabotage"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "Europe"
+    ]
+   }
+  },
+  "telecom_actor": true
+ },
+ "iocs": [
+  {
+   "type": "ipv4",
+   "value": "12.6.6.0",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "12.7.3.0",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "13.1.1.0",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "13.5.2.0",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "ipv4",
+   "value": "159.69.50.242",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "ipv4",
+   "value": "185.200.177.10",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "ipv4",
+   "value": "194.61.121.178",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "ipv4",
+   "value": "31.172.71.5",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "ipv4",
+   "value": "41.111.178.225",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "ipv4",
+   "value": "72.62.35.76",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "domain",
+   "value": "cert.pl",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "CERT Polska energy sector incident report – 29 December (pp. 12–21). https://cert.pl/uploads/docs/CERT_Polska_Energy_Sector_Incident_Report_2025.pdf . Accessed: 02.07.2026. [2] ESET Research. (2025). ESET APT activity"
+  },
+  {
+   "type": "domain",
+   "value": "curity.com",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "mwdb.cert.pl",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "pastebin.com",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "url",
+   "value": "http://31.172.71.5:50443",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "url",
+   "value": "https://blog.talosintelligence",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "url",
+   "value": "https://cert.pl/uploads/docs/CERT_Polska_Energy_Sector_Incident_Report_2025.pdf",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "CERT Polska energy sector incident report – 29 December (pp. 12–21). https://cert.pl/uploads/docs/CERT_Polska_Energy_Sector_Incident_Report_2025.pdf . Accessed: 02.07.2026. [2] ESET Research. (2025). ESET APT activity"
+  },
+  {
+   "type": "url",
+   "value": "https://mwdb.cert.pl/",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "url",
+   "value": "https://www.welivese‑",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "033cb31c081ff4292f82e528f5cb78a5",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "03816462daba8cc18a6c4531009602c2",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "3b0547c444735dba54ea6fce8539cf15",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "60c70cdcb1e998bffed2e6e7298e1ab6",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "65099f306d27c8bcdd7ba3062c012d24",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "68192ca0fde951d973eb41a07814f402",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "71812ec5e06678096394b238210f0f7c",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "835b0d87ed2d49899ab6f9479cddb8b4",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "8398699ddfc87ddd3e26adb201242160",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "8759e79cf3341406564635f3f08b2f33",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "abd2f1b89b2c676d3441a793f65ffaee",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "bb3d90df04e437486c04e77c411cae4b",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "d1389a1ff652f8ca5576f10e9fa2bf8e",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "e03f5aeb2365c50a51f9088dcede68d5",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "f2b46e610889224bd54583d8a332a464",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "md5",
+   "value": "f4e9a3ddb83c53f5b7717af737ab0885",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "sha1",
+   "value": "0e7dba87909836896f8072d213fa2da9afae3633",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "sha1",
+   "value": "4ec3c90846af6b79ee1a5188eefa3fd21f6d4cf6",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "sha1",
+   "value": "69ede7e341fd26fa0577692b601d80cb44778d93",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "sha1",
+   "value": "86596a5c5b05a8bfbd14876de7404702f7d0d61b",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "sha256",
+   "value": "033cb31c081ff4292f82e528f5cb78a503816462daba8cc18a6c4531009602c2",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "sha256",
+   "value": "8759e79cf3341406564635f3f08b2f333b0547c444735dba54ea6fce8539cf15",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "sha256",
+   "value": "f4e9a3ddb83c53f5b7717af737ab0885abd2f1b89b2c676d3441a793f65ffaee",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1003",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1016",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1018",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1021",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1033",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1046",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1049",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1053",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1053.005",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1057",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1070.004",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1078.003",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1083",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1087",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1090",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1105",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1133",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1134",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1135",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1219.002",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1222",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1484.001",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1485",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1490",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1529",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1558",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1561.002",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1562.013",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1567",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1569.002",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1602.002",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1665",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "mitre_attack",
+   "value": "T1680",
+   "confidence": "high",
+   "origin": "attachment"
+  }
+ ],
+ "attachments": [
+  {
+   "url": "https://cert.pl/uploads/docs/CERT_Polska_Energy_Sector_Incident_Report_2025.pdf",
+   "iocs": 73
+  }
+ ],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 16689,
+  "template_lines_removed": 2
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {
+  "ipv4": 10,
+  "domain": 4,
+  "url": 5,
+  "md5": 16,
+  "sha1": 4,
+  "sha256": 3,
+  "mitre_attack": 33
+ },
+ "summary": {
+  "state_nexus": "russia",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "APT44 / Sandworm",
+   "Cadet Blizzard / Unit 29155"
+  ],
+  "executive_summary": "ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Russland: APT44 / Sandworm (Russland, GRU enhet 74455), Cadet Blizzard / Unit 29155 (Russland, GRU enhet 29155). Relevansområder for oss: aktiv utnyttelse, kritisk infrastruktur, leverandørkjede og it-tjenester. Det er trukket ut 19 nettverksindikatorer og 23 filhasher.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Søk etter filhashene i EDR og legg dem inn i blokkeringslister.",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 68
+}

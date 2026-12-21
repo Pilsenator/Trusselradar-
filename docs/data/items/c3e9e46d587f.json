@@ -1,0 +1,87 @@
+{
+ "id": "c3e9e46d587f",
+ "url": "https://www.nettavisen.no/nyheter/microsoft-vil-at-bransjen-tilbyr-billigere-ki-verktoy-i-kampen-for-a-hindre-dataangrep/s/80-95-355114",
+ "title": "Microsoft vil ha billigere KI-verktøy i kampen mot dataangrep",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-20T23:12:00Z",
+ "first_seen": "2026-12-21T21:11:17Z",
+ "feed_excerpt": "Microsofts toppsjef Satya Nadella mener at selskaper som utvikler kunstig intelligens, må gjøre avanserte KI-verktøy billigere og mer tilgjengelige for de som forsøker å hindre dataangrep.",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 3,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "norske"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 2274,
+  "template_lines_removed": 1
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "statlig",
+  "actor_type_label": "Statlig/statsstøttet",
+  "actor_type_basis": "attribusjonsfrase: statlig aktør",
+  "claimed": false,
+  "groups": [],
+  "methods": [
+   "Datatyveri/lekkasje"
+  ],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [],
+  "scope": {
+   "basis": "norsk kilde, norsk tilknytning i teksten",
+   "attack_terms": [
+    "dataangrep"
+   ],
+   "norway_terms": [
+    "norske"
+   ]
+  },
+  "kind": "kontekst"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: statlig/statsstøttet (attribusjonsfrase: statlig aktør). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "lav",
+ "priority_score": 20
+}

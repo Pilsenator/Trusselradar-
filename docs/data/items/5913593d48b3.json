@@ -1,0 +1,286 @@
+{
+ "id": "5913593d48b3",
+ "url": "https://www.eset.com/blog/en/research/predictions-2027/",
+ "title": "A glimpse into the crystal ball: Cybersecurity predictions for 2027",
+ "source_id": "eset",
+ "source_name": "ESET Research (WeLiveSecurity)",
+ "source_kind": "vendor",
+ "source_tier": 1,
+ "published": "2026-12-10T13:37:53Z",
+ "first_seen": "2026-12-21T21:11:22Z",
+ "feed_excerpt": "From autonomous AI agents and increasingly scalable cyberattacks to shifting geopolitical priorities, ESET experts reveal what could shape the cybersecurity landscape in 2027.",
+ "attribution": {
+  "state_score": 5.0,
+  "countries": [
+   "russia"
+  ],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "China-aligned",
+   "Russia-aligned"
+  ]
+ },
+ "relevance": {
+  "score": 47,
+  "categories": {
+   "telecom_core": {
+    "label": "Telekom-kjerne",
+    "score": 3.6,
+    "keywords": [
+     "telecommunications"
+    ]
+   },
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 2.8,
+    "keywords": [
+     "routers"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 13.2,
+    "keywords": [
+     "supply chain",
+     "supply-chain",
+     "technology companies"
+    ]
+   },
+   "critical_infra": {
+    "label": "Kritisk infrastruktur",
+    "score": 6.4,
+    "keywords": [
+     "critical infrastructure",
+     "pre-positioning",
+     "transportation"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 5.0,
+    "keywords": [
+     "destructive",
+     "sabotage"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 4.0,
+    "keywords": [
+     "Europe",
+     "European"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [
+  {
+   "type": "domain",
+   "value": "ab3.army",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "ab3army.in",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "domain",
+   "value": "ab3army.info",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "domain",
+   "value": "ab3army.org",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "domain",
+   "value": "c.statcounter.com",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "cdn.jsdelivr.net",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "fried.backyardchickens.top",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "domain",
+   "value": "jsonbin.io",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "domain",
+   "value": "kanreki.net",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "domain",
+   "value": "micsinfy.eu",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "url",
+   "value": "https://c.statcounter.com/13178005/0/7f3c2735/1/",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "url",
+   "value": "https://cdn.jsdelivr.net/gh/",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "email",
+   "value": "asanosato21@protonmail.com",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "email",
+   "value": "maikot211@protonmail.com",
+   "confidence": "high",
+   "origin": "attachment",
+   "defanged": true
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2015-1635",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2017-0199",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2017-11882",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2017-5638",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2020-7845",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2021-44228",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2022-22963",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2024-4577",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-50165",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-55182",
+   "confidence": "high",
+   "origin": "attachment"
+  },
+  {
+   "type": "cve",
+   "value": "CVE-2025-8088",
+   "confidence": "high",
+   "origin": "attachment"
+  }
+ ],
+ "attachments": [
+  {
+   "url": "https://web-assets.esetstatic.com/blog/en/papers/threat-reports/eset-apt-activity-report-q2-2026-q3-2026.pdf",
+   "iocs": 16
+  },
+  {
+   "url": "https://web-assets.esetstatic.com/blog/en/papers/threat-reports/eset-threat-report-h12026.pdf",
+   "iocs": 9
+  }
+ ],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 18446,
+  "template_lines_removed": 1
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {
+  "domain": 10,
+  "url": 2,
+  "email": 2,
+  "cve": 11
+ },
+ "summary": {
+  "state_nexus": "russia",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "ESET Research (WeLiveSecurity) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, kritisk infrastruktur, aktiv utnyttelse. Det er trukket ut 14 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2015-1635, CVE-2017-0199, CVE-2017-11882, CVE-2017-5638, CVE-2020-7845, CVE-2021-44228.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Verifiser eksponering og patchstatus for CVE-2015-1635, CVE-2017-0199, CVE-2017-11882, CVE-2017-5638.",
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "weak_attribution": true,
+ "priority": "middels",
+ "priority_score": 50
+}

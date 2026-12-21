@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--4b860f17-34da-5b02-b8d5-4890b86bb713",
+ "id": "bundle--239833ba-f75b-5a4d-8a9f-659bf20dda9a",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,106 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--8a5fa9d2-9d02-5f0a-a7df-640605b6cddb",
+   "created": "2026-12-21T17:23:50.000Z",
+   "modified": "2026-12-21T17:23:50.000Z",
+   "name": "CVE-2026-127507",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-127507"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--6fb24b28-43e8-52bd-9e03-4671cc918415",
+   "created": "2026-12-21T17:23:50.000Z",
+   "modified": "2026-12-21T17:23:50.000Z",
+   "name": "CVE-2026-131524",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-131524"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--6ff1d644-e642-54cd-bd4d-a159bf0db2ae",
+   "created": "2026-12-21T17:23:50.000Z",
+   "modified": "2026-12-21T17:23:50.000Z",
+   "name": "CVE-2026-151084",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-151084"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--ac31924d-f6ad-5573-96bd-78d6557ad310",
+   "created": "2026-12-21T17:23:50.000Z",
+   "modified": "2026-12-21T17:23:50.000Z",
+   "name": "21st December– Threat Intelligence Report",
+   "published": "2026-12-21T17:23:50.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Check Point Research omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, nettverksutstyr og edge, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-127507, CVE-2026-131524, CVE-2026-151084.",
+   "labels": [
+    "prioritet:lav",
+    "land:china"
+   ],
+   "object_refs": [
+    "vulnerability--8a5fa9d2-9d02-5f0a-a7df-640605b6cddb",
+    "vulnerability--6fb24b28-43e8-52bd-9e03-4671cc918415",
+    "vulnerability--6ff1d644-e642-54cd-bd4d-a159bf0db2ae"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Check Point Research",
+     "url": "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--b4977192-896c-5b86-8c09-bc94815d77e2",
+   "created": "2026-12-21T13:24:09.000Z",
+   "modified": "2026-12-21T13:24:09.000Z",
+   "name": "Cyberangrep mot offentlig sektor er ikke et IT-problem",
+   "published": "2026-12-21T13:24:09.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Digi.no melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning, utdanning og forskning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Digi.no",
+     "url": "https://www.digi.no/debatt/cyberangrep-mot-offentlig-sektor-er-ikke-et-it-problem/7196480"
+    }
+   ]
   },
   {
    "type": "report",
@@ -34,6 +134,32 @@
     {
      "source_name": "Teknisk Ukeblad",
      "url": "https://www.tu.no/sikkerhet/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/7196619"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--e83c063d-bc9b-52f3-a315-feb0770b7e0f",
+   "created": "2026-12-20T23:12:00.000Z",
+   "modified": "2026-12-20T23:12:00.000Z",
+   "name": "Microsoft vil ha billigere KI-verktøy i kampen mot dataangrep",
+   "published": "2026-12-20T23:12:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: statlig/statsstøttet (attribusjonsfrase: statlig aktør). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.nettavisen.no/nyheter/microsoft-vil-at-bransjen-tilbyr-billigere-ki-verktoy-i-kampen-for-a-hindre-dataangrep/s/80-95-355114"
     }
    ]
   },
@@ -218,6 +344,234 @@
     {
      "source_name": "Norske nyheter (Bing News-søk)",
      "url": "https://www.vg.no/nyheter/i/53nLdE/kundedata-paa-avveie-etter-angrep-mot-tripletex"
+    }
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--8642c9f6-5a0e-5b19-85a1-3de70a76256d",
+   "created": "2026-12-16T18:51:30.000Z",
+   "modified": "2026-12-16T18:51:30.000Z",
+   "name": "StormBamboo / Evasive Panda",
+   "aliases": [
+    "Evasive Panda"
+   ],
+   "description": "Attribuert til china (Kina-nexus).",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--eddc1b06-fe09-5b47-85a2-40edfb28997d",
+   "created": "2026-12-16T18:51:30.000Z",
+   "modified": "2026-12-16T18:51:30.000Z",
+   "name": "domain: ftp.jiancai008.com",
+   "pattern": "[domain-name:value = 'ftp.jiancai008.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T18:51:30.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--a75d355f-af83-57b4-bba9-05fcf8a0765d",
+   "created": "2026-12-16T18:51:30.000Z",
+   "modified": "2026-12-16T18:51:30.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--eddc1b06-fe09-5b47-85a2-40edfb28997d",
+   "target_ref": "intrusion-set--8642c9f6-5a0e-5b19-85a1-3de70a76256d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--db1b0a80-c6fa-5b66-8277-f1cb46b5c7dc",
+   "created": "2026-12-16T18:51:30.000Z",
+   "modified": "2026-12-16T18:51:30.000Z",
+   "name": "domain: i.jiancai008.com",
+   "pattern": "[domain-name:value = 'i.jiancai008.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T18:51:30.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--f4afdeb8-ee69-5821-a81c-fe9096e37847",
+   "created": "2026-12-16T18:51:30.000Z",
+   "modified": "2026-12-16T18:51:30.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--db1b0a80-c6fa-5b66-8277-f1cb46b5c7dc",
+   "target_ref": "intrusion-set--8642c9f6-5a0e-5b19-85a1-3de70a76256d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7dd2858b-9769-5953-87a4-8eda6d8c405f",
+   "created": "2026-12-16T18:51:30.000Z",
+   "modified": "2026-12-16T18:51:30.000Z",
+   "name": "domain: i.zhzy999.net",
+   "pattern": "[domain-name:value = 'i.zhzy999.net']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T18:51:30.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--c7f33d4e-a5bd-523e-a5c7-235afeb6a863",
+   "created": "2026-12-16T18:51:30.000Z",
+   "modified": "2026-12-16T18:51:30.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--7dd2858b-9769-5953-87a4-8eda6d8c405f",
+   "target_ref": "intrusion-set--8642c9f6-5a0e-5b19-85a1-3de70a76256d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cc31cbae-0946-58ed-8427-48c92e7e606f",
+   "created": "2026-12-16T18:51:30.000Z",
+   "modified": "2026-12-16T18:51:30.000Z",
+   "name": "domain: x.trustx.cc",
+   "pattern": "[domain-name:value = 'x.trustx.cc']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-16T18:51:30.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--6a9c2e37-c7bf-56ea-b562-aaf58cfc8038",
+   "created": "2026-12-16T18:51:30.000Z",
+   "modified": "2026-12-16T18:51:30.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--cc31cbae-0946-58ed-8427-48c92e7e606f",
+   "target_ref": "intrusion-set--8642c9f6-5a0e-5b19-85a1-3de70a76256d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--c83273d3-f606-55f1-8539-231d660ec661",
+   "created": "2026-12-16T18:51:30.000Z",
+   "modified": "2026-12-16T18:51:30.000Z",
+   "name": "CVE-2026-105519",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-105519"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--91050d80-74f5-5d4c-9071-ff3ad7008bc4",
+   "created": "2026-12-16T18:51:30.000Z",
+   "modified": "2026-12-16T18:51:30.000Z",
+   "name": "CVE-2026-142748",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-142748"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--fe23e465-61a7-5192-aa20-00260cfa57da",
+   "created": "2026-12-16T18:51:30.000Z",
+   "modified": "2026-12-16T18:51:30.000Z",
+   "name": "CVE-2026-145705",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2026-145705"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--22422a58-45b4-578d-94f6-fd1a6a6a88d7",
+   "created": "2026-12-16T18:51:30.000Z",
+   "modified": "2026-12-16T18:51:30.000Z",
+   "name": "IIS servers under siege: Inside a week of mass NemesIIS exploitation",
+   "published": "2026-12-16T18:51:30.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Kina: StormBamboo / Evasive Panda (Kina, Kina-nexus). Relevansområder for oss: aktiv utnyttelse, nettverksutstyr og edge. Det er trukket ut 4 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2026-105519, CVE-2026-142748, CVE-2026-145705.",
+   "labels": [
+    "prioritet:middels",
+    "land:china"
+   ],
+   "object_refs": [
+    "intrusion-set--8642c9f6-5a0e-5b19-85a1-3de70a76256d",
+    "indicator--eddc1b06-fe09-5b47-85a2-40edfb28997d",
+    "relationship--a75d355f-af83-57b4-bba9-05fcf8a0765d",
+    "indicator--db1b0a80-c6fa-5b66-8277-f1cb46b5c7dc",
+    "relationship--f4afdeb8-ee69-5821-a81c-fe9096e37847",
+    "indicator--7dd2858b-9769-5953-87a4-8eda6d8c405f",
+    "relationship--c7f33d4e-a5bd-523e-a5c7-235afeb6a863",
+    "indicator--cc31cbae-0946-58ed-8427-48c92e7e606f",
+    "relationship--6a9c2e37-c7bf-56ea-b562-aaf58cfc8038",
+    "vulnerability--c83273d3-f606-55f1-8539-231d660ec661",
+    "vulnerability--91050d80-74f5-5d4c-9071-ff3ad7008bc4",
+    "vulnerability--fe23e465-61a7-5192-aa20-00260cfa57da"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/"
     }
    ]
   },
@@ -2070,19 +2424,6 @@
    ]
   },
   {
-   "type": "intrusion-set",
-   "spec_version": "2.1",
-   "id": "intrusion-set--8642c9f6-5a0e-5b19-85a1-3de70a76256d",
-   "created": "2026-12-10T17:49:55.000Z",
-   "modified": "2026-12-10T17:49:55.000Z",
-   "name": "StormBamboo / Evasive Panda",
-   "aliases": [
-    "StormBamboo"
-   ],
-   "description": "Attribuert til china (Kina-nexus).",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-  },
-  {
    "type": "indicator",
    "spec_version": "2.1",
    "id": "indicator--77cfaef6-3e7d-58d7-9593-059ba2d3d216",
@@ -3926,6 +4267,530 @@
     {
      "source_name": "Volexity",
      "url": "https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--6f41be3d-c7cc-5ea4-8cf3-63e6881474d4",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "domain: ab3.army",
+   "pattern": "[domain-name:value = 'ab3.army']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T13:37:53.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--18a6202f-7bdc-53ea-b6e2-61b09e77c2b1",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "domain: ab3army.in",
+   "pattern": "[domain-name:value = 'ab3army.in']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T13:37:53.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4bfdfbb7-2234-5d22-9bb3-ede7f3177697",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "domain: ab3army.info",
+   "pattern": "[domain-name:value = 'ab3army.info']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T13:37:53.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--67bed2f8-ef77-511a-9d92-94e071fa9405",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "domain: ab3army.org",
+   "pattern": "[domain-name:value = 'ab3army.org']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T13:37:53.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3ceea3b5-4028-5796-8f83-ed6ad53729a7",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "domain: c.statcounter.com",
+   "pattern": "[domain-name:value = 'c.statcounter.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T13:37:53.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4728e804-3380-5361-a4f3-cea7d32ea970",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "domain: cdn.jsdelivr.net",
+   "pattern": "[domain-name:value = 'cdn.jsdelivr.net']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T13:37:53.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--aac76f73-23a4-51c0-a0c1-1847b8d29a1b",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "domain: fried.backyardchickens.top",
+   "pattern": "[domain-name:value = 'fried.backyardchickens.top']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T13:37:53.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--017a8706-f9fb-52a5-8c55-2897d94cf6ac",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "domain: jsonbin.io",
+   "pattern": "[domain-name:value = 'jsonbin.io']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T13:37:53.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--26935f5d-5fa1-5b79-81d6-ae4b9df5c710",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "domain: kanreki.net",
+   "pattern": "[domain-name:value = 'kanreki.net']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T13:37:53.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b47343dc-1689-524b-95e3-3675d1c6afd0",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "domain: micsinfy.eu",
+   "pattern": "[domain-name:value = 'micsinfy.eu']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T13:37:53.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--09b6558b-0fea-5dff-a320-a02765f99c1a",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "url: https://c.statcounter.com/13178005/0/7f3c2735/1/",
+   "pattern": "[url:value = 'https://c.statcounter.com/13178005/0/7f3c2735/1/']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T13:37:53.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e61bf7b6-0b51-5c2d-a4b6-82d3265f1f26",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "url: https://cdn.jsdelivr.net/gh/",
+   "pattern": "[url:value = 'https://cdn.jsdelivr.net/gh/']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T13:37:53.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--dccf62a2-4dbc-5793-815e-5579035e330f",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "email: asanosato21@protonmail.com",
+   "pattern": "[email-addr:value = 'asanosato21@protonmail.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T13:37:53.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e213d90a-e035-5197-88f4-34cdc3712bce",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "email: maikot211@protonmail.com",
+   "pattern": "[email-addr:value = 'maikot211@protonmail.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-10T13:37:53.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--6fa2aa97-57dc-567f-a644-95eba3290dc6",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "CVE-2015-1635",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2015-1635"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--c1f7a5b6-c4c9-502c-8007-fd54eba2a58e",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "CVE-2017-0199",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2017-0199"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--e9557807-e338-5cbc-affc-0faefb08808a",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "CVE-2017-11882",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2017-11882"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--3c608349-4eb7-552c-bb76-33309fe11654",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "CVE-2017-5638",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2017-5638"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--e7286887-20e4-562b-82ec-020c3a5d91ea",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "CVE-2020-7845",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2020-7845"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--3b5112ac-1261-515c-a47c-57795a293368",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "CVE-2021-44228",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2021-44228"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--a3c047de-505b-597f-88c1-e16a653b1f0e",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "CVE-2022-22963",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2022-22963"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--e76a612e-7a25-5666-9f9d-93f7ecd7db46",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "CVE-2024-4577",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2024-4577"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--ab517432-9efe-5c53-b4da-bf601917e381",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "CVE-2025-50165",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2025-50165"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--bb8309f8-83d2-5868-8638-241c68b0dbf9",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "CVE-2025-55182",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2025-55182"
+    }
+   ]
+  },
+  {
+   "type": "vulnerability",
+   "spec_version": "2.1",
+   "id": "vulnerability--f19b04a8-32e8-5bee-8258-e20e23212c59",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "CVE-2025-8088",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "cve",
+     "external_id": "CVE-2025-8088"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--28d94451-13de-5b63-a9b6-7103f1036aaa",
+   "created": "2026-12-10T13:37:53.000Z",
+   "modified": "2026-12-10T13:37:53.000Z",
+   "name": "A glimpse into the crystal ball: Cybersecurity predictions for 2027",
+   "published": "2026-12-10T13:37:53.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "ESET Research (WeLiveSecurity) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, kritisk infrastruktur, aktiv utnyttelse. Det er trukket ut 14 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2015-1635, CVE-2017-0199, CVE-2017-11882, CVE-2017-5638, CVE-2020-7845, CVE-2021-44228.",
+   "labels": [
+    "prioritet:middels",
+    "land:russia"
+   ],
+   "object_refs": [
+    "indicator--6f41be3d-c7cc-5ea4-8cf3-63e6881474d4",
+    "indicator--18a6202f-7bdc-53ea-b6e2-61b09e77c2b1",
+    "indicator--4bfdfbb7-2234-5d22-9bb3-ede7f3177697",
+    "indicator--67bed2f8-ef77-511a-9d92-94e071fa9405",
+    "indicator--3ceea3b5-4028-5796-8f83-ed6ad53729a7",
+    "indicator--4728e804-3380-5361-a4f3-cea7d32ea970",
+    "indicator--aac76f73-23a4-51c0-a0c1-1847b8d29a1b",
+    "indicator--017a8706-f9fb-52a5-8c55-2897d94cf6ac",
+    "indicator--26935f5d-5fa1-5b79-81d6-ae4b9df5c710",
+    "indicator--b47343dc-1689-524b-95e3-3675d1c6afd0",
+    "indicator--09b6558b-0fea-5dff-a320-a02765f99c1a",
+    "indicator--e61bf7b6-0b51-5c2d-a4b6-82d3265f1f26",
+    "indicator--dccf62a2-4dbc-5793-815e-5579035e330f",
+    "indicator--e213d90a-e035-5197-88f4-34cdc3712bce",
+    "vulnerability--6fa2aa97-57dc-567f-a644-95eba3290dc6",
+    "vulnerability--c1f7a5b6-c4c9-502c-8007-fd54eba2a58e",
+    "vulnerability--e9557807-e338-5cbc-affc-0faefb08808a",
+    "vulnerability--3c608349-4eb7-552c-bb76-33309fe11654",
+    "vulnerability--e7286887-20e4-562b-82ec-020c3a5d91ea",
+    "vulnerability--3b5112ac-1261-515c-a47c-57795a293368",
+    "vulnerability--a3c047de-505b-597f-88c1-e16a653b1f0e",
+    "vulnerability--e76a612e-7a25-5666-9f9d-93f7ecd7db46",
+    "vulnerability--ab517432-9efe-5c53-b4da-bf601917e381",
+    "vulnerability--bb8309f8-83d2-5868-8638-241c68b0dbf9",
+    "vulnerability--f19b04a8-32e8-5bee-8258-e20e23212c59"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/predictions-2027/"
     }
    ]
   },
@@ -12210,21 +13075,6 @@
   {
    "type": "vulnerability",
    "spec_version": "2.1",
-   "id": "vulnerability--f19b04a8-32e8-5bee-8258-e20e23212c59",
-   "created": "2026-11-12T13:56:37.000Z",
-   "modified": "2026-11-12T13:56:37.000Z",
-   "name": "CVE-2025-8088",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "cve",
-     "external_id": "CVE-2025-8088"
-    }
-   ]
-  },
-  {
-   "type": "vulnerability",
-   "spec_version": "2.1",
    "id": "vulnerability--675958ab-0a61-5a42-bdcf-d942435689c8",
    "created": "2026-11-12T13:56:37.000Z",
    "modified": "2026-11-12T13:56:37.000Z",
@@ -18085,7 +18935,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18129,7 +18979,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18162,7 +19012,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18195,7 +19045,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18228,7 +19078,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18261,7 +19111,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18294,7 +19144,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18327,7 +19177,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18360,7 +19210,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18393,7 +19243,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18426,7 +19276,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18459,7 +19309,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18492,7 +19342,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18525,7 +19375,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18558,7 +19408,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18591,7 +19441,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18624,7 +19474,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18657,7 +19507,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18690,7 +19540,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18723,7 +19573,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18756,7 +19606,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18789,7 +19639,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18822,7 +19672,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18855,7 +19705,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18888,7 +19738,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18921,7 +19771,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18954,7 +19804,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -18987,7 +19837,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19020,7 +19870,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19053,7 +19903,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19086,7 +19936,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19119,7 +19969,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19152,7 +20002,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19185,7 +20035,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19218,7 +20068,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19251,7 +20101,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19284,7 +20134,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19317,7 +20167,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19350,7 +20200,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19383,7 +20233,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19416,7 +20266,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19449,7 +20299,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19482,7 +20332,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19515,7 +20365,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19548,7 +20398,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19581,7 +20431,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19614,7 +20464,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19647,7 +20497,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19680,7 +20530,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19713,7 +20563,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19746,7 +20596,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19779,7 +20629,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19812,7 +20662,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19845,7 +20695,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19878,7 +20728,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19911,7 +20761,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19944,7 +20794,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -19977,7 +20827,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -20010,7 +20860,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -20043,7 +20893,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -20076,7 +20926,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -20109,7 +20959,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -20142,7 +20992,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -20175,7 +21025,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -20208,7 +21058,7 @@
    "external_references": [
     {
      "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
     }
    ]
   },
@@ -20222,6 +21072,166 @@
    "source_ref": "indicator--2eeaed08-c700-51ce-b925-3e3c8f4f470a",
    "target_ref": "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--07cc3ddf-ddf3-5ca7-baf5-f47c57b865c5",
+   "created": "2026-11-10T09:57:00.000Z",
+   "modified": "2026-11-10T09:57:00.000Z",
+   "name": "Exchange for breakfast: Turla’s Cereal tricks are not for kids",
+   "published": "2026-11-10T09:57:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Russland: Turla (Russland, FSB Senter 16). Relevansområder for oss: norden og europa, sky og identitet, nettverksutstyr og edge. Det er trukket ut 66 nettverksindikatorer og 0 filhasher. Sårbarheter som nevnes: CVE-2025-8088.",
+   "labels": [
+    "prioritet:kritisk",
+    "land:russia"
+   ],
+   "object_refs": [
+    "intrusion-set--1a3419f2-6a5a-5e82-9440-336421c09d94",
+    "indicator--6ada1c8d-29db-56a0-ab15-0b2b656d0a29",
+    "relationship--7683c4e6-6f36-5cdc-9d60-24e5cb0f2828",
+    "indicator--46dcc40d-2dbd-5632-950f-268cec517752",
+    "relationship--1ea3d341-d832-5b2a-b839-7401c7fea8c9",
+    "indicator--69a2dbf3-6f2a-5dcb-8976-c421635be73b",
+    "relationship--448a7d5e-fc7a-591d-b88f-80ac3c3be283",
+    "indicator--a18ab36c-9112-5760-84fd-555483b32e92",
+    "relationship--e8b182fd-37eb-53da-bac0-aaac18b195c8",
+    "indicator--7d382021-b288-58e5-bb05-9a40568f7ab7",
+    "relationship--da29a874-7263-5038-a855-9f91d32d1195",
+    "indicator--21f8e2e1-852f-5d13-9b3e-440b8d405023",
+    "relationship--406977e9-89d0-5532-a64c-5923d4607ed7",
+    "indicator--22516525-178a-5dab-8e15-f0b6c4bf8b79",
+    "relationship--cf6e5870-e053-5a06-a36b-362a42ac5134",
+    "indicator--67e480c6-94e4-563c-b6a1-abfa14dba1b8",
+    "relationship--714774c3-00a5-5092-98fd-e41978fb4339",
+    "indicator--52378ebc-e6e8-535f-b39d-5e1545c21397",
+    "relationship--c9577f06-a9c1-5593-bd07-bbbc5bce4c48",
+    "indicator--8fb44c9c-ebb6-5502-9a11-7e8951130e18",
+    "relationship--6f1f74e3-4340-59d9-9c44-d1a31fe013ff",
+    "indicator--a6146b4e-ffbd-58fb-b42c-049ebd3ad5a9",
+    "relationship--e79194c7-e4c0-5a8f-a568-384c9bc5efcc",
+    "indicator--ed385f7e-8e38-5dd9-b73c-34ea4450f0f8",
+    "relationship--c1b711c6-f5b0-5d3a-8d00-fba47b01e5ca",
+    "indicator--96d6be28-0160-538d-a637-c15c045c7190",
+    "relationship--5394e11f-2cac-50c6-a726-f6809e0dea13",
+    "indicator--181d657b-84ce-5080-b12b-3837bc7461f0",
+    "relationship--5ad16f80-db6e-59dd-9f4d-0d0dac2c6264",
+    "indicator--8c8a9acb-14b2-523b-b298-9c1ebc4825e3",
+    "relationship--d0eece74-3a71-5d86-a177-beff7838b097",
+    "indicator--4def5733-1752-525d-9052-a0ef10252b55",
+    "relationship--629d52b1-0e5f-56d8-8e3f-969b5b5b4b1d",
+    "indicator--5690b31d-514e-5a3f-a48f-47287f2855ef",
+    "relationship--e7413cc9-7e3a-5ae0-9aa3-529b34b63582",
+    "indicator--c8ae501d-d043-5353-904a-b0a118ad2535",
+    "relationship--c165f4cb-f13b-51b3-b584-9c3840482e89",
+    "indicator--1de9129c-346c-5bbb-9335-2ee3e9477c56",
+    "relationship--f9f35244-4a0b-5dd1-bd55-be8d8a64be61",
+    "indicator--902cc24e-4267-5e55-9ebe-5b71ebdc9794",
+    "relationship--17144c11-1155-53b6-97d5-b5ac2efb4c8a",
+    "indicator--b8c024fc-8e80-5163-ad17-62777552df27",
+    "relationship--9d023a76-4d64-5a3c-a2a1-28e024130adc",
+    "indicator--c0515113-abe1-58a6-8b9e-95b3f55b92e7",
+    "relationship--d4851d6c-7a20-5117-81d1-de7ea3838f4a",
+    "indicator--cd02e00d-de32-5b7d-b43c-f3a0a850f095",
+    "relationship--394fda61-b3f3-5849-9b0f-a577cef3af8a",
+    "indicator--42692cde-a193-5262-92c2-9d4a27e33101",
+    "relationship--5910fc2d-b02c-5f6e-a502-f6a4a29e80df",
+    "indicator--3c3bf836-0058-58b2-8c99-3e623691fdd4",
+    "relationship--a054cc73-66f2-59b8-ad26-d5a6705cb42a",
+    "indicator--f8cf0512-7330-5c95-8f81-25e4f8a4ad1f",
+    "relationship--fde69cc0-3593-597f-83f8-6c0bcc960c0d",
+    "indicator--ada40e4d-d9be-537b-bb35-a85ddd170423",
+    "relationship--cffcf1d3-9032-53e7-bfab-62b252382433",
+    "indicator--6481d86d-ce63-5441-add8-2b706e2d1eb1",
+    "relationship--012e5044-d4c1-5295-9f51-f5397761d71d",
+    "indicator--57b429ce-0e13-5d4a-9067-8e66e85de060",
+    "relationship--e2ba67f3-29ec-5922-bdb9-000ae1afb410",
+    "indicator--16ba8b26-78e6-5803-ae1a-9fcd25f73ce5",
+    "relationship--92f51a4b-4f1c-555c-b796-659a09b36087",
+    "indicator--ad351b48-9d8e-5432-8a79-49b48bcde16d",
+    "relationship--aed56bc9-3223-59b7-a8a0-5bdb69071649",
+    "indicator--21afb891-d43b-5707-b60b-8340deb6e081",
+    "relationship--3450dc03-9b58-5469-9243-e99d84a9e2d2",
+    "indicator--843c0f73-011e-5d0d-9660-9639bedb7e2f",
+    "relationship--741c9d36-dfd8-577f-a430-bbb614c05a69",
+    "indicator--4de2b935-3591-51a8-8965-e10747628176",
+    "relationship--58845ed5-0d04-5a34-9ddd-16a81516e823",
+    "indicator--dd6f4343-fd94-51d1-9c7b-168efa94fe49",
+    "relationship--53a3511a-bcc6-56ba-a912-6199956a0451",
+    "indicator--70206511-e7a5-5cde-8323-09db23f5bafc",
+    "relationship--8bf665f7-5b65-59ec-a5fc-acfc0cae4477",
+    "indicator--3156e75b-94f8-5647-8890-5aae3f50d3ca",
+    "relationship--124529c3-d5cc-5370-8710-746fba603cf2",
+    "indicator--d034c0fc-7a18-5911-82e4-3cdeba119a33",
+    "relationship--67f0c297-8bb7-562a-bfc8-490e0b60e24e",
+    "indicator--a407fb2f-085e-5143-9f8b-e2396d208909",
+    "relationship--a3c44ecb-8173-5f11-8e7b-4811c15fdb2d",
+    "indicator--e7197821-e678-5810-8ffc-c98019a14432",
+    "relationship--24e3bab7-6109-5f43-bdae-30f608d9ba0f",
+    "indicator--b70ebad3-4aca-556f-aa99-b6ab4574ef18",
+    "relationship--bfc33a25-40d5-5623-beb5-ee19961cf62b",
+    "indicator--4c7b4d97-1cc8-5b51-ab09-46cbbc56cc2c",
+    "relationship--b1e4af9d-befb-5fa6-bb8a-a53b29a9c521",
+    "indicator--aa115df6-0cb7-5042-8155-8e59197cefae",
+    "relationship--4467103d-5908-5afb-83c1-18587e896a44",
+    "indicator--acf51d26-c611-50f5-ac14-e9a4e7c3499d",
+    "relationship--84172728-c378-575c-b9d3-1b28e29e23b3",
+    "indicator--2a23a9b5-e119-55e1-b9ee-a5d0429cb3f6",
+    "relationship--40df663c-0e50-56a3-888c-b6537269651f",
+    "indicator--0c5bbcf5-b2aa-5e89-bdd3-fdc45e976f07",
+    "relationship--69090cd2-6e35-5ab2-8de0-0777ce5702c0",
+    "indicator--c8274e7e-63b0-521f-82a8-1fb84f21d076",
+    "relationship--fd8e402f-19c2-5b6a-a6a3-f3cfed4c02c1",
+    "indicator--24b34fdf-6fd6-5de3-a7a5-578af44e0e87",
+    "relationship--d89bcd2f-2882-5e5c-a59a-b8266f77fbd6",
+    "indicator--a03fa915-6e6d-5476-a0a2-f929d0a0684b",
+    "relationship--7214041d-f7b2-53fb-852e-bbb2b6fc8d8b",
+    "indicator--9073f46b-1594-5936-9b57-1d56e8ff6cf1",
+    "relationship--9f34fb41-76c0-5eb4-8715-b2a6267f852f",
+    "indicator--0e17a78b-08b9-5b28-87c7-d64e85421503",
+    "relationship--6adfc07a-8aff-5b84-a4b3-a7e73f95ba7c",
+    "indicator--d0c74bd5-128e-53dc-8cdd-67fb7c1ae35b",
+    "relationship--dfc17f85-af34-5a92-809b-2e6af220c653",
+    "indicator--0eda836b-3d3e-5667-8520-4c28329da929",
+    "relationship--0a54b314-2b28-5446-8b49-406878547595",
+    "indicator--e0ef9fac-0c54-53cb-922e-cd363367a98a",
+    "relationship--e9bc8715-19b6-5d36-bf4e-483581392d07",
+    "indicator--deb461ee-2b2d-597f-be6a-c301acbef172",
+    "relationship--14edc82d-3121-5aca-8546-e8eec0c95d53",
+    "indicator--6957004d-bbb8-5062-9ad9-879ba93f3b12",
+    "relationship--f82bebe0-2bb2-5725-b46a-4094577b62bd",
+    "indicator--76f654ac-ba68-5553-8df8-7973477eef15",
+    "relationship--86cfbc68-db28-5347-80bf-f5235e3cb38c",
+    "indicator--a42f0974-e301-575a-ac94-11f393ae33c4",
+    "relationship--a70829d9-dc33-53b1-98f3-3c3a67bfa923",
+    "indicator--795f0975-ac2d-5329-aa80-73f62a98bf9a",
+    "relationship--a3f65e32-ba44-59b6-b0ab-554497dea898",
+    "indicator--987a8668-7e9c-5889-8d40-ad4b737b7687",
+    "relationship--74e1cba9-f98b-55d0-a105-c11cfb5ab6be",
+    "indicator--3febe46b-9644-51b0-a4bd-62b742cb5f94",
+    "relationship--8d3249c8-79d7-53f1-9a01-13fbeb741892",
+    "indicator--03537a23-bc0b-52da-b29b-691864c60afc",
+    "relationship--94b68a70-216d-575f-8250-36ddec08096a",
+    "indicator--18fc4112-207d-55ce-8f70-4503122c87ce",
+    "relationship--e7981131-3697-5d55-b1ef-195ec4a26b62",
+    "indicator--55d5a2e1-12b4-5191-a83a-ba45054c5a5d",
+    "relationship--efb3e63e-0f42-5a37-8b93-35182a58615d",
+    "indicator--24b7bc12-3cab-58d5-a245-ff90478b1592",
+    "relationship--3295b38e-4df8-5463-a147-7c8dc2a07b70",
+    "indicator--2eeaed08-c700-51ce-b925-3e3c8f4f470a",
+    "relationship--9f7907b3-9c4b-50db-a870-8043aa715b77",
+    "vulnerability--f19b04a8-32e8-5bee-8258-e20e23212c59"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+    }
+   ]
   },
   {
    "type": "indicator",
@@ -20485,6 +21495,1026 @@
     {
      "source_name": "ESET Research (WeLiveSecurity)",
      "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+    }
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--4ac81b5a-25a6-5260-a21c-95e0ac70c233",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "APT44 / Sandworm",
+   "aliases": [
+    "Sandworm"
+   ],
+   "description": "Attribuert til russia (GRU enhet 74455).",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--f847a7ab-7c7c-5c2d-a233-098c270a7b7d",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "Cadet Blizzard / Unit 29155",
+   "aliases": [
+    "WhisperGate"
+   ],
+   "description": "Attribuert til russia (GRU enhet 29155).",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3a18bb89-7685-519e-8375-f4d92a6be4e6",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "ipv4: 12.6.6.0",
+   "pattern": "[ipv4-addr:value = '12.6.6.0']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--76e2c68d-656d-5275-8e29-f99fdd5591db",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "ipv4: 12.7.3.0",
+   "pattern": "[ipv4-addr:value = '12.7.3.0']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--619bc2ab-a419-5c07-9287-48f0e866afae",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "ipv4: 13.1.1.0",
+   "pattern": "[ipv4-addr:value = '13.1.1.0']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--666520d7-a1ce-5442-b150-381e9b00d497",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "ipv4: 13.5.2.0",
+   "pattern": "[ipv4-addr:value = '13.5.2.0']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--621827df-2a10-5f57-a822-15c44e634600",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "ipv4: 159.69.50.242",
+   "pattern": "[ipv4-addr:value = '159.69.50.242']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--a0231b3a-65b8-550f-bb07-1f8fa78f4c53",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "ipv4: 185.200.177.10",
+   "pattern": "[ipv4-addr:value = '185.200.177.10']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--adea07a0-aaeb-5ebd-ab39-08c64c5de740",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "ipv4: 194.61.121.178",
+   "pattern": "[ipv4-addr:value = '194.61.121.178']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0fe1569a-c27a-54d6-9ae7-e45d591756f6",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "ipv4: 31.172.71.5",
+   "pattern": "[ipv4-addr:value = '31.172.71.5']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--8f373f21-6489-5dc5-9004-aab2bd2aa8bf",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "ipv4: 41.111.178.225",
+   "pattern": "[ipv4-addr:value = '41.111.178.225']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d1fa18c1-8bec-5a99-9131-2a33e07195d8",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "ipv4: 72.62.35.76",
+   "pattern": "[ipv4-addr:value = '72.62.35.76']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f0c36db7-5573-53b2-9008-c6224a996a96",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "domain: cert.pl",
+   "pattern": "[domain-name:value = 'cert.pl']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--249fe0f8-3110-515f-92c1-b02b8e850c37",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "domain: curity.com",
+   "pattern": "[domain-name:value = 'curity.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--39af3d83-6591-5949-b913-badba0a35108",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "domain: mwdb.cert.pl",
+   "pattern": "[domain-name:value = 'mwdb.cert.pl']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--f80f1a99-e0e4-53ac-bd25-c2485512f66f",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "domain: pastebin.com",
+   "pattern": "[domain-name:value = 'pastebin.com']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--5ddfa4e0-c65d-510a-a706-f118035b82d0",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "url: http://31.172.71.5:50443",
+   "pattern": "[url:value = 'http://31.172.71.5:50443']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--bf297d75-1944-529d-8202-9f846eb37221",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "url: https://blog.talosintelligence",
+   "pattern": "[url:value = 'https://blog.talosintelligence']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1f2b29b9-10b8-5864-a6aa-a5105d3270d5",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "url: https://cert.pl/uploads/docs/CERT_Polska_Energy_Sector_Incident_Report_2025.pdf",
+   "pattern": "[url:value = 'https://cert.pl/uploads/docs/CERT_Polska_Energy_Sector_Incident_Report_2025.pdf']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--382302d3-b49d-5029-be3e-67db7ba51e6f",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "url: https://mwdb.cert.pl/",
+   "pattern": "[url:value = 'https://mwdb.cert.pl/']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--cfdca002-333d-5db7-8169-0255eeb36047",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "url: https://www.welivese‑",
+   "pattern": "[url:value = 'https://www.welivese‑']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ae6c7a67-8d48-505d-b40e-88a1b8a69942",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: 033cb31c081ff4292f82e528f5cb78a5",
+   "pattern": "[file:hashes.MD5 = '033cb31c081ff4292f82e528f5cb78a5']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--ee7396fa-5c9d-5183-ae1e-a4a3ae8e568e",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: 03816462daba8cc18a6c4531009602c2",
+   "pattern": "[file:hashes.MD5 = '03816462daba8cc18a6c4531009602c2']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--619bd278-d89b-5cfd-965a-c020d007f370",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: 3b0547c444735dba54ea6fce8539cf15",
+   "pattern": "[file:hashes.MD5 = '3b0547c444735dba54ea6fce8539cf15']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--dd9cc29d-6826-5ed0-adf0-61a13db990fa",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: 60c70cdcb1e998bffed2e6e7298e1ab6",
+   "pattern": "[file:hashes.MD5 = '60c70cdcb1e998bffed2e6e7298e1ab6']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--7a6c40aa-3e0e-5d3f-88bb-a53b8106307d",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: 65099f306d27c8bcdd7ba3062c012d24",
+   "pattern": "[file:hashes.MD5 = '65099f306d27c8bcdd7ba3062c012d24']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--52c2ac8f-cd06-512d-8ed9-ae1b09268091",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: 68192ca0fde951d973eb41a07814f402",
+   "pattern": "[file:hashes.MD5 = '68192ca0fde951d973eb41a07814f402']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--1a8bc6b7-9c2f-5835-a794-62907038ca46",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: 71812ec5e06678096394b238210f0f7c",
+   "pattern": "[file:hashes.MD5 = '71812ec5e06678096394b238210f0f7c']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d6b88a53-2bc3-5c46-81ef-31127cc2dbe3",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: 835b0d87ed2d49899ab6f9479cddb8b4",
+   "pattern": "[file:hashes.MD5 = '835b0d87ed2d49899ab6f9479cddb8b4']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--df10487b-469e-5ac3-97d7-253db11d80f9",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: 8398699ddfc87ddd3e26adb201242160",
+   "pattern": "[file:hashes.MD5 = '8398699ddfc87ddd3e26adb201242160']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--45871401-7586-5eb9-abd3-1eb632f2c30f",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: 8759e79cf3341406564635f3f08b2f33",
+   "pattern": "[file:hashes.MD5 = '8759e79cf3341406564635f3f08b2f33']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--d634d341-976e-5c15-bea6-1786144f9ac9",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: abd2f1b89b2c676d3441a793f65ffaee",
+   "pattern": "[file:hashes.MD5 = 'abd2f1b89b2c676d3441a793f65ffaee']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--66391faa-631c-5d60-9f7d-97a497566d39",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: bb3d90df04e437486c04e77c411cae4b",
+   "pattern": "[file:hashes.MD5 = 'bb3d90df04e437486c04e77c411cae4b']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--589342f4-fa04-597e-9284-95ff9708d5a0",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: d1389a1ff652f8ca5576f10e9fa2bf8e",
+   "pattern": "[file:hashes.MD5 = 'd1389a1ff652f8ca5576f10e9fa2bf8e']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3adf9820-20a5-538c-8e95-1320b4a69bc8",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: e03f5aeb2365c50a51f9088dcede68d5",
+   "pattern": "[file:hashes.MD5 = 'e03f5aeb2365c50a51f9088dcede68d5']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0153fb61-37f9-5972-a6a4-d1c20b035953",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: f2b46e610889224bd54583d8a332a464",
+   "pattern": "[file:hashes.MD5 = 'f2b46e610889224bd54583d8a332a464']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3d47c896-c9d2-59f9-8674-97e220f9148e",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "md5: f4e9a3ddb83c53f5b7717af737ab0885",
+   "pattern": "[file:hashes.MD5 = 'f4e9a3ddb83c53f5b7717af737ab0885']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--108989a7-3bc1-5768-9446-f84e5369ec76",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "sha1: 0e7dba87909836896f8072d213fa2da9afae3633",
+   "pattern": "[file:hashes.'SHA-1' = '0e7dba87909836896f8072d213fa2da9afae3633']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--088f8cbe-94de-5ce2-91f3-3617e5fd21b4",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "sha1: 4ec3c90846af6b79ee1a5188eefa3fd21f6d4cf6",
+   "pattern": "[file:hashes.'SHA-1' = '4ec3c90846af6b79ee1a5188eefa3fd21f6d4cf6']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--b27d08cd-42e3-5830-b77f-674546d5ea3b",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "sha1: 69ede7e341fd26fa0577692b601d80cb44778d93",
+   "pattern": "[file:hashes.'SHA-1' = '69ede7e341fd26fa0577692b601d80cb44778d93']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--3f3225a4-c23a-5142-80de-9cef267b2376",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "sha1: 86596a5c5b05a8bfbd14876de7404702f7d0d61b",
+   "pattern": "[file:hashes.'SHA-1' = '86596a5c5b05a8bfbd14876de7404702f7d0d61b']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--888b29dc-9ad2-5e74-95e5-ac3a429c9ff1",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "sha256: 033cb31c081ff4292f82e528f5cb78a503816462daba8cc18a6c4531009602c2",
+   "pattern": "[file:hashes.'SHA-256' = '033cb31c081ff4292f82e528f5cb78a503816462daba8cc18a6c4531009602c2']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--27c484e6-723b-5f56-8293-4fbcdd9a7374",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "sha256: 8759e79cf3341406564635f3f08b2f333b0547c444735dba54ea6fce8539cf15",
+   "pattern": "[file:hashes.'SHA-256' = '8759e79cf3341406564635f3f08b2f333b0547c444735dba54ea6fce8539cf15']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--275ed1fa-8d86-5e5a-8ca9-ccbe17797fda",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "sha256: f4e9a3ddb83c53f5b7717af737ab0885abd2f1b89b2c676d3441a793f65ffaee",
+   "pattern": "[file:hashes.'SHA-256' = 'f4e9a3ddb83c53f5b7717af737ab0885abd2f1b89b2c676d3441a793f65ffaee']",
+   "pattern_type": "stix",
+   "valid_from": "2026-11-09T10:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 85,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--f65fe224-d481-5a2b-8164-63bdd25ecede",
+   "created": "2026-11-09T10:00:00.000Z",
+   "modified": "2026-11-09T10:00:00.000Z",
+   "name": "What is wiper malware and why is it so dangerous?",
+   "published": "2026-11-09T10:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "ESET Research (WeLiveSecurity) rapporterer aktivitet knyttet til Russland: APT44 / Sandworm (Russland, GRU enhet 74455), Cadet Blizzard / Unit 29155 (Russland, GRU enhet 29155). Relevansområder for oss: aktiv utnyttelse, kritisk infrastruktur, leverandørkjede og it-tjenester. Det er trukket ut 19 nettverksindikatorer og 23 filhasher.",
+   "labels": [
+    "prioritet:høy",
+    "land:russia"
+   ],
+   "object_refs": [
+    "intrusion-set--4ac81b5a-25a6-5260-a21c-95e0ac70c233",
+    "intrusion-set--f847a7ab-7c7c-5c2d-a233-098c270a7b7d",
+    "indicator--3a18bb89-7685-519e-8375-f4d92a6be4e6",
+    "indicator--76e2c68d-656d-5275-8e29-f99fdd5591db",
+    "indicator--619bc2ab-a419-5c07-9287-48f0e866afae",
+    "indicator--666520d7-a1ce-5442-b150-381e9b00d497",
+    "indicator--621827df-2a10-5f57-a822-15c44e634600",
+    "indicator--a0231b3a-65b8-550f-bb07-1f8fa78f4c53",
+    "indicator--adea07a0-aaeb-5ebd-ab39-08c64c5de740",
+    "indicator--0fe1569a-c27a-54d6-9ae7-e45d591756f6",
+    "indicator--8f373f21-6489-5dc5-9004-aab2bd2aa8bf",
+    "indicator--d1fa18c1-8bec-5a99-9131-2a33e07195d8",
+    "indicator--f0c36db7-5573-53b2-9008-c6224a996a96",
+    "indicator--249fe0f8-3110-515f-92c1-b02b8e850c37",
+    "indicator--39af3d83-6591-5949-b913-badba0a35108",
+    "indicator--f80f1a99-e0e4-53ac-bd25-c2485512f66f",
+    "indicator--5ddfa4e0-c65d-510a-a706-f118035b82d0",
+    "indicator--bf297d75-1944-529d-8202-9f846eb37221",
+    "indicator--1f2b29b9-10b8-5864-a6aa-a5105d3270d5",
+    "indicator--382302d3-b49d-5029-be3e-67db7ba51e6f",
+    "indicator--cfdca002-333d-5db7-8169-0255eeb36047",
+    "indicator--ae6c7a67-8d48-505d-b40e-88a1b8a69942",
+    "indicator--ee7396fa-5c9d-5183-ae1e-a4a3ae8e568e",
+    "indicator--619bd278-d89b-5cfd-965a-c020d007f370",
+    "indicator--dd9cc29d-6826-5ed0-adf0-61a13db990fa",
+    "indicator--7a6c40aa-3e0e-5d3f-88bb-a53b8106307d",
+    "indicator--52c2ac8f-cd06-512d-8ed9-ae1b09268091",
+    "indicator--1a8bc6b7-9c2f-5835-a794-62907038ca46",
+    "indicator--d6b88a53-2bc3-5c46-81ef-31127cc2dbe3",
+    "indicator--df10487b-469e-5ac3-97d7-253db11d80f9",
+    "indicator--45871401-7586-5eb9-abd3-1eb632f2c30f",
+    "indicator--d634d341-976e-5c15-bea6-1786144f9ac9",
+    "indicator--66391faa-631c-5d60-9f7d-97a497566d39",
+    "indicator--589342f4-fa04-597e-9284-95ff9708d5a0",
+    "indicator--3adf9820-20a5-538c-8e95-1320b4a69bc8",
+    "indicator--0153fb61-37f9-5972-a6a4-d1c20b035953",
+    "indicator--3d47c896-c9d2-59f9-8674-97e220f9148e",
+    "indicator--108989a7-3bc1-5768-9446-f84e5369ec76",
+    "indicator--088f8cbe-94de-5ce2-91f3-3617e5fd21b4",
+    "indicator--b27d08cd-42e3-5830-b77f-674546d5ea3b",
+    "indicator--3f3225a4-c23a-5142-80de-9cef267b2376",
+    "indicator--888b29dc-9ad2-5e74-95e5-ac3a429c9ff1",
+    "indicator--27c484e6-723b-5f56-8293-4fbcdd9a7374",
+    "indicator--275ed1fa-8d86-5e5a-8ca9-ccbe17797fda"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ESET Research (WeLiveSecurity)",
+     "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
     }
    ]
   },
@@ -23029,28 +25059,6 @@
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
   },
   {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--6f41be3d-c7cc-5ea4-8cf3-63e6881474d4",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "domain: ab3.army",
-   "pattern": "[domain-name:value = 'ab3.army']",
-   "pattern_type": "stix",
-   "valid_from": "2026-10-28T09:45:00.000Z",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "confidence": 85,
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
-    }
-   ]
-  },
-  {
    "type": "relationship",
    "spec_version": "2.1",
    "id": "relationship--918b3272-90cc-5733-a992-9b29b0fa365c",
@@ -23060,28 +25068,6 @@
    "source_ref": "indicator--6f41be3d-c7cc-5ea4-8cf3-63e6881474d4",
    "target_ref": "intrusion-set--4d5d00ca-9715-537c-ae91-05e79e15b9d4",
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--18a6202f-7bdc-53ea-b6e2-61b09e77c2b1",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "domain: ab3army.in",
-   "pattern": "[domain-name:value = 'ab3army.in']",
-   "pattern_type": "stix",
-   "valid_from": "2026-10-28T09:45:00.000Z",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "confidence": 85,
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
-    }
-   ]
   },
   {
    "type": "relationship",
@@ -23095,28 +25081,6 @@
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
   },
   {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--4bfdfbb7-2234-5d22-9bb3-ede7f3177697",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "domain: ab3army.info",
-   "pattern": "[domain-name:value = 'ab3army.info']",
-   "pattern_type": "stix",
-   "valid_from": "2026-10-28T09:45:00.000Z",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "confidence": 85,
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
-    }
-   ]
-  },
-  {
    "type": "relationship",
    "spec_version": "2.1",
    "id": "relationship--d4c0a341-e78e-593a-bb1f-a1e4ba82ff0a",
@@ -23126,28 +25090,6 @@
    "source_ref": "indicator--4bfdfbb7-2234-5d22-9bb3-ede7f3177697",
    "target_ref": "intrusion-set--4d5d00ca-9715-537c-ae91-05e79e15b9d4",
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--67bed2f8-ef77-511a-9d92-94e071fa9405",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "domain: ab3army.org",
-   "pattern": "[domain-name:value = 'ab3army.org']",
-   "pattern_type": "stix",
-   "valid_from": "2026-10-28T09:45:00.000Z",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "confidence": 85,
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
-    }
-   ]
   },
   {
    "type": "relationship",
@@ -23161,28 +25103,6 @@
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
   },
   {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--3ceea3b5-4028-5796-8f83-ed6ad53729a7",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "domain: c.statcounter.com",
-   "pattern": "[domain-name:value = 'c.statcounter.com']",
-   "pattern_type": "stix",
-   "valid_from": "2026-10-28T09:45:00.000Z",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "confidence": 85,
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
-    }
-   ]
-  },
-  {
    "type": "relationship",
    "spec_version": "2.1",
    "id": "relationship--a73f446d-1bba-5b89-9208-7a0d9f7f8ee8",
@@ -23192,28 +25112,6 @@
    "source_ref": "indicator--3ceea3b5-4028-5796-8f83-ed6ad53729a7",
    "target_ref": "intrusion-set--4d5d00ca-9715-537c-ae91-05e79e15b9d4",
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--4728e804-3380-5361-a4f3-cea7d32ea970",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "domain: cdn.jsdelivr.net",
-   "pattern": "[domain-name:value = 'cdn.jsdelivr.net']",
-   "pattern_type": "stix",
-   "valid_from": "2026-10-28T09:45:00.000Z",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "confidence": 85,
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
-    }
-   ]
   },
   {
    "type": "relationship",
@@ -23227,28 +25125,6 @@
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
   },
   {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--aac76f73-23a4-51c0-a0c1-1847b8d29a1b",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "domain: fried.backyardchickens.top",
-   "pattern": "[domain-name:value = 'fried.backyardchickens.top']",
-   "pattern_type": "stix",
-   "valid_from": "2026-10-28T09:45:00.000Z",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "confidence": 85,
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
-    }
-   ]
-  },
-  {
    "type": "relationship",
    "spec_version": "2.1",
    "id": "relationship--1f926d4f-db07-53bd-9aec-8cad74d83095",
@@ -23258,28 +25134,6 @@
    "source_ref": "indicator--aac76f73-23a4-51c0-a0c1-1847b8d29a1b",
    "target_ref": "intrusion-set--4d5d00ca-9715-537c-ae91-05e79e15b9d4",
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--017a8706-f9fb-52a5-8c55-2897d94cf6ac",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "domain: jsonbin.io",
-   "pattern": "[domain-name:value = 'jsonbin.io']",
-   "pattern_type": "stix",
-   "valid_from": "2026-10-28T09:45:00.000Z",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "confidence": 85,
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
-    }
-   ]
   },
   {
    "type": "relationship",
@@ -23293,28 +25147,6 @@
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
   },
   {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--26935f5d-5fa1-5b79-81d6-ae4b9df5c710",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "domain: kanreki.net",
-   "pattern": "[domain-name:value = 'kanreki.net']",
-   "pattern_type": "stix",
-   "valid_from": "2026-10-28T09:45:00.000Z",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "confidence": 85,
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
-    }
-   ]
-  },
-  {
    "type": "relationship",
    "spec_version": "2.1",
    "id": "relationship--b5a738e2-8966-53a9-9218-eb56a585ab1a",
@@ -23324,28 +25156,6 @@
    "source_ref": "indicator--26935f5d-5fa1-5b79-81d6-ae4b9df5c710",
    "target_ref": "intrusion-set--4d5d00ca-9715-537c-ae91-05e79e15b9d4",
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--b47343dc-1689-524b-95e3-3675d1c6afd0",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "domain: micsinfy.eu",
-   "pattern": "[domain-name:value = 'micsinfy.eu']",
-   "pattern_type": "stix",
-   "valid_from": "2026-10-28T09:45:00.000Z",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "confidence": 85,
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
-    }
-   ]
   },
   {
    "type": "relationship",
@@ -23359,28 +25169,6 @@
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
   },
   {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--09b6558b-0fea-5dff-a320-a02765f99c1a",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "url: https://c.statcounter.com/13178005/0/7f3c2735/1/",
-   "pattern": "[url:value = 'https://c.statcounter.com/13178005/0/7f3c2735/1/']",
-   "pattern_type": "stix",
-   "valid_from": "2026-10-28T09:45:00.000Z",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "confidence": 85,
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
-    }
-   ]
-  },
-  {
    "type": "relationship",
    "spec_version": "2.1",
    "id": "relationship--beae6f31-e9de-522e-bc97-7914f046127a",
@@ -23390,28 +25178,6 @@
    "source_ref": "indicator--09b6558b-0fea-5dff-a320-a02765f99c1a",
    "target_ref": "intrusion-set--4d5d00ca-9715-537c-ae91-05e79e15b9d4",
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-  },
-  {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--e61bf7b6-0b51-5c2d-a4b6-82d3265f1f26",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "url: https://cdn.jsdelivr.net/gh/",
-   "pattern": "[url:value = 'https://cdn.jsdelivr.net/gh/']",
-   "pattern_type": "stix",
-   "valid_from": "2026-10-28T09:45:00.000Z",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "confidence": 85,
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
-    }
-   ]
   },
   {
    "type": "relationship",
@@ -23425,28 +25191,6 @@
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
   },
   {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--dccf62a2-4dbc-5793-815e-5579035e330f",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "email: asanosato21@protonmail.com",
-   "pattern": "[email-addr:value = 'asanosato21@protonmail.com']",
-   "pattern_type": "stix",
-   "valid_from": "2026-10-28T09:45:00.000Z",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "confidence": 85,
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
-    }
-   ]
-  },
-  {
    "type": "relationship",
    "spec_version": "2.1",
    "id": "relationship--80355c46-d81f-592d-b187-cba94dd0664b",
@@ -23458,28 +25202,6 @@
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
   },
   {
-   "type": "indicator",
-   "spec_version": "2.1",
-   "id": "indicator--e213d90a-e035-5197-88f4-34cdc3712bce",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "email: maikot211@protonmail.com",
-   "pattern": "[email-addr:value = 'maikot211@protonmail.com']",
-   "pattern_type": "stix",
-   "valid_from": "2026-10-28T09:45:00.000Z",
-   "indicator_types": [
-    "malicious-activity"
-   ],
-   "confidence": 85,
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "ESET Research (WeLiveSecurity)",
-     "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
-    }
-   ]
-  },
-  {
    "type": "relationship",
    "spec_version": "2.1",
    "id": "relationship--c2f66d58-fea2-53f7-bd96-577761c5a7c5",
@@ -23489,21 +25211,6 @@
    "source_ref": "indicator--e213d90a-e035-5197-88f4-34cdc3712bce",
    "target_ref": "intrusion-set--4d5d00ca-9715-537c-ae91-05e79e15b9d4",
    "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
-  },
-  {
-   "type": "vulnerability",
-   "spec_version": "2.1",
-   "id": "vulnerability--e7286887-20e4-562b-82ec-020c3a5d91ea",
-   "created": "2026-10-28T09:45:00.000Z",
-   "modified": "2026-10-28T09:45:00.000Z",
-   "name": "CVE-2020-7845",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
-   "external_references": [
-    {
-     "source_name": "cve",
-     "external_id": "CVE-2020-7845"
-    }
-   ]
   },
   {
    "type": "report",

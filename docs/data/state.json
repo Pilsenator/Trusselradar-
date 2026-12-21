@@ -3135,9 +3135,9 @@
   },
   "https://www.finansavisen.no/teknologi/2026/11/21/8397645/id-porten-har-problemer-pa-grunn-av-dataangrep": {
    "status": "error",
-   "ts": "2026-12-21T10:48:05Z",
+   "ts": "2026-12-21T21:10:55Z",
    "error": "Exceeded 30 redirects.",
-   "tries": 2
+   "tries": 3
   },
   "https://www.abcnyheter.no/nyheter/storaksjon-mot-russisk-hackergruppe-knyttes-til-hundrevis-av-cyberangrep/1763273": {
    "status": "duplicate",
@@ -7633,6 +7633,813 @@
    "score": 0.0,
    "source": "checkpoint",
    "thin": true
+  },
+  "https://www.eset.com/blog/en/home-topics/family-safety-online/is-chatgpt-safe-for-kids/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-supply-chain-security-risks/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/email-spoofing/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/research/gorbag-orcs-border-harvesting-intelligence-ukraine/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/threat-landscape/transport-sector-cybersecurity/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/when-confusion-reigns-trusted-vendors-guide-smb-customers/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/videos/month-security-tony-anscombe-october-2026/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/amatera-how-prolific-infostealer-works-spreads/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/lessons-cybersecurity-black-week/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/ai-aided-scams/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/research/eset-apt-activity-report-q2-2026-q3-2026/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-temu-legit/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/videos/php2shell-what-know-two-critical-php-flaws/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/air-gapped-systems-critical-infrastructure-security/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-neocortex/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/compliance-and-regulations/what-is-cyber-warranty/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/compliance-and-regulations/cyber-insurance-vs-cyber-warranty/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/mdr-and-services/inside-eset-mdr-security-analyst-mitsuyuki-soto-part-two/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-ad-scam-how-tell-before-click/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/fake-captcha-scam-clickfix/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-threat-detection-and-response-tdr/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/inbox-flooded-signup-messages-email-bombing/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-protect-av-comparatives-epr-2026/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/medicare-open-enrollment-season-scams/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/mdr-and-services/inside-eset-mdr-security-analyst-mitsuyuki-soto-part-one/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/mdr-and-services/msp-cyber-resilience-mdr/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/family-safety-online/what-to-do-when-a-data-breach-notice-tells-you-almost-nothing/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/compliance-and-regulations/digital-sovereignty-business-continuity/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/research/matchboil-new-tricks-same-old-evil-intentions/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/family-safety-online/smart-toys-ai-safety/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/brand-deal-scam-targeting-youtube-creators/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/quest-simplicity-why-smbs-want-advanced-protection-without-complexity/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-never-share-ai-chatbot/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/mdr-and-services/mdr-guided-onboarding/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-security-how-to-protect-your-business/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/videos/month-security-tony-anscombe-september-2026/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/timeshare-exit-scams-fake-buyers-recovery-scams/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/devil-email-wearing-new-mask/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/device-protection/is-new-vibe-coded-app-safe-5-questions-ask-first/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/been-told-pay-bitcoin-atm-read-first/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/your-connection-is-not-private/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-xdr/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/family-safety-online/looking-for-free-robux-heres-whats-real-whats-scam/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-endpoint-security/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/smb-cybersecurity-squeeze-ai-agents-work-old-attacks-overdrive/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/satellites-cyber-frontier/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/nudify-apps-fake-nude-you/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/what-is/common-types-of-scams/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/research/beware-sparrowock-backdoor-bites-commands-catch/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/cyberthreats-moving-faster-smbs-readiness-must-accelerate/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/guardbreaker-derailing-ai-assisted-malware-analysis-code-comment/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/fake-virus-alerts/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/safe-word-what-why-need-one/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/device-protection/android-scams-8-tips/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/mdr-and-services/what-is-mdr/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/threat-landscape/what-is-business-email-compromise-bec/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/family-safety-online/screen-time-vs-internet-addiction/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/family-safety-online/ive-been-deepfaked-what-do/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/amazon-scams-identification-guide/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/videos/month-security-tony-anscombe-august-2026/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-ai-in-cybersecurity/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/ai-powered-osint-why-everyone-viable-target-fraud/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/threat-landscape/2026-ai-predictions-true/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/qr-code-phishing-slip-past-corporate-security-measures/": {
+   "status": "old",
+   "ts": "2026-12-21T21:09:56Z"
+  },
+  "https://www.finansavisen.no/teknologi/2026/12/21/8405327/microsoft-sjefen-hvert-ai-fremskritt-blir-en-permanent-skatt-pa-verden": {
+   "status": "error",
+   "ts": "2026-12-21T21:10:30Z",
+   "error": "Exceeded 30 redirects.",
+   "tries": 1
+  },
+  "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/": {
+   "status": "included",
+   "ts": "2026-12-21T21:11:16Z",
+   "id": "01a75f1db932"
+  },
+  "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/": {
+   "status": "included",
+   "ts": "2026-12-21T21:11:16Z",
+   "id": "38946cff6cc6"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:16Z",
+   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://therecord.media/quest-cyberattack-data-sec": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:16Z",
+   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/connectwise-security-advisory-av26-1292": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:16Z",
+   "title": "ConnectWise security advisory (AV26-1292)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://www.tu.no/energi/grafikk-slik-sviktet-fjernvarmerorene/7196441": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:16Z",
+   "title": "Slik sviktet fjernvarmerørene",
+   "score": 0.0,
+   "source": "tu",
+   "thin": true
+  },
+  "https://www.tu.no/energi/kontrollerte-fjernvarmeror-fant-ett-punkt-med-fukt-i-isolasjonen/7196709": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:16Z",
+   "title": "Fant punkt med fukt i isolasjonen under kontroll av fjernvarmerør",
+   "score": 0.0,
+   "source": "tu"
+  },
+  "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:16Z",
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:16Z",
+   "title": "Security Brief: Emerging Threats ARTEX Signatures Available for the Community",
+   "score": 0.0,
+   "source": "proofpoint"
+  },
+  "https://www.tu.no/energi/har-tapt-over-en-halv-milliard-na-kan-beyonder-fa-nye-eiere/7195553": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:16Z",
+   "title": "Har tapt over en halv milliard – nå kan Beyonder få nye eiere",
+   "score": 0.0,
+   "source": "tu"
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:16Z",
+   "title": "Red Hat security advisory (AV26-1291)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/ibm-security-advisory-av26-1290": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:16Z",
+   "title": "IBM security advisory (AV26-1290)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://www.digi.no/sikkerhet/nsm-advarer-om-digitale-angrep-i-julen-ta-systemet-av-nett/7196760": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:16Z",
+   "title": "NSM advarer om digitale angrep i julen: – Ta systemet av nett",
+   "score": 0.0,
+   "source": "digi"
+  },
+  "https://www.tu.no/sikkerhet/nsm-advarer-om-digitale-angrep-i-julen-ta-systemet-av-nett/7196760": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:16Z",
+   "title": "NSM advarer om digitale angrep i julen: – Ta systemet av nett",
+   "score": 0.0,
+   "source": "tu"
+  },
+  "https://www.digi.no/debatt/cyberangrep-mot-offentlig-sektor-er-ikke-et-it-problem/7196480": {
+   "status": "included",
+   "ts": "2026-12-21T21:11:16Z",
+   "id": "006758bfd6c6"
+  },
+  "https://www.tu.no/debatt/cyberangrep-mot-offentlig-sektor-er-ikke-et-it-problem/7196480": {
+   "status": "duplicate",
+   "ts": "2026-12-21T21:11:16Z",
+   "id": "006758bfd6c6",
+   "title": "Cyberangrep mot offentlig sektor er ikke et IT-problem",
+   "source": "tu"
+  },
+  "https://www.digi.no/debatt/datasenterkoen-kan-ryddes-allerede-na/7193833": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:16Z",
+   "title": "Datasenterkøen kan ryddes allerede nå",
+   "score": 0.0,
+   "source": "digi"
+  },
+  "https://www.tu.no/debatt/datasenterkoen-kan-ryddes-allerede-na/7193833": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:16Z",
+   "title": "Datasenterkøen kan ryddes allerede nå",
+   "score": 0.0,
+   "source": "tu"
+  },
+  "https://therecord.media/eurostar-cyberattack-europe-trains": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:17Z",
+   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "score": 0.0,
+   "source": "the-record"
+  },
+  "https://www.varden.no/nyheter/s/7P5Jm9/dataangrep-mot-soeknadsportal-advarer-soekere": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:17Z",
+   "title": "Dataangrep mot søknadsportal – advarer søkere",
+   "score": 0.0,
+   "source": "no-nyheter"
+  },
+  "https://www.digi.no/kunstig-intelligens/kraftig-okning-sa-mye-av-internett-trafikken-kommer-na-fra-roboter/7196611": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:17Z",
+   "title": "Kraftig økning: Så mye av internett-trafikken kommer nå fra roboter",
+   "score": 0.0,
+   "source": "digi"
+  },
+  "https://nsm.no/aktuelt/nsm-forventer-cyberoperasjoner-i-julen-ta-systemer-av-nett": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:17Z",
+   "title": "NSM forventer cyberoperasjoner i julen – ta systemer av nett!",
+   "score": 0.0,
+   "source": "nsm"
+  },
+  "https://www.unite.ai/no/frontier-model-forum-adds-nvidia-and-spacexsi-to-ai-safety-work/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:17Z",
+   "title": "Frontier Model Forum får med NVIDIA og SpaceXSI i arbeidet med KI-sikkerhet",
+   "score": 0.0,
+   "source": "no-nyheter"
+  },
+  "https://www.digi.no/telekom/telia-tar-50000-nye-fiberkunder-i-en-jafs/7196654": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:17Z",
+   "title": "Telia tar 50.000 nye fiberkunder i en jafs",
+   "score": 0.0,
+   "source": "digi"
+  },
+  "https://www.bt.no/innenriks/i/Br3dOw/nsm-advarer-om-digitale-angrep-i-julen-ta-systemet-av-nett": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:17Z",
+   "title": "NSM advarer om digitale angrep i julen: –⁠ Ta systemet av nett",
+   "score": 0.0,
+   "source": "no-nyheter"
+  },
+  "https://www.aftenposten.no/verden/i/qORXdL/svensk-bank-id-nede-utsatt-for-dataangrep": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:17Z",
+   "title": "Svensk Bank-ID nede – utsatt for dataangrep",
+   "score": 0.0,
+   "source": "no-nyheter"
+  },
+  "https://www.msn.com/nb-no/nyheter/other/portugals-st%C3%B8rste-bank-utsatt-for-dataangrep/ar-AA2k2nBg": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:17Z",
+   "title": "Portugals største bank utsatt for dataangrep",
+   "score": 0.0,
+   "source": "no-nyheter",
+   "thin": true
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:17Z",
+   "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+   "score": 0.0,
+   "source": "cert-fr"
+  },
+  "https://www.nettavisen.no/nyheter/microsoft-vil-at-bransjen-tilbyr-billigere-ki-verktoy-i-kampen-for-a-hindre-dataangrep/s/80-95-355114": {
+   "status": "included",
+   "ts": "2026-12-21T21:11:17Z",
+   "id": "c3e9e46d587f"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:17Z",
+   "title": "The patching dilemma: Which vulnerabilities should your business fix first?",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:17Z",
+   "title": "Vibe coding: When AI code works but isn’t secure",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:18Z",
+   "title": "Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-to-do-email-hacked/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:18Z",
+   "title": "What to do if your email is hacked",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/": {
+   "status": "included",
+   "ts": "2026-12-21T21:11:18Z",
+   "id": "259df4aa0e72"
+  },
+  "https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:18Z",
+   "title": "RandReaper: UEFI wiper targets an Israeli company",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/how-to-protect-company-data-when-using-ai/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:18Z",
+   "title": "How to protect company data when interacting with AI",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.gamereactor.no/datainnbrudd-i-eve-online-avslorer-spilleridentiteter-i-det-siste-mmo/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:18Z",
+   "title": "Datainnbrudd i EVE Online avslører spilleridentiteter i det siste MMO-hacket",
+   "score": 0.0,
+   "source": "no-nyheter"
+  },
+  "https://www.eset.com/blog/en/business-topics/threat-landscape/nemesiis-vulnerability-microsoft-net-framework/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:18Z",
+   "title": "NemesIIS exploitation: A view from ESET MDR",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/business-topics/mdr-and-services/smbs-want-expert-cybersecurity-support-without-giving-up-control/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:19Z",
+   "title": "SMBs want expert cybersecurity support without giving up control",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/what-is-data-security/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:19Z",
+   "title": "What is data security? Definition, principles and best practices",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/research/predictions-2027/": {
+   "status": "included",
+   "ts": "2026-12-21T21:11:22Z",
+   "id": "5913593d48b3"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:22Z",
+   "title": "Shadow AI: When employees become the IT department",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/home-topics/device-protection/can-macs-get-viruses/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:23Z",
+   "title": "Can Macs get viruses? How to tell and what to do",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/business-topics/cloud-and-application-security/securing-cloud-workloads/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:23Z",
+   "title": "In the crosshairs: How to secure cloud workloads",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/business-topics/compliance-and-regulations/digital-sovereignty-dutch-eset-agreement/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:23Z",
+   "title": "European cyber sovereignty takes a practical step forward via a digital procurement mechanism",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/supplier-data-breach-response/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:23Z",
+   "title": "Your supplier was breached. Now what?",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:23Z",
+   "title": "Silent takeover: New Android malware secretly streams screens",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/videos/month-security-tony-anscombe-november-2026/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:23Z",
+   "title": "This month in security with Tony Anscombe – November 2026 edition",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/business-topics/cloud-and-application-security/what-is-cloud-security/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:23Z",
+   "title": "What is cloud security? Definition, risks, and best practices",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/do-you-need-a-siem/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:23Z",
+   "title": "Do you need a SIEM? How to evaluate it for your organization",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-siem/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:24Z",
+   "title": "What is SIEM and how does it work?",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/business-topics/mdr-and-services/five-msp-cyber-resilience-myths/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:24Z",
+   "title": "Five myths about MSP cyber resilience (and the truth behind them)",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.recordedfuture.com/blog/ai-industrial-attack-workflow": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:24Z",
+   "title": "AI Joins the Industrial Attack Workflow",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:24Z",
+   "title": "The internet needs a nap (and you do, too)",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://www.sekoia.com/blog/on-premises-vs-cloud-how-to-choose-a-deployment-model-for-your-soc": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:24Z",
+   "title": "On-Premises vs. Cloud: Choosing the Right SOC Deployment",
+   "score": 0.0,
+   "source": "sekoia"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-ebay-safe/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:24Z",
+   "title": "Is eBay safe? Common eBay scams to look out for",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/iot-devices-no-longer-supported-smart-home-safe/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:24Z",
+   "title": "My IoT devices are no longer supported – is my smart home safe?",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.recordedfuture.com/blog/2027-soti-regional-summaries": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:25Z",
+   "title": "Regional Insights: 2027 State of Threat Intelligence",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-windows-endpoint-security-platform-resilience/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:25Z",
+   "title": "ESET builds on the Windows endpoint security platform to advance endpoint resilience",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:25Z",
+   "title": "The challenge of defending against bulletproof dead drops on public blockchains",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:25Z",
+   "title": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
+   "score": 0.0,
+   "source": "talos"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/who-was-trying-phone-how-one-ring-phone-scams-work/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:25Z",
+   "title": "Who was that trying to phone me just now? How one-ring phone scams work",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.recordedfuture.com/blog/tech-stack-automation": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:25Z",
+   "title": "Recorded Future Launches New Automation Capabilities for Tech Stack Watch List",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:25Z",
+   "title": "The risks of device code authentication for AI coding agents",
+   "score": 0.0,
+   "source": "microsoft"
+  },
+  "https://www.recordedfuture.com/blog/threat-intelligence-roi": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:25Z",
+   "title": "What Is Threat Intelligence Worth? 142 Security Teams Did the Math.",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://www.eset.com/blog/en/business-topics/threat-landscape/nato-crossed-swords-2026/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:25Z",
+   "title": "AI-equipped red teams vs cybersecurity platforms at NATO Crossed Swords 2026",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/business-topics/threat-intelligence/ai-cyber-attribution-soc-defense/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:26Z",
+   "title": "How AI is changing cyber attribution, and what SOCs should do next",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-it-safe-upload-passport-id-online/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:26Z",
+   "title": "Is it safe to upload my passport or ID online?",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/gta-vi-isnt-out-yet-scams-full-swing/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:26Z",
+   "title": "GTA VI isn’t out yet – and the scammers are already out in full force",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.sekoia.com/blog/the-intelligence-asymmetry-the-strategic-case-for-autonomous-defensive-intelligence": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:26Z",
+   "title": "Intelligence Asymmetry: The Strategic Case For Autonomous Defensive Intelligence",
+   "score": 0.0,
+   "source": "sekoia"
+  },
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-010/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:26Z",
+   "title": "Point de situation de l’opération REACTIV – octobre 2026 (12 novembre 2026)",
+   "score": 0.0,
+   "source": "cert-fr"
+  },
+  "https://www.recordedfuture.com/blog/state-of-threat-intelligence-2027": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:26Z",
+   "title": "Five Findings From the 2027 State of Threat Intelligence",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://www.recordedfuture.com/research/ai-cyber-threat-trends-2026": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:26Z",
+   "title": "AI Is Both Target and Tool for Threat Actors",
+   "score": 2.0,
+   "source": "recorded-future"
+  },
+  "https://www.eset.com/blog/en/home-topics/device-protection/old-iphone/": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:26Z",
+   "title": "Old iPhone, new tricks: How to pass it on safely",
+   "score": 0.0,
+   "source": "eset"
+  },
+  "https://www.sekoia.com/blog/the-cold-chain-on-fire-unpatched-danfoss-controllers-exploited": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:26Z",
+   "title": "Cold Chain Attack: Unpatched Danfoss Controllers Exploited",
+   "score": 0.0,
+   "source": "sekoia"
+  },
+  "https://www.recordedfuture.com/blog/doppelcart-fraud-network-grows-domains": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:26Z",
+   "title": "DoppelCart Fraud Network Grows to More Than 250,000 Domains",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://www.recordedfuture.com/blog/ghostframe-esxi-implant-settra-ransomware": {
+   "status": "excluded",
+   "ts": "2026-12-21T21:11:27Z",
+   "title": "GhostFrame: A new ESXi Implant Linked to Settra Ransomware",
+   "score": 0.0,
+   "source": "recorded-future"
+  },
+  "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/": {
+   "status": "included",
+   "ts": "2026-12-21T21:11:30Z",
+   "id": "868cfd663524"
   }
  },
  "http_cache": {
@@ -7645,8 +8452,8 @@
    "last_modified": "Mon, 21 Dec 2026 10:14:07 GMT"
   },
   "https://cert.cyber.gouv.fr/cti/feed/": {
-   "etag": "\"d83665388ec0cdfce12d44ef58927944\"",
-   "last_modified": "Fri, 18 Dec 2026 15:42:54 GMT"
+   "etag": "\"5a64ddd2b8cbd1fe75c05a961bc05776\"",
+   "last_modified": "Mon, 21 Dec 2026 15:53:35 GMT"
   },
   "https://cert.europa.eu/publications/threat-intelligence-rss": {
    "etag": null,
@@ -7665,11 +8472,11 @@
    "last_modified": null
   },
   "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/": {
-   "etag": "\"ae1de9c9422cb829630d1c95bf48a21f-gzip\"",
-   "last_modified": "Fri, 18 Dec 2026 17:46:39 GMT"
+   "etag": "\"8b632745719ebda11455be0afe373d23-gzip\"",
+   "last_modified": "Mon, 21 Dec 2026 18:32:23 GMT"
   },
   "https://blog.talosintelligence.com/rss/": {
-   "etag": "W/\"9035b-RmRgaITLSJlK/CPy6L5mq5F03Ds\"",
+   "etag": "W/\"9035b-Ei9hBitdHMiaPq2qUpIqfWNPtwI\"",
    "last_modified": null
   },
   "https://unit42.paloaltonetworks.com/feed/": {
@@ -7681,36 +8488,36 @@
    "last_modified": null
   },
   "https://www.crowdstrike.com/en-us/blog/feed": {
-   "etag": "\"14dd-663222425c55b-gzip\"",
-   "last_modified": "Mon, 21 Dec 2026 10:15:46 GMT"
+   "etag": "\"14dd-6632b06ac36d6-gzip\"",
+   "last_modified": "Mon, 21 Dec 2026 20:51:46 GMT"
   },
   "https://www.recordedfuture.com/feed": {
-   "etag": "\"c02c6d79b2058995b03c28fc43fefdef\"",
-   "last_modified": "Fri, 18 Dec 2026 18:07:38 GMT"
+   "etag": "\"69dc50fa218cf4c9efbf66cad253008a\"",
+   "last_modified": "Mon, 21 Dec 2026 17:43:43 GMT"
   },
   "https://www.sentinelone.com/labs/feed/": {
-   "etag": "W/\"f79e27a4a9581e1e5bad9d22d8308419\"",
+   "etag": "W/\"ecf5e1db26a7d676fd43801182eb01b9\"",
    "last_modified": null
   },
   "https://research.checkpoint.com/feed/": {
-   "etag": "W/\"12ca22c8508ee9c6ab4f7c21d62ffe25\"",
-   "last_modified": "Mon, 21 Dec 2026 09:07:28 GMT"
+   "etag": "W/\"16de351437565989563268370b29292e\"",
+   "last_modified": "Mon, 21 Dec 2026 17:23:51 GMT"
   },
   "https://securelist.com/feed/": {
-   "etag": "W/\"0c574bfd8c78b42b2f1b041523df9605\"",
-   "last_modified": "Mon, 21 Dec 2026 10:00:34 GMT"
+   "etag": "W/\"9de21f5dfabdb7dfa9630e85649af5e9\"",
+   "last_modified": "Mon, 21 Dec 2026 17:47:41 GMT"
   },
   "https://www.volexity.com/feed/": {
    "etag": "\"10322a350d79467294861195ed7bb419-gzip\"",
    "last_modified": "Fri, 18 Dec 2026 19:06:59 GMT"
   },
   "https://www.proofpoint.com/us/threat-insight-blog.xml": {
-   "etag": "\"1797849517\"",
-   "last_modified": "Mon, 21 Dec 2026 10:38:37 GMT"
+   "etag": "\"1797887255\"",
+   "last_modified": "Mon, 21 Dec 2026 21:07:35 GMT"
   },
   "https://www.sekoia.com/blog/rss.xml": {
    "etag": null,
-   "last_modified": "Fri, 18 Dec 2026 17:19:02 GMT"
+   "last_modified": "Mon, 21 Dec 2026 14:32:30 GMT"
   },
   "https://feeds.fortinet.com/fortinet/blog/threat-research": {
    "etag": "\"4378b1a5ca7734dad487ab36d8393e09\"",
@@ -7763,16 +8570,16 @@
  },
  "sources": {
   "cisa": {
-   "last_checked": "2026-12-21T10:45:44Z",
+   "last_checked": "2026-12-21T21:08:21Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T10:45:44Z"
+   "last_ok": "2026-12-21T21:08:21Z"
   },
   "ncsc-uk": {
-   "last_checked": "2026-12-21T10:45:44Z",
-   "entries": 20,
+   "last_checked": "2026-12-21T21:08:21Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-21T10:45:44Z",
+   "last_ok": "2026-12-21T21:08:21Z",
    "extraction": {
     "checked": "2026-12-21T10:48:15Z",
     "articles": 2,
@@ -7780,56 +8587,56 @@
    }
   },
   "cert-fr": {
-   "last_checked": "2026-12-21T10:45:44Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T21:08:21Z",
+   "entries": 40,
    "ok": true,
-   "last_ok": "2026-12-21T10:45:44Z",
+   "last_ok": "2026-12-21T21:08:21Z",
    "extraction": {
-    "checked": "2026-12-16T21:13:33Z",
-    "articles": 1,
+    "checked": "2026-12-21T21:11:30Z",
+    "articles": 2,
     "thin": 0
    }
   },
   "cert-eu": {
-   "last_checked": "2026-12-21T10:45:45Z",
+   "last_checked": "2026-12-21T21:08:22Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T10:45:45Z"
+   "last_ok": "2026-12-21T21:08:22Z"
   },
   "cccs": {
-   "last_checked": "2026-12-21T10:45:45Z",
+   "last_checked": "2026-12-21T21:08:22Z",
    "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-21T10:45:45Z",
+   "last_ok": "2026-12-21T21:08:22Z",
    "extraction": {
-    "checked": "2026-12-21T07:45:11Z",
-    "articles": 50,
-    "thin": 34
+    "checked": "2026-12-21T21:11:30Z",
+    "articles": 3,
+    "thin": 3
    },
-   "extraction_warning": "34 av 50 artikler ga for lite tekst etter fjerning av sidemal. Tekstuttrekket for kilden må sjekkes."
+   "extraction_warning": "3 av 3 artikler ga for lite tekst etter fjerning av sidemal. Tekstuttrekket for kilden må sjekkes."
   },
   "asd-acsc": {
-   "last_checked": "2026-12-21T10:47:13Z",
+   "last_checked": "2026-12-21T21:09:49Z",
    "entries": 0,
    "last_error": "feed: https://www.cyber.gov.au/rss/advisories: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
    "ok": false
   },
   "nsm": {
-   "last_checked": "2026-12-21T10:47:13Z",
+   "last_checked": "2026-12-21T21:09:50Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:13Z",
+   "last_ok": "2026-12-21T21:09:50Z",
    "extraction": {
-    "checked": "2026-12-21T07:55:32Z",
-    "articles": 2,
+    "checked": "2026-12-21T21:11:30Z",
+    "articles": 1,
     "thin": 0
    }
   },
   "google-gtig": {
-   "last_checked": "2026-12-21T10:47:21Z",
+   "last_checked": "2026-12-21T21:09:55Z",
    "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:21Z"
+   "last_ok": "2026-12-21T21:09:55Z"
   },
   "google-tag": {
    "last_checked": "2026-12-11T11:50:11Z",
@@ -7838,32 +8645,32 @@
    "ok": false
   },
   "microsoft": {
-   "last_checked": "2026-12-21T10:47:21Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T21:09:56Z",
+   "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:21Z",
+   "last_ok": "2026-12-21T21:09:56Z",
    "extraction": {
-    "checked": "2026-12-21T07:45:11Z",
-    "articles": 6,
+    "checked": "2026-12-21T21:11:30Z",
+    "articles": 2,
     "thin": 0
    }
   },
   "talos": {
-   "last_checked": "2026-12-21T10:47:21Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T21:09:56Z",
+   "entries": 15,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:21Z",
+   "last_ok": "2026-12-21T21:09:56Z",
    "extraction": {
-    "checked": "2026-12-21T07:45:11Z",
-    "articles": 12,
+    "checked": "2026-12-21T21:11:30Z",
+    "articles": 3,
     "thin": 0
    }
   },
   "unit42": {
-   "last_checked": "2026-12-21T10:47:21Z",
+   "last_checked": "2026-12-21T21:09:56Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:21Z",
+   "last_ok": "2026-12-21T21:09:56Z",
    "extraction": {
     "checked": "2026-12-21T07:45:11Z",
     "articles": 15,
@@ -7871,21 +8678,21 @@
    }
   },
   "eset": {
-   "last_checked": "2026-12-21T10:47:21Z",
+   "last_checked": "2026-12-21T21:09:56Z",
    "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:21Z",
+   "last_ok": "2026-12-21T21:09:56Z",
    "extraction": {
-    "checked": "2026-12-21T07:55:32Z",
-    "articles": 4,
+    "checked": "2026-12-21T21:11:30Z",
+    "articles": 33,
     "thin": 0
    }
   },
   "lumen-bll": {
-   "last_checked": "2026-12-21T10:47:22Z",
+   "last_checked": "2026-12-21T21:09:56Z",
    "entries": 1,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:22Z",
+   "last_ok": "2026-12-21T21:09:56Z",
    "extraction": {
     "checked": "2026-12-21T07:55:32Z",
     "articles": 1,
@@ -7893,10 +8700,10 @@
    }
   },
   "crowdstrike": {
-   "last_checked": "2026-12-21T10:47:22Z",
+   "last_checked": "2026-12-21T21:09:57Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:22Z",
+   "last_ok": "2026-12-21T21:09:57Z",
    "extraction": {
     "checked": "2026-12-21T07:45:11Z",
     "articles": 8,
@@ -7904,39 +8711,38 @@
    }
   },
   "recorded-future": {
-   "last_checked": "2026-12-21T10:47:22Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T21:09:57Z",
+   "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:22Z",
+   "last_ok": "2026-12-21T21:09:57Z",
    "extraction": {
-    "checked": "2026-12-21T07:45:11Z",
-    "articles": 14,
+    "checked": "2026-12-21T21:11:30Z",
+    "articles": 8,
     "thin": 0
    }
   },
   "sentinellabs": {
-   "last_checked": "2026-12-21T10:47:22Z",
-   "entries": 0,
-   "ok": true,
-   "last_ok": "2026-12-21T10:47:22Z"
-  },
-  "checkpoint": {
-   "last_checked": "2026-12-21T10:47:22Z",
-   "entries": 15,
-   "ok": true,
-   "last_ok": "2026-12-21T10:47:22Z",
-   "extraction": {
-    "checked": "2026-12-21T10:48:15Z",
-    "articles": 6,
-    "thin": 1
-   },
-   "extraction_warning": "1 av 6 artikler ga for lite tekst etter fjerning av sidemal. Tekstuttrekket for kilden må sjekkes."
-  },
-  "securelist": {
-   "last_checked": "2026-12-21T10:47:24Z",
+   "last_checked": "2026-12-21T21:09:57Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:24Z",
+   "last_ok": "2026-12-21T21:09:57Z"
+  },
+  "checkpoint": {
+   "last_checked": "2026-12-21T21:09:58Z",
+   "entries": 15,
+   "ok": true,
+   "last_ok": "2026-12-21T21:09:58Z",
+   "extraction": {
+    "checked": "2026-12-21T21:11:30Z",
+    "articles": 1,
+    "thin": 0
+   }
+  },
+  "securelist": {
+   "last_checked": "2026-12-21T21:09:59Z",
+   "entries": 10,
+   "ok": true,
+   "last_ok": "2026-12-21T21:09:59Z",
    "extraction": {
     "checked": "2026-12-21T10:48:15Z",
     "articles": 1,
@@ -7944,10 +8750,10 @@
    }
   },
   "symantec": {
-   "last_checked": "2026-12-21T10:47:24Z",
+   "last_checked": "2026-12-21T21:09:59Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:24Z",
+   "last_ok": "2026-12-21T21:09:59Z",
    "extraction": {
     "checked": "2026-12-21T07:55:32Z",
     "articles": 4,
@@ -7955,38 +8761,38 @@
    }
   },
   "volexity": {
-   "last_checked": "2026-12-21T10:47:25Z",
+   "last_checked": "2026-12-21T21:10:00Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:25Z"
+   "last_ok": "2026-12-21T21:10:00Z"
   },
   "proofpoint": {
-   "last_checked": "2026-12-21T10:47:25Z",
+   "last_checked": "2026-12-21T21:10:00Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:25Z",
+   "last_ok": "2026-12-21T21:10:00Z",
    "extraction": {
-    "checked": "2026-12-21T07:55:32Z",
+    "checked": "2026-12-21T21:11:30Z",
     "articles": 1,
     "thin": 0
    }
   },
   "sekoia": {
-   "last_checked": "2026-12-21T10:47:25Z",
-   "entries": 0,
+   "last_checked": "2026-12-21T21:10:01Z",
+   "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:25Z",
+   "last_ok": "2026-12-21T21:10:01Z",
    "extraction": {
-    "checked": "2026-12-21T07:45:11Z",
-    "articles": 6,
+    "checked": "2026-12-21T21:11:30Z",
+    "articles": 3,
     "thin": 0
    }
   },
   "trendmicro": {
-   "last_checked": "2026-12-21T10:47:25Z",
+   "last_checked": "2026-12-21T21:10:01Z",
    "entries": 12,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:25Z",
+   "last_ok": "2026-12-21T21:10:01Z",
    "extraction": {
     "checked": "2026-12-21T07:55:32Z",
     "articles": 3,
@@ -7994,10 +8800,10 @@
    }
   },
   "fortiguard": {
-   "last_checked": "2026-12-21T10:47:26Z",
+   "last_checked": "2026-12-21T21:10:01Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:26Z",
+   "last_ok": "2026-12-21T21:10:01Z",
    "extraction": {
     "checked": "2026-12-21T07:45:11Z",
     "articles": 3,
@@ -8005,10 +8811,10 @@
    }
   },
   "elastic": {
-   "last_checked": "2026-12-21T10:47:30Z",
+   "last_checked": "2026-12-21T21:10:06Z",
    "entries": 334,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:30Z",
+   "last_ok": "2026-12-21T21:10:06Z",
    "extraction": {
     "checked": "2026-12-21T07:55:32Z",
     "articles": 5,
@@ -8016,54 +8822,54 @@
    }
   },
   "the-record": {
-   "last_checked": "2026-12-21T10:47:30Z",
+   "last_checked": "2026-12-21T21:10:06Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:30Z",
+   "last_ok": "2026-12-21T21:10:06Z",
    "extraction": {
-    "checked": "2026-12-21T07:45:11Z",
-    "articles": 4,
+    "checked": "2026-12-21T21:11:30Z",
+    "articles": 3,
     "thin": 0
    }
   },
   "no-nyheter": {
-   "last_checked": "2026-12-21T10:47:36Z",
-   "entries": 61,
+   "last_checked": "2026-12-21T21:10:12Z",
+   "entries": 64,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:36Z",
+   "last_ok": "2026-12-21T21:10:12Z",
    "extraction": {
-    "checked": "2026-12-21T10:48:15Z",
-    "articles": 13,
-    "thin": 0
+    "checked": "2026-12-21T21:11:30Z",
+    "articles": 7,
+    "thin": 1
    }
   },
   "digi": {
-   "last_checked": "2026-12-21T10:47:37Z",
-   "entries": 180,
+   "last_checked": "2026-12-21T21:10:13Z",
+   "entries": 185,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:37Z",
+   "last_ok": "2026-12-21T21:10:13Z",
    "extraction": {
-    "checked": "2026-12-21T10:48:15Z",
-    "articles": 2,
+    "checked": "2026-12-21T21:11:30Z",
+    "articles": 5,
     "thin": 0
    }
   },
   "tu": {
-   "last_checked": "2026-12-21T10:47:38Z",
-   "entries": 187,
+   "last_checked": "2026-12-21T21:10:14Z",
+   "entries": 193,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:38Z",
+   "last_ok": "2026-12-21T21:10:14Z",
    "extraction": {
-    "checked": "2026-12-21T10:48:15Z",
-    "articles": 2,
-    "thin": 0
+    "checked": "2026-12-21T21:11:30Z",
+    "articles": 6,
+    "thin": 1
    }
   },
   "ransomware-live-no": {
-   "last_checked": "2026-12-21T10:47:39Z",
+   "last_checked": "2026-12-21T21:10:15Z",
    "entries": 75,
    "ok": true,
-   "last_ok": "2026-12-21T10:47:39Z",
+   "last_ok": "2026-12-21T21:10:15Z",
    "extraction": {
     "checked": "2026-12-21T07:45:11Z",
     "articles": 4,

@@ -1,0 +1,101 @@
+{
+ "id": "006758bfd6c6",
+ "url": "https://www.digi.no/debatt/cyberangrep-mot-offentlig-sektor-er-ikke-et-it-problem/7196480",
+ "title": "Cyberangrep mot offentlig sektor er ikke et IT-problem",
+ "source_id": "digi",
+ "source_name": "Digi.no",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-21T13:24:09Z",
+ "first_seen": "2026-12-21T21:11:16Z",
+ "feed_excerpt": "Denne gangen var det Trøndelag fylkeskommune som var «uheldig» og ble rammet av cyberangrep. Hvor mange\nhendelser må til før cybersikkerhet tas på alvor av myndighetene og ledelsen?",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 3,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "norske"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 4479,
+  "template_lines_removed": 1
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Offentlig forvaltning",
+   "Utdanning og forskning"
+  ],
+  "scope": {
+   "basis": "norsk kilde, norsk tilknytning i teksten",
+   "attack_terms": [
+    "cyberangrep"
+   ],
+   "norway_terms": [
+    "norske",
+    "kommune",
+    "fylkeskommune"
+   ]
+  },
+  "kind": "hendelse"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Digi.no melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning, utdanning og forskning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Offentlig forvaltning",
+   "Utdanning og forskning"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 50,
+ "also_reported": [
+  {
+   "source": "Teknisk Ukeblad",
+   "title": "Cyberangrep mot offentlig sektor er ikke et IT-problem",
+   "url": "https://www.tu.no/debatt/cyberangrep-mot-offentlig-sektor-er-ikke-et-it-problem/7196480",
+   "published": "2026-12-21T13:24:09Z"
+  }
+ ]
+}

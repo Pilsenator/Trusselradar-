@@ -1,4 +1,4 @@
-# Trusselradar – generert 2026-12-21T10:48:15Z – siste 180 dager – konfidens >= high
+# Trusselradar – generert 2026-12-21T21:11:30Z – siste 180 dager – konfidens >= high
 # Kontroller mot egen allowlist før automatisk blokkering.
 20details.zip
 3utilities.com
@@ -39,6 +39,7 @@ cloudflare.com
 config.pinyin.sogou.com
 core.telegram.org
 cskautogo.sharepoint.com
+curity.com
 cwe-bench.com
 danoam334iqjo0ap2scg6ofosjxfgqhsa.oast.pro
 ddns.net
@@ -63,6 +64,7 @@ fra.i3storage.com
 freedynamicdns.net
 freedynamicdns.org
 fried.backyardchickens.top
+ftp.jiancai008.com
 g-cdn.com
 gfun.top
 gotdns.ch
@@ -70,6 +72,8 @@ govlens.net
 holdmyspice.ru
 hopto.org
 hr.aiimsraipur.edu.in
+i.jiancai008.com
+i.zhzy999.net
 intent.press
 jamvybez.com
 jsonbin.io
@@ -91,6 +95,7 @@ microupdate.me
 micsinfy.eu
 mipb.ikn.army.mil
 ms.twnic.top
+mwdb.cert.pl
 myddns.me
 n.com
 n.top
@@ -101,6 +106,7 @@ oorja.bsnl.in
 orkers.dev
 oxy.net
 paste.ee
+pastebin.com
 pastee.dev
 pdf-reader.help
 psw.agent.ma
@@ -150,5 +156,6 @@ write.as
 www.bbc.com
 www.facebook.com
 www.virusbulletin.com
+x.trustx.cc
 zalupka.net
 zapto.org
