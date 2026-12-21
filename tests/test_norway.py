@@ -199,3 +199,22 @@ def test_journalistic_attribution_phrases(title, expected):
 def test_russian_speaking_criminals_are_not_state():
     a = attribute(M, "Russian-speaking ransomware gang hits hospital", "")
     assert a.score == 0
+
+
+@pytest.mark.parametrize("a,b,same", [
+    ("Equinor hit by cyber attack: Norwegian Energy Giant targeted", "Cyberangrep hos Equinor: Pågår fortsatt", True),
+    ("Equinor Says Cyberattack Stopped", "Equinor Cyberattack: Europe's Largest Gas Supplier Detects Attack", True),
+    ("Kondomeriet utsatt for datainnbrudd", "Kunder varslet etter datainnbrudd hos Kondomeriet", True),
+    ("Tripletex utsatt for hackerangrep", "Kondomeriet utsatt for datainnbrudd", False),
+    ("Bank rammet av alvorlig hackerangrep", "Banker om dataangrep: Garanterer betaling", False),
+    ("Polish Energy Giants Report Cyberattacks", "Norwegian Energy Giant Targeted By Hackers Says Report", False),
+])
+def test_same_incident_matching(a, b, same):
+    from trusselradar.pipeline import _same_entity
+    assert _same_entity(a, b) is same
+
+
+def test_news_without_cyber_content_is_not_state_track():
+    from trusselradar.norway import is_cyber
+    assert not is_cyber(NM, "Nvidia-aksjen falt. Saken gjelder smugling og kinesisk etterretning.")
+    assert is_cyber(NM, "Kinesisk etterretning sto bak dataangrepet.")

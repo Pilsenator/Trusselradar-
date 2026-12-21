@@ -47,6 +47,8 @@ class NorwayMatcher:
     incident: list
     context: list
     negation: list
+    org_markers: list
+    cyber: list
 
 
 def build_norway_matcher(cfg: dict, extra_groups: list[str] | None = None) -> NorwayMatcher:
@@ -67,7 +69,13 @@ def build_norway_matcher(cfg: dict, extra_groups: list[str] | None = None) -> No
         incident=[re.compile(p, re.IGNORECASE) for p in cfg.get("incident_patterns") or []],
         context=[re.compile(p, re.IGNORECASE) for p in cfg.get("context_patterns") or []],
         negation=[re.compile(p, re.IGNORECASE) for p in cfg.get("negation_patterns") or []],
+        org_markers=[re.compile(p) for p in cfg.get("norwegian_org_markers") or []],
+        cyber=_compile(cfg.get("cyber_terms")),
     )
+
+
+def is_cyber(nm: "NorwayMatcher", text: str) -> bool:
+    return bool(_hits(nm.cyber, text))
 
 
 def _any(rxs, text) -> bool:
@@ -94,17 +102,19 @@ def in_scope(nm: NorwayMatcher, title: str, lead: str, text: str, lang: str) -> 
         return None
     if lang == "nb":
         attack_head = _hits(nm.attack, head)
-        if attack_head:
-            # A foreign country in the title ("Franske dagligvarekjeder …") needs Norwegian context in the
-            # title or lead; a passing «norske kunder er ikke berørt» further down is not enough.
-            if _hits(nm.foreign, title):
-                nor = _hits(nm.norway, head)
-                if not nor:
-                    return None
-            else:
-                nor = _hits(nm.norway, head + "\n" + text[:1500])
-            return {"basis": "norsk kilde", "attack_terms": attack_head[:5], "norway_terms": nor[:5]}
-        return None
+        if not attack_head:
+            return None
+        body = text[:1500]
+        nor = _hits(nm.norway, head + "\n" + body)
+        nor_head = _hits(nm.norway, head)
+        foreign = _hits(nm.foreign, head + "\n" + text[:600])
+        if foreign and not nor_head:
+            return None  # «USAs luftforsvar …», «… i Australia»: foreign incident in a Norwegian outlet
+        org = any(rx.search(head + "\n" + body) for rx in nm.org_markers)
+        if nor or org:
+            return {"basis": "norsk kilde, norsk tilknytning i teksten", "attack_terms": attack_head[:5],
+                    "norway_terms": (nor or ["norsk virksomhet (AS/ASA/.no/kommune)"])[:5]}
+        return None  # Norwegian outlets also cover foreign incidents: require an explicit Norwegian link
     for sent in _SENT_SPLIT.split(f"{title}. {lead}. {text[:20000]}"):
         if len(sent) > 600:
             continue
@@ -136,6 +146,7 @@ def sector_from_activity(cfg: dict, activity: str | None) -> list[str]:
 
 def classify_incident(nm: NorwayMatcher, title: str, text: str, attr: Attribution) -> dict:
     full = f"{title}\n{text}"
+    head = f"{title}\n{text[:600]}"  # victim sector: title and lead, not every organisation named in the article
     evidence: dict[str, list[str]] = {}
     groups: dict[str, list[str]] = {}
     for key, (_, terms, grp) in nm.actor_types.items():
@@ -172,5 +183,5 @@ def classify_incident(nm: NorwayMatcher, title: str, text: str, attr: Attributio
         "groups": _dedupe_groups({g for v in groups.values() for g in v}),
         "methods": labels(nm.methods),
         "vectors": vectors or ["Ikke oppgitt"],
-        "sectors": labels(nm.sectors),
+        "sectors": [label for _, (label, pairs) in nm.sectors.items() if _hits(pairs, head)],
     }

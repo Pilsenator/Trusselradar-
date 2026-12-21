@@ -53,9 +53,7 @@
    "Stjålne påloggingsdata",
    "Leverandør/tredjepart"
   ],
-  "sectors": [
-   "Media"
-  ],
+  "sectors": [],
   "scope": {
    "basis": "norsk kilde",
    "attack_terms": [
@@ -73,11 +71,9 @@
   "state_nexus": "unclear",
   "state_nexus_rationale": "",
   "actors": [],
-  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen media. Antatt aktørtype: kriminell (stikkord: utpressing, kriminelle). Inngangsvektor: stjålne påloggingsdata, leverandør/tredjepart.",
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: utpressing, kriminelle). Inngangsvektor: stjålne påloggingsdata, leverandør/tredjepart.",
   "key_points": [],
-  "targeted_sectors": [
-   "Media"
-  ],
+  "targeted_sectors": [],
   "telecom_tech_relevance": null,
   "relevance_rationale": "",
   "recommended_actions": [

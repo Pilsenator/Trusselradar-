@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 from . import boilerplate
 from . import fetch as F
 from .classify import attribute, build_matcher, countries_for, priority, qualifies, relevance, select_primary_actors
-from .norway import build_norway_matcher, classify_incident, in_scope, incident_kind, sector_from_activity
+from .norway import build_norway_matcher, classify_incident, in_scope, incident_kind, is_cyber, sector_from_activity
 from .config import Config, Source
 from .extract import extract_iocs, find_ioc_links, html_to_article, merge_iocs, registered_domain
 from .store import Store, now_iso, parse_iso
@@ -152,6 +152,8 @@ class Pipeline:
         lead = entry.summary or ""
         attr = attribute(self.matcher, title, f"{text}\n{lead}")
         state_ok = qualifies(attr, self.threshold)
+        if state_ok and src.kind == "news" and not is_cyber(self.nm, f"{title}\n{lead}\n{text[:4000]}"):
+            state_ok = False  # news about e.g. chip exports that mentions «Chinese intelligence» is not a cyber case
         if entry.data is not None:
             scope = {"basis": "ransomware.live: norsk offer på lekkasjeside", "attack_terms": ["ransomware"], "norway_terms": ["NO"]}
         else:
@@ -321,11 +323,33 @@ class Pipeline:
             o_site = ((other["norway"].get("victim") or {}).get("website") or "").lower()
             if my_site and my_site == o_site:
                 return other
+            if _same_entity(item["title"], other["title"]):
+                return other  # same named victim (e.g. «Equinor») within 4 days, any language
             theirs = _title_tokens(other["title"])
             shared = mine & theirs
             if shared and len(shared) / min(len(mine), len(theirs)) >= 0.5 and (len(shared) >= 2 or min(len(mine), len(theirs)) <= 2):
                 return other
         return None
+
+    def rebuild_state_news(self) -> int:
+        """Remove the state track from news items that are not about cyber at all."""
+        removed = 0
+        for it in list(self.store.iter_items()):
+            src = self.cfg.source(it["source_id"])
+            if src is None or src.kind != "news" or "statlig" not in it.get("tracks", ["statlig"]):
+                continue
+            if is_cyber(self.nm, f"{it['title']}\n{it.get('feed_excerpt') or ''}"):
+                continue
+            canon = F.canonical_url(it["url"])
+            if it.get("tracks") == ["statlig"] or "tracks" not in it:
+                self.store.delete_item(it["id"])
+                self.store.mark_seen(canon, "excluded", title=it["title"][:200], source=it["source_id"])
+            else:
+                it["tracks"] = [t for t in it["tracks"] if t != "statlig"]
+                it["attribution"]["countries"] = []
+                self.store.save_item(it)
+            removed += 1
+        return removed
 
     def rebuild_norway(self) -> dict:
         """Apply the current Norway rules to stored items, using title and feed excerpt only:
@@ -361,8 +385,19 @@ class Pipeline:
                 self.store.mark_seen(canon, "excluded", title=it["title"][:200], source=it["source_id"])
                 stats["removed"] += 1
                 continue
+            no_link = not _hits(self.nm.norway, head) and not any(rx.search(head) for rx in self.nm.org_markers)
+            sc = n.get("scope") or {}
+            # accepted without any Norwegian term in the text (older, looser rule) or under the removed fallback
+            assumed = "antatt norsk" in sc.get("basis", "") or (sc.get("basis") == "norsk kilde" and not sc.get("norway_terms"))
+            if (not n.get("victim") and it.get("tracks") == ["norge"]
+                    and ((no_link and not _any(self.nm.incident, it["title"])) or (assumed and no_link))):
+                self.store.delete_item(it["id"])
+                self.store.mark_seen(canon, "excluded", title=it["title"][:200], source=it["source_id"])
+                stats["removed_no_norwegian_link"] += 1
+                continue
             if not n.get("victim"):
                 n["kind"] = incident_kind(self.nm, it["title"], lead)
+                n["sectors"] = [label for _, (label, pairs) in self.nm.sectors.items() if _hits(pairs, head)]
             else:
                 n["kind"] = "hendelse"
             it["norway"] = n
@@ -372,6 +407,9 @@ class Pipeline:
                 shared = self_tokens & o_tokens
                 d1 = parse_iso(it.get("published")) or datetime.now(timezone.utc)
                 d2 = parse_iso(other.get("published")) or d1
+                if abs((d1 - d2).days) <= 4 and _same_entity(it["title"], other["title"]):
+                    dup = other
+                    break
                 if (abs((d1 - d2).days) <= 4 and shared and self_tokens and o_tokens
                         and len(shared) / min(len(self_tokens), len(o_tokens)) >= 0.5
                         and (len(shared) >= 2 or min(len(self_tokens), len(o_tokens)) <= 2)):
@@ -568,6 +606,49 @@ _GENERIC_TITLE_WORDS = {
     "nytt", "flere", "over", "mot", "med", "for", "fra", "kunder", "varsle", "attack", "cybera", "norway",
     "norweg", "hackers", "breach",
 }
+
+
+_NOT_ENTITIES = {
+    "update", "oppdatert", "norway", "norways", "norwegian", "norge", "norges", "norsk", "norske", "nytt", "flere",
+    "over", "hackere", "hackers", "datainnbrudd", "dataangrep", "cyberangrep", "hackerangrep", "microsoft", "google",
+    "apple", "amazon", "meta", "nvidia", "anthropic", "openai", "nsm", "pst", "politiet", "kripos", "nrk", "e24",
+    "reuters", "europe", "europes", "european", "advarer", "stor", "store", "slik", "kunder", "kraftselskap",
+    "løsepengegruppen", "the", "this", "cyberattack", "cyber", "data", "breach", "energy", "giant", "attack",
+    "says", "said", "hit", "hits", "with", "from", "after", "amid", "over", "detect", "operation", "system",
+    "pågår", "pågående", "rammet", "utsatt", "angrep", "nasjonal", "ransomware", "russian", "russia", "chinese",
+    "china", "government", "hospital", "largest", "biggest", "major", "global", "ongoing", "stopped", "warn",
+    "warns", "report", "reports", "security", "agency", "company", "giants", "firm", "firms", "users", "customers",
+    "hacker", "attacks", "cyberattacks",
+}
+
+
+def _title_entities(title: str) -> tuple[set[str], set[str], bool]:
+    """Capitalised names in a title: (all candidates, mid-title candidates, title_case).
+
+    Norwegian titles are in sentence case, so a capitalised word after the first is a name, and
+    a capitalised first word is only a name if the other title confirms it. English titles are
+    often in Title Case, where every word is capitalised; matches there need a distinctive word.
+    """
+    words = re.findall(r"[\wæøåÆØÅ][\wæøåÆØÅ-]*", title)
+    caps = [i for i, w in enumerate(words) if w[0].isupper()]
+    title_case = len(words) >= 4 and len(caps) / len(words) >= 0.6
+
+    def norm(w):
+        return w.lower().split("-")[0].rstrip("s")
+
+    all_ = {norm(w) for w in words if w[0].isupper() and len(w) >= 4} - _NOT_ENTITIES - {""}
+    mid = {norm(w) for i, w in enumerate(words) if i > 0 and w[0].isupper() and len(w) >= 4} - _NOT_ENTITIES - {""}
+    return all_, mid, title_case
+
+
+def _same_entity(t1: str, t2: str) -> bool:
+    a1, m1, tc1 = _title_entities(t1)
+    a2, m2, tc2 = _title_entities(t2)
+    if tc1 and tc2:
+        return any(len(w) >= 6 for w in a1 & a2)
+    sure1 = a1 if tc1 else m1
+    sure2 = a2 if tc2 else m2
+    return bool((sure1 & a2) | (a1 & sure2))
 
 
 def _title_tokens(title: str) -> set[str]:

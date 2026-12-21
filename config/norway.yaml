@@ -29,6 +29,56 @@ norway_terms:
   - Helse Vest
   - Helse Nord
   - Helse Midt-Norge
+  # Store norske virksomheter: navnet alene gir norsk tilknytning
+  - Equinor
+  - Telenor
+  - Telia Norge
+  - DNB
+  - Vipps
+  - Norgesgruppen
+  - NorgesGruppen
+  - Reitangruppen
+  - Coop Norge
+  - Norsk Hydro
+  - Statkraft
+  - Statnett
+  - Kongsberg Gruppen
+  - Aker
+  - Yara
+  - Orkla
+  - Schibsted
+  - Amedia
+  - Visma
+  - Tripletex
+  - Posten
+  - Bring
+  - Avinor
+  - Bane NOR
+  - Norwegian Air
+  - Hurtigruten
+  - Lyse
+  - Eviny
+  - Hafslund
+  - Elvia
+  - Tensio
+  - Glitre
+  - Altibox
+  - Globalconnect
+  - Storebrand
+  - Gjensidige
+  - Sparebank 1
+  - SpareBank 1
+  - Kommunalbanken
+  - Statens vegvesen
+  - Skatteetaten
+  - Digdir
+  - ID-porten
+  - Altinn
+  - Helsenorge
+  - Forskningsrådet
+  - Thon Hotels
+  - Kondomeriet
+  - Vizrt
 
 attack_terms:
   # Termer som slutter på * matches som prefiks (dataangrep*, dataangrepet, dataangrepene …)
@@ -102,27 +152,27 @@ foreign_terms:
   - sveitsisk
   - islandsk
   # landnavn (angriperland som Russland og Kina står bevisst ikke her)
-  - Frankrike
-  - Sverige
-  - Danmark
-  - Finland
-  - Tyskland
-  - Storbritannia
-  - England
-  - USA
-  - Australia
-  - Nederland
-  - Italia
-  - Spania
-  - Polen
-  - Ukraina
-  - Tsjekkia
-  - Japan
-  - Canada
-  - Belgia
-  - Østerrike
-  - Sveits
-  - Island
+  - Frankrike*
+  - Sverige*
+  - Danmark*
+  - Finland*
+  - Tyskland*
+  - Storbritannia*
+  - England*
+  - USA*
+  - Australia*
+  - Nederland*
+  - Italia*
+  - Spania*
+  - Polen*
+  - Ukraina*
+  - Tsjekkia*
+  - Japan*
+  - Canada*
+  - Belgia*
+  - Østerrike*
+  - Sveits*
+  - Island*
 
 actor_types:
   statlig:
@@ -242,7 +292,8 @@ sectors:
   industri: { label: Industri og produksjon, terms: [industri, produksjon, fabrikk, Norsk Hydro, Hydro, verft, manufacturing] }
   handel: { label: Handel og tjenester, terms: [dagligvare, butikk, kjede, netthandel, hotell, restaurant, retail] }
   media: { label: Media, terms: [avis, mediehus, NRK, TV 2, Schibsted, Amedia] }
-  forsvar: { label: Forsvar og justis, terms: [Forsvaret, forsvar, politiet, Politidirektoratet, PST, domstol, justis] }
+  # Politiet og PST står bevisst ikke her: de nevnes som etterforskere, sjelden som offer.
+  forsvar: { label: Forsvar og justis, terms: [Forsvaret, forsvarssektoren, Forsvarsbygg, Politidirektoratet, domstol, Domstoladministrasjonen] }
 
 # ransomware.live oppgir bransje på engelsk; disse kobles til våre bransjenavn.
 ransomware_live_activity:
@@ -295,7 +346,10 @@ incident_patterns:
   - '\bkryptert\b'
   - '\btruer\b'
   - '\bstjålet\b'
-  - '\bhit by\b'
+  - '\bhits?\b'
+  - '\bdetects?\b'
+  - '\btargeted\b'
+  - '\bdisrupting\b'
   - '\battacked\b'
   - '\bbreach (?:at|of)\b'
   - '\bhacked\b'
@@ -334,3 +388,28 @@ negation_patterns:
   - '\bingen tegn (?:til|på) (?:data|cyber|hacker)angrep'
   - '\bnot (?:a |the result of a )?cyber ?attack'
   - '\bno (?:indication|evidence) of (?:a )?cyber ?attack'
+
+# Norske virksomhetsmarkører som teller som norsk tilknytning i norske medier.
+norwegian_org_markers:
+  - '\b[A-ZÆØÅ][\wæøåÆØÅ-]+ (?:AS|ASA|SA|BA)\b'
+  - '\b[\w-]+\.no\b'
+  - '\b(?:kommune|fylkeskommune|helseforetak|statsforvalter|direktorat)\w*'
+
+# Ord som viser at en nyhetssak faktisk handler om cyber (kreves for statlig spor i nyhetskilder).
+cyber_terms:
+  - cyber*
+  - hacker*
+  - hacking
+  - hacket
+  - dataangrep*
+  - datainnbrudd*
+  - løsepengevirus*
+  - skadevare
+  - malware
+  - ransomware
+  - phishing
+  - DDoS*
+  - IT-system*
+  - spionprogram*
+  - spyware
+  - APT

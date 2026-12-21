@@ -52,9 +52,7 @@
    "VPN/brannmur/edge-enhet",
    "Stjålne påloggingsdata"
   ],
-  "sectors": [
-   "Media"
-  ],
+  "sectors": [],
   "scope": {
    "basis": "norsk kilde",
    "attack_terms": [
@@ -69,7 +67,7 @@
   "state_nexus": "china",
   "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
   "actors": [],
-  "executive_summary": "Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Saken gjelder også norske virksomheter (media); oppgitt inngangsvektor: vpn/brannmur/edge-enhet, stjålne påloggingsdata.",
+  "executive_summary": "Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Saken gjelder også norske virksomheter; oppgitt inngangsvektor: vpn/brannmur/edge-enhet, stjålne påloggingsdata.",
   "key_points": [],
   "targeted_sectors": [],
   "telecom_tech_relevance": null,

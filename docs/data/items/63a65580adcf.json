@@ -43,10 +43,7 @@
   "vectors": [
    "Ikke oppgitt"
   ],
-  "sectors": [
-   "Offentlig forvaltning",
-   "Utdanning og forskning"
-  ],
+  "sectors": [],
   "scope": {
    "basis": "norsk kilde",
    "attack_terms": [
@@ -61,12 +58,9 @@
   "state_nexus": "unclear",
   "state_nexus_rationale": "",
   "actors": [],
-  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning, utdanning og forskning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
   "key_points": [],
-  "targeted_sectors": [
-   "Offentlig forvaltning",
-   "Utdanning og forskning"
-  ],
+  "targeted_sectors": [],
   "telecom_tech_relevance": null,
   "relevance_rationale": "",
   "recommended_actions": [

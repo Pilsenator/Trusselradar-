@@ -111,6 +111,7 @@ def cmd_rebuild(cfg, args) -> int:
     from .pipeline import rebuild_items
     p = Pipeline(cfg)
     stats = rebuild_items(p.store, p.matcher)
+    stats["statlig_nyheter_fjernet"] = p.rebuild_state_news()
     stats["norge"] = p.rebuild_norway()
     export_all(cfg, p.store)
     print(json.dumps({"rebuild": stats}, ensure_ascii=False))

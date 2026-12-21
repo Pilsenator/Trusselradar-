@@ -61,9 +61,7 @@
   "vectors": [
    "Leverandør/tredjepart"
   ],
-  "sectors": [
-   "Media"
-  ],
+  "sectors": [],
   "scope": {
    "basis": "norsk kilde",
    "attack_terms": [
@@ -83,11 +81,9 @@
   "state_nexus": "unclear",
   "state_nexus_rationale": "",
   "actors": [],
-  "executive_summary": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.",
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.",
   "key_points": [],
-  "targeted_sectors": [
-   "Media"
-  ],
+  "targeted_sectors": [],
   "telecom_tech_relevance": null,
   "relevance_rationale": "",
   "recommended_actions": [

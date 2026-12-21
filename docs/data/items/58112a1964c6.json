@@ -62,9 +62,7 @@
    "Ikke oppgitt"
   ],
   "sectors": [
-   "Energi og kraft",
-   "Transport og logistikk",
-   "Handel og tjenester"
+   "Energi og kraft"
   ],
   "scope": {
    "basis": "norsk kilde",
@@ -76,19 +74,17 @@
     "Norwegian"
    ]
   },
-  "kind": "kontekst"
+  "kind": "hendelse"
  },
  "ioc_counts": {},
  "summary": {
   "state_nexus": "unclear",
   "state_nexus_rationale": "",
   "actors": [],
-  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft, transport og logistikk. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
   "key_points": [],
   "targeted_sectors": [
-   "Energi og kraft",
-   "Transport og logistikk",
-   "Handel og tjenester"
+   "Energi og kraft"
   ],
   "telecom_tech_relevance": null,
   "relevance_rationale": "",
@@ -99,14 +95,26 @@
   "benign_iocs": [],
   "generated_by": "regelbasert"
  },
- "priority": "lav",
- "priority_score": 23,
+ "priority": "høy",
+ "priority_score": 55,
  "also_reported": [
   {
    "source": "Norske nyheter (Bing News-søk)",
    "title": "Pågående cyberangrep mot Equinor",
    "url": "https://www.vg.no/nyheter/i/6Pjlb0/paagaaende-cyberangrep-mot-equinor",
    "published": "2026-11-17T10:11:00Z"
+  },
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Norway's Equinor detects cyberattack on IT systems; operations unaffected",
+   "url": "https://gulfnews.com/world/europe/norways-equinor-detects-cyberattack-on-it-systems-operations-unaffected-1.500751236",
+   "published": "2026-11-17T15:11:00Z"
+  },
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Equinor hit by cyber attack: Norwegian Energy Giant targeted; European gas markets on high alert",
+   "url": "https://organiser.org/2026/11/18/427027/international/equinor-hit-by-cyber-attack-norwegian-energy-giant-targeted-european-gas-markets-on-high-alert/",
+   "published": "2026-11-17T13:34:00Z"
   }
  ]
 }

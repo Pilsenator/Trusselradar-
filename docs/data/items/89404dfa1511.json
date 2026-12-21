@@ -51,9 +51,7 @@
   "vectors": [
    "Ikke oppgitt"
   ],
-  "sectors": [
-   "Forsvar og justis"
-  ],
+  "sectors": [],
   "scope": {
    "basis": "norsk kilde",
    "attack_terms": [
@@ -70,11 +68,9 @@
   "state_nexus": "unclear",
   "state_nexus_rationale": "",
   "actors": [],
-  "executive_summary": "Teknisk Ukeblad melder om et cyberangrep mot norsk virksomhet innen forsvar og justis. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+  "executive_summary": "Teknisk Ukeblad melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
   "key_points": [],
-  "targeted_sectors": [
-   "Forsvar og justis"
-  ],
+  "targeted_sectors": [],
   "telecom_tech_relevance": null,
   "relevance_rationale": "",
   "recommended_actions": [
@@ -85,7 +81,7 @@
   "generated_by": "regelbasert"
  },
  "priority": "middels",
- "priority_score": 51,
+ "priority_score": 39,
  "quality_warnings": [
   "Artikkelteksten kunne ikke hentes ut (0 tegn etter fjerning av sidemal). Relevans, IOC-er og prioritet bygger bare på tittel og feed-utdrag. Les primærkilden."
  ],

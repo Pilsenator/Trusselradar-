@@ -87,9 +87,7 @@
    "Ikke oppgitt"
   ],
   "sectors": [
-   "Energi og kraft",
-   "Transport og logistikk",
-   "Forsvar og justis"
+   "Energi og kraft"
   ],
   "scope": {
    "basis": "norsk kilde",
@@ -101,19 +99,17 @@
     "Norwegian"
    ]
   },
-  "kind": "kontekst"
+  "kind": "hendelse"
  },
  "ioc_counts": {},
  "summary": {
   "state_nexus": "unclear",
   "state_nexus_rationale": "",
   "actors": [],
-  "executive_summary": "Norske nyheter (Bing News-søk) melder om løsepengevirus og spionasje mot norsk virksomhet innen energi og kraft, transport og logistikk. Antatt aktørtype: kriminell (stikkord: ransomware). Inngangsvektor er ikke oppgitt i kilden.",
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om løsepengevirus og spionasje mot norsk virksomhet innen energi og kraft. Antatt aktørtype: kriminell (stikkord: ransomware). Inngangsvektor er ikke oppgitt i kilden.",
   "key_points": [],
   "targeted_sectors": [
-   "Energi og kraft",
-   "Transport og logistikk",
-   "Forsvar og justis"
+   "Energi og kraft"
   ],
   "telecom_tech_relevance": null,
   "relevance_rationale": "",
@@ -125,6 +121,6 @@
   "benign_iocs": [],
   "generated_by": "regelbasert"
  },
- "priority": "lav",
- "priority_score": 25
+ "priority": "kritisk",
+ "priority_score": 74
 }

@@ -3167,29 +3167,6 @@
    "ts": "2026-12-21T07:44:57Z",
    "id": "0777e6b5a514"
   },
-  "https://www.tu.no/forsvar/krever-a-fa-utlevert-radar-prototyp-fra-gruenderselskap/7195153": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:57Z",
-   "title": "Krever å få utlevert radar-prototyp",
-   "score": 0.0,
-   "source": "tu"
-  },
-  "https://www.tu.no/digitalisering-og-offentlig-it/mener-micaelsen-kaster-dem-under-bussen-it-avdelingene-holdes-som-gissel/7194790": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:57Z",
-   "title": "– IT-avdelingene holdes som gissel",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/forste-nye-radar-loftet-pa-plass-pa-vagsoy/7196259": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:57Z",
-   "title": "Første nye radar løftet på plass på Vågsøy",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.msn.com/nb-no/okonomi/generelt/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/ar-AA2k1AOY": {
    "status": "duplicate",
    "ts": "2026-12-21T07:48:30Z",
@@ -3211,90 +3188,12 @@
    "score": 0.0,
    "source": "the-record"
   },
-  "https://www.adressa.no/nyheter/innenriks/i/Lo1q31/microsoft-vil-at-bransjen-tilbyr-billigere-ki-verktoey-i-kampen-for-aa-hindre-dataangrep": {
-   "status": "included",
-   "ts": "2026-12-21T07:44:57Z",
-   "id": "d861bd57ee41"
-  },
   "https://www.nrk.no/nyheter/ikea-rammet-av-datalekkasje-1.18097865": {
    "status": "duplicate",
    "ts": "2026-12-21T07:48:30Z",
    "id": "0777e6b5a514",
    "title": "Ikea rammet av datalekkasje",
    "source": "no-nyheter"
-  },
-  "https://www.tu.no/energi/fire-ting-du-ikke-visste-om-vann/7191355": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:57Z",
-   "title": "Fire ting du ikke visste om vann",
-   "score": 0.0,
-   "source": "tu"
-  },
-  "https://www.tu.no/debatt/atomkraft-er-galskap-i-en-fredelig-verden/7193887": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:57Z",
-   "title": "Atomkraft er galskap i en fredelig verden",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/kunstig-intelligens/hva-har-brygging-av-ol-gjenbruk-av-motorsykkeldeler-og-maskinering-til-felles/7190145": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:57Z",
-   "title": "Hva har brygging av øl, gjenbruk av motor­sykkeldeler og maskinering til felles?",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/brasil-kjoper-enda-flere-svenske-gripen/7196321": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:57Z",
-   "title": "Brasil får ikke nok av svenske Gripen",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/industri/hvert-minutt-far-vi-24-pakker-fra-kina-na-mot-jul-far-vi-enda-flere/7195230": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:57Z",
-   "title": "Hvert minutt får vi 24 pakker fra Kina – nå mot jul får vi enda flere",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.msn.com/nb-no/nyheter/norge/advarer-rammet-av-datainnbrudd/ar-AA2jXiZp": {
-   "status": "included",
-   "ts": "2026-12-21T07:44:57Z",
-   "id": "097b47b6f7c3"
-  },
-  "https://www.tu.no/industri/stor-brann-ved-fransk-flydelfabrikk/7196527": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:57Z",
-   "title": "Stor brann ved fransk flydelfabrikk",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.vg.no/nyheter/i/0v4WnA/banker-under-dataangrep-garanterer-betaling-i-minst-syv-doegn": {
-   "status": "included",
-   "ts": "2026-12-21T07:44:57Z",
-   "id": "b68dce9c5076"
-  },
-  "https://www.tu.no/elbil/smart-teknologi-kan-gjore-en-liten-bil-til-en-skikkelig-trekkvogn/7193662": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:57Z",
-   "title": "Smart teknologi kan gjøre en liten bil til en skikkelig trekkvogn",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/maritim/balladen-om-dronningen-som-druknet/7187260": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:57Z",
-   "title": "Forliset altfor mange vet altfor mye om",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke": {
    "status": "excluded",
@@ -3348,12 +3247,6 @@
    "score": 0.0,
    "source": "the-record"
   },
-  "https://www.adressa.no/nyheter/innenriks/i/ezP6X9/flere-hackerangrep-mot-dagligvarekjeder-i-australia": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:48:30Z",
-   "title": "Flere hackerangrep mot dagligvarekjeder i Australia",
-   "source": "no-nyheter"
-  },
   "https://therecord.media/british-tax-agency-hacked-and-never-told-victims": {
    "status": "excluded",
    "ts": "2026-12-21T07:44:57Z",
@@ -3375,22 +3268,6 @@
    "score": 0.0,
    "source": "unit42"
   },
-  "https://www.tu.no/energi/krafttilgangen-kan-avgjore-morrow-salget/7195696": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Krafttilgangen kan avgjøre Morrow-salget",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/samferdsel/minst-135-kommuner-har-fatt-anonymt-innsynskrav-om-vanninfrastruktur-flere-har-svart/7196378": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Minst 135 kommuner har fått anonymt innsynskrav om vanninfrastruktur – flere har svart",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://nsm.no/aktuelt/vaer-forberedt-pa-cyberoperasjoner-i-julen": {
    "status": "excluded",
    "ts": "2026-12-21T07:44:58Z",
@@ -3398,28 +3275,12 @@
    "score": 0.0,
    "source": "nsm"
   },
-  "https://www.tu.no/it/hoster-data-for-a-fylle-skibakken-og-gjore-den-lonnsom/7195643": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Høster data for å fylle skibakken og gjøre den lønnsom",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://cyber.gc.ca/en/alerts-advisories/nodejs-security-advisory-av26-1286": {
    "status": "excluded",
    "ts": "2026-12-21T07:44:58Z",
    "title": "Nodejs security advisory (AV26-1286)",
    "score": 0.0,
    "source": "cccs",
-   "thin": true
-  },
-  "https://www.tu.no/energi/storinnkjop-av-russisk-lng-til-eu-rett-for-forbud-det-er-naturlig/7196325": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Storinnkjøp av russisk LNG til EU rett før forbud: – Det er naturlig",
-   "score": 0.0,
-   "source": "tu",
    "thin": true
   },
   "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285": {
@@ -3437,112 +3298,12 @@
    "source": "cccs",
    "thin": true
   },
-  "https://www.tu.no/samferdsel/bane-nor-vil-bygge-14-meter-hoy-jernbanebru-over-naturreservat/7196238": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Bane Nor vil bygge 14 meter høy jernbanebru over naturreservat",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/vil-produsere-langtrekkende-luftvernmissiler-i-danmark/7196020": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Vil produsere langtrekkende luftvern-missiler i Danmark",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/vil-bygge-ut-wisting-feltet-med-produksjonsskip-og-gassturbin/7196095": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Vil bygge ut Wisting-feltet med produksjonsskip og gassturbin",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/her-fant-hafslund-arsaken-til-rustskadene-pa-fjernvarmerorene/7196049": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Her fant Hafslund årsaken til fjernvarme-lekkasjene",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/finland-skroter-den-nye-nordiske-uniformen/7196034": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Finland skroter den nye nordiske uniformen – Norge fortsetter",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/sikkerhet/disse-600-virksomhetene-meldte-avvik-i-rekordmaneden/7195542": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Disse 600 virksomhetene meldte avvik i rekordmåneden",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/teknologiradet-vil-vrake-dagens-stromko-ma-prioritere-det-viktigste/7195075": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Vil vrake dagens strømkø og innføre ny datasenteravgift",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.khrono.no/advokat-forskere-kan-ha-krav-pa-erstatning-etter-hackerangrep/1109500": {
-   "status": "included",
-   "ts": "2026-12-21T07:44:58Z",
-   "id": "ae07e2a1a707"
-  },
   "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/": {
    "status": "excluded",
    "ts": "2026-12-21T07:44:58Z",
    "title": "A new Rekoobe variant seen in the wild",
    "score": 3.0,
    "source": "securelist"
-  },
-  "https://www.tu.no/industri/regjeringen-vurderer-stotte-til-gruvecomeback-i-sydvaranger/7195985": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Vurderer støtte til gruvecomeback i Sydvaranger",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/samferdsel/12000-togpendlere-ma-ta-buss-usikkert-om-det-er-nok-busser/7195955": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Usikkerhet om busstilgang når 12.000 togpendlere må bytte reisemåte",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/hafslund-mener-korrosjon-er-arsaken-til-fjernvarme-bruddene/7195948": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Mener rustne rør er årsaken",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.dn.no/magasinet/dokumentar/den-ufortalte-historien-om-operasjon-det-femte-element-jakten-pa-hydro-hackerne/2-1-2088425": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Den ufortalte historien om «Operasjon det femte element»: Jakten på Hydro-hackerne",
-   "score": 0.0,
-   "source": "no-nyheter"
-  },
-  "https://www.tu.no/energi/oljeselskaper-kan-fa-lete-nord-for-den-nye-iskantgrensen-allerede-i-januar/7195937": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Oljeselskaper kan få lete nord for den nye iskantgrensen allerede i januar",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/": {
    "status": "excluded",
@@ -3570,14 +3331,6 @@
    "title": "Zimbra security advisory (AV26-1282)",
    "score": 0.0,
    "source": "cccs",
-   "thin": true
-  },
-  "https://www.tu.no/energi/nve-kaller-hafslund-inn-pa-teppet-etter-fjernvarmebrudd/7195820": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "NVE kaller Hafslund inn på teppet etter fjernvarmebrudd",
-   "score": 0.0,
-   "source": "tu",
    "thin": true
   },
   "https://cyber.gc.ca/en/alerts-advisories/apache-software-foundation-security-advisory-av26-1280": {
@@ -3646,22 +3399,6 @@
    "source": "cccs",
    "thin": true
   },
-  "https://www.tu.no/debatt/pa-tide-med-et-avgiftsfritak-for-mekkebiler/7193540": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "På tide med et avgiftsfritak for «mekkebiler»",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/dansk-etterretning-russland-har-planlagt-likvideringer/7195700": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Dansk etterretning: Russland har planlagt likvideringer",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://securelist.com/industrial-threat-report-q3-2026/122383/": {
    "status": "excluded",
    "ts": "2026-12-21T07:44:58Z",
@@ -3669,41 +3406,12 @@
    "score": 0.0,
    "source": "securelist"
   },
-  "https://www.tu.no/samferdsel/etter-krandramaet-har-satt-opp-ny-kran-midt-pa-byggetomten/7195673": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:58Z",
-   "title": "Etter dramaet: Har satt opp ny kran midt på byggetomten",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign": {
    "status": "excluded",
    "ts": "2026-12-21T07:44:59Z",
    "title": "From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign",
    "score": 0.0,
    "source": "fortiguard"
-  },
-  "https://www.tu.no/energi/celsio-sjefen-etter-nytt-fjernvarmebrudd-sjekker-na-alle-ror-fra-samme-tidsperiode/7195628": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:59Z",
-   "title": "– Sjekker nå alle rør fra samme tidsperiode",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/norske-bedrifter-far-milliardkontrakter-pa-nye-cv90/7195540": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:59Z",
-   "title": "Norske bedrifter får milliardkontrakter på nye CV90",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.unite.ai/no/chai-hospital-ai-cybersecurity-playbooks/": {
-   "status": "included",
-   "ts": "2026-12-21T07:44:59Z",
-   "id": "4a69a8a7254c"
   },
   "https://cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777": {
    "status": "excluded",
@@ -3720,64 +3428,12 @@
    "score": 0.0,
    "source": "cccs"
   },
-  "https://www.tu.no/industri/krabbeselskap-dropper-datasenterplaner/7194851": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:59Z",
-   "title": "Krabbeselskap dropper datasenterplaner",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.vg.no/nyheter/i/53nLdE/kundedata-paa-avveie-etter-angrep-mot-tripletex": {
-   "status": "included",
-   "ts": "2026-12-21T07:44:59Z",
-   "id": "fb46a610db00"
-  },
-  "https://www.vg.no/nyheter/i/ezPMwR/fortsatt-gavekorttroebbel": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:59Z",
-   "title": "Fortsatt gavekorttrøbbel: –⁠ Uheldig",
-   "score": 0.0,
-   "source": "no-nyheter"
-  },
-  "https://www.vg.no/nyheter/i/4Ez3dV/naa-gaar-alarmen": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:59Z",
-   "title": "Nå går alarmen",
-   "score": 0.0,
-   "source": "no-nyheter",
-   "thin": true
-  },
   "https://nsm.no/aktuelt/styrker-arbeidet-med-sensitive-teknologier": {
    "status": "excluded",
    "ts": "2026-12-21T07:44:59Z",
    "title": "Styrker arbeidet med sensitive teknologier",
    "score": 0.0,
    "source": "nsm"
-  },
-  "https://www.tu.no/forsvar/norsk-p8-poseidon-fly-matte-snu-etter-roykutvikling/7195479": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:59Z",
-   "title": "Norsk P-8 Poseidon-fly måtte snu etter røykutvikling",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/fjernvarmebruddene-naturlig-a-se-de-i-sammenheng/7195458": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:59Z",
-   "title": "– Naturlig å se dem i sammenheng",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/anklager-regjeringen-for-a-lure-endringer-inn-bakveien-kan-skade-norsk-forsvarsindustri/7194565": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:59Z",
-   "title": "Anklager regjeringen for å lure endringer inn bakveien: – Kan skade norsk forsvarsindustri",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://www.recordedfuture.com/blog/ctem-threat-intelligence": {
    "status": "excluded",
@@ -3858,14 +3514,6 @@
    "score": 0.0,
    "source": "elastic"
   },
-  "https://www.tu.no/forsvar/danmark-kjoper-norske-missiler-til-f-35-flyene/7195271": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:59Z",
-   "title": "Danmark kjøper norske missiler til F-35-flyene",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1271": {
    "status": "excluded",
    "ts": "2026-12-21T07:44:59Z",
@@ -3896,29 +3544,6 @@
    "score": 0.0,
    "source": "cccs"
   },
-  "https://www.tu.no/energi/morrow-salget-ber-om-hastemote-med-aasland/7195255": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:44:59Z",
-   "title": "Ber om hastemøte med Aasland",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/industri/slutt-for-europeisk-industri-slik-vil-eu-redde-stumpene/7195056": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Slutt for europeisk industri? Slik vil EU redde stumpene",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/forsvaret-bestiller-nytt-utstyr-som-skal-redde-liv-i-felt/7195093": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Nytt utstyr skal redde liv i felt",
-   "score": 0.0,
-   "source": "tu"
-  },
   "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:00Z",
@@ -3932,22 +3557,6 @@
    "title": "Bridging PR and cyber research with Blake Thompson Heuer",
    "score": 0.0,
    "source": "talos"
-  },
-  "https://www.tu.no/forsvar/haeren-fikk-nye-overvakingsdroner-pa-rekordtid/7194840": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Hæren fikk nye overvåkingsdroner på rekordtid",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/nettleien-kan-bli-40-prosent-hoyere-i-midt-norge-enn-pa-vestlandet/7194883": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Nettleien skal opp – det skal også prisforskjellene",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://www.banett.no/nyheter/n/Wmqg3a/stanser-salg-av-gavekort-etter-datainnbrudd": {
    "status": "duplicate",
@@ -3968,14 +3577,6 @@
    "ts": "2026-12-21T07:45:00Z",
    "id": "5f5b19fa78cb"
   },
-  "https://www.tu.no/energi/prisfrys-pa-nettleie-fikk-ikke-flertall-pa-stortinget-kan-ha-uante-konsekvenser/7195036": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Prisfrys på nettleie fikk ikke flertall på Stortinget",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.msn.com/nb-no/nyheter/norge/norgesgruppen-stanser-gavekortsalg-etter-datainnbrudd/ar-AA2jH55c": {
    "status": "duplicate",
    "ts": "2026-12-21T07:48:30Z",
@@ -3987,22 +3588,6 @@
    "status": "included",
    "ts": "2026-12-21T07:45:00Z",
    "id": "b1cb583d4853"
-  },
-  "https://www.tu.no/samferdsel/norge-takket-nei-til-svensk-toghjelp-ikke-behov/7195027": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Norge takket nei til svensk toghjelp: – Ikke behov",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/maritim/saltmangel-kan-bremse-utviklingen-av-skip-med-kjernekraft/7194519": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Utviklingen av skip med kjernekraft bremses av saltmangel – og Google",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://www.recordedfuture.com/blog/nemesiis-vulnerability-fix": {
    "status": "excluded",
@@ -4042,22 +3627,6 @@
    "source": "cccs",
    "thin": true
   },
-  "https://www.tu.no/forsvar/sverige-har-fatt-en-helt-ny-stridsbat/7194617": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Sverige har fått en helt ny stridsbåt",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/datasenter/110-millioner-til-forskning-pa-datasenter-spillvarme/7194826": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "110 millioner til forskning på datasenter-spillvarme",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:00Z",
@@ -4065,50 +3634,10 @@
    "score": 0.0,
    "source": "unit42"
   },
-  "https://www.tu.no/debatt/derfor-redder-ikke-elektrifisering-klimaet/7193423": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Derfor redder ikke elektrifisering klimaet",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/f-35-familien-kan-snart-bli-utvidet-med-to-land/7194615": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "F-35-familien kan snart bli utvidet med to land",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/elbil/gront-lys-for-delvis-selvkjorende-teslaer-i-eu/7194855": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Grønt lys for delvis selv-kjørende Teslaer i EU",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.tu.no/energi/britisk-energi-ble-hacket-av-russland-nato-oppretter-nytt-nettverk/7194805": {
    "status": "included",
    "ts": "2026-12-21T07:45:00Z",
    "id": "791536ad0164"
-  },
-  "https://www.tu.no/kommentar/nei-datasentrene-dytter-ikke-mengder-av-industriprosjekter-ned-i-bunnen-av-stromkoen/7192424": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Nei, datasentrene dytter ikke mengder av industriprosjekter ned i bunnen av strømkøen",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/sikkerhet/data-fra-forskningsradet-pa-avveie/7194769": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Data fra Forskningsrådet på avveie: – Vi er dypt fortvilet",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://securelist.com/tr/valleyrat-targets-belarus/122281/": {
    "status": "excluded",
@@ -4117,28 +3646,6 @@
    "score": 0.0,
    "source": "securelist"
   },
-  "https://www.tu.no/energi/norge-gir-200-millioner-til-atomsikkerhet-i-ukraina/7194712": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Norge gir 200 millioner til atomsikkerhet i Ukraina",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.an.no/sykehuset-setter-gul-beredskap-jobber-med-a-fa-oversikt/s/80-4-87740": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:48:30Z",
-   "title": "Utsatt for omfattende IT-problemer: – Ingenting som tyder på dataangrep",
-   "source": "no-nyheter"
-  },
-  "https://www.tu.no/sikkerhet/regjeringen-alle-skal-vaere-pa-vei-til-kvantesikker-kryptografi-i-lopet-av-2027/7194692": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Alle skal være på vei til kvantesikker kryptografi i løpet av 2027",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:00Z",
@@ -4146,31 +3653,10 @@
    "score": 0.0,
    "source": "crowdstrike"
   },
-  "https://www.tu.no/energi/nettleia-oker-med-70-prosent-pa-fem-ar-gir-uten-tvil-lavere-konkurransekraft/7194485": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Nettleia skal opp 70 prosent: – En stor bekymring",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/telekom/sverige-har-ovd-pa-fiberreparasjon-i-krig-i-21-ar-norge-har-ikke-hatt-sin-forste-ovelse/7193729": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:00Z",
-   "title": "Sverige har øvd på fiberreparasjon i krise i 21 år – Norge har ikke hatt sin første øvelse",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://itavisen.no/2026/12/15/ai-drevne-dataangrep-eksploderer-norge-datatilsynet/": {
    "status": "included",
    "ts": "2026-12-21T07:45:00Z",
    "id": "fd770f048014"
-  },
-  "https://www.tek.no/nyheter/nyhet/i/Lo11qJ/datatilsynet-advarer-tidobling-i-meldinger-om-dataangrep": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:00Z",
-   "id": "2d33488472bf"
   },
   "https://www.recordedfuture.com/blog/ai-attack-tools-pattern-based-detection": {
    "status": "excluded",
@@ -4178,11 +3664,6 @@
    "title": "How AI Complicates Pattern-Based Detection",
    "score": 0.0,
    "source": "recorded-future"
-  },
-  "https://www.nrk.no/artikkel/tidobling-av-dataangrep-pa-noen-maneder-700-i-november-1536017": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:01Z",
-   "id": "dded7e68f7e8"
   },
   "https://energiwatch.no/nyheter/politikk_marked/article19926271.ece": {
    "status": "duplicate",
@@ -4232,14 +3713,6 @@
    "score": 0.0,
    "source": "elastic"
   },
-  "https://www.tu.no/samferdsel/usa-vil-trolig-apne-for-supersonisk-sivilflyging-over-land/7194531": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:01Z",
-   "title": "USA vil trolig åpne for supersonisk sivilflyging over land",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1264": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:01Z",
@@ -4256,34 +3729,10 @@
    "source": "cccs",
    "thin": true
   },
-  "https://www.tu.no/debatt/det-er-noe-rattent-i-den-norske-klimapolitikken/7193053": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:01Z",
-   "title": "Det er noe råttent i den norske klimapolitikken",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.dagens.no/nyheter/bank-rammet-av-alvorlig-hackerangrep-over-1-300-kunders-opplysninger-pa-avveie": {
    "status": "included",
    "ts": "2026-12-21T07:45:01Z",
    "id": "9a38da4089d8"
-  },
-  "https://www.tu.no/forsvar/sjoforsvaret-skal-fa-disse-fartoyene/7194459": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:01Z",
-   "title": "Utenlandsk verft skal bygge for Sjøforsvaret",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/titalls-milliarder-kroner-i-spill-oljefeltet-star-fortsatt-uten-tillatelse/7191392": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:01Z",
-   "title": "Equinor-oljefelt står fortsatt uten tillatelse til oppstart",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/": {
    "status": "excluded",
@@ -4292,21 +3741,6 @@
    "score": 0.0,
    "source": "securelist"
   },
-  "https://www.aftenposten.no/okonomi/i/g30Pp1/ti-dager-til-jul-gavekorttroebbelet-fortsetter": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:01Z",
-   "title": "Fortsatt gavekorttrøbbel hos flere store butikkjeder",
-   "score": 0.0,
-   "source": "no-nyheter"
-  },
-  "https://www.tu.no/industri/fabrikkdirektor-varslet-om-sikkerhetsbekymringer-flere-ar-for-eksplosjonen-i-serbia/7194202": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Varslet om sikkerhetsbekymringer flere år før eksplosjonen",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:02Z",
@@ -4314,132 +3748,10 @@
    "score": 0.0,
    "source": "crowdstrike"
   },
-  "https://www.tu.no/samferdsel/ineffektive-hjemmekontor-kan-ha-kostet-fornebubanen-200-millioner/7194139": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Ineffektive hjemmekontor kan ha kostet Fornebubanen 200 mill.",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/luftfart/roykutvikling-i-wideroe-fly-58-til-sykehus/7194121": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Røykutvikling på Widerøe-fly",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.avisenagder.no/kunder-varslet-etter-datainnbrudd-hos-kondomeriet-kan-ha-fatt-ordrehistorikk-stjalet/s/80-99-34505": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:02Z",
-   "id": "624750889550"
-  },
-  "https://www.tu.no/karriere/vil-forlenge-ingeniorstudiet-pa-grunn-av-ki/7179968": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Professor vil holde studentene lenger på skolen – på grunn av KI",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/samferdsel/krever-38-mill-etter-verkstednekt-jernbaneselskapene-peker-pa-hverandre/7193741": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Jernbaneselskapene peker på hverandre",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/helse/renseanlegg-kan-spre-resistente-bakterier/7192632": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Renseanlegg kan spre resistente bakterier",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/samferdsel/mindre-ko-nar-ki-far-styre-trafikklysene/7193314": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Mindre kø når KI får styre trafikklysene",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/universet/i-kveld-bor-du-se-opp-arets-flotteste-meteorsverm/7194051": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Fikk du det med deg? – Årets flotteste meteorsverm",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/industri/chemring-nobel-ulykken-i-serbia-er-en-paminnelse/7194042": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Chemring Nobel: – Ulykken i Serbia er en påminnelse",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/vil-opprette-egen-innsatsstyrke-for-teknologi/7192616": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Vil opprette egen innsatsstyrke for teknologi",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://no.martincid.com/technology-no/ki-agenter-stoppet-et-hackerangrep-i-skyen-for-a-spille-tetris/": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:02Z",
-   "id": "8ed4bdbce36e"
-  },
-  "https://www.tu.no/debatt/fylkene-trenger-bedre-verktoy-for-a-vedlikeholde-veiene/7192750": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Fylkene trenger bedre verktøy for å vedlikeholde veiene",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.tu.no/sikkerhet/pst-etterforsker-hackerangrep-mot-norske-kjoleanlegg/7194010": {
    "status": "included",
    "ts": "2026-12-21T07:45:02Z",
    "id": "89404dfa1511"
-  },
-  "https://www.tu.no/industri/datasentre-stortinget-med-lang-kravliste-til-regjeringen/7194003": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Datasentre: Stortinget med lang kravliste til regjeringen",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/ammunisjonsfabrikk-eksploderte-i-serbia/7193990": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Minst 11 døde og 1772 skadede",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/bygg/kilometervis-med-kabler-og-ror-skal-sikre-forskning-i-verdensklasse/7193000": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Kilometervis med kabler og rør skal sikre forskning i verdensklasse",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/kunstig-intelligens/slik-er-det-danske-alternativet-til-facebook-bygget-opp/7192963": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:02Z",
-   "title": "Slik er det danske Facebook-alternativet bygget opp",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/": {
    "status": "excluded",
@@ -4484,30 +3796,6 @@
    "title": "PST etterforsker hackerangrep mot norske kjøleanlegg",
    "source": "no-nyheter"
   },
-  "https://www.tu.no/bygg/brannvesenets-interne-krokstadelva-rapport-har-ikke-avdekket-alvorlige-feil/7193943": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Ingen alvorlige feil",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/bygg/det-var-ingen-sprinkler-i-hallen-som-brant-ned/7193762": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Det var ingen sprinkler i hallen som brant ned",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/kunstig-intelligens/meta-muse-kan-kjenne-deg-uten-at-du-vet-det/7193564": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Meta Muse kan kjenne deg uten at du vet det",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1261": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:03Z",
@@ -4523,14 +3811,6 @@
    "score": 0.0,
    "source": "cccs"
   },
-  "https://www.tu.no/energi/krever-innsyn-i-morrows-milliardlan/7193140": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Kontrollkomiteen krever innsyn i Morrows milliardlån",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.elastic.co/security-labs/threat-command/agentic-attack-endpoint-telemetry-detection": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:03Z",
@@ -4543,76 +3823,12 @@
    "ts": "2026-12-21T07:45:03Z",
    "id": "d0118d5f645d"
   },
-  "https://www.tu.no/forsvar/ukraina-portal-mister-oremerkede-nansen-midler/7192271": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Ukraina-portal mister øremerkede Nansen-midler",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:03Z",
    "title": "How we use ML tools to detect lateral movement",
    "score": 0.0,
    "source": "securelist"
-  },
-  "https://www.tu.no/energi/borer-2000-meter-dyp-energibronn-pa-rennesoy/7193697": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Borer 2000 meter dyp energibrønn på Rennesøy",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/eu-land-sier-nei-til-lavere-stromavgift/7193684": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "EU-land sier nei til lavere strømavgift",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/bygg/det-meste-av-trondheim-spektrum-totalskadet-i-brann/7193667": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Totalskadet i brann",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/samferdsel/togkrisen-pa-ostlandet-kan-bli-buss-for-tog-i-nesten-ett-ar/7193634": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Kan bli buss for tog i nesten ett år",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/bygg/dette-mener-statsraden-er-stilig-arkitektur/7193447": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Dette mener statsråden er stilig arkitektur",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/samferdsel/walkietalkie-kan-sla-ut-forerskjermen-pa-norske-lokomotiver/7193078": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Walkietalkie kan slå ut førerskjermen på norske tog",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/kommentar/jeg-kan-bruke-fem-dollar-og-to-timer-pa-a-hacke-en-windows-maskin/7192436": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Jeg kan bruke fem dollar og to timer på å hacke en Windows-maskin",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/": {
    "status": "excluded",
@@ -4687,22 +3903,6 @@
    "source": "cccs",
    "thin": true
   },
-  "https://www.tu.no/elbil/ville-ikke-kjopt-en-bil-uten-en-velfungerende-lidar/7190973": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "– Ville ikke kjøpt en bil uten en velfungerende lidar",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/statnett-girer-opp-utbyggingen-slik-pavirker-det-nettleia/7193323": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Statnett girer opp utbyggingen – slik påvirker det nettleia",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://cyber.gc.ca/en/alerts-advisories/apache-security-advisory-av26-1255": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:03Z",
@@ -4717,30 +3917,6 @@
    "title": "GitLab security advisory (AV26-1254)",
    "score": 0.0,
    "source": "cccs",
-   "thin": true
-  },
-  "https://www.tu.no/energi/analytiker-den-nye-iskanten-kan-inneholde-27-milliarder-fat-olje/7193533": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Den nye iskanten kan inneholde 2,7 milliarder fat olje",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/industri/ife-mener-ny-patentserie-kan-bli-veiskille-for-aluminium/7192198": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Gammel idé kan endre aluminiums-produksjon slik vi kjenner den",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/kunstig-intelligens/open-ai-sier-modellen-deres-viste-tegn-pa-bevissthet/7193060": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:03Z",
-   "title": "Open AI sier modell viste tegn på «bevissthet»",
-   "score": 0.0,
-   "source": "tu",
    "thin": true
   },
   "https://www.sekoia.com/blog/artex-and-the-rise-of-autonomous-attacks-what-i-saw-and-what-we-should-do": {
@@ -4764,22 +3940,6 @@
    "score": 0.0,
    "source": "fortiguard"
   },
-  "https://www.tu.no/debatt/fra-aluminium-til-regnekraft-hva-far-norge-igjen/7192353": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Fra aluminium til regnekraft: Hva får Norge igjen?",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/sikkerhet/frykt-for-atomvapen-i-rommet-russland-vil-ikke-si-hva-slags-satellitter-de-skyter-opp/7192277": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Russland vil ikke si hva slags satellitter de skyter opp",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:04Z",
@@ -4787,76 +3947,12 @@
    "score": 0.0,
    "source": "elastic"
   },
-  "https://www.tu.no/forsvar/sjef-for-maskeselskap-vi-foler-oss-spedalske/7193290": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "– Vi føler oss spedalske",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/telekom/konkurransetilsynet-stanser-midlertidig-telia-og-lyses-samarbeid/7193285": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Vurderer å stanse Telia og Lyses mobilsamarbeid",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/datasenter/nscale-stanser-arbeid-pa-datasenter-etter-manglende-finansiering/7193229": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Nscale stanser arbeid på gigantisk datasenter i USA",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/frp-vil-apne-vernede-vassdrag-onsker-ny-vannkraft/7193240": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Frp vil åpne vernede vassdrag – ønsker ny vannkraft",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/samferdsel/rapport-vedtatte-tiltak-for-gods-pa-jernbanen-folges-ikke-opp-med-penger/7193233": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Rapport: Vedtatte tiltak for gods på jernbanen følges ikke opp med penger",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/kunstig-intelligens/ett-sporsmal-til-chatgpt-bruker-like-mye-strom-som-to-minutter-tv-titting/7193223": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Ett spørsmål til Chat GPT bruker like mye strøm som to minutter TV-titting",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:04Z",
    "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
    "score": 0.0,
    "source": "crowdstrike"
-  },
-  "https://www.tu.no/forsvar/vil-skille-dronekjop-fra-programvare/7187492": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "– Det du kjøper i dag, kan bli bedre i morgen",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/digitalisering-og-offentlig-it/tieto-danket-ut-konkurrent-pa-115-millioners-kontrakt-det-som-vippa-det-var-prisen/7193036": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Tieto danket ut norsk konkurrent på IT-system for 32 kommuner",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/": {
    "status": "excluded",
@@ -4918,92 +4014,12 @@
    "score": 0.0,
    "source": "unit42"
   },
-  "https://www.tu.no/forsvar/watchbird-star-igjen-med-32879-masker-som-er-produsert-for-ukraina/7192708": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "– Watchbird står igjen med 32.879 masker som er produsert for Ukraina",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/elbil/eu-vil-hindre-spionasje-fra-biler/7193162": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Vil hindre spionasje fra biler",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/vard-og-kongsberg-vil-samarbeide-om-standardiserte-fartoy/7193132": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Vard og Kongsberg-samarbeid: – Et sterkt utgangspunkt for å levere moderne militærfartøy",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/kunstig-intelligens/studie-ki-bruken-okte-arbeidsmengden-i-stedet-for-a-redusere-den/7192725": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "KI-bruken økte arbeidsmengden i stedet for å redusere den",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/slar-alarm-om-nye-fartoy-mister-kampkraft/7191204": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Slår alarm om nye fartøy: – Ganske hjelpeløst",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:04Z",
    "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
    "score": 0.0,
    "source": "ncsc-uk"
-  },
-  "https://www.tu.no/forsvar/norge-kjoper-artilleri-simulatorer/7192955": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Norge kjøper artilleri-simulatorer til halv milliard",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/romfart/staten-overtar-styringen-av-rombasen-pa-andoya/7192917": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Staten overtar styringen av rombasen på Andøya",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/samferdsel/stenger-romeriksporten-igjen-skal-bytte-26-kilometer-kontaktledning-pa-16-dogn/7192926": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Stenges igjen: Skal bytte 26 km kontaktledning på 16 døgn",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/industri/maling-over-halvparten-sier-nei-til-nye-datasentre/7192909": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Måling: Over halvparten sier nei til nye datasentre",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/varsler-klimasoksmal-mot-equinor/7192882": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Varsler klimasøksmål mot Equinor",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/": {
    "status": "excluded",
@@ -5018,22 +4034,6 @@
    "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
    "score": 0.0,
    "source": "crowdstrike"
-  },
-  "https://www.tu.no/forsvar/kampen-om-forsvarets-gigantkontrakt-krevende/7189159": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Rykende uenighet i verftsmiljøet om de nye forsvarsfartøyene",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/sikkerhet/nsm-varslet-om-kritisk-sarbarhet-men-nesten-ingen-folger-radene/7192695": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:04Z",
-   "title": "Nesten ingen følger rådene",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/": {
    "status": "excluded",
@@ -5054,84 +4054,12 @@
    "ts": "2026-12-21T07:45:05Z",
    "id": "346608930479"
   },
-  "https://www.tu.no/energi/eu-onsker-utvidelse-av-iskantsonen-velkommen/7192699": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:05Z",
-   "title": "– Nye fossilutviklinger i Arktis er ikke nødvendige",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/industri/ressursestimatet-spratt-opp-da-kobber-begravet-i-lava-ble-tatt-med/7192737": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:05Z",
-   "title": "Det er nesten fire ganger mer kobber på sokkelen enn man har trodd",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/kunstig-intelligens/sikkerhetsorganisasjon-ki-modellene-blir-vanskeligere-a-overvake/7192332": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:05Z",
-   "title": "– KI-modellene blir vanskeligere å overvåke",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/norsk-leverandoreksport-mot-ny-rekord/7192776": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:05Z",
-   "title": "Norsk leverandør-eksport mot ny rekord",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/riksrevisjonen-om-ubrukte-f-16-donasjoner-i-trad-med-ukrainske-behov/7192741": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:05Z",
-   "title": "Riksrevisjonen om ubrukte F-16-donasjoner: – I tråd med ukrainske behov",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/industri/fensfeltet-blir-strategisk-prosjekt-i-eu/7192705": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:05Z",
-   "title": "Fensfeltet blir strategisk prosjekt i EU: – Dette er en kjempenyhet",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/debatt/lokale-losninger-kan-gjore-stromnettet-sikrere/7192394": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:05Z",
-   "title": "Lokale løsninger kan gjøre strømnettet sikrere",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:05Z",
    "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
    "score": 0.0,
    "source": "ncsc-uk"
-  },
-  "https://www.tu.no/forsvar/russisk-militaerkonvoi-pa-vei-mot-skagerrak/7192679": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:05Z",
-   "title": "Russisk militærkonvoi på vei mot Skagerrak",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/samferdsel/oslo-togene-kom-oftere-til-riktig-tid-fordi-togtilbudet-ble-darligere/7192098": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:05Z",
-   "title": "Oslo-togene kom oftere til riktig tid – fordi togtilbudet ble dårligere",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://www.sekoia.com/blog/what-cisos-should-ask-before-handing-work-to-ai-agents": {
    "status": "excluded",
@@ -5152,14 +4080,6 @@
    "score": 0.0,
    "source": "elastic"
   },
-  "https://www.tu.no/industri/equinor-har-betalt-2400-milliarder-kroner-i-skatt-til-norge-siden-2001/7192608": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:05Z",
-   "title": "Equinor har betalt 2400 milliarder kroner i skatt til Norge siden 2001",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.sekoia.com/blog/when-intelligence-becomes-the-threat-cyber-defense-must-evolve": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:05Z",
@@ -5172,28 +4092,12 @@
    "ts": "2026-12-21T07:45:05Z",
    "id": "f9fe74c8b627"
   },
-  "https://www.tu.no/energi/lyse-og-time-energipark-vil-utrede-milliardplan-for-overskuddsvarme/7192576": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:05Z",
-   "title": "Vil utrede milliardplan for overskuddsvarme fra datasentre",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:05Z",
    "title": "Kaspersky Security Bulletin 2026. Statistics",
    "score": 0.0,
    "source": "securelist"
-  },
-  "https://www.tu.no/politikk/frp-vil-ha-bedre-stromavtaler-for-naeringslivet/7192564": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:05Z",
-   "title": "Frp vil ha bedre strømavtaler for næringslivet",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/": {
    "status": "excluded",
@@ -5208,22 +4112,6 @@
    "title": "CrowdStrike Advances Open Standards for AI Agent Security",
    "score": 0.0,
    "source": "crowdstrike"
-  },
-  "https://www.tu.no/energi/mer-tritium-til-fusjonskraft-kan-gi-atombombeproblem/7191467": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Fusjonskraft kan gi atombombeproblem",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/digitalisering-og-offentlig-it/ibm-dropper-millionkrav-mot-statlig-it-leverandor/7191555": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Dropper millionkrav mot statlig IT-leverandør",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://www.recordedfuture.com/blog/insikt-group-agent": {
    "status": "excluded",
@@ -5260,201 +4148,12 @@
    "score": 0.0,
    "source": "checkpoint"
   },
-  "https://www.tu.no/energi/1500-russiske-angrep-pa-ukrainsk-infrastruktur-siden-september/7192407": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "1500 russiske angrep på ukrainsk infrastruktur siden september",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/kommentar/kjenner-du-igjen-russisk-desinformasjon-om-svalbard-nar-du-ser-den/7190800": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Kjenner du igjen russisk desinformasjon om Svalbard når du ser den?",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/samferdsel/vil-utbedre-over-50-tunneler-med-brannfarlig-skum-innen-2030/7192310": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Vil utbedre over 50 tunneler med brannfarlig skum innen 2030",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/klima/reagerer-kraftig-pa-mdg-gjennomslag-direkte-useriost/7192295": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "– Dette er direkte useriøst",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/strommen-koster-fabrikken-40-mill-mer-i-aret/7191396": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "– Realiteten er jo at flere må gå under for at noe skal skje",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/verner-100-oljeblokker-i-arktis-dette-er-iskanten/7191702": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Verner 100 oljeblokker i Arktis: Dette er iskanten",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/medier-erfarer-enighet-om-statsbudsjettet/7192134": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Dette fikk MDG gjennomslag for",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/samferdsel/tomt-for-penger-stanser-arbeidet-med-ringeriksbanen-og-e16/7192118": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Tomt for penger – stanser arbeidet med Ringeriksbanen og E16",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/sverige-sier-stopp-til-store-nettilknytninger/7192084": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Sverige sier stopp til store nettilknytninger",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/luftfart/f-16-fly-ble-trolig-skutt-ned-av-annet-amerikansk-fly-i-hormuzstredet/7192090": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "F-16-fly ble trolig skutt ned av annet amerikansk fly i Hormuzstredet",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/vindmollevinge-knakk-i-nederland/7192072": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Vindmøllevinge knakk i Nederland",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/samferdsel/alstom-risikerer-milliardboter-for-forsinkede-tog/7190395": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Risikerer milliardbøter for forsinkede tog",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/sikkerhet/sto-skrur-opp-tempoet-for-kvantesikker-bankid/7191853": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Stø skrur opp tempoet for kvantesikker BankID",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.recordedfuture.com/blog/threat-intelligence-analyst": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:06Z",
    "title": "What Is a Threat Intelligence Analyst? Skills, Salary, and Career Path",
    "score": 0.0,
    "source": "recorded-future"
-  },
-  "https://www.tu.no/helse/vil-bruke-nanomedisin-for-a-lose-antibiotikakrisen/7186114": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Vil bruke nanomedisin for å løse antibiotikakrisen",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/debatt/island-over-pa-det-utenkelige-er-norge-forberedt/7190878": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Island øver på det utenkelige – er Norge forberedt?",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/bygg/osebergskipet-far-ny-mast-klar-for-siste-seilas-i-nytt-museum/7191993": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Osebergskipet får ny mast – klar for siste seilas i nytt museum",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/historie/atomkanonen/7185814": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Den dristigste kreasjonen på 50-tallet?",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/industri/mercedes-ansatte-vil-jobbe-25-timer-ekstra-gratis-for-a-beholde-fabrikkene/7191976": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Vil jobbe 2,5 timer gratis for å beholde bilfabrikkene",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/kunstig-intelligens/britisk-etterretningssjef-advarer-om-okte-trusler-fra-ki/7191961": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Advarer om økte trusler fra KI",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/klima/hvorfor-er-is-sa-glatt/7190020": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Hvorfor er is så glatt?",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/energi/scatec-vant-kontrakt-for-batterilagring-i-brasil/7191948": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Scatec vant kontrakt for batterilagring i Brasil",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/helseteknologi/det-er-ikke-ren-science-fiction-sier-lege-om-bedrageridomts-blodproveteknologi/7190828": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "– Det er ikke ren science fiction",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/sikkerhet/vil-gjore-det-ulovlig-a-betale-losepenger-etter-utpressingsvirus-angrep/7191519": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:06Z",
-   "id": "1e59d121d9ab"
-  },
-  "https://www.tu.no/maritim/na-ligger-alle-hemmelighetene-til-gunnerus-ute-pa-nett/7190445": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Nå ligger alle hemmelighetene til «Gunnerus» ute på nett",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval": {
    "status": "excluded",
@@ -5469,96 +4168,6 @@
    "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
    "score": 0.0,
    "source": "checkpoint"
-  },
-  "https://www.tu.no/debatt/vi-har-ikke-rad-til-at-talent-eller-ressurser-gar-til-spille/7191166": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Vi har ikke råd til at talent eller ressurser går til spille",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/kunstig-intelligens/utvikler-jeg-vet-ikke-om-jeg-trengs-om-fem-ar/7190629": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "– Jeg vet ikke om jeg skal råde ham til det",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/endelig-far-de-over-60-ar-gamle-bombeflyene-helt-nye-motorer/7191632": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Endelig får de over 60 år gamle bombeflyene helt nye motorer",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/maritim/maersk-nye-containerskip-far-plass-til-24000-containere/7188994": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Nye skip får plass til 24.000 containere",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/kommentar/teknologi-stacken-er-det-nye-maktkartet/7191024": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Teknologi-stacken er det nye maktkartet",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/karriere/ap-gjor-helomvending-i-plan-for-ingeniorutdanningen-viktig-a-lytte/7191149": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Ap gjør helomvending i omstridt plan for ingeniørutdanningen",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/sikkerhet/hackere-truer-eviny/7191161": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:06Z",
-   "id": "932f25f8f1dd"
-  },
-  "https://www.tu.no/sikkerhet/nsm-advarer-om-ki-utvikling-arbeidet-ma-starte-umiddelbart/7191527": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "Virksomheter har mye dårligere tid enn antatt",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/forsvar/skal-utruste-de-nye-fregattene-med-merlin-helikoptre/7191537": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:06Z",
-   "title": "De nye fregattenes forlengede arm i kamp mot ubåter",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.nrk.no/buskerud/okning-i-cyberangrep-og-fremmede-rundt-anleggene_-_-pakker-sakene-fort-og-forsvinner-1.18093270": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:07Z",
-   "id": "f9e281545135"
-  },
-  "https://www.tu.no/forsvar/appgruendere-far-35-mill-fra-forsvarsdepartementet-i-forlik/7191277": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:07Z",
-   "title": "Appgründere får 3,5 mill. fra Forsvarsdepartementet",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/digitalisering-og-offentlig-it/analyse-total-microsoft-avhengighet-gjor-norge-sarbart/7189418": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:07Z",
-   "title": "– Alle i Norge stoler på Microsoft. Ingen snakker om alternative programmer",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/": {
    "status": "excluded",
@@ -5581,60 +4190,12 @@
    "score": 0.0,
    "source": "talos"
   },
-  "https://www.tu.no/energi/eu-venter-nye-angrep-mot-energisystemet-innforer-nye-beredskapsplaner/7191155": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:07Z",
-   "title": "EU venter nye angrep mot energi­systemet – innfører nye beredskaps­planer",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/samferdsel/vil-endre-jernbaneloven-og-fa-plass-til-flere-tog/7191458": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:07Z",
-   "title": "Vil endre jernbaneloven – og få plass til flere tog",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/industri/datasenter-forlik-pa-stortinget/7191426": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:07Z",
-   "title": "Datasenter-forlik på Stortinget: Dette ble de enige om",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/podkast/han-er-huaweis-bil-mann-i-europa/7190806": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:07Z",
-   "title": "– Flere og flere bilaktører fra Kina kommer til å produsere her i Europa",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/debatt/nar-veien-blir-kommunal-ma-pengene-folge-med/7190125": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:07Z",
-   "title": "Når veien blir kommunal, må pengene følge med",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:07Z",
    "title": "Cryptographic agility: part of your PQC migration",
    "score": 0.0,
    "source": "ncsc-uk"
-  },
-  "https://www.tu.no/energi/skattelistene-2025-kraftig-olje-dominans-i-inntektstoppen-i-energibransjen/7190773": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:07Z",
-   "title": "Kraftig olje-dominans i inntektstoppen i energibransjen",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/": {
    "status": "excluded",
@@ -5643,14 +4204,6 @@
    "score": 0.0,
    "source": "talos"
   },
-  "https://www.tu.no/kunstig-intelligens/sopra-steria-innrommer-ki-feil-ga-ansatte-claude-tilgang-uten-en-plan/7191129": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:07Z",
-   "title": "Sopra Steria innrømmer KI-feil: Ga ansatte Claude-tilgang uten en plan",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:07Z",
@@ -5658,34 +4211,10 @@
    "score": 0.0,
    "source": "elastic"
   },
-  "https://www.tu.no/energi/morrow-sjefens-inntekt-okte-med-34-mill-for-konkursen/7189096": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:07Z",
-   "title": "Sjefens inntekt økte med 3,4 mill før konkursen",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/": {
    "status": "included",
    "ts": "2026-12-21T07:45:08Z",
    "id": "85687e72b8a4"
-  },
-  "https://www.tu.no/industri/kameraprodusent-fikk-nok-av-tungrodd-eksportkontroll-mener-norsk-teknologi-taper/7188534": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:08Z",
-   "title": "Venter på eksportlisens: – Provoserer meg helt inn i kjernen",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/kunstig-intelligens/teodor-tomter-frykter-ki-supervirus/7190303": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:08Z",
-   "title": "– Man kan ikke lenger utelukke at ikke-fagpersoner utvikler biovåpen",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/": {
    "status": "excluded",
@@ -5715,14 +4244,6 @@
    "score": 0.0,
    "source": "sekoia"
   },
-  "https://www.tu.no/kunstig-intelligens/leserne-har-talt-ki-frykten-er-stor-men-ikke-alt-er-morkt/7190780": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:08Z",
-   "title": "TU-lesere frykter at KI vil utslette dem – les svarene her",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:08Z",
@@ -5743,14 +4264,6 @@
    "title": "NCSC advises urgent action on migration to post-quantum cryptography",
    "score": 0.0,
    "source": "ncsc-uk"
-  },
-  "https://www.tu.no/forsvar/nektet-a-ta-i-mot-radar-til-under-halv-pris-ender-i-retten/7186050": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:08Z",
-   "title": "Nektet å ta imot radar til under halv pris – ender i retten",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows": {
    "status": "excluded",
@@ -5787,22 +4300,6 @@
    "score": 0.0,
    "source": "unit42"
   },
-  "https://www.tu.no/forsvar/lynrask-propelldrone-skal-kunne-sla-ut-russiske-jetdroner/7189552": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:09Z",
-   "title": "Lynrask propelldrone skal kunne slå ut russiske jetdroner",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/it-bransjen/bjorvika-city-lagde-gta-for-konsulentbransjen/7189390": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:09Z",
-   "title": "Bjørvika City: Lagde GTA for konsulentbransjen",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:09Z",
@@ -5831,14 +4328,6 @@
    "score": 0.0,
    "source": "securelist"
   },
-  "https://www.tu.no/datasenter/nkom-rapport-naer-halvparten-av-datasenter-strommen-gikk-til-kryptoutvinning/7189876": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:09Z",
-   "title": "– Bruker for mye av strømmen vår, gir lite tilbake",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
   "https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:09Z",
@@ -5859,14 +4348,6 @@
    "title": "30th November – Threat Intelligence Report",
    "score": 0.0,
    "source": "checkpoint"
-  },
-  "https://www.tu.no/forsvar/ukraina-kan-fa-enda-en-jagerflytype/7189084": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:45:10Z",
-   "title": "Ukraina kan få enda en jagerflytype",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   },
   "https://www.recordedfuture.com/blog/digital-organizational-risk": {
    "status": "excluded",
@@ -5999,27 +4480,12 @@
    "score": 0.0,
    "source": "elastic"
   },
-  "https://www.tv2.no/direkte/jpybz/siste-nytt/6b044ca2b889fa7d588cb64f/nytt-dataangrep-mot-idporten-tilbake-i-normal-drift": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:11Z",
-   "id": "95bcf6a51d0a"
-  },
   "https://www.recordedfuture.com/blog/what-are-threat-intelligence-feeds": {
    "status": "excluded",
    "ts": "2026-12-21T07:45:11Z",
    "title": "What are threat intelligence feeds?",
    "score": 0.0,
    "source": "recorded-future"
-  },
-  "https://www.aftenposten.no/verden/i/nLaJ7n/problemer-med-id-porten-loest": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:11Z",
-   "id": "d7b58bd80369"
-  },
-  "https://www.dagsavisen.no/notice/10645565": {
-   "status": "included",
-   "ts": "2026-12-21T07:45:11Z",
-   "id": "e2f7c720bda8"
   },
   "https://www.ransomware.live/group/everest?victim=Vizrt": {
    "status": "included",
@@ -6111,251 +4577,12 @@
    "title": "Datalekkasje fra Ikea – nordmenn rammet",
    "source": "digi"
   },
-  "https://www.digi.no/digitalisering-og-offentlig-it/mener-micaelsen-kaster-dem-under-bussen-it-avdelingene-holdes-som-gissel/7194790": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "– IT-avdelingene holdes som gissel",
-   "score": 0.0,
-   "source": "digi"
-  },
   "https://www.msn.com/nb-no/nyheter/norge/microsoft-vil-ha-billigere-ki-verkt%C3%B8y-i-kampen-mot-dataangrep/ar-AA2k1kzx": {
    "status": "duplicate",
    "ts": "2026-12-21T07:55:29Z",
    "id": "d861bd57ee41",
    "title": "Microsoft vil ha billigere KI-verktøy i kampen mot dataangrep",
    "source": "no-nyheter"
-  },
-  "https://www.digi.no/debatt/norske-myndigheter-har-sovet-i-timen/7193794": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Norske myndigheter har sovet i timen",
-   "score": 2.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/hva-har-brygging-av-ol-gjenbruk-av-motorsykkeldeler-og-maskinering-til-felles/7190145": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Hva har brygging av øl, gjenbruk av motorsykkeldeler og maskinering til felles?",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/ma-neste-generasjon-kunstig-intelligens-bli-et-stromsluk/7193463": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Må neste generasjon kunstig intelligens bli et strømsluk?",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/datasenter/flytende-datasenter-installeres-i-norge/7196494": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Flytende data­senter installeres i Norge",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/operativsystemer-og-programvare/paradoksalt-comeback-klassisk-databrikke-gjor-et-sterkt-comeback/7196005": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Klassisk databrikke gjør sterkt comeback",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/saksoker-ki-selskapene-vil-stanse-utviklingen-av-de-kraftigste-modellene/7195900": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Vil stanse utviklingen av de kraftigste modellene",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/datasenterforliket-trenger-ogsa-en-gulrot/7195377": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Datasenterforliket trenger også en gulrot",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/hvem-laerer-opp-ekspertene-nar-ki-gjor-juniorjobben/7193784": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Hvem lærer opp ekspertene når KI gjør juniorjobben?",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.drm24.no/dette-vet-hackerne-om-deg-akkurat-na/383550": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Dette vet hackerne om deg akkurat nå",
-   "score": 0.0,
-   "source": "no-nyheter"
-  },
-  "https://www.digi.no/it-bransjen/danket-ut-10-rivaler-da-de-hentet-kontrakt-verdt-430-millioner-kroner/7195536": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Danket ut ti rivaler da de hentet Bane Nor-kontrakt verdt 430 mill.",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/kan-ki-knekke-kodene-som-beskytter-internett/7192690": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Kan KI knekke kodene som beskytter internett?",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/nasjonalt-veikart-setter-frister-for-norsk-kvantemigrering/7195400": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Nasjonalt veikart setter frister for norsk kvantemigrering",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/kvantesikkerhet-vi-vet-vi-ma-men-har-vi-kompetansen-og-pengene/7195393": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Vi vet vi må, men har vi kompetansen og pengene?",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/finsk-etterretning-ikke-ha-hemmelige-samtaler-pa-signal/7195610": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Ikke ha hemmelige samtaler på Signal",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/store-vil-trappe-opp-mot-ki-trussel/7195588": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Støre vil trappe opp mot KI-trussel",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/juss-og-samfunn/tiktok-far-milliardbot-av-eu-for-avhengighetsskapende-design/7195578": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Tiktok får milliardbot av EU for «avhengighetsskapende design»",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/ntnu-forbyr-smartbriller/7195436": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "NTNU forbyr smartbriller",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/google-ma-betale-milliardbot-og-la-foreldre-sla-av-ki/7195429": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Milliardbot til Google –  må la foreldre få slå av KI",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/ecit-kunders-regnskapsdata-lagt-ut-for-salg/7195253": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Ecit-kunders regnskapsdata lagt ut for salg – tilbys for 3000 dollar på russiskspråklig forum",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.unite.ai/no/anthropic-reportedly-suspends-mercor-work-after-cyberattack/": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:29Z",
-   "id": "51b28235cbdc"
-  },
-  "https://www.digi.no/kunstig-intelligens/slik-vil-verdens-storste-fagforeningsorganisasjon-regulere-ki/7193474": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Slik vil verdens største fagforeningsorganisasjon regulere KI",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://samsungmagazine.eu/no/2026/12/16/ai-hackers-tetris/": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:29Z",
-   "id": "7164f6c59170"
-  },
-  "https://www.digi.no/debatt/ki-har-skrudd-opp-risikoen-har-dere-skrudd-opp-tempoet/7193819": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "KI har skrudd opp risikoen. Har dere skrudd opp tempoet?",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/ki-gigantene-russland-brukte-modellene-vare-til-villedende-rekrutteringskampanje/7194979": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "– Forsøkte å lure menn i militær alder til å melde seg til arbeid i Russland",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/over-30-land-samlet-bak-norsk-ki-utspill-i-fn-krever-mer-testing-og-kontroll/7195064": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Over 30 land samlet bak norsk KI-utspill i FN",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/it-bransjen/nvidia-falt-til-ny-bunnotering-for-i-ar/7195018": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:29Z",
-   "id": "7dc8bb167431"
-  },
-  "https://www.digi.no/it-bransjen/store-til-tech-toppene-de-ma-gi-bedre-svar/7195009": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Støre til tech-toppene: – De må gi bedre svar",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/operativsystemer-og-programvare/kina-og-usa-enige-om-a-samarbeide-om-databrikker/7194997": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Kina og USA enige om å samarbeide om databrikker",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/digitalisering-og-offentlig-it/oslo-vil-bort-fra-microsoft-vi-er-innelast-i-et-teknologisk-okosystem/7194847": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Oslo kaster ut Microsoft: – Vil bruke europeisk der vi kan",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/datasenter/110-millioner-til-forskning-pa-datasenter-spillvarme/7194826": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "110 millioner til forskning på datasenter-spillvarme",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/nemesiis-500-norske-windows-servere-star-vidapne-for-angrep/7194885": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "500 norske Windows-servere står vidåpne for angrep",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/open-ai-vil-gi-pc-en-din-et-helt-nytt-grensesnitt-med-skydive/7194675": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Open AI vil gi PC-en din et helt nytt grensesnitt med «Skydive»",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/hva-er-et-team-i-ki-alderen/7192674": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Hva trenger vi kolleger til i KI-alderen?",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/data-fra-forskningsradet-pa-avveie/7194769": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "28.000 rammet – dataene skulle vært slettet i september",
-   "score": 0.0,
-   "source": "digi"
   },
   "https://www.digi.no/sikkerhet/datatilsynet-advarer-tidobling-i-meldinger-om-dataangrep/7194725": {
    "status": "duplicate",
@@ -6369,107 +4596,18 @@
    "ts": "2026-12-21T07:55:29Z",
    "id": "5eed605b1186"
   },
-  "https://www.digi.no/sikkerhet/regjeringen-alle-skal-vaere-pa-vei-til-kvantesikker-kryptografi-i-lopet-av-2027/7194692": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Alle skal være på vei til kvantesikker kryptografi i løpet av 2027",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/apple-utsetter-kontroversielle-ki-funksjoner-pa-ubestemt-tid/7194683": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Apple utsetter kontroversielle KI-funksjoner på ubestemt tid",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/telekom/sverige-har-ovd-pa-fiberreparasjon-i-krig-i-21-ar-norge-har-ikke-hatt-sin-forste-ovelse/7193729": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Sverige har øvd på fiberreparasjon i krise i 21 år – Norge har ikke hatt sin første øvelse",
-   "score": 0.0,
-   "source": "digi"
-  },
   "https://handelswatch.no/nyheter/mote_velvaere/article19926189.ece": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:29Z",
-   "id": "8afa1d9e08f9"
-  },
-  "https://www.digi.no/kunstig-intelligens/anthropic-spurte-en-halv-million-brukere-om-hva-ki-ikke-bor-ta-over/7194109": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Anthropic spurte en halv million brukere om hva KI ikke bør ta over",
-   "score": 0.0,
-   "source": "digi"
+   "status": "duplicate",
+   "ts": "2026-12-21T07:58:18Z",
+   "id": "624750889550",
+   "title": "Kondomeriet utsatt for datainnbrudd – kundeopplysninger på avveie",
+   "source": "no-nyheter"
   },
   "https://www.digi.no/sikkerhet/forskningsradet-utsatt-for-sikkerhetshendelse-har-satt-krisestab/7194555": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:29Z",
-   "id": "64f52f83305b"
-  },
-  "https://www.digi.no/debatt/kvanteveikartet-ma-komme-raskt/7193307": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Kvanteveikartet må komme raskt",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/amerikansk-lovforslag-truer-europas-brikkegigant/7193842": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Amerikansk lovforslag truer Europas brikkegigant",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/laner-milliarder-med-sikkerhet-i-databrikker/7194150": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Låner milliarder med sikkerhet i databrikker",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/faerre-folk-flere-agenter-slik-endrer-ki-norges-storste-bank/7188557": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Færre folk, flere agenter – slik endrer KI Norges største bank",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/karriere/vil-forlenge-ingeniorstudiet-pa-grunn-av-ki/7179968": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Vil forlenge ingeniørstudiet på grunn av KI",
-   "score": 0.0,
-   "source": "digi",
-   "thin": true
-  },
-  "https://www.msn.com/nb-no/nyheter/other/russland-sto-bak-cyberangrep-p%C3%A5-storbritannia/ar-AA2jvhrm": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Russland sto bak cyberangrep på Storbritannia",
-   "score": 0.0,
-   "source": "no-nyheter",
-   "thin": true
-  },
-  "https://www.digi.no/debatt/angriperne-trenger-minutter-hvor-lang-tid-trenger-du/7192802": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Angriperne trenger minutter – hvor lang tid trenger du?",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/operativsystemer-og-programvare/kritikken-har-rast-na-endrer-microsoft-en-kjernefunksjon-i-windows/7193757": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Kritikken har rast – nå endrer Microsoft en kjernefunksjon i Windows",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/vi-trenger-ikke-vente-pa-eu-for-a-ta-digital-kontroll/7190968": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Vi trenger ikke vente på EU for å ta digital kontroll",
-   "score": 0.0,
+   "status": "duplicate",
+   "ts": "2026-12-21T07:58:18Z",
+   "id": "5f5b19fa78cb",
+   "title": "Forskningsrådet utsatt for sikkerhetshendelse – har satt krisestab",
    "source": "digi"
   },
   "https://www.digi.no/sikkerhet/pst-etterforsker-hackerangrep-mot-norske-kjoleanlegg/7194010": {
@@ -6479,25 +4617,6 @@
    "title": "PST etterforsker hackerangrep mot norske kjøleanlegg",
    "source": "digi"
   },
-  "https://www.digi.no/industri/datasentre-stortinget-med-lang-kravliste-til-regjeringen/7194003": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:29Z",
-   "title": "Datasentre: Stortinget med lang kravliste til regjeringen",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.bt.no/innenriks/i/M534z5/flere-flyselskaper-rammet-av-datainnbrudd": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:30Z",
-   "id": "67c09a59d857"
-  },
-  "https://www.digi.no/kunstig-intelligens/slik-er-det-danske-alternativet-til-facebook-bygget-opp/7192963": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Slik er det danske Facebook-alternativet bygget opp",
-   "score": 0.0,
-   "source": "digi"
-  },
   "https://www.aftenposten.no/norge/politikk/i/1vB1bK/pst-etterforsker-hackerangrep-mot-norske-kjoeleanlegg": {
    "status": "duplicate",
    "ts": "2026-12-21T07:55:30Z",
@@ -6505,275 +4624,10 @@
    "title": "PST etterforsker hackerangrep mot norske kjøleanlegg",
    "source": "no-nyheter"
   },
-  "https://www.digi.no/kunstig-intelligens/meta-muse-kan-kjenne-deg-uten-at-du-vet-det/7193564": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Meta Muse kan kjenne deg uten at du vet det",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/nar-strategien-blir-juks-er-det-pa-tide-a-vakne/7192789": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Når strategien blir juks, er det på tide å våkne",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/datasenter/ampert-mellom-rodt-og-frp-i-debatt-om-datasentre/7193797": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Ampert mellom Rødt og Frp i datasenter-debatt",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/nvidia-sjefen-medgir-a-ha-utvist-darlig-dommekraft/7193701": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:30Z",
-   "id": "28c1f472bfaf"
-  },
-  "https://www.digi.no/kommentar/jeg-kan-bruke-fem-dollar-og-to-timer-pa-a-hacke-en-windows-maskin/7192436": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Jeg kan bruke fem dollar og to timer på å hacke en Windows-maskin",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/britene-vil-lede-an-i-arbeidet-med-a-hindre-at-ki-loper-lopsk/7193566": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Britene vil lede an i arbeidet med å hindre at KI løper løpsk",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/norge-har-strommen-og-kompetansen-vil-vi-ha-arbeidsplassene/7192282": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Norge har strømmen og kompetansen. Vil vi ha arbeidsplassene?",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/open-ai-sier-modellen-deres-viste-tegn-pa-bevissthet/7193060": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Modell viste tegn på «bevissthet»",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/fra-aluminium-til-regnekraft-hva-far-norge-igjen/7192353": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Fra aluminium til regnekraft: Hva får Norge igjen?",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/nvidia-kutter-lonna-til-jensen-huang/7193397": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Nvidia kutter lønna til Jensen Huang",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/frykt-for-atomvapen-i-rommet-russland-vil-ikke-si-hva-slags-satellitter-de-skyter-opp/7192277": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Russland vil ikke si hva slags satellitter de skyter opp",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/telekom/konkurransetilsynet-stanser-midlertidig-telia-og-lyses-samarbeid/7193285": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Konkurransetilsynet vurderer å stanse Telia og Lyses mobilsamarbeid",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/datasenter/nscale-stanser-arbeid-pa-datasenter-etter-manglende-finansiering/7193229": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Nscale stanser arbeid på gigantisk datasenter i USA",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/ett-sporsmal-til-chatgpt-bruker-like-mye-strom-som-to-minutter-tv-titting/7193223": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Ett spørsmål til Chat GPT bruker like mye strøm som to minutter TV-titting",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/storbritannia-gransker-metas-nekt-av-ki-agenter-i-whatsapp/7193217": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Storbritannia gransker Metas nekt av KI-agenter i WhatsApp",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/digitalisering-og-offentlig-it/danket-ut-konkurrent-pa-115-millioners-kontrakt-det-som-vippa-det-var-prisen/7193036": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "– Det som vippa det, var prisen",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/studie-ki-bruken-okte-arbeidsmengden-i-stedet-for-a-redusere-den/7192725": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "KI-bruken økte arbeidsmengden i stedet for å redusere den",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/krev-kvanteoversikt-fra-it-leverandorene/7192639": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Krev kvanteoversikt fra IT-leverandørene",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/it-bransjen/eu-domstolen-har-avvist-metas-soksmal-mot-eu-reklameforbud/7192967": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "EU-domstolen har avvist Metas søksmål mot EU-reklameforbud",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/microsoft-slar-alarm-vil-ha-raske-tiltak-for-selvforbedrende-ki/7192879": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Microsoft slår alarm – vil ha raske tiltak for selvforbedrende KI",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/anthropic-forbyr-claude-bruk-til-nye-metoder-for-a-dekode-kryptering/7192872": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Anthropic forbyr Claude-bruk til nye metoder for å dekode kryptering",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/nsm-varslet-om-kritisk-sarbarhet-men-nesten-ingen-folger-radene/7192695": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Nesten ingen følger rådene",
-   "score": 0.0,
-   "source": "digi"
-  },
   "https://handelswatch.no/nyheter/kramhandel/article19909447.ece": {
    "status": "included",
    "ts": "2026-12-21T07:55:30Z",
    "id": "8a5e861ce33c"
-  },
-  "https://www.digi.no/kunstig-intelligens/sikkerhetsorganisasjon-ki-modellene-blir-vanskeligere-a-overvake/7192332": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "– KI-modellene blir vanskeligere å overvåke",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/ki-kapplopet-fangene-og-fangevokterne/7191191": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "KI-kappløpet – fangene og fangevokterne",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/energi/lyse-og-time-energipark-vil-utrede-milliardplan-for-overskuddsvarme/7192576": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Vil utrede plan for overskuddsvarme",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.msn.com/nb-no/nyheter/other/over-130-butikkjeder-rammet-av-hackerangrep/ar-AA2j7kNz": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:30Z",
-   "id": "fe6794e57f23"
-  },
-  "https://www.digi.no/kunstig-intelligens/nvidia-investor-saksoker-styret-etter-jensen-huangs-retur/7192580": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Nvidia-investor saksøker styret etter Jensen Huangs retur",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/digitalisering-og-offentlig-it/ibm-dropper-millionkrav-mot-statlig-it-leverandor/7191555": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "IBM dropper millionkrav mot statlig IT-leverandør",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kommentar/kjenner-du-igjen-russisk-desinformasjon-om-svalbard-nar-du-ser-den/7190800": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Kjenner du igjen russisk desinformasjon om Svalbard når du ser den?",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/norges-ki-paradoks-store-ambisjoner-utdatert-infrastruktur/7191321": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Store ambisjoner, utdatert infrastruktur",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/han-bygger-gronlands-cyberberedskap-fra-bunnen-av/7191866": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:30Z",
-   "id": "fe18e7f7510a"
-  },
-  "https://www.digi.no/digitalisering-og-offentlig-it/reuters-nsa-vurderer-streng-regulering-av-ki-bruk-til-a-bryte-kryptering/7192150": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "NSA vurderer streng regulering av KI-bruk til å bryte kryptering",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/telekom/ny-dansk-facebook-utfordrer-i-drift/7192109": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Ny dansk Facebook-utfordrer i drift",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/sto-skrur-opp-tempoet-for-kvantesikker-bankid/7191853": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Skrur opp tempoet for kvantesikker BankID",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.vol.no/nyheter/n/pMA5d6/dataangrep-mot-booking-system-det-er-slitsomt-baade-for-oss-og-kundene": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:30Z",
-   "id": "138f97cc362d"
-  },
-  "https://www.kode24.no/artikkel/storbritannia-vil-forby-betaling-ved-losepenge-virus/280409": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Storbritannia vil forby betaling ved løsepenge-virus",
-   "score": 0.0,
-   "source": "no-nyheter"
-  },
-  "https://www.digi.no/juss-og-samfunn/meta-15-millioner-tenaringskontoer-fjernet-etter-forbud-i-australia/7192017": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Meta har fjernet 1,5 millioner tenåringskontoer i Australia",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/openai-og-anthropic-fant-svakheter-i-krypteringen-som-beskytter-nettjenester/7192008": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "OpenAI og Anthropic fant svakheter i krypteringen",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/ny-ki-forutser-tidlig-dod-ut-fra-ett-enkelt-bilde/7189872": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Ny KI forutser tidlig død ut fra ett enkelt bilde",
-   "score": 0.0,
-   "source": "digi"
   },
   "https://www.bt.no/nyheter/okonomi/i/z0gzKr/bookingsystem-utsatt-for-dataangrep-det-er-krise": {
    "status": "duplicate",
@@ -6782,46 +4636,6 @@
    "title": "Bookingsystem utsatt for dataangrep: –⁠ Det er krise",
    "source": "no-nyheter"
   },
-  "https://www.digi.no/kunstig-intelligens/advarer-mot-ki-demoner/7190374": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Advarer mot KI-demoner",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/britisk-etterretningssjef-advarer-om-okte-trusler-fra-ki/7191961": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Britisk etterretningssjef advarer om økte trusler fra KI",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/vil-gjore-det-ulovlig-a-betale-losepenger-etter-utpressingsvirus-angrep/7191519": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:30Z",
-   "id": "c0f2995aabd5"
-  },
-  "https://www.digi.no/datasenter/fra-hasteforslag-om-datasenterstans-til-forlik-dette-skjer-na/7191885": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Fra hasteforslag om datasenterstans til forlik: Dette skjer nå",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/utvikler-jeg-vet-ikke-om-jeg-trengs-om-fem-ar/7190629": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "– Jeg vet ikke om jeg skal råde ham til det",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kommentar/teknologi-stacken-er-det-nye-maktkartet/7191024": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Teknologi-stacken er det nye maktkartet",
-   "score": 0.0,
-   "source": "digi"
-  },
   "https://www.digi.no/sikkerhet/hackere-truer-eviny/7191161": {
    "status": "duplicate",
    "ts": "2026-12-21T07:55:30Z",
@@ -6829,463 +4643,16 @@
    "title": "Hackere truer Vestlandets største kraftselskap",
    "source": "digi"
   },
-  "https://www.digi.no/sikkerhet/nsm-advarer-om-ki-utvikling-arbeidet-ma-starte-umiddelbart/7191527": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Virksomheter har mye dårligere tid enn antatt",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/digitalisering-og-offentlig-it/analyse-total-microsoft-avhengighet-gjor-norge-sarbart/7189418": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "– Alle i Norge stoler på Microsoft. Ingen snakker om alternativer",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/telekom/europeisk-satellitt-samarbeid-kan-gi-musk-konkurranse-om-datasenter-i-rommet/7191366": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Europeisk samarbeid kan gi Musk konkurranse om datasenter i rommet",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/ki-funn-far-tech-gigantene-til-a-be-om-overgang-til-ny-kryptering/7191407": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "(+) KI-funn får tech-gigantene til å be om overgang til ny kryptering",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/industri/datasenter-forlik-pa-stortinget/7191426": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Datasenter-forlik på Stortinget: Dette ble de enige om",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/na-testes-ki-i-en-av-statens-mest-krevende-oppgaver/7190363": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Nå testes KI i en av statens mest krevende oppgaver",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/energi/danske-datasentre-sliter-man-kan-ikke-bygge-uten-strom/7190595": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Danske datasentre sliter: – Man kan ikke bygge uten strøm",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/sopra-steria-innrommer-ki-feil-ga-ansatte-claude-tilgang-uten-en-plan/7191129": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Innrømmer KI-feil – ga ansatte Claude-tilgang uten en plan",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/bitcoin-stuper-i-usa-etter-ki-advarsel/7191229": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Full KI-alarm om kryptering senker Bitcoin-kursen",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/datasenter/datasentrene-sluker-mer-strom-enn-hele-norden-produserer/7191142": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Datasentrene sluker mer strøm enn hele Norden produserer",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/it-bransjen/dette-tjente-it-toppene-i-offentlig-sektor/7190904": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Dette tjente IT-toppene i offentlig sektor",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/teodor-tomter-frykter-ki-supervirus/7190303": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "– Kan ikke lenger utelukke at ikke-fagpersoner utvikler biovåpen",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/bouvet-anmelder-datainnbrudd/7191034": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:30Z",
-   "id": "7c86c2eb1e3e"
-  },
-  "https://www.digi.no/kunstig-intelligens/en-av-fire-utviklere-tror-jobben-kan-forsvinne-til-ki/7190668": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Digi-lesere frykter at KI vil utslette dem – les svarene her",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/telekom/megafabrikk-i-belgia-skal-bringe-europa-naermere-uavhengighet-i-verdensrommet/7190479": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Megafabrikk i Belgia skal bringe Europa nærmere uavhengighet i verdensrommet",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/computer-says-no-ma-ikke-bli-svaret-i-norske-offentlige-tjenester/7189474": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "«Computer says no» må ikke bli svaret i norske offentlige tjenester",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/dette-tjente-cybertoppene-i-2025/7190765": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Dette tjente cyber-toppene",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/datasenter/milliondryss-over-datasentertopper/7187566": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Mens datasenterdebatten raser, drysser millionene over toppene",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/melder-om-det-forste-cyberangrepet-mot-kritisk-infrastruktur-utfort-med-ki-agenter/7184005": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Melder om det første angrepet mot kritisk infrastruktur utført med KI-agenter",
-   "score": 0.0,
-   "source": "digi"
-  },
   "https://www.digi.no/it-bransjen/jobber-fortsatt-med-a-kartlegge-filene-etter-dataangrepet/7190359": {
    "status": "included",
    "ts": "2026-12-21T07:55:30Z",
    "id": "39d6fc44f2f8"
-  },
-  "https://www.digi.no/it-bransjen/bjorvika-city-lagde-gta-for-konsulentbransjen/7189390": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Bjørvika City: Utviklet GTA for konsulentbransjen",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/er-vi-late-naive-eller-bare-dumme/7189983": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Er vi late, naive eller bare dumme?",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/ber-amerikanske-myndigheter-bremse-utviklingen/7190261": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Ber amerikanske myndigheter bremse utviklingen",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/datasenter/nkom-rapport-naer-halvparten-av-datasenter-strommen-gikk-til-kryptoutvinning/7189876": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Nær halvparten av datasenter-strømmen gikk til kryptoutvinning",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/telekom/na-kan-mobilnettet-avslore-droner-i-lufta/7185725": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Mobilnettet avslørte droner i lufta: – Det var imponerende presist",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/slutt-a-telle-ki-ord-begynn-a-lese-meningene/7188129": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Slutt å telle KI-ord, begynn å lese meningene",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/norske-selskaper-folger-mulig-sap-angrep-tett/7189868": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Mulig angrep på programvaregigant: Norske selskaper kan rammes",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/it-bransjen/solgte-it-selskap-for-400-millioner-sa-kom-millionkravet-fra-deloitte/7186789": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Solgte IT-selskap for 400 mill. – så kom millionkravet fra Deloitte",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/en-skjerm-er-ikke-et-magisk-verktoy/7187604": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "En skjerm er ikke et magisk verktøy",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/skjult-sensor-i-munnen-lar-deg-styre-ki-en-din-i-hemmelighet/7189756": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Lar deg styre KI-en din i hemmelighet",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/it-bransjen/open-ai-saksoker-apple-for-tyveri-av-forretningshemmeligheter/7189711": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Saksøker Apple for tyveri av forretnings-hemmeligheter",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/it-bransjen/svenske-utfordrer-gigantene-med-ny-nettlesermotor-helt-vilt/7189280": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Utfordrer gigantene med ny nettlesermotor: – Helt vilt",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/vi-sikret-pc-en-og-glemte-mobilen/7188273": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Vi sikret PC-en og glemte mobilen",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/datasenter/belgiske-myndigheter-tvinger-google-til-a-stoppe-bygging-av-datasenter/7189495": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Tvinger Google til å stoppe datasenter",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/reuters-usas-luftforsvars-skytjeneste-hacket/7189491": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:30Z",
-   "id": "e788052392c1"
-  },
-  "https://www.digi.no/digitalisering-og-offentlig-it/bulk-og-skygard-vinner-kjempeavtale-med-skatteetaten/7187366": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Bulk og Skygard vinner kjempeavtale",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/datasenter/tre-statsrader-forlot-mote-etter-tvil-om-habilitet/7189292": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Datasenterdrama:Tre statsråder forlot møte etter tvil om habilitet",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/it-bransjen/kongsberg-er-it-bransjens-nye-favoritt/7188470": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Techgigantene faller – dette er bransjens nye favoritt",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/telekom/mente-konkurrent-drev-med-haerverk-na-ma-de-selv-punge-ut/7188503": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Mente konkurrent drev med hærverk – må selv punge ut",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/digitalisering-og-offentlig-it/ntnu-og-uio-nekter-a-innfore-omstridt-it-system/7189053": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "NTNU og UiO nekter å innføre omstridt IT-system",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/hvor-avhengige-tor-vi-bli-uten-en-plan-b/7184866": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Hvor avhengige tør vi bli uten en plan B?",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/it-bransjen/forste-i-norge-som-far-skylosningen-vi-gar-med-skrekkblandet-fryd-1/7188145": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Første i Norge som får skyløsningen: – Skrekkblandet fryd",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/it-bransjen/ft-nvidia-stopper-leveranser-til-flere-land/7188878": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Nvidia stopper leveranser til flere land",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/datasenter/musk-far-lov-til-a-skyte-opp-en-million-datasenter-satellitter/7188811": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Får skyte opp én million datasenter-satellitter",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/telekom/kripos-ber-bransjen-om-hjelp-til-a-blokkere-1200-lovlige-nettsteder/7187676": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Kripos ber bransjen om hjelp til å blokkere 1200 lovlige nettsteder",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/datasenter/datasenter-horing-pa-stortinget-vi-er-utalmodige/7188195": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Microsoft om datasenter-forslag: – Ikke vedta dem",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/digitalisering-og-offentlig-it/tysk-politi-dropper-kontroversiell-palantir-krigsprogramvare/7188587": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Tysk politi dropper kontroversiell Palantir-krigsprogramvare",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/datasenter/vil-utrede-hoyere-elavgift-for-datasentre/7188609": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:30Z",
-   "title": "Skal utrede høyere elavgift for datasentre",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/ki-avslorer-flaskehalsene-i-utviklingsarbeidet/7184055": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "KI avslører flaskehalsene i utviklingsarbeidet",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/tidal-bannlyser-ki-musikk/7188186": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Musikktjeneste bannlyser KI-musikk",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/juss-og-samfunn/australia-med-nok-en-innstramming-for-sosiale-medier-plattformer/7188425": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Saftige bøter for sosiale medier-plattformer som  ikke fjerner skadelig innhold",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/juss-og-samfunn/huawei-domt-i-usa-for-omfattende-bedrageri/7188395": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Huawei dømt i USA for omfattende bedrageri",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/antallet-kjente-sarbarheter-har-eksplodert/7185581": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Sårbarhetene eksploderer – advarer mot å droppe menneskelige utviklere",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/juss-og-samfunn/na-behandles-e-tjenestens-overvakingsmetoder-i-hoyesterett/7187598": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "E-tjenestens overvåkingsmetoder behandles i Høyesterett",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/ki-loste-matematikkens-hellige-gral-na-kommer-superintelligensen/7187911": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "– Nå kommer superintelligensen",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/digitalisering-og-offentlig-it/kaller-europa-for-en-digital-koloni-situasjonen-i-norge-er-enda-mer-dramatisk/7185195": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Toppøkonom roper varsko: Europa er en digital koloni – og Norge er enda verre",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/studie-sa-vanlig-er-det-blitt-a-ha-ki-kompis/7186229": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Så vanlig er det blitt å ha KI-kompis",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/lopsk-ki-verktoy-brukes-til-a-utfore-cyberangrep-i-enorm-skala/7185736": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:31Z",
-   "id": "c1961b4cf062"
-  },
-  "https://www.digi.no/sikkerhet/na-skal-ukraina-finne-flere-russiske-mal-raskere/7187004": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Kan finne flere russiske mål raskere",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/telekom/danmark-innforer-mobilforbud-i-grunnskolen-henter-ki-erfaringer-fra-norge/7187327": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Danmark innfører mobilforbud i grunnskolen",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/universiteter-jobber-med-forbud-mot-ki-briller/7187286": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Universiteter jobber med forbud mot KI-briller",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/nar-teknologien-flytter-inn-i-fjoset-folger-cybertruslene-etter/7185681": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Når teknologien flytter inn i fjøset, følger cybertruslene etter",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/analysebyra-sa-mange-nye-jobber-vil-kunstig-intelligens-skape/7184884": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Så mange nye jobber vil kunstig intelligens skape",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/med-falsk-hjemmeside-og-20-dagers-overvakning-bremset-hackerne-gigantprosjektet/7185621": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:31Z",
-   "id": "d5941cbb1661"
-  },
-  "https://www.digi.no/debatt/ki-norge-trenger-mer-enn-gode-ambisjoner/7183924": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "KI-Norge trenger mer enn gode ambisjoner",
-   "score": 0.0,
-   "source": "digi"
   },
   "https://www.digi.no/sikkerhet/nsm-equinor-angrep-var-rettet-mot-microsoft-tjeneste/7187208": {
    "status": "duplicate",
    "ts": "2026-12-21T07:55:31Z",
    "id": "bcc6ff74f523",
    "title": "NSM: Equinor-angrep var rettet mot Microsoft-tjeneste",
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/meta-om-norsk-ki-brille-forbud-ikke-spesielt-begeistret/7186349": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Meta om norsk KI-brilleforbud: – Ikke spesielt begeistret",
-   "score": 0.0,
    "source": "digi"
   },
   "https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management": {
@@ -7295,59 +4662,10 @@
    "score": 0.0,
    "source": "nsm"
   },
-  "https://www.digi.no/datasenter/bygger-pustende-datasenter-for-en-halv-billion-i-tydal/7186640": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Bygger «pustende datasenter» for en halv billion i Tydal",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/debatt/etatene-er-blinde-for-hverandre/7181701": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Etatene er blinde for hverandre",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/telekom/telenor-svikt-i-nodnettet-regjeringen-vil-gi-ansvaret-til-flere-selskaper/7186741": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Vil gi nødnummer-ansvar til flere selskaper",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/it-bransjen/usa-godkjente-salg-av-over-800000-ki-brikker-til-kina/7186558": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "USA godkjente salg av over 800.000 KI-brikker til Kina",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/titusenvis-av-kjoledisker-sikret-i-hemmelig-britisk-operasjon/7186524": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Titusenvis av kjøledisker sikret i hemmelig britisk operasjon",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/kunstig-intelligens/historisk-borsdebut-for-ki-giganten-anthropic/7186539": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Historisk børsdebut for KI-giganten",
-   "score": 0.0,
-   "source": "digi"
-  },
   "https://www.rivieramm.com/news-content-hub/equinor-reports-cyber-attack-on-certain-it-systems-90605": {
    "status": "included",
    "ts": "2026-12-21T07:55:31Z",
    "id": "2e349ee58920"
-  },
-  "https://www.digi.no/it-bransjen/trodde-de-var-skuls-na-slipper-kunden-regningen-fra-konsulenthuset/7185371": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Trodde de var skuls – nå slipper kunden regningen fra konsulenthuset",
-   "score": 0.0,
-   "source": "digi"
   },
   "https://www.rigzone.com/news/equinor_says_cyberattack_stopped-20-nov-2026-185131-article/": {
    "status": "duplicate",
@@ -7363,34 +4681,6 @@
    "score": 0.0,
    "source": "elastic"
   },
-  "https://www.digi.no/it-bransjen/dette-er-verdens-kraftigste-superdatamaskiner-norge-faller/7185375": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Nedover på listen over verdens kraftigste superdatamaskiner",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/kritiske-nginx-hull-kan-slippe-hackere-inn-i-kubernetes/7186046": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "– Ingen kommer til å sikkerhetspatche",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/energi/skygard-sjefen-vil-snu-synet-pa-bransjen-vi-skal-ikke-bare-vaere-en-forbruker/7183141": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Skygard-sjefen vil snu synet på bransjen: – Vi skal ikke bare være en forbruker",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/sikkerhet/tusenvis-av-norske-servere-rammet-ber-alle-oppdatere-umiddelbart/7186001": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Tusenvis av norske servere rammet av kritisk feil – NSM sender ut varsel",
-   "score": 0.0,
-   "source": "digi"
-  },
   "https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/": {
    "status": "excluded",
    "ts": "2026-12-21T07:55:31Z",
@@ -7398,38 +4688,12 @@
    "score": 0.0,
    "source": "eset"
   },
-  "https://www.digi.no/it-bransjen/har-aldri-jobbet-i-it-bransjen-bygger-programvare-uten-utviklere/7180122": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Bygger programvare uten utviklere",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/it-bransjen/setter-det-en-helt-ny-standard-for-hva-det-er-mulig-a-fa-til-i-spill/7185677": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "– Setter en helt ny standard for hva det er mulig å få til i spill",
-   "score": 0.0,
-   "source": "digi"
-  },
-  "https://www.digi.no/telekom/telenor-selger-bredband-til-kunder-konkurransetilsynet-ikke-ville-de-skulle-ha/7184963": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Ble provosert av godt bredbåndstilbud fra Telenor",
-   "score": 0.0,
-   "source": "digi"
-  },
   "https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/": {
    "status": "excluded",
    "ts": "2026-12-21T07:55:31Z",
    "title": "Who was that trying to phone me just now? How one-ring phone scams work",
    "score": 0.0,
    "source": "eset"
-  },
-  "https://www.msn.com/nb-no/nyheter/norge/cyberangrep-hos-equinor-p%C3%A5g%C3%A5r-fortsatt/ar-AA2hIw3H": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:31Z",
-   "id": "6e9fd290ec9f"
   },
   "https://therecord.media/norway-equinor-cyberattack-energy": {
    "status": "included",
@@ -7444,21 +4708,18 @@
    "source": "elastic"
   },
   "https://gulfnews.com/world/europe/norways-equinor-detects-cyberattack-on-it-systems-operations-unaffected-1.500751236": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:31Z",
-   "id": "5c7664164377"
-  },
-  "https://www.digi.no/datasenter/disse-naert-forestaende-datasentrene-rammes-av-statnett-frysen/7184775": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:31Z",
-   "title": "Disse datasentrene rammes av Statnett-frysen",
-   "score": 0.0,
-   "source": "digi"
+   "status": "duplicate",
+   "ts": "2026-12-21T07:58:18Z",
+   "id": "58112a1964c6",
+   "title": "Norway's Equinor detects cyberattack on IT systems; operations unaffected",
+   "source": "no-nyheter"
   },
   "https://organiser.org/2026/11/18/427027/international/equinor-hit-by-cyber-attack-norwegian-energy-giant-targeted-european-gas-markets-on-high-alert/": {
-   "status": "included",
-   "ts": "2026-12-21T07:55:31Z",
-   "id": "e46eb1dcd6c2"
+   "status": "duplicate",
+   "ts": "2026-12-21T07:58:18Z",
+   "id": "58112a1964c6",
+   "title": "Equinor hit by cyber attack: Norwegian Energy Giant targeted; European gas markets on high alert",
+   "source": "no-nyheter"
   },
   "https://www.timesnownews.com/world/europe/equinor-cyberattack-europes-largest-gas-supplier-detects-ongoing-attack-on-it-systems-article-156527436": {
    "status": "duplicate",
@@ -7578,30 +4839,6 @@
    "title": "Inside the OpenAI â Hugging Face Incident: The AI Breach With No Human Attacker Behind It | TrendAI (US)",
    "score": 0.0,
    "source": "trendmicro"
-  },
-  "https://www.digi.no/tegneserier/dunce": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:32Z",
-   "title": "tegneserie - digi",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.tu.no/tegneserier/lunch": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:32Z",
-   "title": "tegneserie - tu",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
-  },
-  "https://www.digi.no/hjernetrim": {
-   "status": "excluded",
-   "ts": "2026-12-21T07:55:32Z",
-   "title": "Kryssord og spill",
-   "score": 0.0,
-   "source": "tu",
-   "thin": true
   }
  },
  "http_cache": {
@@ -7690,42 +4927,6 @@
    "last_modified": null
   },
   "https://therecord.media/feed/": {
-   "etag": null,
-   "last_modified": null
-  },
-  "https://www.bing.com/news/search?q=dataangrep&format=rss&setlang=nb&cc=NO": {
-   "etag": null,
-   "last_modified": null
-  },
-  "https://www.bing.com/news/search?q=l%C3%B8sepengevirus&format=rss&setlang=nb&cc=NO": {
-   "etag": null,
-   "last_modified": null
-  },
-  "https://www.bing.com/news/search?q=hackerangrep&format=rss&setlang=nb&cc=NO": {
-   "etag": null,
-   "last_modified": null
-  },
-  "https://www.bing.com/news/search?q=cyberangrep&format=rss&setlang=nb&cc=NO": {
-   "etag": null,
-   "last_modified": null
-  },
-  "https://www.bing.com/news/search?q=datainnbrudd&format=rss&setlang=nb&cc=NO": {
-   "etag": null,
-   "last_modified": null
-  },
-  "https://www.bing.com/news/search?q=DDoS-angrep&format=rss&setlang=nb&cc=NO": {
-   "etag": null,
-   "last_modified": null
-  },
-  "https://www.bing.com/news/search?q=Norway+cyberattack&format=rss": {
-   "etag": null,
-   "last_modified": null
-  },
-  "https://www.tu.no/?lab_viewport=rss": {
-   "etag": null,
-   "last_modified": null
-  },
-  "https://www.digi.no/rss": {
    "etag": null,
    "last_modified": null
   }
