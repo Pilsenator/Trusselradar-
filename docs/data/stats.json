@@ -1,18 +1,19 @@
 {
- "generated_at": "2026-12-22T10:26:07Z",
+ "generated_at": "2026-12-22T19:27:10Z",
  "weeks": [
   {
    "week": "2026-W52",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "total": 6,
+   "total": 7,
    "iocs_network": 1,
    "iocs_hashes": 0,
    "no_claimed": 0,
    "no_incidents": 4,
-   "no_context": 0,
+   "no_context": 1,
    "item_ids": [
     "8dd1c81d199f",
+    "a42d6bd61a5c",
     "3533c97dea70",
     "06424a36184f",
     "38946cff6cc6",
@@ -20,13 +21,13 @@
     "0777e6b5a514"
    ],
    "tracks": {
-    "norge": 4,
+    "norge": 5,
     "statlig": 2
    },
    "priority": {
     "middels": 4,
-    "høy": 1,
-    "lav": 1
+    "lav": 2,
+    "høy": 1
    },
    "countries": {
     "china": 2
@@ -54,7 +55,7 @@
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
-     2
+     3
     ],
     [
      "Sekoia TDR",

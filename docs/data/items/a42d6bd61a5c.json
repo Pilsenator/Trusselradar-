@@ -1,0 +1,86 @@
+{
+ "id": "a42d6bd61a5c",
+ "url": "https://www.drm24.no/statsraden-ber-bedrifter-ta-digital-sikkerhetsvask-for-jul/383762",
+ "title": "Statsråden ber bedrifter ta digital sikkerhetsvask før jul",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-22T05:00:00Z",
+ "first_seen": "2026-12-22T19:27:10Z",
+ "feed_excerpt": "Cyberangrep er en økende trussel mot norsk næringsliv. Nå oppfordrer næringsministeren særlig små og mellomstore bedrifter til å gå gjennom sin digitale sikkerhet før jul.",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 3,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "Norge"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 2305,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "stikkord: kriminelle",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Stjålne påloggingsdata"
+  ],
+  "sectors": [],
+  "scope": {
+   "basis": "norsk kilde, norsk tilknytning i teksten",
+   "attack_terms": [
+    "cyberangrep"
+   ],
+   "norway_terms": [
+    "Norge",
+    "norsk"
+   ]
+  },
+  "kind": "kontekst"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "lav",
+ "priority_score": 20
+}

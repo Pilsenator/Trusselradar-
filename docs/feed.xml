@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-22T10:26:07Z</updated>
+<updated>2026-12-22T19:27:10Z</updated>
 <entry>
 <title>[HØY] Humans in the Loop, Agents on the Wire: AI in Cyber Operations</title>
 <id>urn:trusselradar:item:8dd1c81d199f</id>
@@ -11,6 +11,15 @@
 <updated>2026-12-22T09:00:00Z</updated>
 <author><name>Sekoia TDR</name></author>
 <summary>Sekoia TDR rapporterer aktivitet knyttet til Kina: APT27 (Kina, MSS-kontraktør). Relevansområder for oss: aktiv utnyttelse, leverandørkjede og it-tjenester, sky og identitet. Det er trukket ut 1 nettverksindikatorer og 0 filhasher. Aktører: APT27</summary>
+</entry>
+<entry>
+<title>[LAV] Statsråden ber bedrifter ta digital sikkerhetsvask før jul</title>
+<id>urn:trusselradar:item:a42d6bd61a5c</id>
+<link href="https://www.drm24.no/statsraden-ber-bedrifter-ta-digital-sikkerhetsvask-for-jul/383762"/>
+<link rel="related" href="https://www.drm24.no/statsraden-ber-bedrifter-ta-digital-sikkerhetsvask-for-jul/383762"/>
+<updated>2026-12-22T05:00:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: kriminelle). Inngangsvektor: stjålne påloggingsdata.</summary>
 </entry>
 <entry>
 <title>[MIDDELS] Datainnbrudd på SpareBank 1-stiftelsene sin søknadsportal</title>
@@ -533,14 +542,5 @@
 <updated>2026-11-18T05:29:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[HØY] COLD RELIC: A Case Study in Impersonation and Compromise</title>
-<id>urn:trusselradar:item:f2cd3341b495</id>
-<link href="https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/"/>
-<link rel="related" href="https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/"/>
-<updated>2026-11-17T14:00:00Z</updated>
-<author><name>Google Threat Intelligence Group (Mandiant)</name></author>
-<summary>Google Threat Intelligence Group (Mandiant) rapporterer aktivitet knyttet til Russland: Star Blizzard (Russland, FSB Senter 18). Relevansområder for oss: sky og identitet, telekom-kjerne, nettverksutstyr og edge. Aktører: Star Blizzard</summary>
 </entry>
 </feed>

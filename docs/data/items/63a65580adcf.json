@@ -71,5 +71,13 @@
   "generated_by": "regelbasert"
  },
  "priority": "lav",
- "priority_score": 20
+ "priority_score": 20,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Støres KI-advarsel: –⁠ Kan bety at du ikke får tilgang til pengene dine",
+   "url": "https://www.vg.no/nyheter/i/0v49k2/stoeres-ki-advarsel-kan-bety-at-du-ikke-faar-tilgang-til-pengene-dine",
+   "published": "2026-12-17T09:12:00Z"
+  }
+ ]
 }
