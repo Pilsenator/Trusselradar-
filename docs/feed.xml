@@ -2,7 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-22T02:45:44Z</updated>
+<updated>2026-12-22T10:26:07Z</updated>
+<entry>
+<title>[HØY] Humans in the Loop, Agents on the Wire: AI in Cyber Operations</title>
+<id>urn:trusselradar:item:8dd1c81d199f</id>
+<link href="https://www.sekoia.com/blog/humans-in-the-loop-agents-on-the-wire-state-of-ai-in-cyber-operations"/>
+<link rel="related" href="https://www.sekoia.com/blog/humans-in-the-loop-agents-on-the-wire-state-of-ai-in-cyber-operations"/>
+<updated>2026-12-22T09:00:00Z</updated>
+<author><name>Sekoia TDR</name></author>
+<summary>Sekoia TDR rapporterer aktivitet knyttet til Kina: APT27 (Kina, MSS-kontraktør). Relevansområder for oss: aktiv utnyttelse, leverandørkjede og it-tjenester, sky og identitet. Det er trukket ut 1 nettverksindikatorer og 0 filhasher. Aktører: APT27</summary>
+</entry>
+<entry>
+<title>[MIDDELS] Datainnbrudd på SpareBank 1-stiftelsene sin søknadsportal</title>
+<id>urn:trusselradar:item:3533c97dea70</id>
+<link href="https://www.varingen.no/datainnbrudd-pa-sparebank-1-stiftelsene-sin-soknadsportal/s/80-92-34345"/>
+<link rel="related" href="https://www.varingen.no/datainnbrudd-pa-sparebank-1-stiftelsene-sin-soknadsportal/s/80-92-34345"/>
+<updated>2026-12-22T00:12:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
+<title>[MIDDELS] Utsatt for datainnbrudd</title>
+<id>urn:trusselradar:item:06424a36184f</id>
+<link href="https://www.ringblad.no/utsatt-for-datainnbrudd/s/80-45-52702"/>
+<link rel="related" href="https://www.ringblad.no/utsatt-for-datainnbrudd/s/80-45-52702"/>
+<updated>2026-12-21T23:17:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
 <entry>
 <title>[LAV] 21st December– Threat Intelligence Report</title>
 <id>urn:trusselradar:item:38946cff6cc6</id>
@@ -515,32 +542,5 @@
 <updated>2026-11-17T14:00:00Z</updated>
 <author><name>Google Threat Intelligence Group (Mandiant)</name></author>
 <summary>Google Threat Intelligence Group (Mandiant) rapporterer aktivitet knyttet til Russland: Star Blizzard (Russland, FSB Senter 18). Relevansområder for oss: sky og identitet, telekom-kjerne, nettverksutstyr og edge. Aktører: Star Blizzard</summary>
-</entry>
-<entry>
-<title>[HØY] A Glimpse Into The India-China Cyber Espionage Landscape</title>
-<id>urn:trusselradar:item:db23bb79b942</id>
-<link href="https://www.sekoia.com/blog/neighbors-being-neighborly-a-glimpse-into-the-india-china-cyber-espionage-landscape"/>
-<link rel="related" href="https://www.sekoia.com/blog/neighbors-being-neighborly-a-glimpse-into-the-india-china-cyber-espionage-landscape"/>
-<updated>2026-11-17T09:00:00Z</updated>
-<author><name>Sekoia TDR</name></author>
-<summary>Sekoia TDR rapporterer aktivitet knyttet til Kina: Mustang Panda (Kina, Kina-nexus). Relevansområder for oss: telekom-kjerne, kritisk infrastruktur, leverandørkjede og it-tjenester. Det er trukket ut 2 nettverksindikatorer og 0 filhasher. Aktører: Mustang Panda</summary>
-</entry>
-<entry>
-<title>[MIDDELS] Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2</title>
-<id>urn:trusselradar:item:e8de38078dda</id>
-<link href="https://securelist.com/operation-shadowcloud-graphdoor/122005/"/>
-<link rel="related" href="https://securelist.com/operation-shadowcloud-graphdoor/122005/"/>
-<updated>2026-11-17T08:00:43Z</updated>
-<author><name>Kaspersky Securelist (GReAT)</name></author>
-<summary>Kaspersky Securelist (GReAT) rapporterer aktivitet knyttet til Kina: Salt Typhoon (Kina, MSS-tilknyttede selskaper). Relevansområder for oss: sky og identitet, telekom-kjerne, leverandørkjede og it-tjenester. Det er trukket ut 31 nettverksindikatorer og 10 filhasher. Aktører: Salt Typhoon</summary>
-</entry>
-<entry>
-<title>[MIDDELS] 16th November – Threat Intelligence Report</title>
-<id>urn:trusselradar:item:487e61f1d80c</id>
-<link href="https://research.checkpoint.com/2026/16th-november-threat-intelligence-report/"/>
-<link rel="related" href="https://research.checkpoint.com/2026/16th-november-threat-intelligence-report/"/>
-<updated>2026-11-16T14:44:36Z</updated>
-<author><name>Check Point Research</name></author>
-<summary>Check Point Research omtaler statlig aktivitet knyttet til Kina og Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, norden og europa, sky og identitet. Sårbarheter som nevnes: CVE-2026-116928, CVE-2026-119618, CVE-2026-123039, CVE-2026-124194, CVE-2026-125350.</summary>
 </entry>
 </feed>

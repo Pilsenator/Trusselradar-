@@ -1,47 +1,65 @@
 {
- "generated_at": "2026-12-22T02:45:44Z",
+ "generated_at": "2026-12-22T10:26:07Z",
  "weeks": [
   {
    "week": "2026-W52",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "total": 3,
-   "iocs_network": 0,
+   "total": 6,
+   "iocs_network": 1,
    "iocs_hashes": 0,
    "no_claimed": 0,
-   "no_incidents": 2,
+   "no_incidents": 4,
    "no_context": 0,
    "item_ids": [
+    "8dd1c81d199f",
+    "3533c97dea70",
+    "06424a36184f",
     "38946cff6cc6",
     "006758bfd6c6",
     "0777e6b5a514"
    ],
    "tracks": {
-    "norge": 2,
-    "statlig": 1
+    "norge": 4,
+    "statlig": 2
    },
    "priority": {
-    "middels": 2,
+    "middels": 4,
+    "høy": 1,
     "lav": 1
    },
    "countries": {
-    "china": 1
+    "china": 2
    },
    "no_actor_types": {
-    "Ukjent": 2
+    "Ukjent": 4
    },
    "no_methods": {
-    "Datatyveri/lekkasje": 1
+    "Datatyveri/lekkasje": 2
    },
    "no_vectors": {
-    "Ikke oppgitt": 2
+    "Ikke oppgitt": 4
    },
    "no_sectors": {
+    "Finans og forsikring": 2,
     "Offentlig forvaltning": 1,
     "Utdanning og forskning": 1
    },
-   "actors": [],
+   "actors": [
+    [
+     "APT27",
+     1
+    ]
+   ],
    "sources": [
+    [
+     "Norske nyheter (Bing News-søk)",
+     2
+    ],
+    [
+     "Sekoia TDR",
+     1
+    ],
     [
      "Check Point Research",
      1

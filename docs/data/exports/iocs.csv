@@ -1,4 +1,5 @@
 type,value,confidence,defanged,origin,item_id,published,priority,countries,actors,source,title,url
+domain,tokenobj.email,medium,0,article,8dd1c81d199f,2026-12-22T09:00:00Z,høy,china,APT27,Sekoia TDR,"Humans in the Loop, Agents on the Wire: AI in Cyber Operations",https://www.sekoia.com/blog/humans-in-the-loop-agents-on-the-wire-state-of-ai-in-cyber-operations
 cve,CVE-2026-127507,high,0,article,38946cff6cc6,2026-12-21T17:23:50Z,lav,china,,Check Point Research,21st December– Threat Intelligence Report,https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/
 cve,CVE-2026-131524,high,0,article,38946cff6cc6,2026-12-21T17:23:50Z,lav,china,,Check Point Research,21st December– Threat Intelligence Report,https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/
 cve,CVE-2026-151084,high,0,article,38946cff6cc6,2026-12-21T17:23:50Z,lav,china,,Check Point Research,21st December– Threat Intelligence Report,https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/

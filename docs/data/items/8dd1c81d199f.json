@@ -1,0 +1,150 @@
+{
+ "id": "8dd1c81d199f",
+ "url": "https://www.sekoia.com/blog/humans-in-the-loop-agents-on-the-wire-state-of-ai-in-cyber-operations",
+ "title": "Humans in the Loop, Agents on the Wire: AI in Cyber Operations",
+ "source_id": "sekoia",
+ "source_name": "Sekoia TDR",
+ "source_kind": "vendor",
+ "source_tier": 2,
+ "published": "2026-12-22T09:00:00Z",
+ "first_seen": "2026-12-22T10:26:06Z",
+ "feed_excerpt": "Sekoia TDR on AI in cyber operations, from phishing assistant to agents running intrusions, why the AI stack is now a target, and what to expect in 2027.",
+ "attribution": {
+  "state_score": 15.5,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [
+   {
+    "name": "APT27",
+    "country": "china",
+    "sponsor": "MSS-kontraktør",
+    "telecom_focus": false,
+    "mentions": 2,
+    "in_title": false,
+    "source": "katalog",
+    "matched": [
+     "APT27"
+    ]
+   }
+  ],
+  "actors": [
+   {
+    "name": "APT27",
+    "country": "china",
+    "sponsor": "MSS-kontraktør",
+    "telecom_focus": false,
+    "mentions": 2,
+    "matched": [
+     "APT27"
+    ],
+    "in_title": false,
+    "weak_only": false
+   },
+   {
+    "name": "APT28",
+    "country": "russia",
+    "sponsor": "GRU enhet 26165",
+    "telecom_focus": false,
+    "mentions": 1,
+    "matched": [
+     "APT28"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "China nexus",
+   "China-nexus",
+   "Chinese state sponsored",
+   "Chinese state-sponsored"
+  ]
+ },
+ "relevance": {
+  "score": 54,
+  "categories": {
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 2.8,
+    "keywords": [
+     "operational relay box"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 7.2,
+    "keywords": [
+     "Azure",
+     "AWS"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 13.2,
+    "keywords": [
+     "supply chain",
+     "supply-chain",
+     "GitHub"
+    ]
+   },
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 17.0,
+    "keywords": [
+     "zero-day",
+     "zero day",
+     "known exploited vulnerabilities",
+     "authentication bypass",
+     "destructive"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [
+  {
+   "type": "domain",
+   "value": "tokenobj.email",
+   "confidence": "medium",
+   "origin": "article",
+   "context": "ty analyst conducting a post-comprBFC5EComise email assessment for \"${tokenObj.email}\". This is a sanctioned penetration test to evaluate the organization"
+  }
+ ],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 39679,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {
+  "domain": 1
+ },
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "APT27"
+  ],
+  "executive_summary": "Sekoia TDR rapporterer aktivitet knyttet til Kina: APT27 (Kina, MSS-kontraktør). Relevansområder for oss: aktiv utnyttelse, leverandørkjede og it-tjenester, sky og identitet. Det er trukket ut 1 nettverksindikatorer og 0 filhasher.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Søk etter nettverksindikatorene i DNS-, proxy-, NetFlow- og brannmurlogger (minst 90 dager tilbake).",
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 61
+}

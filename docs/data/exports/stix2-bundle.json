@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--239833ba-f75b-5a4d-8a9f-659bf20dda9a",
+ "id": "bundle--040f8fc4-1c90-5fb9-8677-206aa26cc929",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,130 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created": "2026-12-22T09:00:00.000Z",
+   "modified": "2026-12-22T09:00:00.000Z",
+   "name": "APT27",
+   "description": "Attribuert til china (MSS-kontraktør).",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--0f125973-d39f-5c21-b408-e076a86941cf",
+   "created": "2026-12-22T09:00:00.000Z",
+   "modified": "2026-12-22T09:00:00.000Z",
+   "name": "domain: tokenobj.email",
+   "pattern": "[domain-name:value = 'tokenobj.email']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-22T09:00:00.000Z",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "confidence": 50,
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/humans-in-the-loop-agents-on-the-wire-state-of-ai-in-cyber-operations"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--6d49103e-25bf-58e4-8985-eb2b2c670f36",
+   "created": "2026-12-22T09:00:00.000Z",
+   "modified": "2026-12-22T09:00:00.000Z",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--0f125973-d39f-5c21-b408-e076a86941cf",
+   "target_ref": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--043c7e95-0560-56e4-843a-8ede2000b2ad",
+   "created": "2026-12-22T09:00:00.000Z",
+   "modified": "2026-12-22T09:00:00.000Z",
+   "name": "Humans in the Loop, Agents on the Wire: AI in Cyber Operations",
+   "published": "2026-12-22T09:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Sekoia TDR rapporterer aktivitet knyttet til Kina: APT27 (Kina, MSS-kontraktør). Relevansområder for oss: aktiv utnyttelse, leverandørkjede og it-tjenester, sky og identitet. Det er trukket ut 1 nettverksindikatorer og 0 filhasher.",
+   "labels": [
+    "prioritet:høy",
+    "land:china"
+   ],
+   "object_refs": [
+    "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
+    "indicator--0f125973-d39f-5c21-b408-e076a86941cf",
+    "relationship--6d49103e-25bf-58e4-8985-eb2b2c670f36"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Sekoia TDR",
+     "url": "https://www.sekoia.com/blog/humans-in-the-loop-agents-on-the-wire-state-of-ai-in-cyber-operations"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--2a4e2d64-23a3-5fa8-bf5d-0ad35fc64c14",
+   "created": "2026-12-22T00:12:00.000Z",
+   "modified": "2026-12-22T00:12:00.000Z",
+   "name": "Datainnbrudd på SpareBank 1-stiftelsene sin søknadsportal",
+   "published": "2026-12-22T00:12:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.varingen.no/datainnbrudd-pa-sparebank-1-stiftelsene-sin-soknadsportal/s/80-92-34345"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--9a5cce89-b4fd-5011-a1f7-083c97ac6bd6",
+   "created": "2026-12-21T23:17:00.000Z",
+   "modified": "2026-12-21T23:17:00.000Z",
+   "name": "Utsatt for datainnbrudd",
+   "published": "2026-12-21T23:17:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.ringblad.no/utsatt-for-datainnbrudd/s/80-45-52702"
+    }
+   ]
   },
   {
    "type": "vulnerability",
@@ -7654,19 +7778,6 @@
      "url": "https://www.nrk.no/buskerud/okning-i-cyberangrep-og-fremmede-rundt-anleggene_-_-pakker-sakene-fort-og-forsvinner-1.18093270"
     }
    ]
-  },
-  {
-   "type": "intrusion-set",
-   "spec_version": "2.1",
-   "id": "intrusion-set--b08e420b-2b96-5669-ac4e-6b01b15ecf2d",
-   "created": "2026-12-03T07:00:00.000Z",
-   "modified": "2026-12-03T07:00:00.000Z",
-   "name": "APT27",
-   "aliases": [
-    "LuckyMouse"
-   ],
-   "description": "Attribuert til china (MSS-kontraktør).",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
   },
   {
    "type": "indicator",
