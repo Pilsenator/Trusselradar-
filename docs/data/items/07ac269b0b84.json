@@ -1,0 +1,96 @@
+{
+ "id": "07ac269b0b84",
+ "url": "https://www.forskning.no/digital-teknologi-ntnu-partner/dataangrep-blir-stadig-vanligere-na-skal-tusen-personer-trenes-opp-i-cyberforsvar/2732189",
+ "title": "Dataangrep blir stadig vanligere: Nå skal tusen personer trenes opp i cyberforsvar",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-11-12T15:02:00Z",
+ "first_seen": "2026-12-23T01:29:27Z",
+ "feed_excerpt": "Det digitale trusselbildet blir stadig mer komplekst. Nå kobler flere europeiske land sammen øvingsarenaene sine for å stå sterkere mot cyberangrep.",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 7,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 5.0,
+    "keywords": [
+     "Norge",
+     "norske"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 5398,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [
+   "DDoS/tjenestenekt"
+  ],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Utdanning og forskning"
+  ],
+  "scope": {
+   "basis": "norsk kilde, norsk tilknytning i teksten",
+   "attack_terms": [
+    "dataangrep",
+    "cyberangrep"
+   ],
+   "norway_terms": [
+    "norske",
+    "ID-porten",
+    "Altinn"
+   ]
+  },
+  "kind": "kontekst"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om ddos/tjenestenekt mot norsk virksomhet innen utdanning og forskning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Utdanning og forskning"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt.",
+   "Kontroller DDoS-beskyttelse for egne publikumstjenester."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "lav",
+ "priority_score": 20
+}

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:27:10Z",
+ "generated_at": "2026-12-23T01:29:27Z",
  "weeks": [
   {
    "week": "2026-W52",
@@ -686,14 +686,15 @@
    "week": "2026-W46",
    "start": "2026-11-09",
    "end": "2026-11-15",
-   "total": 6,
+   "total": 7,
    "iocs_network": 286,
    "iocs_hashes": 86,
    "no_claimed": 0,
    "no_incidents": 0,
-   "no_context": 0,
+   "no_context": 1,
    "item_ids": [
     "3c3eab5ceb3d",
+    "07ac269b0b84",
     "f57a9b027fa7",
     "8cf8fd987045",
     "01a75f1db932",
@@ -701,12 +702,14 @@
     "868cfd663524"
    ],
    "tracks": {
-    "statlig": 6
+    "statlig": 6,
+    "norge": 1
    },
    "priority": {
     "kritisk": 3,
     "høy": 2,
-    "middels": 1
+    "middels": 1,
+    "lav": 1
    },
    "countries": {
     "china": 3,
@@ -753,6 +756,10 @@
     ],
     [
      "Cisco Talos",
+     1
+    ],
+    [
+     "Norske nyheter (Bing News-søk)",
      1
     ]
    ],

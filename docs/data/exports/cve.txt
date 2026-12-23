@@ -1,4 +1,4 @@
-# Trusselradar – generert 2026-12-22T19:27:10Z – siste 180 dager – konfidens >= high
+# Trusselradar – generert 2026-12-23T01:29:27Z – siste 180 dager – konfidens >= high
 # Kontroller mot egen allowlist før automatisk blokkering.
 CVE-2015-1635
 CVE-2017-0199

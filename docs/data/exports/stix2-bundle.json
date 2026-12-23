@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--be2c8f49-9939-5498-ae29-1b977e95039f",
+ "id": "bundle--a552e25e-71d3-53c5-ba48-4681d56beaf7",
  "objects": [
   {
    "type": "identity",
@@ -12062,6 +12062,32 @@
     {
      "source_name": "Cisco Talos",
      "url": "https://blog.talosintelligence.com/artex-and-beyond/"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--94550e4d-9e7f-5a15-9eb9-39714c2984d3",
+   "created": "2026-11-12T15:02:00.000Z",
+   "modified": "2026-11-12T15:02:00.000Z",
+   "name": "Dataangrep blir stadig vanligere: Nå skal tusen personer trenes opp i cyberforsvar",
+   "published": "2026-11-12T15:02:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om ddos/tjenestenekt mot norsk virksomhet innen utdanning og forskning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.forskning.no/digital-teknologi-ntnu-partner/dataangrep-blir-stadig-vanligere-na-skal-tusen-personer-trenes-opp-i-cyberforsvar/2732189"
     }
    ]
   },
