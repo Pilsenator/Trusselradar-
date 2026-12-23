@@ -1,17 +1,20 @@
 {
- "generated_at": "2026-12-23T10:19:30Z",
+ "generated_at": "2026-12-23T19:07:05Z",
  "weeks": [
   {
    "week": "2026-W52",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "total": 7,
+   "total": 10,
    "iocs_network": 1,
    "iocs_hashes": 0,
    "no_claimed": 0,
-   "no_incidents": 4,
-   "no_context": 1,
+   "no_incidents": 6,
+   "no_context": 2,
    "item_ids": [
+    "fab17e609926",
+    "0e02cd7dd032",
+    "c9d4481cd37c",
     "8dd1c81d199f",
     "a42d6bd61a5c",
     "3533c97dea70",
@@ -21,28 +24,32 @@
     "0777e6b5a514"
    ],
    "tracks": {
-    "norge": 5,
+    "norge": 8,
     "statlig": 2
    },
    "priority": {
-    "middels": 4,
-    "lav": 2,
+    "middels": 6,
+    "lav": 3,
     "høy": 1
    },
    "countries": {
     "china": 2
    },
    "no_actor_types": {
-    "Ukjent": 4
+    "Ukjent": 6
    },
    "no_methods": {
-    "Datatyveri/lekkasje": 2
+    "Datatyveri/lekkasje": 3,
+    "Phishing/svindel-e-post": 1
    },
    "no_vectors": {
-    "Ikke oppgitt": 4
+    "Ikke oppgitt": 5,
+    "Phishing/e-post": 1,
+    "Stjålne påloggingsdata": 1
    },
    "no_sectors": {
     "Finans og forsikring": 2,
+    "Media": 1,
     "Offentlig forvaltning": 1,
     "Utdanning og forskning": 1
    },
@@ -55,7 +62,7 @@
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
-     3
+     6
     ],
     [
      "Sekoia TDR",

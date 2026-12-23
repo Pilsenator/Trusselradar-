@@ -2,7 +2,34 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-23T10:19:30Z</updated>
+<updated>2026-12-23T19:07:05Z</updated>
+<entry>
+<title>[MIDDELS] NRK: Over 50.0000 bibliotek-brukere rammet av datainnbrudd</title>
+<id>urn:trusselradar:item:fab17e609926</id>
+<link href="https://www.aftenposten.no/kultur/i/Ebw9Jj/nrk-over-500000-bibliotek-brukere-rammet-av-datainnbrudd"/>
+<link rel="related" href="https://www.aftenposten.no/kultur/i/Ebw9Jj/nrk-over-500000-bibliotek-brukere-rammet-av-datainnbrudd"/>
+<updated>2026-12-23T07:38:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
+<title>[MIDDELS] Stort datainnbrudd: Kundene til Megaflis rammet</title>
+<id>urn:trusselradar:item:0e02cd7dd032</id>
+<link href="https://www.ba.no/stort-datainnbrudd-kundene-til-megaflis-rammet/s/80-8-167391"/>
+<link rel="related" href="https://www.ba.no/stort-datainnbrudd-kundene-til-megaflis-rammet/s/80-8-167391"/>
+<updated>2026-12-23T01:12:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om phishing/svindel-e-post mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: phishing/e-post, stjålne påloggingsdata.</summary>
+</entry>
+<entry>
+<title>[LAV] Hvorfor ser du denne annonsen</title>
+<id>urn:trusselradar:item:c9d4481cd37c</id>
+<link href="https://dinside.dagbladet.no/reise/ma-stanse-salget/85585842"/>
+<link rel="related" href="https://dinside.dagbladet.no/reise/ma-stanse-salget/85585842"/>
+<updated>2026-12-23T00:31:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
 <entry>
 <title>[HØY] Humans in the Loop, Agents on the Wire: AI in Cyber Operations</title>
 <id>urn:trusselradar:item:8dd1c81d199f</id>
@@ -515,32 +542,5 @@
 <updated>2026-11-20T20:59:33Z</updated>
 <author><name>ransomware.live – norske ofre</name></author>
 <summary>ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Vizrt innen telekom og it. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: everest). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[KRITISK] Update: Norway security agency says cyber attack not likely a targeted strike on energy sector</title>
-<id>urn:trusselradar:item:2e349ee58920</id>
-<link href="https://www.rivieramm.com/news-content-hub/equinor-reports-cyber-attack-on-certain-it-systems-90605"/>
-<link rel="related" href="https://www.rivieramm.com/news-content-hub/equinor-reports-cyber-attack-on-certain-it-systems-90605"/>
-<updated>2026-11-20T04:30:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om løsepengevirus og spionasje mot norsk virksomhet innen energi og kraft. Antatt aktørtype: kriminell (stikkord: ransomware). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[KRITISK] ARMORY CASTLE Exploits vSphere</title>
-<id>urn:trusselradar:item:fd0ccfc83548</id>
-<link href="https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/"/>
-<link rel="related" href="https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/"/>
-<updated>2026-11-19T14:00:00Z</updated>
-<author><name>Google Threat Intelligence Group (Mandiant)</name></author>
-<summary>Google Threat Intelligence Group (Mandiant) rapporterer aktivitet knyttet til Kina: ARMORY CASTLE (Kina). Relevansområder for oss: sky og identitet, aktiv utnyttelse, nettverksutstyr og edge. Det er trukket ut 18 nettverksindikatorer og 1 filhasher. Sårbarheter som nevnes: CVE-2025-22457, CVE-2026-102764, CVE-2026-123890, CVE-2026-59309. Aktører: ARMORY CASTLE</summary>
-</entry>
-<entry>
-<title>[HØY] Cyberattack hits Norwegian energy giant Equinor, disrupting internal services</title>
-<id>urn:trusselradar:item:58112a1964c6</id>
-<link href="https://therecord.media/norway-equinor-cyberattack-energy"/>
-<link rel="related" href="https://therecord.media/norway-equinor-cyberattack-energy"/>
-<updated>2026-11-18T05:29:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 </feed>

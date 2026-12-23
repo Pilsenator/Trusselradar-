@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--a552e25e-71d3-53c5-ba48-4681d56beaf7",
+ "id": "bundle--8765ce84-dfd0-553a-bb16-d98c287ced57",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,84 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--3b827ae1-405e-5224-8232-fe9a4bb30080",
+   "created": "2026-12-23T07:38:00.000Z",
+   "modified": "2026-12-23T07:38:00.000Z",
+   "name": "NRK: Over 50.0000 bibliotek-brukere rammet av datainnbrudd",
+   "published": "2026-12-23T07:38:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.aftenposten.no/kultur/i/Ebw9Jj/nrk-over-500000-bibliotek-brukere-rammet-av-datainnbrudd"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--2bb4f6ea-a0b8-5b19-9e38-534350a45a55",
+   "created": "2026-12-23T01:12:00.000Z",
+   "modified": "2026-12-23T01:12:00.000Z",
+   "name": "Stort datainnbrudd: Kundene til Megaflis rammet",
+   "published": "2026-12-23T01:12:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om phishing/svindel-e-post mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: phishing/e-post, stjålne påloggingsdata.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.ba.no/stort-datainnbrudd-kundene-til-megaflis-rammet/s/80-8-167391"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--0c9678a5-1a40-5257-8749-76b186e7e569",
+   "created": "2026-12-23T00:31:00.000Z",
+   "modified": "2026-12-23T00:31:00.000Z",
+   "name": "Hvorfor ser du denne annonsen",
+   "published": "2026-12-23T00:31:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://dinside.dagbladet.no/reise/ma-stanse-salget/85585842"
+    }
+   ]
   },
   {
    "type": "intrusion-set",

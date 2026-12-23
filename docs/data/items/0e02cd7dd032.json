@@ -1,0 +1,89 @@
+{
+ "id": "0e02cd7dd032",
+ "url": "https://www.ba.no/stort-datainnbrudd-kundene-til-megaflis-rammet/s/80-8-167391",
+ "title": "Stort datainnbrudd: Kundene til Megaflis rammet",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-23T01:12:00Z",
+ "first_seen": "2026-12-23T19:07:04Z",
+ "feed_excerpt": "Den 10. desember varslet Yotpo, en tidligere samarbeidspartner av Megaflis, at de hadde opplevd et datainnbrudd. Dette innbruddet har også vist seg å ramme Megaflis sine kunder. En av dem som ble ramm ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 5,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 4.0,
+    "keywords": [
+     "Norge",
+     "norske"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 4848,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [
+   "Phishing/svindel-e-post"
+  ],
+  "vectors": [
+   "Phishing/e-post",
+   "Stjålne påloggingsdata"
+  ],
+  "sectors": [],
+  "scope": {
+   "basis": "norsk kilde, norsk tilknytning i teksten",
+   "attack_terms": [
+    "datainnbrudd"
+   ],
+   "norway_terms": [
+    "Posten"
+   ]
+  },
+  "kind": "hendelse"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om phishing/svindel-e-post mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: phishing/e-post, stjålne påloggingsdata.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 39
+}

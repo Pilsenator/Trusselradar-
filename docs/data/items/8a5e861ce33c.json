@@ -82,5 +82,13 @@
   "generated_by": "regelbasert"
  },
  "priority": "middels",
- "priority_score": 38
+ "priority_score": 38,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Hackerangrep rammer gavekortsalg",
+   "url": "https://www.vg.no/nyheter/i/BrlKk9/foerjulskrise-faar-ikke-kjoept-gavekort-paa-nett-etter-hackerangrep",
+   "published": "2026-12-08T00:12:00Z"
+  }
+ ]
 }
