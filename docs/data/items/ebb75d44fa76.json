@@ -1,0 +1,82 @@
+{
+ "id": "ebb75d44fa76",
+ "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+ "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+ "source_id": "the-record",
+ "source_name": "The Record",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-24T15:00:00Z",
+ "first_seen": "2026-12-24T18:53:30Z",
+ "feed_excerpt": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+ "attribution": {
+  "state_score": 7.0,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [],
+  "actors": [
+   {
+    "name": "Salt Typhoon",
+    "country": "china",
+    "sponsor": "MSS-tilknyttede selskaper",
+    "telecom_focus": true,
+    "mentions": 1,
+    "matched": [
+     "Salt Typhoon"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "Chinese state sponsored",
+   "Chinese state-sponsored"
+  ]
+ },
+ "relevance": {
+  "score": 5,
+  "categories": {
+   "telecom_core": {
+    "label": "Telekom-kjerne",
+    "score": 3.6,
+    "keywords": [
+     "telecommunications"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 3543,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "The Record omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: telekom-kjerne.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "weak_attribution": true,
+ "priority": "lav",
+ "priority_score": 16
+}

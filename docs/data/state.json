@@ -9328,6 +9328,69 @@
    "title": "Datainnbrudd hos Coop-leverandør: Advarer kunder",
    "score": 0.0,
    "source": "no-nyheter"
+  },
+  "https://www.centralchronicle.com/cyberattack-exposes-data-of-1-million-coop-customers-in-norway/": {
+   "status": "error",
+   "ts": "2026-12-24T18:53:23Z",
+   "error": "403 Client Error: Forbidden for url: https://www.centralchronicle.com/cyberattack-exposes-data-of-1-million-coop-customers-in-norway/",
+   "tries": 1
+  },
+  "https://www.finansavisen.no/teknologi/2026/12/24/8406258/hackerne-far-superkrefter-frykter-verre-angrep-i-2027": {
+   "status": "error",
+   "ts": "2026-12-24T18:53:26Z",
+   "error": "Exceeded 30 redirects.",
+   "tries": 1
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1303": {
+   "status": "excluded",
+   "ts": "2026-12-24T18:53:30Z",
+   "title": "Grafana security advisory (AV26-1303)",
+   "score": 0.0,
+   "source": "cccs",
+   "thin": true
+  },
+  "https://cyber.gc.ca/en/alerts-advisories/tanium-security-advisory-av26-1302": {
+   "status": "excluded",
+   "ts": "2026-12-24T18:53:30Z",
+   "title": "Tanium security advisory (AV26-1302)",
+   "score": 0.0,
+   "source": "cccs"
+  },
+  "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking": {
+   "status": "included",
+   "ts": "2026-12-24T18:53:30Z",
+   "id": "ebb75d44fa76"
+  },
+  "https://www.digi.no/kommentar/du-er-i-sytefri-sone-na/7189548": {
+   "status": "excluded",
+   "ts": "2026-12-24T18:53:30Z",
+   "title": "Du er i sytefri sone nå",
+   "score": 0.0,
+   "source": "digi"
+  },
+  "https://www.tu.no/kommentar/du-er-i-sytefri-sone-na/7189548": {
+   "status": "excluded",
+   "ts": "2026-12-24T18:53:30Z",
+   "title": "Du er i sytefri sone nå",
+   "score": 0.0,
+   "source": "tu"
+  },
+  "https://www.vg.no/nyheter/i/z0r1Pr/nammo-er-blant-de-beroerte-etter-dataangrep-mot-basware": {
+   "status": "included",
+   "ts": "2026-12-24T18:53:30Z",
+   "id": "0eb0a9f7f264"
+  },
+  "https://www.vg.no/nyheter/i/Pvyz1X/en-million-coop-kunder-rammet-av-dataangrep": {
+   "status": "excluded",
+   "ts": "2026-12-24T18:53:30Z",
+   "title": "Coop og Megaflis rammet av datainnbrudd",
+   "score": 0.0,
+   "source": "no-nyheter"
+  },
+  "https://www.altaposten.no/norgeogverden/n/Ebw9xo/nkom-skjerper-cyberberedskapen-alvorlig-utvikling-i-trusselbildet": {
+   "status": "included",
+   "ts": "2026-12-24T18:53:30Z",
+   "id": "2556bc62e56e"
   }
  },
  "http_cache": {
@@ -9340,8 +9403,8 @@
    "last_modified": "Mon, 21 Dec 2026 10:14:07 GMT"
   },
   "https://cert.cyber.gouv.fr/cti/feed/": {
-   "etag": "\"4b4ccdbddf4a213ecda70b3b0079971e\"",
-   "last_modified": "Wed, 23 Dec 2026 15:25:40 GMT"
+   "etag": "\"89033ae08b0048c5840588f77acb10d2\"",
+   "last_modified": "Thu, 24 Dec 2026 14:47:08 GMT"
   },
   "https://cert.europa.eu/publications/threat-intelligence-rss": {
    "etag": null,
@@ -9368,8 +9431,8 @@
    "last_modified": null
   },
   "https://unit42.paloaltonetworks.com/feed/": {
-   "etag": "\"33d134cbf8f2cf7037ef7516d240ef4a-gzip\"",
-   "last_modified": "Wed, 23 Dec 2026 23:00:36 GMT"
+   "etag": "\"0889f5c7b8c015313bcfbefbb4bee979-gzip\"",
+   "last_modified": "Thu, 24 Dec 2026 18:15:11 GMT"
   },
   "https://www.welivesecurity.com/en/rss/feed/": {
    "etag": null,
@@ -9388,24 +9451,24 @@
    "last_modified": null
   },
   "https://research.checkpoint.com/feed/": {
-   "etag": "W/\"90d9b3877a205b26ddbee3600ae028ae\"",
-   "last_modified": "Tue, 22 Dec 2026 11:58:12 GMT"
+   "etag": "W/\"a2fdde048a0e6f77e0b064b23236ed8e\"",
+   "last_modified": "Thu, 24 Dec 2026 13:15:08 GMT"
   },
   "https://securelist.com/feed/": {
-   "etag": "W/\"7aaf277fc766cbc57e5ace2226f37c9f\"",
-   "last_modified": "Thu, 24 Dec 2026 08:00:08 GMT"
+   "etag": "W/\"d713b9f7a4ac36386ecd6fbdbccc71ee\"",
+   "last_modified": "Thu, 24 Dec 2026 16:30:27 GMT"
   },
   "https://www.volexity.com/feed/": {
    "etag": "\"10322a350d79467294861195ed7bb419-gzip\"",
    "last_modified": "Fri, 18 Dec 2026 19:06:59 GMT"
   },
   "https://www.proofpoint.com/us/threat-insight-blog.xml": {
-   "etag": "\"1798108210\"",
-   "last_modified": "Thu, 24 Dec 2026 10:30:10 GMT"
+   "etag": "\"1798137488\"",
+   "last_modified": "Thu, 24 Dec 2026 18:38:08 GMT"
   },
   "https://www.sekoia.com/blog/rss.xml": {
    "etag": null,
-   "last_modified": "Wed, 23 Dec 2026 15:50:42 GMT"
+   "last_modified": "Wed, 23 Dec 2026 15:57:39 GMT"
   },
   "https://feeds.fortinet.com/fortinet/blog/threat-research": {
    "etag": "\"4378b1a5ca7734dad487ab36d8393e09\"",
@@ -9458,16 +9521,16 @@
  },
  "sources": {
   "cisa": {
-   "last_checked": "2026-12-24T10:33:40Z",
+   "last_checked": "2026-12-24T18:51:33Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-24T10:33:40Z"
+   "last_ok": "2026-12-24T18:51:33Z"
   },
   "ncsc-uk": {
-   "last_checked": "2026-12-24T10:33:41Z",
+   "last_checked": "2026-12-24T18:51:33Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-24T10:33:41Z",
+   "last_ok": "2026-12-24T18:51:33Z",
    "extraction": {
     "checked": "2026-12-21T10:48:15Z",
     "articles": 2,
@@ -9475,10 +9538,10 @@
    }
   },
   "cert-fr": {
-   "last_checked": "2026-12-24T10:33:41Z",
-   "entries": 0,
+   "last_checked": "2026-12-24T18:51:33Z",
+   "entries": 40,
    "ok": true,
-   "last_ok": "2026-12-24T10:33:41Z",
+   "last_ok": "2026-12-24T18:51:33Z",
    "extraction": {
     "checked": "2026-12-22T19:27:10Z",
     "articles": 1,
@@ -9486,34 +9549,34 @@
    }
   },
   "cert-eu": {
-   "last_checked": "2026-12-24T10:33:41Z",
+   "last_checked": "2026-12-24T18:51:34Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-24T10:33:41Z"
+   "last_ok": "2026-12-24T18:51:34Z"
   },
   "cccs": {
-   "last_checked": "2026-12-24T10:33:42Z",
+   "last_checked": "2026-12-24T18:51:34Z",
    "entries": 50,
    "ok": true,
-   "last_ok": "2026-12-24T10:33:42Z",
+   "last_ok": "2026-12-24T18:51:34Z",
    "extraction": {
-    "checked": "2026-12-24T01:34:04Z",
-    "articles": 1,
+    "checked": "2026-12-24T18:53:30Z",
+    "articles": 2,
     "thin": 1
    },
-   "extraction_warning": "1 av 1 artikler ga for lite tekst etter fjerning av sidemal. Tekstuttrekket for kilden må sjekkes."
+   "extraction_warning": "1 av 2 artikler ga for lite tekst etter fjerning av sidemal. Tekstuttrekket for kilden må sjekkes."
   },
   "asd-acsc": {
-   "last_checked": "2026-12-24T10:35:09Z",
+   "last_checked": "2026-12-24T18:53:02Z",
    "entries": 0,
    "last_error": "feed: https://www.cyber.gov.au/rss/advisories: HTTPSConnectionPool(host='www.cyber.gov.au', port=443): Read timed out. (read timeout=25)",
    "ok": false
   },
   "nsm": {
-   "last_checked": "2026-12-24T10:35:09Z",
+   "last_checked": "2026-12-24T18:53:02Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:09Z",
+   "last_ok": "2026-12-24T18:53:02Z",
    "extraction": {
     "checked": "2026-12-21T21:11:30Z",
     "articles": 1,
@@ -9521,10 +9584,10 @@
    }
   },
   "google-gtig": {
-   "last_checked": "2026-12-24T10:35:12Z",
+   "last_checked": "2026-12-24T18:53:05Z",
    "entries": 20,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:12Z"
+   "last_ok": "2026-12-24T18:53:05Z"
   },
   "google-tag": {
    "last_checked": "2026-12-11T11:50:11Z",
@@ -9533,10 +9596,10 @@
    "ok": false
   },
   "microsoft": {
-   "last_checked": "2026-12-24T10:35:12Z",
+   "last_checked": "2026-12-24T18:53:05Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:12Z",
+   "last_ok": "2026-12-24T18:53:05Z",
    "extraction": {
     "checked": "2026-12-24T01:34:04Z",
     "articles": 1,
@@ -9544,10 +9607,10 @@
    }
   },
   "talos": {
-   "last_checked": "2026-12-24T10:35:12Z",
+   "last_checked": "2026-12-24T18:53:05Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:12Z",
+   "last_ok": "2026-12-24T18:53:05Z",
    "extraction": {
     "checked": "2026-12-21T21:11:30Z",
     "articles": 3,
@@ -9555,10 +9618,10 @@
    }
   },
   "unit42": {
-   "last_checked": "2026-12-24T10:35:12Z",
-   "entries": 0,
+   "last_checked": "2026-12-24T18:53:05Z",
+   "entries": 15,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:12Z",
+   "last_ok": "2026-12-24T18:53:05Z",
    "extraction": {
     "checked": "2026-12-24T01:34:04Z",
     "articles": 1,
@@ -9566,10 +9629,10 @@
    }
   },
   "eset": {
-   "last_checked": "2026-12-24T10:35:12Z",
+   "last_checked": "2026-12-24T18:53:05Z",
    "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:12Z",
+   "last_ok": "2026-12-24T18:53:05Z",
    "extraction": {
     "checked": "2026-12-23T10:19:30Z",
     "articles": 1,
@@ -9577,10 +9640,10 @@
    }
   },
   "lumen-bll": {
-   "last_checked": "2026-12-24T10:35:12Z",
+   "last_checked": "2026-12-24T18:53:06Z",
    "entries": 1,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:12Z",
+   "last_ok": "2026-12-24T18:53:06Z",
    "extraction": {
     "checked": "2026-12-21T07:55:32Z",
     "articles": 1,
@@ -9588,10 +9651,10 @@
    }
   },
   "crowdstrike": {
-   "last_checked": "2026-12-24T10:35:12Z",
-   "entries": 10,
+   "last_checked": "2026-12-24T18:53:06Z",
+   "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:12Z",
+   "last_ok": "2026-12-24T18:53:06Z",
    "extraction": {
     "checked": "2026-12-24T01:34:04Z",
     "articles": 1,
@@ -9599,10 +9662,10 @@
    }
   },
   "recorded-future": {
-   "last_checked": "2026-12-24T10:35:13Z",
+   "last_checked": "2026-12-24T18:53:06Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:13Z",
+   "last_ok": "2026-12-24T18:53:06Z",
    "extraction": {
     "checked": "2026-12-21T21:11:30Z",
     "articles": 8,
@@ -9610,16 +9673,16 @@
    }
   },
   "sentinellabs": {
-   "last_checked": "2026-12-24T10:35:13Z",
+   "last_checked": "2026-12-24T18:53:06Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:13Z"
+   "last_ok": "2026-12-24T18:53:06Z"
   },
   "checkpoint": {
-   "last_checked": "2026-12-24T10:35:13Z",
-   "entries": 0,
+   "last_checked": "2026-12-24T18:53:06Z",
+   "entries": 15,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:13Z",
+   "last_ok": "2026-12-24T18:53:06Z",
    "extraction": {
     "checked": "2026-12-21T21:11:30Z",
     "articles": 1,
@@ -9627,10 +9690,10 @@
    }
   },
   "securelist": {
-   "last_checked": "2026-12-24T10:35:14Z",
+   "last_checked": "2026-12-24T18:53:07Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:14Z",
+   "last_ok": "2026-12-24T18:53:07Z",
    "extraction": {
     "checked": "2026-12-24T10:35:43Z",
     "articles": 1,
@@ -9638,10 +9701,10 @@
    }
   },
   "symantec": {
-   "last_checked": "2026-12-24T10:35:14Z",
+   "last_checked": "2026-12-24T18:53:08Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:14Z",
+   "last_ok": "2026-12-24T18:53:08Z",
    "extraction": {
     "checked": "2026-12-21T07:55:32Z",
     "articles": 4,
@@ -9649,16 +9712,16 @@
    }
   },
   "volexity": {
-   "last_checked": "2026-12-24T10:35:15Z",
+   "last_checked": "2026-12-24T18:53:08Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:15Z"
+   "last_ok": "2026-12-24T18:53:08Z"
   },
   "proofpoint": {
-   "last_checked": "2026-12-24T10:35:15Z",
+   "last_checked": "2026-12-24T18:53:09Z",
    "entries": 10,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:15Z",
+   "last_ok": "2026-12-24T18:53:09Z",
    "extraction": {
     "checked": "2026-12-21T21:11:30Z",
     "articles": 1,
@@ -9666,10 +9729,10 @@
    }
   },
   "sekoia": {
-   "last_checked": "2026-12-24T10:35:15Z",
-   "entries": 0,
+   "last_checked": "2026-12-24T18:53:09Z",
+   "entries": 100,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:15Z",
+   "last_ok": "2026-12-24T18:53:09Z",
    "extraction": {
     "checked": "2026-12-22T10:26:07Z",
     "articles": 1,
@@ -9677,10 +9740,10 @@
    }
   },
   "trendmicro": {
-   "last_checked": "2026-12-24T10:35:16Z",
+   "last_checked": "2026-12-24T18:53:09Z",
    "entries": 12,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:16Z",
+   "last_ok": "2026-12-24T18:53:09Z",
    "extraction": {
     "checked": "2026-12-21T07:55:32Z",
     "articles": 3,
@@ -9688,10 +9751,10 @@
    }
   },
   "fortiguard": {
-   "last_checked": "2026-12-24T10:35:16Z",
+   "last_checked": "2026-12-24T18:53:09Z",
    "entries": 0,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:16Z",
+   "last_ok": "2026-12-24T18:53:09Z",
    "extraction": {
     "checked": "2026-12-21T07:45:11Z",
     "articles": 3,
@@ -9699,10 +9762,10 @@
    }
   },
   "elastic": {
-   "last_checked": "2026-12-24T10:35:19Z",
+   "last_checked": "2026-12-24T18:53:12Z",
    "entries": 335,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:19Z",
+   "last_ok": "2026-12-24T18:53:12Z",
    "extraction": {
     "checked": "2026-12-22T19:27:10Z",
     "articles": 1,
@@ -9710,54 +9773,54 @@
    }
   },
   "the-record": {
-   "last_checked": "2026-12-24T10:35:19Z",
+   "last_checked": "2026-12-24T18:53:13Z",
    "entries": 5,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:19Z",
+   "last_ok": "2026-12-24T18:53:13Z",
    "extraction": {
-    "checked": "2026-12-24T10:35:43Z",
+    "checked": "2026-12-24T18:53:30Z",
     "articles": 1,
     "thin": 0
    }
   },
   "no-nyheter": {
-   "last_checked": "2026-12-24T10:35:25Z",
-   "entries": 65,
+   "last_checked": "2026-12-24T18:53:19Z",
+   "entries": 68,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:25Z",
+   "last_ok": "2026-12-24T18:53:19Z",
    "extraction": {
-    "checked": "2026-12-24T10:35:43Z",
-    "articles": 7,
-    "thin": 0
+    "checked": "2026-12-24T18:53:30Z",
+    "articles": 3,
+    "thin": 1
    }
   },
   "digi": {
-   "last_checked": "2026-12-24T10:35:26Z",
-   "entries": 202,
+   "last_checked": "2026-12-24T18:53:20Z",
+   "entries": 203,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:26Z",
+   "last_ok": "2026-12-24T18:53:20Z",
    "extraction": {
-    "checked": "2026-12-24T10:35:43Z",
-    "articles": 3,
+    "checked": "2026-12-24T18:53:30Z",
+    "articles": 1,
     "thin": 0
    }
   },
   "tu": {
-   "last_checked": "2026-12-24T10:35:27Z",
-   "entries": 221,
+   "last_checked": "2026-12-24T18:53:20Z",
+   "entries": 222,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:27Z",
+   "last_ok": "2026-12-24T18:53:20Z",
    "extraction": {
-    "checked": "2026-12-24T10:35:43Z",
-    "articles": 3,
+    "checked": "2026-12-24T18:53:30Z",
+    "articles": 1,
     "thin": 0
    }
   },
   "ransomware-live-no": {
-   "last_checked": "2026-12-24T10:35:28Z",
+   "last_checked": "2026-12-24T18:53:21Z",
    "entries": 75,
    "ok": true,
-   "last_ok": "2026-12-24T10:35:28Z",
+   "last_ok": "2026-12-24T18:53:21Z",
    "extraction": {
     "checked": "2026-12-21T07:45:11Z",
     "articles": 4,

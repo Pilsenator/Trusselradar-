@@ -2,7 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-24T10:35:43Z</updated>
+<updated>2026-12-24T18:53:30Z</updated>
+<entry>
+<title>[LAV] Pentagon turns to private sector to bolster offensive cyber capabilities</title>
+<id>urn:trusselradar:item:ebb75d44fa76</id>
+<link href="https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"/>
+<link rel="related" href="https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"/>
+<updated>2026-12-24T15:00:00Z</updated>
+<author><name>The Record</name></author>
+<summary>The Record omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: telekom-kjerne.</summary>
+</entry>
+<entry>
+<title>[MIDDELS] Nammo rammet av dataangrep mot underleverandør</title>
+<id>urn:trusselradar:item:0eb0a9f7f264</id>
+<link href="https://www.vg.no/nyheter/i/z0r1Pr/nammo-er-blant-de-beroerte-etter-dataangrep-mot-basware"/>
+<link rel="related" href="https://www.vg.no/nyheter/i/z0r1Pr/nammo-er-blant-de-beroerte-etter-dataangrep-mot-basware"/>
+<updated>2026-12-24T05:56:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.</summary>
+</entry>
 <entry>
 <title>[MIDDELS] Én million Coop-kunder rammet av dataangrep</title>
 <id>urn:trusselradar:item:6e53d397d955</id>
@@ -29,6 +47,15 @@
 <updated>2026-12-23T07:38:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
+<title>[LAV] Nkom skjerper cyberberedskapen: – Alvorlig utvikling i trusselbildet</title>
+<id>urn:trusselradar:item:2556bc62e56e</id>
+<link href="https://www.altaposten.no/norgeogverden/n/Ebw9xo/nkom-skjerper-cyberberedskapen-alvorlig-utvikling-i-trusselbildet"/>
+<link rel="related" href="https://www.altaposten.no/norgeogverden/n/Ebw9xo/nkom-skjerper-cyberberedskapen-alvorlig-utvikling-i-trusselbildet"/>
+<updated>2026-12-23T06:03:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
 <title>[LAV] ARTEX Has Called In Your Access Debt</title>
@@ -515,32 +542,5 @@
 <updated>2026-12-02T04:00:00Z</updated>
 <author><name>Digi.no</name></author>
 <summary>Digi.no melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[KRITISK] Cyber Brief 26-12 - November 2026</title>
-<id>urn:trusselradar:item:6818089c22e1</id>
-<link href="https://cert.europa.eu/publications/threat-intelligence/cb26-12/"/>
-<link rel="related" href="https://cert.europa.eu/publications/threat-intelligence/cb26-12/"/>
-<updated>2026-12-01T15:10:00Z</updated>
-<author><name>CERT-EU – Threat Intelligence</name></author>
-<summary>CERT-EU – Threat Intelligence omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, aktiv utnyttelse. Sårbarheter som nevnes: CVE-2026-123890, CVE-2026-132165, CVE-2026-90436.</summary>
-</entry>
-<entry>
-<title>[HØY] What defenders need to know about ARTEX, the agentic AI framework threat actors abuse</title>
-<id>urn:trusselradar:item:fc1fe5cb80de</id>
-<link href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"/>
-<link rel="related" href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"/>
-<updated>2026-11-25T18:09:06Z</updated>
-<author><name>Microsoft Threat Intelligence</name></author>
-<summary>Microsoft Threat Intelligence omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: sky og identitet, nettverksutstyr og edge, leverandørkjede og it-tjenester. Det er trukket ut 1 nettverksindikatorer og 0 filhasher.</summary>
-</entry>
-<entry>
-<title>[HØY] Løsepengegruppen N0n hevder angrep på Eviny</title>
-<id>urn:trusselradar:item:9f6e93414342</id>
-<link href="https://www.ransomware.live/group/N0n?victim=Eviny"/>
-<link rel="related" href="https://www.ransomware.live/group/N0n?victim=Eviny"/>
-<updated>2026-11-25T13:53:15Z</updated>
-<author><name>ransomware.live – norske ofre</name></author>
-<summary>ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Eviny innen energi og kraft. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: N0n). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 </feed>
