@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--8765ce84-dfd0-553a-bb16-d98c287ced57",
+ "id": "bundle--86f428ac-71b8-5d41-b566-a460064a1b2f",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,32 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--1f6a82a7-4ae2-53f7-b7da-9a1a8b83cc71",
+   "created": "2026-12-23T15:12:00.000Z",
+   "modified": "2026-12-23T15:12:00.000Z",
+   "name": "Datainnbrudd i bank – personopplysninger på avveie",
+   "published": "2026-12-23T15:12:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen finans og forsikring, transport og logistikk. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://e24.no/boers-og-finans/i/3BJwx9/datainnbrudd-i-bank-personopplysninger-paa-avveie"
+    }
+   ]
   },
   {
    "type": "report",
@@ -34,6 +60,43 @@
     {
      "source_name": "Norske nyheter (Bing News-søk)",
      "url": "https://www.aftenposten.no/kultur/i/Ebw9Jj/nrk-over-500000-bibliotek-brukere-rammet-av-datainnbrudd"
+    }
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--5d42b1ff-24bc-5618-bda9-06dca11cfab6",
+   "created": "2026-12-23T05:00:00.000Z",
+   "modified": "2026-12-23T05:00:00.000Z",
+   "name": "VAPOR PANDA",
+   "description": "Attribuert til china (navnekonvensjon (CrowdStrike)).",
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--53ae98c5-20b2-5d04-a0d9-4bd68d7254bf",
+   "created": "2026-12-23T05:00:00.000Z",
+   "modified": "2026-12-23T05:00:00.000Z",
+   "name": "ARTEX Has Called In Your Access Debt",
+   "published": "2026-12-23T05:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, nettverksutstyr og edge.",
+   "labels": [
+    "prioritet:lav",
+    "land:china"
+   ],
+   "object_refs": [
+    "intrusion-set--5d42b1ff-24bc-5618-bda9-06dca11cfab6"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "CrowdStrike Blog",
+     "url": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/"
     }
    ]
   },
@@ -5844,16 +5907,6 @@
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
     }
    ]
-  },
-  {
-   "type": "intrusion-set",
-   "spec_version": "2.1",
-   "id": "intrusion-set--5d42b1ff-24bc-5618-bda9-06dca11cfab6",
-   "created": "2026-12-10T06:00:00.000Z",
-   "modified": "2026-12-10T06:00:00.000Z",
-   "name": "VAPOR PANDA",
-   "description": "Attribuert til china (navnekonvensjon (CrowdStrike)).",
-   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
   },
   {
    "type": "report",

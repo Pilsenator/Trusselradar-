@@ -85,5 +85,13 @@
   "generated_by": "regelbasert"
  },
  "priority": "middels",
- "priority_score": 39
+ "priority_score": 39,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Megaflis rammet av datainnbrudd, melder Bergensavisen",
+   "url": "https://www.adressa.no/nyheter/innenriks/i/j3zJ60/megaflis-rammet-av-datainnbrudd-melder-bergensavisen",
+   "published": "2026-12-23T17:17:00Z"
+  }
+ ]
 }

@@ -2,7 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-23T19:07:05Z</updated>
+<updated>2026-12-24T01:34:04Z</updated>
+<entry>
+<title>[MIDDELS] Datainnbrudd i bank – personopplysninger på avveie</title>
+<id>urn:trusselradar:item:fed0c44485e7</id>
+<link href="https://e24.no/boers-og-finans/i/3BJwx9/datainnbrudd-i-bank-personopplysninger-paa-avveie"/>
+<link rel="related" href="https://e24.no/boers-og-finans/i/3BJwx9/datainnbrudd-i-bank-personopplysninger-paa-avveie"/>
+<updated>2026-12-23T15:12:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen finans og forsikring, transport og logistikk. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.</summary>
+</entry>
 <entry>
 <title>[MIDDELS] NRK: Over 50.0000 bibliotek-brukere rammet av datainnbrudd</title>
 <id>urn:trusselradar:item:fab17e609926</id>
@@ -11,6 +20,15 @@
 <updated>2026-12-23T07:38:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
+<title>[LAV] ARTEX Has Called In Your Access Debt</title>
+<id>urn:trusselradar:item:19e1d2c0c17a</id>
+<link href="https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/"/>
+<link rel="related" href="https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/"/>
+<updated>2026-12-23T05:00:00Z</updated>
+<author><name>CrowdStrike Blog</name></author>
+<summary>CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, nettverksutstyr og edge. Aktører: VAPOR PANDA</summary>
 </entry>
 <entry>
 <title>[MIDDELS] Stort datainnbrudd: Kundene til Megaflis rammet</title>
@@ -524,23 +542,5 @@
 <updated>2026-11-23T10:00:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: utnyttet sårbarhet, stjålne påloggingsdata.</summary>
-</entry>
-<entry>
-<title>[LAV] Problemer med ID-porten løst</title>
-<id>urn:trusselradar:item:d7b58bd80369</id>
-<link href="https://www.aftenposten.no/verden/i/nLaJ7n/problemer-med-id-porten-loest"/>
-<link rel="related" href="https://www.aftenposten.no/verden/i/nLaJ7n/problemer-med-id-porten-loest"/>
-<updated>2026-11-21T06:59:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om ddos/tjenestenekt mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[HØY] Løsepengegruppen everest hevder angrep på Vizrt</title>
-<id>urn:trusselradar:item:91cc4bf39f5f</id>
-<link href="https://www.ransomware.live/group/everest?victim=Vizrt"/>
-<link rel="related" href="https://www.ransomware.live/group/everest?victim=Vizrt"/>
-<updated>2026-11-20T20:59:33Z</updated>
-<author><name>ransomware.live – norske ofre</name></author>
-<summary>ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Vizrt innen telekom og it. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: everest). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 </feed>

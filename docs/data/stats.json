@@ -1,18 +1,20 @@
 {
- "generated_at": "2026-12-23T19:07:05Z",
+ "generated_at": "2026-12-24T01:34:04Z",
  "weeks": [
   {
    "week": "2026-W52",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "total": 10,
+   "total": 12,
    "iocs_network": 1,
    "iocs_hashes": 0,
    "no_claimed": 0,
-   "no_incidents": 6,
+   "no_incidents": 7,
    "no_context": 2,
    "item_ids": [
+    "fed0c44485e7",
     "fab17e609926",
+    "19e1d2c0c17a",
     "0e02cd7dd032",
     "c9d4481cd37c",
     "8dd1c81d199f",
@@ -24,19 +26,19 @@
     "0777e6b5a514"
    ],
    "tracks": {
-    "norge": 8,
-    "statlig": 2
+    "norge": 9,
+    "statlig": 3
    },
    "priority": {
-    "middels": 6,
-    "lav": 3,
+    "middels": 7,
+    "lav": 4,
     "høy": 1
    },
    "countries": {
-    "china": 2
+    "china": 3
    },
    "no_actor_types": {
-    "Ukjent": 6
+    "Ukjent": 7
    },
    "no_methods": {
     "Datatyveri/lekkasje": 3,
@@ -44,16 +46,22 @@
    },
    "no_vectors": {
     "Ikke oppgitt": 5,
+    "Leverandør/tredjepart": 1,
     "Phishing/e-post": 1,
     "Stjålne påloggingsdata": 1
    },
    "no_sectors": {
-    "Finans og forsikring": 2,
+    "Finans og forsikring": 3,
+    "Transport og logistikk": 1,
     "Media": 1,
     "Offentlig forvaltning": 1,
     "Utdanning og forskning": 1
    },
    "actors": [
+    [
+     "VAPOR PANDA",
+     1
+    ],
     [
      "APT27",
      1
@@ -62,7 +70,11 @@
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
-     6
+     7
+    ],
+    [
+     "CrowdStrike Blog",
+     1
     ],
     [
      "Sekoia TDR",

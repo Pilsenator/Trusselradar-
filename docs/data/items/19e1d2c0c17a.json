@@ -1,0 +1,112 @@
+{
+ "id": "19e1d2c0c17a",
+ "url": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
+ "title": "ARTEX Has Called In Your Access Debt",
+ "source_id": "crowdstrike",
+ "source_name": "CrowdStrike Blog",
+ "source_kind": "vendor",
+ "source_tier": 1,
+ "published": "2026-12-23T05:00:00Z",
+ "first_seen": "2026-12-24T01:34:04Z",
+ "feed_excerpt": "",
+ "attribution": {
+  "state_score": 4.5,
+  "countries": [
+   "china"
+  ],
+  "primary_actors": [
+   {
+    "name": "VAPOR PANDA",
+    "country": "china",
+    "sponsor": "navnekonvensjon (CrowdStrike)",
+    "telecom_focus": false,
+    "mentions": 2,
+    "in_title": false,
+    "source": "navnekonvensjon",
+    "matched": [
+     "VAPOR PANDA"
+    ]
+   }
+  ],
+  "actors": [],
+  "other_actor_names": [
+   {
+    "name": "VAPOR PANDA",
+    "country": "china",
+    "vendor": "CrowdStrike",
+    "mentions": 2,
+    "in_title": false
+   }
+  ],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 22,
+  "categories": {
+   "network_infrastructure": {
+    "label": "Nettverksutstyr og edge",
+    "score": 2.8,
+    "keywords": [
+     "VPN"
+    ]
+   },
+   "cloud_identity": {
+    "label": "Sky og identitet",
+    "score": 7.2,
+    "keywords": [
+     "SaaS",
+     "identity provider"
+    ]
+   },
+   "supply_chain": {
+    "label": "Leverandørkjede og IT-tjenester",
+    "score": 4.8,
+    "keywords": [
+     "CI/CD",
+     "GitHub"
+    ]
+   },
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "European"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 12077,
+  "template_lines_removed": 61
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "china",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [
+   "VAPOR PANDA"
+  ],
+  "executive_summary": "CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, nettverksutstyr og edge.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Kontroller integritet og konfigurasjon på berørte nettverks- og edge-enheter.",
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "lav",
+ "priority_score": 30
+}
