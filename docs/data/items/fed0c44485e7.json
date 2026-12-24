@@ -91,5 +91,13 @@
   "generated_by": "regelbasert"
  },
  "priority": "middels",
- "priority_score": 40
+ "priority_score": 40,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Datainnbrudd i bank - fødselsnummer på avveie",
+   "url": "https://www.tv2.no/nyheter/datainnbrudd-i-bank-fodselsnummer-pa-avveie/19563244/",
+   "published": "2026-12-24T00:12:00Z"
+  }
+ ]
 }

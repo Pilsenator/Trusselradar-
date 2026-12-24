@@ -1,17 +1,18 @@
 {
- "generated_at": "2026-12-24T01:34:04Z",
+ "generated_at": "2026-12-24T10:35:43Z",
  "weeks": [
   {
    "week": "2026-W52",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "total": 12,
+   "total": 13,
    "iocs_network": 1,
    "iocs_hashes": 0,
    "no_claimed": 0,
-   "no_incidents": 7,
+   "no_incidents": 8,
    "no_context": 2,
    "item_ids": [
+    "6e53d397d955",
     "fed0c44485e7",
     "fab17e609926",
     "19e1d2c0c17a",
@@ -26,11 +27,11 @@
     "0777e6b5a514"
    ],
    "tracks": {
-    "norge": 9,
+    "norge": 10,
     "statlig": 3
    },
    "priority": {
-    "middels": 7,
+    "middels": 8,
     "lav": 4,
     "høy": 1
    },
@@ -38,15 +39,15 @@
     "china": 3
    },
    "no_actor_types": {
-    "Ukjent": 7
+    "Ukjent": 8
    },
    "no_methods": {
-    "Datatyveri/lekkasje": 3,
+    "Datatyveri/lekkasje": 4,
     "Phishing/svindel-e-post": 1
    },
    "no_vectors": {
     "Ikke oppgitt": 5,
-    "Leverandør/tredjepart": 1,
+    "Leverandør/tredjepart": 2,
     "Phishing/e-post": 1,
     "Stjålne påloggingsdata": 1
    },
@@ -73,6 +74,10 @@
      7
     ],
     [
+     "Digi.no",
+     2
+    ],
+    [
      "CrowdStrike Blog",
      1
     ],
@@ -82,10 +87,6 @@
     ],
     [
      "Check Point Research",
-     1
-    ],
-    [
-     "Digi.no",
      1
     ],
     [

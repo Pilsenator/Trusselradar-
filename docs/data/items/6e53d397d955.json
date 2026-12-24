@@ -1,0 +1,109 @@
+{
+ "id": "6e53d397d955",
+ "url": "https://www.digi.no/sikkerhet/en-million-coop-kunder-rammet-av-dataangrep/7197886",
+ "title": "Én million Coop-kunder rammet av dataangrep",
+ "source_id": "digi",
+ "source_name": "Digi.no",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-24T04:00:00Z",
+ "first_seen": "2026-12-24T10:35:42Z",
+ "feed_excerpt": "En underleverandør av Coop er utsatt for et datainnbrudd. Coop har informert én million berørte kunder om at hackere kan ha fått tilgang til opplysninger.",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 3,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "norske"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 2073,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [
+   "Datatyveri/lekkasje"
+  ],
+  "vectors": [
+   "Leverandør/tredjepart"
+  ],
+  "sectors": [],
+  "scope": {
+   "basis": "norsk kilde, norsk tilknytning i teksten",
+   "attack_terms": [
+    "dataangrep",
+    "datainnbrudd",
+    "hackere"
+   ],
+   "norway_terms": [
+    "Posten"
+   ]
+  },
+  "kind": "hendelse"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Digi.no melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 38,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Data breach affects 1 million Coop customers in Norway",
+   "url": "https://operativmm.az/en/post/data-breach-affects-1-million-coop-customers-in-norway/94038",
+   "published": "2026-12-23T15:07:00Z"
+  },
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Data breach hits 1 million Coop customers in Norway amid rising cyber threats",
+   "url": "https://www.aa.com.tr/en/europe/data-breach-hits-1-million-coop-customers-in-norway-amid-rising-cyber-threats/4169626",
+   "published": "2026-12-23T14:03:00Z"
+  },
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Cyberattack in Norway compromises data of 1 million Coop customers — Anadolu",
+   "url": "https://ua.news/en/dovkolo-svitu/kiberataka-v-norvegiyi-skomprometuvala-dani-1-mln-kliientiv-coop-anadolu",
+   "published": "2026-12-23T13:09:00Z"
+  }
+ ]
+}

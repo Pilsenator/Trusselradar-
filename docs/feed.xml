@@ -2,7 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-24T01:34:04Z</updated>
+<updated>2026-12-24T10:35:43Z</updated>
+<entry>
+<title>[MIDDELS] Én million Coop-kunder rammet av dataangrep</title>
+<id>urn:trusselradar:item:6e53d397d955</id>
+<link href="https://www.digi.no/sikkerhet/en-million-coop-kunder-rammet-av-dataangrep/7197886"/>
+<link rel="related" href="https://www.digi.no/sikkerhet/en-million-coop-kunder-rammet-av-dataangrep/7197886"/>
+<updated>2026-12-24T04:00:00Z</updated>
+<author><name>Digi.no</name></author>
+<summary>Digi.no melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.</summary>
+</entry>
 <entry>
 <title>[MIDDELS] Datainnbrudd i bank – personopplysninger på avveie</title>
 <id>urn:trusselradar:item:fed0c44485e7</id>
@@ -533,14 +542,5 @@
 <updated>2026-11-25T13:53:15Z</updated>
 <author><name>ransomware.live – norske ofre</name></author>
 <summary>ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Eviny innen energi og kraft. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: N0n). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[HØY] Norway says hackers exploited Microsoft security flaw to attack energy firms Equinor, Skagerak Energi</title>
-<id>urn:trusselradar:item:bcc6ff74f523</id>
-<link href="https://therecord.media/norway-microsoft-cyberattack-equinor"/>
-<link rel="related" href="https://therecord.media/norway-microsoft-cyberattack-equinor"/>
-<updated>2026-11-23T10:00:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen energi og kraft. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: utnyttet sårbarhet, stjålne påloggingsdata.</summary>
 </entry>
 </feed>
