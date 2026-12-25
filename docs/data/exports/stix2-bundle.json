@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--0f93dbdf-7cd1-5073-b2fd-be82cf6c0f82",
+ "id": "bundle--a766c2b8-8e7e-5c4c-a966-a08fb2b74c86",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,32 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--daa1ef0e-df93-586b-b5d4-441b2640d1e9",
+   "created": "2026-12-24T20:23:00.000Z",
+   "modified": "2026-12-24T20:23:00.000Z",
+   "name": "Løsepengegruppen Whitearmor hevder angrep på Erotikk1.no",
+   "published": "2026-12-24T20:23:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Erotikk1.no innen handel og tjenester. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: Whitearmor). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ransomware.live – norske ofre",
+     "url": "https://www.ransomware.live/group/Whitearmor?victim=Erotikk1.no"
+    }
+   ]
   },
   {
    "type": "report",

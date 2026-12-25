@@ -1,0 +1,102 @@
+{
+ "id": "a744e85847e3",
+ "url": "https://www.ransomware.live/group/Whitearmor?victim=Erotikk1.no",
+ "title": "Løsepengegruppen Whitearmor hevder angrep på Erotikk1.no",
+ "source_id": "ransomware-live-no",
+ "source_name": "ransomware.live – norske ofre",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-24T20:23:00Z",
+ "first_seen": "2026-12-25T01:26:43Z",
+ "feed_excerpt": "In December 2026, threat actors from the SystemInvaders x WhiteArmor collaboration gained full access to the cPanel and database of erotikk1.no, a sex toy retailer based in Norway. You were contacted on December 17 with deadline December 24. You have 7 days before we dump your fu",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 3,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 2.0,
+    "keywords": [
+     "Norway"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "api",
+  "chars": 525,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "løsepengegruppe på egen lekkasjeside: Whitearmor",
+  "claimed": true,
+  "groups": [
+   "Whitearmor"
+  ],
+  "methods": [
+   "Datatyveri/lekkasje",
+   "Løsepengevirus"
+  ],
+  "vectors": [
+   "Ikke oppgitt"
+  ],
+  "sectors": [
+   "Handel og tjenester"
+  ],
+  "victim": {
+   "name": "Erotikk1.no",
+   "website": "Erotikk1.no",
+   "group": "Whitearmor",
+   "activity": "Retail & E-Commerce",
+   "data_size": null
+  },
+  "scope": {
+   "basis": "ransomware.live: norsk offer på lekkasjeside",
+   "attack_terms": [
+    "ransomware"
+   ],
+   "norway_terms": [
+    "NO"
+   ]
+  },
+  "kind": "hendelse"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Erotikk1.no innen handel og tjenester. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: Whitearmor). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Handel og tjenester"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt.",
+   "Sjekk om virksomheten er leverandør eller kunde, og om delte data kan være lekket."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 48
+}

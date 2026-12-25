@@ -2,7 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-24T18:53:30Z</updated>
+<updated>2026-12-25T01:26:43Z</updated>
+<entry>
+<title>[MIDDELS] Løsepengegruppen Whitearmor hevder angrep på Erotikk1.no</title>
+<id>urn:trusselradar:item:a744e85847e3</id>
+<link href="https://www.ransomware.live/group/Whitearmor?victim=Erotikk1.no"/>
+<link rel="related" href="https://www.ransomware.live/group/Whitearmor?victim=Erotikk1.no"/>
+<updated>2026-12-24T20:23:00Z</updated>
+<author><name>ransomware.live – norske ofre</name></author>
+<summary>ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Erotikk1.no innen handel og tjenester. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: Whitearmor). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
 <entry>
 <title>[LAV] Pentagon turns to private sector to bolster offensive cyber capabilities</title>
 <id>urn:trusselradar:item:ebb75d44fa76</id>
@@ -533,14 +542,5 @@
 <updated>2026-12-02T08:28:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: løsepenger). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[MIDDELS] – Noen vil ikke vite om deres informasjon er berørt</title>
-<id>urn:trusselradar:item:39d6fc44f2f8</id>
-<link href="https://www.digi.no/it-bransjen/jobber-fortsatt-med-a-kartlegge-filene-etter-dataangrepet/7190359"/>
-<link rel="related" href="https://www.digi.no/it-bransjen/jobber-fortsatt-med-a-kartlegge-filene-etter-dataangrepet/7190359"/>
-<updated>2026-12-02T04:00:00Z</updated>
-<author><name>Digi.no</name></author>
-<summary>Digi.no melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 </feed>

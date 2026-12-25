@@ -1,17 +1,18 @@
 {
- "generated_at": "2026-12-24T18:53:30Z",
+ "generated_at": "2026-12-25T01:26:43Z",
  "weeks": [
   {
    "week": "2026-W52",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "total": 16,
+   "total": 17,
    "iocs_network": 1,
    "iocs_hashes": 0,
-   "no_claimed": 0,
-   "no_incidents": 9,
+   "no_claimed": 1,
+   "no_incidents": 10,
    "no_context": 3,
    "item_ids": [
+    "a744e85847e3",
     "ebb75d44fa76",
     "0eb0a9f7f264",
     "6e53d397d955",
@@ -30,11 +31,11 @@
     "0777e6b5a514"
    ],
    "tracks": {
-    "norge": 12,
+    "norge": 13,
     "statlig": 4
    },
    "priority": {
-    "middels": 9,
+    "middels": 10,
     "lav": 6,
     "høy": 1
    },
@@ -42,20 +43,23 @@
     "china": 4
    },
    "no_actor_types": {
-    "Ukjent": 9
+    "Ukjent": 9,
+    "Kriminell": 1
    },
    "no_methods": {
-    "Datatyveri/lekkasje": 4,
+    "Datatyveri/lekkasje": 5,
+    "Løsepengevirus": 1,
     "Phishing/svindel-e-post": 1
    },
    "no_vectors": {
-    "Ikke oppgitt": 5,
+    "Ikke oppgitt": 6,
     "Leverandør/tredjepart": 3,
     "Phishing/e-post": 1,
     "Stjålne påloggingsdata": 1
    },
    "no_sectors": {
     "Finans og forsikring": 3,
+    "Handel og tjenester": 1,
     "Transport og logistikk": 1,
     "Media": 1,
     "Offentlig forvaltning": 1,
@@ -79,6 +83,10 @@
     [
      "Digi.no",
      2
+    ],
+    [
+     "ransomware.live – norske ofre",
+     1
     ],
     [
      "The Record",
@@ -115,7 +123,12 @@
      1
     ]
    ],
-   "no_groups": []
+   "no_groups": [
+    [
+     "Whitearmor",
+     1
+    ]
+   ]
   },
   {
    "week": "2026-W51",
