@@ -1,17 +1,18 @@
 {
- "generated_at": "2026-12-25T10:45:06Z",
+ "generated_at": "2026-12-25T18:48:43Z",
  "weeks": [
   {
    "week": "2026-W52",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "total": 18,
+   "total": 19,
    "iocs_network": 1,
    "iocs_hashes": 0,
    "no_claimed": 1,
-   "no_incidents": 10,
+   "no_incidents": 11,
    "no_context": 4,
    "item_ids": [
+    "f0a5d1d4c7b5",
     "d6c446cb469a",
     "a744e85847e3",
     "ebb75d44fa76",
@@ -32,11 +33,11 @@
     "0777e6b5a514"
    ],
    "tracks": {
-    "norge": 14,
+    "norge": 15,
     "statlig": 4
    },
    "priority": {
-    "middels": 10,
+    "middels": 11,
     "lav": 7,
     "høy": 1
    },
@@ -44,7 +45,7 @@
     "china": 4
    },
    "no_actor_types": {
-    "Ukjent": 9,
+    "Ukjent": 10,
     "Kriminell": 1
    },
    "no_methods": {
@@ -54,12 +55,13 @@
    },
    "no_vectors": {
     "Ikke oppgitt": 6,
-    "Leverandør/tredjepart": 3,
+    "Leverandør/tredjepart": 4,
     "Phishing/e-post": 1,
     "Stjålne påloggingsdata": 1
    },
    "no_sectors": {
     "Finans og forsikring": 3,
+    "Helse": 1,
     "Handel og tjenester": 1,
     "Transport og logistikk": 1,
     "Media": 1,
@@ -79,7 +81,7 @@
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
-     10
+     11
     ],
     [
      "Digi.no",
@@ -135,11 +137,11 @@
    "week": "2026-W51",
    "start": "2026-12-14",
    "end": "2026-12-20",
-   "total": 23,
+   "total": 24,
    "iocs_network": 4,
    "iocs_hashes": 0,
-   "no_claimed": 1,
-   "no_incidents": 10,
+   "no_claimed": 2,
+   "no_incidents": 11,
    "no_context": 8,
    "item_ids": [
     "c3e9e46d587f",
@@ -148,6 +150,7 @@
     "cd999295a3b5",
     "ae07e2a1a707",
     "05197bf3e5e2",
+    "72c3fe7c5795",
     "8910d0f54363",
     "fb46a610db00",
     "259df4aa0e72",
@@ -167,12 +170,12 @@
     "9cceac4c0882"
    ],
    "tracks": {
-    "norge": 18,
+    "norge": 19,
     "statlig": 8
    },
    "priority": {
     "lav": 12,
-    "middels": 11
+    "middels": 12
    },
    "countries": {
     "russia": 6,
@@ -180,16 +183,17 @@
    },
    "no_actor_types": {
     "Ukjent": 7,
-    "Kriminell": 3
+    "Kriminell": 4
    },
    "no_methods": {
-    "Datatyveri/lekkasje": 2,
+    "Datatyveri/lekkasje": 3,
+    "Løsepengevirus": 1,
     "Spionasje": 1,
     "Phishing/svindel-e-post": 1,
     "DDoS/tjenestenekt": 1
    },
    "no_vectors": {
-    "Ikke oppgitt": 4,
+    "Ikke oppgitt": 5,
     "Leverandør/tredjepart": 3,
     "Stjålne påloggingsdata": 3,
     "VPN/brannmur/edge-enhet": 1,
@@ -197,6 +201,7 @@
     "Sosial manipulering": 1
    },
    "no_sectors": {
+    "Handel og tjenester": 1,
     "Finans og forsikring": 1
    },
    "actors": [
@@ -216,6 +221,10 @@
     ],
     [
      "The Record",
+     1
+    ],
+    [
+     "ransomware.live – norske ofre",
      1
     ],
     [
@@ -245,7 +254,12 @@
      1
     ]
    ],
-   "no_groups": []
+   "no_groups": [
+    [
+     "thegentlemen",
+     1
+    ]
+   ]
   },
   {
    "week": "2026-W50",

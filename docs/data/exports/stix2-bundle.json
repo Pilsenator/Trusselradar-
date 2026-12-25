@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--ea46eae4-d037-5169-93c6-0561e19ca944",
+ "id": "bundle--d1c4f1a2-e3cc-5779-bc3a-26a2b2eb9cc8",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,32 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--7ba93726-29c0-539b-a855-c3143a005a04",
+   "created": "2026-12-25T10:37:00.000Z",
+   "modified": "2026-12-25T10:37:00.000Z",
+   "name": "Dataangrep hos Helsenorge-leverandør: Pasientinfo om 550 pasienter i Helse Vest kan være på avveie.",
+   "published": "2026-12-25T10:37:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen helse. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.ba.no/dataangrep-hos-helsenorge-leverandor-pasientinfo-kan-vare-pa-avveie/s/80-8-168987"
+    }
+   ]
   },
   {
    "type": "report",
@@ -739,6 +765,32 @@
     {
      "source_name": "Norske nyheter (Bing News-søk)",
      "url": "https://www.banett.no/nyheter/n/Qrx94x/gavekortleverandoer-er-rammet-av-hackerangrep-paavirker-hele-skandinavia"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--e398e4f7-2316-5b16-aae4-b98b489ca9bf",
+   "created": "2026-12-18T00:40:18.000Z",
+   "modified": "2026-12-18T00:40:18.000Z",
+   "name": "Løsepengegruppen thegentlemen hevder angrep på Hyttetorget",
+   "published": "2026-12-18T00:40:18.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Hyttetorget innen handel og tjenester. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: thegentlemen). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ransomware.live – norske ofre",
+     "url": "https://www.ransomware.live/group/thegentlemen?victim=Hyttetorget"
     }
    ]
   },

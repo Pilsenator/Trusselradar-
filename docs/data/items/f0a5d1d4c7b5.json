@@ -1,0 +1,96 @@
+{
+ "id": "f0a5d1d4c7b5",
+ "url": "https://www.ba.no/dataangrep-hos-helsenorge-leverandor-pasientinfo-kan-vare-pa-avveie/s/80-8-168987",
+ "title": "Dataangrep hos Helsenorge-leverandør: Pasientinfo om 550 pasienter i Helse Vest kan være på avveie.",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-25T10:37:00Z",
+ "first_seen": "2026-12-25T18:48:43Z",
+ "feed_excerpt": "En leverandør som sender sms-meldinger til pasienter som benytter e-behandling, er blitt utsatt for et dataangrep, melder Helsenorge. Opplysninger om pasienter kan være på avveie.",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 328,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Leverandør/tredjepart"
+  ],
+  "sectors": [
+   "Helse"
+  ],
+  "scope": {
+   "basis": "norsk kilde, norsk tilknytning i teksten",
+   "attack_terms": [
+    "dataangrep"
+   ],
+   "norway_terms": [
+    "Helse Vest",
+    "Helsenorge"
+   ]
+  },
+  "kind": "hendelse"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen helse. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Helse"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 50,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Dataangrep hos helseleverandør – pasientinfo kan være på avveie",
+   "url": "https://www.aftenposten.no/norge/i/EbwA6l/dataangrep-hos-helseleverandoer-pasientinfo-kan-vaere-paa-avveie",
+   "published": "2026-12-25T10:33:00Z"
+  },
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Dataangrep hos helseforetak - pasientinfo kan være på avveie",
+   "url": "https://www.varden.no/informasjon/s/3B63ve/dataangrep-hos-helseforetak-pasientinfo-kan-vaere-paa-avveie",
+   "published": "2026-12-25T09:45:00Z"
+  }
+ ]
+}

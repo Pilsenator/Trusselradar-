@@ -2,7 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-25T10:45:06Z</updated>
+<updated>2026-12-25T18:48:43Z</updated>
+<entry>
+<title>[MIDDELS] Dataangrep hos Helsenorge-leverandør: Pasientinfo om 550 pasienter i Helse Vest kan være på avveie.</title>
+<id>urn:trusselradar:item:f0a5d1d4c7b5</id>
+<link href="https://www.ba.no/dataangrep-hos-helsenorge-leverandor-pasientinfo-kan-vare-pa-avveie/s/80-8-168987"/>
+<link rel="related" href="https://www.ba.no/dataangrep-hos-helsenorge-leverandor-pasientinfo-kan-vare-pa-avveie/s/80-8-168987"/>
+<updated>2026-12-25T10:37:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen helse. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.</summary>
+</entry>
 <entry>
 <title>[LAV] Voldsom økning i dataangrep. Derfor går det så raskt.</title>
 <id>urn:trusselradar:item:d6c446cb469a</id>
@@ -218,6 +227,15 @@
 <updated>2026-12-18T01:11:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
+<title>[MIDDELS] Løsepengegruppen thegentlemen hevder angrep på Hyttetorget</title>
+<id>urn:trusselradar:item:72c3fe7c5795</id>
+<link href="https://www.ransomware.live/group/thegentlemen?victim=Hyttetorget"/>
+<link rel="related" href="https://www.ransomware.live/group/thegentlemen?victim=Hyttetorget"/>
+<updated>2026-12-18T00:40:18Z</updated>
+<author><name>ransomware.live – norske ofre</name></author>
+<summary>ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot Hyttetorget innen handel og tjenester. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: thegentlemen). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 <entry>
 <title>[MIDDELS] Valgte åpenhet om dataangrep:</title>
@@ -524,23 +542,5 @@
 <updated>2026-12-04T09:17:48Z</updated>
 <author><name>Teknisk Ukeblad</name></author>
 <summary>Teknisk Ukeblad melder om løsepengevirus mot norsk virksomhet innen energi og kraft. Antatt aktørtype: kriminell (stikkord: ransomware, utpressing, lekkasjeside). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[LAV] Økning i cyberangrep og fremmede rundt anleggene: – Pakker sakene fort og forsvinner</title>
-<id>urn:trusselradar:item:f9e281545135</id>
-<link href="https://www.nrk.no/buskerud/okning-i-cyberangrep-og-fremmede-rundt-anleggene_-_-pakker-sakene-fort-og-forsvinner-1.18093270"/>
-<link rel="related" href="https://www.nrk.no/buskerud/okning-i-cyberangrep-og-fremmede-rundt-anleggene_-_-pakker-sakene-fort-og-forsvinner-1.18093270"/>
-<updated>2026-12-04T06:26:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om spionasje mot norsk virksomhet innen media. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[LAV] From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia</title>
-<id>urn:trusselradar:item:85687e72b8a4</id>
-<link href="https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"/>
-<link rel="related" href="https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"/>
-<updated>2026-12-03T07:00:00Z</updated>
-<author><name>Kaspersky Securelist (GReAT)</name></author>
-<summary>Kaspersky Securelist (GReAT) rapporterer aktivitet knyttet til Kina: APT27 (Kina, MSS-kontraktør). Relevansområder for oss: leverandørkjede og it-tjenester, aktiv utnyttelse, norden og europa. Det er trukket ut 10 nettverksindikatorer og 16 filhasher. Aktører: APT27</summary>
 </entry>
 </feed>
