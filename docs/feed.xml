@@ -2,7 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-25T01:26:43Z</updated>
+<updated>2026-12-25T10:45:06Z</updated>
+<entry>
+<title>[LAV] Voldsom økning i dataangrep. Derfor går det så raskt.</title>
+<id>urn:trusselradar:item:d6c446cb469a</id>
+<link href="https://www.bt.no/innenriks/i/4EzAXR/voldsom-oekning-i-dataangrep-derfor-gaar-det-saa-raskt"/>
+<link rel="related" href="https://www.bt.no/innenriks/i/4EzAXR/voldsom-oekning-i-dataangrep-derfor-gaar-det-saa-raskt"/>
+<updated>2026-12-25T01:24:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
 <entry>
 <title>[MIDDELS] Løsepengegruppen Whitearmor hevder angrep på Erotikk1.no</title>
 <id>urn:trusselradar:item:a744e85847e3</id>
@@ -533,14 +542,5 @@
 <updated>2026-12-03T07:00:00Z</updated>
 <author><name>Kaspersky Securelist (GReAT)</name></author>
 <summary>Kaspersky Securelist (GReAT) rapporterer aktivitet knyttet til Kina: APT27 (Kina, MSS-kontraktør). Relevansområder for oss: leverandørkjede og it-tjenester, aktiv utnyttelse, norden og europa. Det er trukket ut 10 nettverksindikatorer og 16 filhasher. Aktører: APT27</summary>
-</entry>
-<entry>
-<title>[LAV] Dataangrep og hacking</title>
-<id>urn:trusselradar:item:85b45a5c57b5</id>
-<link href="https://www.nrk.no/nyheter/dataangrep-og-hacking-1.11351804"/>
-<link rel="related" href="https://www.nrk.no/nyheter/dataangrep-og-hacking-1.11351804"/>
-<updated>2026-12-02T08:28:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: løsepenger). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 </feed>

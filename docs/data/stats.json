@@ -1,17 +1,18 @@
 {
- "generated_at": "2026-12-25T01:26:43Z",
+ "generated_at": "2026-12-25T10:45:06Z",
  "weeks": [
   {
    "week": "2026-W52",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "total": 17,
+   "total": 18,
    "iocs_network": 1,
    "iocs_hashes": 0,
    "no_claimed": 1,
    "no_incidents": 10,
-   "no_context": 3,
+   "no_context": 4,
    "item_ids": [
+    "d6c446cb469a",
     "a744e85847e3",
     "ebb75d44fa76",
     "0eb0a9f7f264",
@@ -31,12 +32,12 @@
     "0777e6b5a514"
    ],
    "tracks": {
-    "norge": 13,
+    "norge": 14,
     "statlig": 4
    },
    "priority": {
     "middels": 10,
-    "lav": 6,
+    "lav": 7,
     "høy": 1
    },
    "countries": {
@@ -78,7 +79,7 @@
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
-     9
+     10
     ],
     [
      "Digi.no",
