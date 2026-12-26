@@ -1,0 +1,93 @@
+{
+ "id": "7882d8e88ee0",
+ "url": "https://www.rablad.no/datainnbrudd-telemark-sykehus-det-kan-ha-fort-til-at-opplysninger-om-pasienter-har-kommet-pa-avveie/s/80-90-25441",
+ "title": "Datainnbrudd Telemark sykehus: –Det kan ha ført til at opplysninger om pasienter har kommet på avveie",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-25T14:11:00Z",
+ "first_seen": "2026-12-26T01:18:23Z",
+ "feed_excerpt": "En leverandør som sender sms-meldinger til pasienter som benytter e-behandling, har vært utsatt for et dataangrep. Sykehuset Telemark opplyser at det kan ha ført til at opplysninger om pasienter har k ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 2998,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [
+   "Datatyveri/lekkasje"
+  ],
+  "vectors": [
+   "Stjålne påloggingsdata",
+   "Leverandør/tredjepart"
+  ],
+  "sectors": [
+   "Helse"
+  ],
+  "scope": {
+   "basis": "norsk kilde, norsk tilknytning i teksten",
+   "attack_terms": [
+    "dataangrep",
+    "datainnbrudd"
+   ],
+   "norway_terms": [
+    "Helse Sør-Øst"
+   ]
+  },
+  "kind": "hendelse"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen helse. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: stjålne påloggingsdata, leverandør/tredjepart.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Helse"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 50,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Pasientinfo kan være på avveie etter stort dataangrep",
+   "url": "https://www.nrk.no/artikkel/pasientinfo-kan-vare-pa-avveier-etter-dataangrep-1536946",
+   "published": "2026-12-25T09:39:00Z"
+  }
+ ]
+}

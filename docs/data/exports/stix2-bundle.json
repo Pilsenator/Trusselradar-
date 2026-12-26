@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--d1c4f1a2-e3cc-5779-bc3a-26a2b2eb9cc8",
+ "id": "bundle--d31b97ba-2234-5fd0-843d-a9b0afc540d4",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,32 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--1c82deb3-02fc-56ef-ba81-0ec814734e1a",
+   "created": "2026-12-25T14:11:00.000Z",
+   "modified": "2026-12-25T14:11:00.000Z",
+   "name": "Datainnbrudd Telemark sykehus: –Det kan ha ført til at opplysninger om pasienter har kommet på avveie",
+   "published": "2026-12-25T14:11:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen helse. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: stjålne påloggingsdata, leverandør/tredjepart.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.rablad.no/datainnbrudd-telemark-sykehus-det-kan-ha-fort-til-at-opplysninger-om-pasienter-har-kommet-pa-avveie/s/80-90-25441"
+    }
+   ]
   },
   {
    "type": "report",

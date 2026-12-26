@@ -2,7 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-25T18:48:43Z</updated>
+<updated>2026-12-26T01:18:23Z</updated>
+<entry>
+<title>[MIDDELS] Datainnbrudd Telemark sykehus: –Det kan ha ført til at opplysninger om pasienter har kommet på avveie</title>
+<id>urn:trusselradar:item:7882d8e88ee0</id>
+<link href="https://www.rablad.no/datainnbrudd-telemark-sykehus-det-kan-ha-fort-til-at-opplysninger-om-pasienter-har-kommet-pa-avveie/s/80-90-25441"/>
+<link rel="related" href="https://www.rablad.no/datainnbrudd-telemark-sykehus-det-kan-ha-fort-til-at-opplysninger-om-pasienter-har-kommet-pa-avveie/s/80-90-25441"/>
+<updated>2026-12-25T14:11:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen helse. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: stjålne påloggingsdata, leverandør/tredjepart.</summary>
+</entry>
 <entry>
 <title>[MIDDELS] Dataangrep hos Helsenorge-leverandør: Pasientinfo om 550 pasienter i Helse Vest kan være på avveie.</title>
 <id>urn:trusselradar:item:f0a5d1d4c7b5</id>
@@ -533,14 +542,5 @@
 <updated>2026-12-08T07:58:12Z</updated>
 <author><name>ransomware.live – norske ofre</name></author>
 <summary>ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot hauglandgruppen.no innen industri og produksjon. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: safepay). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[HØY] Hackere truer Vestlandets største kraftselskap</title>
-<id>urn:trusselradar:item:932f25f8f1dd</id>
-<link href="https://www.tu.no/sikkerhet/hackere-truer-eviny/7191161"/>
-<link rel="related" href="https://www.tu.no/sikkerhet/hackere-truer-eviny/7191161"/>
-<updated>2026-12-04T09:17:48Z</updated>
-<author><name>Teknisk Ukeblad</name></author>
-<summary>Teknisk Ukeblad melder om løsepengevirus mot norsk virksomhet innen energi og kraft. Antatt aktørtype: kriminell (stikkord: ransomware, utpressing, lekkasjeside). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 </feed>

@@ -81,5 +81,13 @@
   "generated_by": "regelbasert"
  },
  "priority": "middels",
- "priority_score": 39
+ "priority_score": 39,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Dataangrep hos underleverandør til helseforetakene– pasientinfo kan være på avveie",
+   "url": "https://www.nrk.no/nyheter/dataangrep-hos-underleverandor-til-helseforetakene_-pasientinfo-kan-vaere-pa-avveie-1.18098342",
+   "published": "2026-12-25T09:35:00Z"
+  }
+ ]
 }
