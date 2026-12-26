@@ -1,0 +1,100 @@
+{
+ "id": "852e9fcba8a3",
+ "url": "https://www.khrono.no/hackeraret-store-angrep-pa-akademia-i-en-rekke-land/1109607",
+ "title": "Hackeråret: Store angrep på akademia i en rekke land",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-25T10:25:00Z",
+ "first_seen": "2026-12-26T10:14:01Z",
+ "feed_excerpt": "Fra plagiatverktøy til nyhetsbrev. Forskningsaktører har vært under angrep i en rekke land det siste året. Dette er noen av hackerangrepene.",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 9,
+  "categories": {
+   "nordic_europe": {
+    "label": "Norden og Europa",
+    "score": 7.0,
+    "keywords": [
+     "Norge",
+     "norske",
+     "Finland"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 10975,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "stikkord: løsepenger, ransomware, cyberkriminelle",
+  "claimed": false,
+  "groups": [],
+  "methods": [
+   "Løsepengevirus",
+   "DDoS/tjenestenekt",
+   "Datatyveri/lekkasje"
+  ],
+  "vectors": [
+   "Utnyttet sårbarhet",
+   "Stjålne påloggingsdata",
+   "Leverandør/tredjepart"
+  ],
+  "sectors": [
+   "Utdanning og forskning"
+  ],
+  "scope": {
+   "basis": "norsk kilde, norsk tilknytning i teksten",
+   "attack_terms": [
+    "hackerangrep"
+   ],
+   "norway_terms": [
+    "norsk virksomhet (AS/ASA/.no/kommune)"
+   ]
+  },
+  "kind": "hendelse"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om løsepengevirus og ddos/tjenestenekt mot norsk virksomhet innen utdanning og forskning. Antatt aktørtype: kriminell (stikkord: løsepenger, ransomware, cyberkriminelle). Inngangsvektor: utnyttet sårbarhet, stjålne påloggingsdata, leverandør/tredjepart.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Utdanning og forskning"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt.",
+   "Sjekk om virksomheten er leverandør eller kunde, og om delte data kan være lekket.",
+   "Kontroller patchstatus på tilsvarende edge-utstyr i eget miljø.",
+   "Kontroller DDoS-beskyttelse for egne publikumstjenester."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 55
+}

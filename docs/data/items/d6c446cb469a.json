@@ -85,5 +85,13 @@
  "priority_score": 20,
  "quality_warnings": [
   "Artikkelteksten kunne ikke hentes ut (89 tegn etter fjerning av sidemal). Relevans, IOC-er og prioritet bygger bare på tittel og feed-utdrag. Les primærkilden."
+ ],
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Voldsom økning i dataangrep. Derfor går det så raskt.",
+   "url": "https://www.aftenposten.no/norge/i/Lo1x6x/voldsom-oekning-i-dataangrep-derfor-gaar-det-saa-raskt",
+   "published": "2026-12-24T06:20:00Z"
+  }
  ]
 }

@@ -1,0 +1,84 @@
+{
+ "id": "f2bc4f6fd4ad",
+ "url": "https://www.l-a.no/nyheter/s/mM1951/rolig-natt-for-politiet",
+ "title": "Rolig natt for politiet",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-25T16:01:00Z",
+ "first_seen": "2026-12-26T10:14:00Z",
+ "feed_excerpt": "Åseral kommune fikk på julaften beskjed om et datainnbrudd hos en av sine leverandører. Kommunen har foreløpig ikke oppgitt hvilken leverandør det gjelder. Det er fortsatt uklart om innbyggernes perso ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "thin",
+  "method": "html",
+  "chars": 0,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Leverandør/tredjepart"
+  ],
+  "sectors": [
+   "Offentlig forvaltning"
+  ],
+  "scope": {
+   "basis": "norsk kilde, norsk tilknytning i teksten",
+   "attack_terms": [
+    "datainnbrudd"
+   ],
+   "norway_terms": [
+    "kommune"
+   ]
+  },
+  "kind": "hendelse"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Offentlig forvaltning"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 50,
+ "quality_warnings": [
+  "Artikkelteksten kunne ikke hentes ut (0 tegn etter fjerning av sidemal). Relevans, IOC-er og prioritet bygger bare på tittel og feed-utdrag. Les primærkilden."
+ ]
+}

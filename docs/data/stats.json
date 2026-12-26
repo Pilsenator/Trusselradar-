@@ -1,19 +1,23 @@
 {
- "generated_at": "2026-12-26T01:18:23Z",
+ "generated_at": "2026-12-26T10:14:01Z",
  "weeks": [
   {
    "week": "2026-W52",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "total": 20,
+   "total": 24,
    "iocs_network": 1,
    "iocs_hashes": 0,
    "no_claimed": 1,
-   "no_incidents": 12,
-   "no_context": 4,
+   "no_incidents": 15,
+   "no_context": 5,
    "item_ids": [
+    "f2bc4f6fd4ad",
     "7882d8e88ee0",
+    "1726999e7722",
+    "b87f36d33963",
     "f0a5d1d4c7b5",
+    "852e9fcba8a3",
     "d6c446cb469a",
     "a744e85847e3",
     "ebb75d44fa76",
@@ -34,40 +38,42 @@
     "0777e6b5a514"
    ],
    "tracks": {
-    "norge": 16,
+    "norge": 20,
     "statlig": 4
    },
    "priority": {
-    "middels": 12,
-    "lav": 7,
-    "høy": 1
+    "middels": 14,
+    "lav": 8,
+    "høy": 2
    },
    "countries": {
     "china": 4
    },
    "no_actor_types": {
-    "Ukjent": 11,
-    "Kriminell": 1
+    "Ukjent": 13,
+    "Kriminell": 2
    },
    "no_methods": {
-    "Datatyveri/lekkasje": 6,
-    "Løsepengevirus": 1,
+    "Datatyveri/lekkasje": 7,
+    "Løsepengevirus": 2,
+    "DDoS/tjenestenekt": 1,
     "Phishing/svindel-e-post": 1
    },
    "no_vectors": {
-    "Ikke oppgitt": 6,
-    "Leverandør/tredjepart": 5,
-    "Stjålne påloggingsdata": 2,
+    "Leverandør/tredjepart": 7,
+    "Ikke oppgitt": 7,
+    "Stjålne påloggingsdata": 3,
+    "Utnyttet sårbarhet": 1,
     "Phishing/e-post": 1
    },
    "no_sectors": {
+    "Helse": 3,
     "Finans og forsikring": 3,
-    "Helse": 2,
+    "Offentlig forvaltning": 2,
+    "Utdanning og forskning": 2,
     "Handel og tjenester": 1,
     "Transport og logistikk": 1,
-    "Media": 1,
-    "Offentlig forvaltning": 1,
-    "Utdanning og forskning": 1
+    "Media": 1
    },
    "actors": [
     [
@@ -82,7 +88,7 @@
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
-     12
+     16
     ],
     [
      "Digi.no",

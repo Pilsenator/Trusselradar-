@@ -2,7 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-26T01:18:23Z</updated>
+<updated>2026-12-26T10:14:01Z</updated>
+<entry>
+<title>[MIDDELS] Rolig natt for politiet</title>
+<id>urn:trusselradar:item:f2bc4f6fd4ad</id>
+<link href="https://www.l-a.no/nyheter/s/mM1951/rolig-natt-for-politiet"/>
+<link rel="related" href="https://www.l-a.no/nyheter/s/mM1951/rolig-natt-for-politiet"/>
+<updated>2026-12-25T16:01:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.</summary>
+</entry>
 <entry>
 <title>[MIDDELS] Datainnbrudd Telemark sykehus: –Det kan ha ført til at opplysninger om pasienter har kommet på avveie</title>
 <id>urn:trusselradar:item:7882d8e88ee0</id>
@@ -13,6 +22,24 @@
 <summary>Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen helse. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: stjålne påloggingsdata, leverandør/tredjepart.</summary>
 </entry>
 <entry>
+<title>[LAV] Nkom: - Vesentlig økning i cyberangrep siste uken</title>
+<id>urn:trusselradar:item:1726999e7722</id>
+<link href="https://www.drm24.no/nkom-vesentlig-okning-i-cyberangrep-siste-uken/384039"/>
+<link rel="related" href="https://www.drm24.no/nkom-vesentlig-okning-i-cyberangrep-siste-uken/384039"/>
+<updated>2026-12-25T13:18:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
+<title>[MIDDELS] Advarer etter dataangrep</title>
+<id>urn:trusselradar:item:b87f36d33963</id>
+<link href="https://www.innherred.no/nyheter/n/ezPxl9/advarer-etter-dataangrep"/>
+<link rel="related" href="https://www.innherred.no/nyheter/n/ezPxl9/advarer-etter-dataangrep"/>
+<updated>2026-12-25T12:06:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen helse. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
 <title>[MIDDELS] Dataangrep hos Helsenorge-leverandør: Pasientinfo om 550 pasienter i Helse Vest kan være på avveie.</title>
 <id>urn:trusselradar:item:f0a5d1d4c7b5</id>
 <link href="https://www.ba.no/dataangrep-hos-helsenorge-leverandor-pasientinfo-kan-vare-pa-avveie/s/80-8-168987"/>
@@ -20,6 +47,15 @@
 <updated>2026-12-25T10:37:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen helse. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.</summary>
+</entry>
+<entry>
+<title>[HØY] Hackeråret: Store angrep på akademia i en rekke land</title>
+<id>urn:trusselradar:item:852e9fcba8a3</id>
+<link href="https://www.khrono.no/hackeraret-store-angrep-pa-akademia-i-en-rekke-land/1109607"/>
+<link rel="related" href="https://www.khrono.no/hackeraret-store-angrep-pa-akademia-i-en-rekke-land/1109607"/>
+<updated>2026-12-25T10:25:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om løsepengevirus og ddos/tjenestenekt mot norsk virksomhet innen utdanning og forskning. Antatt aktørtype: kriminell (stikkord: løsepenger, ransomware, cyberkriminelle). Inngangsvektor: utnyttet sårbarhet, stjålne påloggingsdata, leverandør/tredjepart.</summary>
 </entry>
 <entry>
 <title>[LAV] Voldsom økning i dataangrep. Derfor går det så raskt.</title>
@@ -506,41 +542,5 @@
 <updated>2026-12-09T00:00:00Z</updated>
 <author><name>Recorded Future Insikt Group</name></author>
 <summary>Recorded Future Insikt Group omtaler statlig aktivitet knyttet til Russland og Kina. Ingen enkeltaktør står sentralt i teksten.</summary>
-</entry>
-<entry>
-<title>[HØY] November 2026 CVE Landscape</title>
-<id>urn:trusselradar:item:bd3eefd83606</id>
-<link href="https://www.recordedfuture.com/blog/november-2026-cve-landscape"/>
-<link rel="related" href="https://www.recordedfuture.com/blog/november-2026-cve-landscape"/>
-<updated>2026-12-09T00:00:00Z</updated>
-<author><name>Recorded Future Insikt Group</name></author>
-<summary>Recorded Future Insikt Group omtaler statlig aktivitet knyttet til Russland og Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: nettverksutstyr og edge, aktiv utnyttelse, sky og identitet. Sårbarheter som nevnes: CVE-2020-1472, CVE-2021-21972, CVE-2021-26855, CVE-2021-34473, CVE-2021-35394, CVE-2021-42235.</summary>
-</entry>
-<entry>
-<title>[LAV] 2026: The Year of AI Slop</title>
-<id>urn:trusselradar:item:346608930479</id>
-<link href="https://www.proofpoint.com/us/blog/threat-insight/2026-year-ai-slop"/>
-<link rel="related" href="https://www.proofpoint.com/us/blog/threat-insight/2026-year-ai-slop"/>
-<updated>2026-12-08T16:27:35Z</updated>
-<author><name>Proofpoint Threat Insight</name></author>
-<summary>Proofpoint Threat Insight omtaler statlig aktivitet knyttet til Kina. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: leverandørkjede og it-tjenester, norden og europa.</summary>
-</entry>
-<entry>
-<title>[MIDDELS] Datainnbrudd hos Thon – info fra 8000 bookinger på avveie</title>
-<id>urn:trusselradar:item:eaa05c9a447e</id>
-<link href="https://www.aftenposten.no/norge/i/kMRr7j/datainnbrudd-hos-thon-info-fra-8000-bookinger-paa-avveie"/>
-<link rel="related" href="https://www.aftenposten.no/norge/i/kMRr7j/datainnbrudd-hos-thon-info-fra-8000-bookinger-paa-avveie"/>
-<updated>2026-12-08T10:22:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[MIDDELS] Løsepengegruppen safepay hevder angrep på hauglandgruppen.no</title>
-<id>urn:trusselradar:item:f9fe74c8b627</id>
-<link href="https://www.ransomware.live/group/safepay?victim=hauglandgruppen.no"/>
-<link rel="related" href="https://www.ransomware.live/group/safepay?victim=hauglandgruppen.no"/>
-<updated>2026-12-08T07:58:12Z</updated>
-<author><name>ransomware.live – norske ofre</name></author>
-<summary>ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot hauglandgruppen.no innen industri og produksjon. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: safepay). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 </feed>

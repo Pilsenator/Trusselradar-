@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--d31b97ba-2234-5fd0-843d-a9b0afc540d4",
+ "id": "bundle--79429ed1-ba5e-509d-a63a-66a13be90dbf",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,32 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--85cfe8ab-057c-5f94-b437-4f4bdaebb484",
+   "created": "2026-12-25T16:01:00.000Z",
+   "modified": "2026-12-25T16:01:00.000Z",
+   "name": "Rolig natt for politiet",
+   "published": "2026-12-25T16:01:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.l-a.no/nyheter/s/mM1951/rolig-natt-for-politiet"
+    }
+   ]
   },
   {
    "type": "report",
@@ -40,6 +66,58 @@
   {
    "type": "report",
    "spec_version": "2.1",
+   "id": "report--7f24a5f8-8faf-551e-82d7-fdb228bc25a9",
+   "created": "2026-12-25T13:18:00.000Z",
+   "modified": "2026-12-25T13:18:00.000Z",
+   "name": "Nkom: - Vesentlig økning i cyberangrep siste uken",
+   "published": "2026-12-25T13:18:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.drm24.no/nkom-vesentlig-okning-i-cyberangrep-siste-uken/384039"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--bcd0c42b-00d6-52ee-9395-97e784bdd561",
+   "created": "2026-12-25T12:06:00.000Z",
+   "modified": "2026-12-25T12:06:00.000Z",
+   "name": "Advarer etter dataangrep",
+   "published": "2026-12-25T12:06:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen helse. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.innherred.no/nyheter/n/ezPxl9/advarer-etter-dataangrep"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
    "id": "report--7ba93726-29c0-539b-a855-c3143a005a04",
    "created": "2026-12-25T10:37:00.000Z",
    "modified": "2026-12-25T10:37:00.000Z",
@@ -60,6 +138,32 @@
     {
      "source_name": "Norske nyheter (Bing News-søk)",
      "url": "https://www.ba.no/dataangrep-hos-helsenorge-leverandor-pasientinfo-kan-vare-pa-avveie/s/80-8-168987"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--442e57e3-6151-5c55-8015-b26ce26e2ead",
+   "created": "2026-12-25T10:25:00.000Z",
+   "modified": "2026-12-25T10:25:00.000Z",
+   "name": "Hackeråret: Store angrep på akademia i en rekke land",
+   "published": "2026-12-25T10:25:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om løsepengevirus og ddos/tjenestenekt mot norsk virksomhet innen utdanning og forskning. Antatt aktørtype: kriminell (stikkord: løsepenger, ransomware, cyberkriminelle). Inngangsvektor: utnyttet sårbarhet, stjålne påloggingsdata, leverandør/tredjepart.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.khrono.no/hackeraret-store-angrep-pa-akademia-i-en-rekke-land/1109607"
     }
    ]
   },
