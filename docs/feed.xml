@@ -2,7 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-26T10:14:01Z</updated>
+<updated>2026-12-26T17:45:09Z</updated>
+<entry>
+<title>[LAV] Datainnbrudd berører hele Fosen: – Ser alvorlig på hendelsen</title>
+<id>urn:trusselradar:item:2ff07c53818d</id>
+<link href="https://www.fosna-folket.no/nyheter/n/7P5Oy8/datainnbrudd-beroerer-hele-fosen-ser-alvorlig-paa-hendelsen"/>
+<link rel="related" href="https://www.fosna-folket.no/nyheter/n/7P5Oy8/datainnbrudd-beroerer-hele-fosen-ser-alvorlig-paa-hendelsen"/>
+<updated>2026-12-26T02:30:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
+<entry>
+<title>[MIDDELS] Kan være berørt av dataangrep: – Ikke klikk på lenker</title>
+<id>urn:trusselradar:item:a2c34ae55bbe</id>
+<link href="https://www.indre.no/kan-vare-berort-av-dataangrep-ikke-klikk-pa-lenker/s/80-25-80072"/>
+<link rel="related" href="https://www.indre.no/kan-vare-berort-av-dataangrep-ikke-klikk-pa-lenker/s/80-25-80072"/>
+<updated>2026-12-25T20:34:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.</summary>
+</entry>
 <entry>
 <title>[MIDDELS] Rolig natt for politiet</title>
 <id>urn:trusselradar:item:f2bc4f6fd4ad</id>
@@ -524,23 +542,5 @@
 <updated>2026-12-09T06:00:00Z</updated>
 <author><name>CrowdStrike Blog</name></author>
 <summary>CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, nettverksutstyr og edge. Aktører: VAPOR PANDA</summary>
-</entry>
-<entry>
-<title>[MIDDELS] Hackerangrep preger gavekortsalg</title>
-<id>urn:trusselradar:item:8a5e861ce33c</id>
-<link href="https://handelswatch.no/nyheter/kramhandel/article19909447.ece"/>
-<link rel="related" href="https://handelswatch.no/nyheter/kramhandel/article19909447.ece"/>
-<updated>2026-12-09T02:00:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[LAV] AI-Enabled Cybercrime: The Race to Autonomy</title>
-<id>urn:trusselradar:item:83ee99f12297</id>
-<link href="https://www.recordedfuture.com/blog/ai-enabled-cybercrime"/>
-<link rel="related" href="https://www.recordedfuture.com/blog/ai-enabled-cybercrime"/>
-<updated>2026-12-09T00:00:00Z</updated>
-<author><name>Recorded Future Insikt Group</name></author>
-<summary>Recorded Future Insikt Group omtaler statlig aktivitet knyttet til Russland og Kina. Ingen enkeltaktør står sentralt i teksten.</summary>
 </entry>
 </feed>

@@ -1,17 +1,19 @@
 {
- "generated_at": "2026-12-26T10:14:01Z",
+ "generated_at": "2026-12-26T17:45:09Z",
  "weeks": [
   {
    "week": "2026-W52",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "total": 24,
+   "total": 26,
    "iocs_network": 1,
    "iocs_hashes": 0,
    "no_claimed": 1,
-   "no_incidents": 15,
-   "no_context": 5,
+   "no_incidents": 16,
+   "no_context": 6,
    "item_ids": [
+    "2ff07c53818d",
+    "a2c34ae55bbe",
     "f2bc4f6fd4ad",
     "7882d8e88ee0",
     "1726999e7722",
@@ -38,19 +40,19 @@
     "0777e6b5a514"
    ],
    "tracks": {
-    "norge": 20,
+    "norge": 22,
     "statlig": 4
    },
    "priority": {
-    "middels": 14,
-    "lav": 8,
+    "middels": 15,
+    "lav": 9,
     "høy": 2
    },
    "countries": {
     "china": 4
    },
    "no_actor_types": {
-    "Ukjent": 13,
+    "Ukjent": 14,
     "Kriminell": 2
    },
    "no_methods": {
@@ -60,16 +62,16 @@
     "Phishing/svindel-e-post": 1
    },
    "no_vectors": {
-    "Leverandør/tredjepart": 7,
+    "Leverandør/tredjepart": 8,
     "Ikke oppgitt": 7,
     "Stjålne påloggingsdata": 3,
     "Utnyttet sårbarhet": 1,
     "Phishing/e-post": 1
    },
    "no_sectors": {
+    "Offentlig forvaltning": 3,
     "Helse": 3,
     "Finans og forsikring": 3,
-    "Offentlig forvaltning": 2,
     "Utdanning og forskning": 2,
     "Handel og tjenester": 1,
     "Transport og logistikk": 1,
@@ -88,7 +90,7 @@
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
-     16
+     18
     ],
     [
      "Digi.no",
