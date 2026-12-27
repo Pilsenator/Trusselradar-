@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--11d4e3f6-414d-5a81-9734-d1ad691493fb",
+ "id": "bundle--3ec8ad9b-9c72-5056-8297-2ed6029a6566",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,32 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--feba6596-193a-5af1-acff-3453bc3f1a4f",
+   "created": "2026-12-27T10:17:00.000Z",
+   "modified": "2026-12-27T10:17:00.000Z",
+   "name": "Datainnbrudd hos DNB: Kan ha fått info om nesten 10.000 kunder",
+   "published": "2026-12-27T10:17:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: stjålne påloggingsdata.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.banett.no/nyheter/n/z0rK7v/datainnbrudd-hos-dnb-kan-ha-faatt-info-om-nesten-10-000-kunder"
+    }
+   ]
   },
   {
    "type": "report",

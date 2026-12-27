@@ -2,7 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-27T13:31:24Z</updated>
+<updated>2026-12-27T19:53:07Z</updated>
+<entry>
+<title>[MIDDELS] Datainnbrudd hos DNB: Kan ha fått info om nesten 10.000 kunder</title>
+<id>urn:trusselradar:item:f1165f241ab7</id>
+<link href="https://www.banett.no/nyheter/n/z0rK7v/datainnbrudd-hos-dnb-kan-ha-faatt-info-om-nesten-10-000-kunder"/>
+<link rel="related" href="https://www.banett.no/nyheter/n/z0rK7v/datainnbrudd-hos-dnb-kan-ha-faatt-info-om-nesten-10-000-kunder"/>
+<updated>2026-12-27T10:17:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: stjålne påloggingsdata.</summary>
+</entry>
 <entry>
 <title>[MIDDELS] DNB-datter rammet av datainnbrudd</title>
 <id>urn:trusselradar:item:e3d234ff66d6</id>
@@ -533,14 +542,5 @@
 <updated>2026-12-10T06:00:00Z</updated>
 <author><name>CrowdStrike Blog</name></author>
 <summary>CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, telekom-kjerne. Aktører: VAPOR PANDA</summary>
-</entry>
-<entry>
-<title>[MIDDELS] Caspian Raven Targets Energy and Defense Across the Caucasus</title>
-<id>urn:trusselradar:item:39c517c1fc19</id>
-<link href="https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"/>
-<link rel="related" href="https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/"/>
-<updated>2026-12-09T14:00:31Z</updated>
-<author><name>Check Point Research</name></author>
-<summary>Check Point Research rapporterer aktivitet knyttet til Russland: APT28 (Russland, GRU enhet 26165). Relevansområder for oss: nettverksutstyr og edge, sky og identitet, aktiv utnyttelse. Det er trukket ut 8 nettverksindikatorer og 5 filhasher. Aktører: APT28</summary>
 </entry>
 </feed>

@@ -1,17 +1,18 @@
 {
- "generated_at": "2026-12-27T13:31:24Z",
+ "generated_at": "2026-12-27T19:53:07Z",
  "weeks": [
   {
    "week": "2026-W52",
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "total": 27,
+   "total": 28,
    "iocs_network": 1,
    "iocs_hashes": 0,
    "no_claimed": 1,
-   "no_incidents": 17,
+   "no_incidents": 18,
    "no_context": 6,
    "item_ids": [
+    "f1165f241ab7",
     "e3d234ff66d6",
     "2ff07c53818d",
     "a2c34ae55bbe",
@@ -41,11 +42,11 @@
     "0777e6b5a514"
    ],
    "tracks": {
-    "norge": 23,
+    "norge": 24,
     "statlig": 4
    },
    "priority": {
-    "middels": 16,
+    "middels": 17,
     "lav": 9,
     "høy": 2
    },
@@ -53,7 +54,7 @@
     "china": 4
    },
    "no_actor_types": {
-    "Ukjent": 15,
+    "Ukjent": 16,
     "Kriminell": 2
    },
    "no_methods": {
@@ -65,12 +66,12 @@
    "no_vectors": {
     "Leverandør/tredjepart": 8,
     "Ikke oppgitt": 7,
-    "Stjålne påloggingsdata": 4,
+    "Stjålne påloggingsdata": 5,
     "Utnyttet sårbarhet": 1,
     "Phishing/e-post": 1
    },
    "no_sectors": {
-    "Finans og forsikring": 4,
+    "Finans og forsikring": 5,
     "Offentlig forvaltning": 3,
     "Helse": 3,
     "Utdanning og forskning": 2,
@@ -91,7 +92,7 @@
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
-     19
+     20
     ],
     [
      "Digi.no",
