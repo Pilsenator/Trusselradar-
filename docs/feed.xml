@@ -2,7 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-27T05:56:32Z</updated>
+<updated>2026-12-27T13:31:24Z</updated>
+<entry>
+<title>[MIDDELS] DNB-datter rammet av datainnbrudd</title>
+<id>urn:trusselradar:item:e3d234ff66d6</id>
+<link href="https://e24.no/boers-og-finans/i/2v3zax/dnb-datter-rammet-av-datainnbrudd"/>
+<link rel="related" href="https://e24.no/boers-og-finans/i/2v3zax/dnb-datter-rammet-av-datainnbrudd"/>
+<updated>2026-12-26T15:46:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: stjålne påloggingsdata.</summary>
+</entry>
 <entry>
 <title>[LAV] Datainnbrudd berører hele Fosen: – Ser alvorlig på hendelsen</title>
 <id>urn:trusselradar:item:2ff07c53818d</id>
@@ -533,14 +542,5 @@
 <updated>2026-12-09T14:00:31Z</updated>
 <author><name>Check Point Research</name></author>
 <summary>Check Point Research rapporterer aktivitet knyttet til Russland: APT28 (Russland, GRU enhet 26165). Relevansområder for oss: nettverksutstyr og edge, sky og identitet, aktiv utnyttelse. Det er trukket ut 8 nettverksindikatorer og 5 filhasher. Aktører: APT28</summary>
-</entry>
-<entry>
-<title>[MIDDELS] The Rise of ARTEX: How Security Leaders Must Respond</title>
-<id>urn:trusselradar:item:15343638158a</id>
-<link href="https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/"/>
-<link rel="related" href="https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/"/>
-<updated>2026-12-09T06:00:00Z</updated>
-<author><name>CrowdStrike Blog</name></author>
-<summary>CrowdStrike Blog rapporterer aktivitet knyttet til Kina: VAPOR PANDA (Kina). Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester, nettverksutstyr og edge. Aktører: VAPOR PANDA</summary>
 </entry>
 </feed>

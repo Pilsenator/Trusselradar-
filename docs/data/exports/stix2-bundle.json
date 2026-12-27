@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--d654208e-51a2-5193-9b0d-4d2f5e53fccd",
+ "id": "bundle--11d4e3f6-414d-5a81-9734-d1ad691493fb",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,32 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--116851b9-538e-5861-b1d7-a43acca1d22e",
+   "created": "2026-12-26T15:46:00.000Z",
+   "modified": "2026-12-26T15:46:00.000Z",
+   "name": "DNB-datter rammet av datainnbrudd",
+   "published": "2026-12-26T15:46:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: stjålne påloggingsdata.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://e24.no/boers-og-finans/i/2v3zax/dnb-datter-rammet-av-datainnbrudd"
+    }
+   ]
   },
   {
    "type": "report",
