@@ -1,6 +1,46 @@
 {
- "generated_at": "2026-12-28T01:18:37Z",
+ "generated_at": "2026-12-28T11:45:20Z",
  "weeks": [
+  {
+   "week": "2026-W53",
+   "start": "2026-12-28",
+   "end": "2027-01-03",
+   "total": 1,
+   "iocs_network": 0,
+   "iocs_hashes": 0,
+   "no_claimed": 0,
+   "no_incidents": 1,
+   "no_context": 0,
+   "item_ids": [
+    "c1995ba44d8b"
+   ],
+   "tracks": {
+    "norge": 1
+   },
+   "priority": {
+    "middels": 1
+   },
+   "countries": {},
+   "no_actor_types": {
+    "Ukjent": 1
+   },
+   "no_methods": {},
+   "no_vectors": {
+    "Ikke oppgitt": 1
+   },
+   "no_sectors": {
+    "Finans og forsikring": 1
+   },
+   "actors": [],
+   "sources": [
+    [
+     "Norske nyheter (Bing News-søk)",
+     1
+    ]
+   ],
+   "cves": [],
+   "no_groups": []
+  },
   {
    "week": "2026-W52",
    "start": "2026-12-21",

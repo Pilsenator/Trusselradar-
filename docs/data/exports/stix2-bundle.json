@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--3ec8ad9b-9c72-5056-8297-2ed6029a6566",
+ "id": "bundle--161f6712-3e13-5fe5-a1bb-b130a9c20680",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,32 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--922dd1ba-2021-5b28-bed0-411870019b2b",
+   "created": "2026-12-28T00:32:00.000Z",
+   "modified": "2026-12-28T00:32:00.000Z",
+   "name": "Mange datainnbrudd i jula",
+   "published": "2026-12-28T00:32:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.kode24.no/artikkel/mange-datainnbrudd-i-jula/281811"
+    }
+   ]
   },
   {
    "type": "report",
