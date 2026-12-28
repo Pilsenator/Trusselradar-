@@ -1,40 +1,53 @@
 {
- "generated_at": "2026-12-28T11:45:20Z",
+ "generated_at": "2026-12-28T22:38:16Z",
  "weeks": [
   {
    "week": "2026-W53",
    "start": "2026-12-28",
    "end": "2027-01-03",
-   "total": 1,
+   "total": 4,
    "iocs_network": 0,
    "iocs_hashes": 0,
    "no_claimed": 0,
-   "no_incidents": 1,
+   "no_incidents": 4,
    "no_context": 0,
    "item_ids": [
+    "68711043ac73",
+    "0c40c046d072",
+    "ccef92f72157",
     "c1995ba44d8b"
    ],
    "tracks": {
-    "norge": 1
+    "norge": 4
    },
    "priority": {
-    "middels": 1
+    "middels": 4
    },
    "countries": {},
    "no_actor_types": {
-    "Ukjent": 1
+    "Ukjent": 4
    },
-   "no_methods": {},
+   "no_methods": {
+    "Datatyveri/lekkasje": 1
+   },
    "no_vectors": {
-    "Ikke oppgitt": 1
+    "Ikke oppgitt": 2,
+    "Leverandør/tredjepart": 2,
+    "Stjålne påloggingsdata": 1
    },
    "no_sectors": {
-    "Finans og forsikring": 1
+    "Finans og forsikring": 2,
+    "Transport og logistikk": 1,
+    "Offentlig forvaltning": 1
    },
    "actors": [],
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
+     3
+    ],
+    [
+     "Digi.no",
      1
     ]
    ],

@@ -1,0 +1,81 @@
+{
+ "id": "ccef92f72157",
+ "url": "https://www.h-avis.no/rammet-av-datainnbrudd-vi-beklager-til-vare-innbyggere/s/80-62-73321",
+ "title": "Rammet av datainnbrudd: – Vi beklager til våre innbyggere",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-28T05:41:00Z",
+ "first_seen": "2026-12-28T22:38:15Z",
+ "feed_excerpt": "«Uvedkommende har fått tilgang til en database som inneholder telefonnummer og sms-innhold», skriver kommunen. Videre opplyses det at det er i alt 2.468 innbyggere som har betalingskrav rettet mot seg ...",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 1840,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [],
+  "vectors": [
+   "Leverandør/tredjepart"
+  ],
+  "sectors": [
+   "Offentlig forvaltning"
+  ],
+  "scope": {
+   "basis": "norsk kilde, norsk tilknytning i teksten",
+   "attack_terms": [
+    "datainnbrudd"
+   ],
+   "norway_terms": [
+    "kommune"
+   ]
+  },
+  "kind": "hendelse"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Offentlig forvaltning"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 50
+}

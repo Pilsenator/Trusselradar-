@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--161f6712-3e13-5fe5-a1bb-b130a9c20680",
+ "id": "bundle--82268c4a-2928-5441-ba78-8993c872404f",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,84 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--b5e57600-6161-5496-9da1-5e9e1b3be08c",
+   "created": "2026-12-28T10:58:00.000Z",
+   "modified": "2026-12-28T10:58:00.000Z",
+   "name": "Cyberattack exposes data of drone app users in Norway — Anadolu Agency",
+   "published": "2026-12-28T10:58:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen transport og logistikk. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://ua.news/en/dovkolo-svitu/kiberataka-rozkrila-dani-koristuvachiv-droniv-u-norvegiyi-anadolu-agency"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--d0dd89b2-ffcd-5fed-925c-c8cedc52f278",
+   "created": "2026-12-28T06:18:40.000Z",
+   "modified": "2026-12-28T06:18:40.000Z",
+   "name": "Flere datainnbrudd i julen",
+   "published": "2026-12-28T06:18:40.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Digi.no melder om et cyberangrep mot norsk virksomhet innen finans og forsikring. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: stjålne påloggingsdata, leverandør/tredjepart.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Digi.no",
+     "url": "https://www.digi.no/sikkerhet/datainnbrudd-hos-dnb-kan-ha-fatt-info-om-nesten-10000-kunder/7198164"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--4bbb5916-3425-54ba-8f90-57d57e223362",
+   "created": "2026-12-28T05:41:00.000Z",
+   "modified": "2026-12-28T05:41:00.000Z",
+   "name": "Rammet av datainnbrudd: – Vi beklager til våre innbyggere",
+   "published": "2026-12-28T05:41:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet innen offentlig forvaltning. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://www.h-avis.no/rammet-av-datainnbrudd-vi-beklager-til-vare-innbyggere/s/80-62-73321"
+    }
+   ]
   },
   {
    "type": "report",
