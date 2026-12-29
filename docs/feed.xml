@@ -2,7 +2,25 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-29T07:19:50Z</updated>
+<updated>2026-12-29T17:25:16Z</updated>
+<entry>
+<title>[LAV] Russia arrests cybersecurity executive suspected of spying for Ukraine</title>
+<id>urn:trusselradar:item:64944d28a85c</id>
+<link href="https://therecord.media/russia-ukraine-cyber-arrest-fsb"/>
+<link rel="related" href="https://therecord.media/russia-ukraine-cyber-arrest-fsb"/>
+<updated>2026-12-29T13:00:00Z</updated>
+<author><name>The Record</name></author>
+<summary>The Record omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: aktiv utnyttelse.</summary>
+</entry>
+<entry>
+<title>[HØY] Løsepengegruppen Sanguis hevder angrep på SIRA KVINA</title>
+<id>urn:trusselradar:item:4aed1c031c17</id>
+<link href="https://www.ransomware.live/group/Sanguis?victim=SIRA%20KVINA"/>
+<link rel="related" href="https://www.ransomware.live/group/Sanguis?victim=SIRA%20KVINA"/>
+<updated>2026-12-29T11:56:28Z</updated>
+<author><name>ransomware.live – norske ofre</name></author>
+<summary>ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot SIRA KVINA innen energi og kraft. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: Sanguis). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor: stjålne påloggingsdata.</summary>
+</entry>
 <entry>
 <title>[MIDDELS] Cyberattack exposes data of drone app users in Norway — Anadolu Agency</title>
 <id>urn:trusselradar:item:68711043ac73</id>
@@ -524,23 +542,5 @@
 <updated>2026-12-12T08:41:24Z</updated>
 <author><name>Teknisk Ukeblad</name></author>
 <summary>Teknisk Ukeblad melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
-</entry>
-<entry>
-<title>[HØY] ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal</title>
-<id>urn:trusselradar:item:374d4439d3e6</id>
-<link href="https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"/>
-<link rel="related" href="https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"/>
-<updated>2026-12-11T17:00:00Z</updated>
-<author><name>Microsoft Threat Intelligence</name></author>
-<summary>Microsoft Threat Intelligence rapporterer aktivitet knyttet til Russland: Turla (Russland, FSB Senter 16). Relevansområder for oss: nettverksutstyr og edge, sky og identitet, leverandørkjede og it-tjenester. Det er trukket ut 3 nettverksindikatorer og 6 filhasher. Aktører: Turla</summary>
-</entry>
-<entry>
-<title>[MIDDELS] Major African Stock Exchange Targeted in AI-Assisted Attack 19 Nov 2026 12 Min Read</title>
-<id>urn:trusselradar:item:b0150ee01dbc</id>
-<link href="https://www.security.com/threat-intelligence/african-stock-exchange-ai-assisted-attack"/>
-<link rel="related" href="https://www.security.com/threat-intelligence/african-stock-exchange-ai-assisted-attack"/>
-<updated>2026-12-11T14:05:03Z</updated>
-<author><name>Symantec / Carbon Black Threat Hunter Team</name></author>
-<summary>Symantec / Carbon Black Threat Hunter Team rapporterer aktivitet knyttet til Kina: APT10 (Kina, MSS Tianjin). Relevansområder for oss: sky og identitet, leverandørkjede og it-tjenester. Det er trukket ut 3 nettverksindikatorer og 26 filhasher. Aktører: APT10</summary>
 </entry>
 </feed>

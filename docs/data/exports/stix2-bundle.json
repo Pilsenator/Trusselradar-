@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--6e8fc26f-7602-562b-b112-144b16a0f819",
+ "id": "bundle--38b1f993-d279-53b2-ac71-c1bee9b5e078",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,59 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--401c172d-1355-5abc-a493-acef6a50a89e",
+   "created": "2026-12-29T13:00:00.000Z",
+   "modified": "2026-12-29T13:00:00.000Z",
+   "name": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+   "published": "2026-12-29T13:00:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "The Record omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: aktiv utnyttelse.",
+   "labels": [
+    "prioritet:lav",
+    "land:russia"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "The Record",
+     "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--965bbd9c-bce8-5263-b094-7b5fca439ca1",
+   "created": "2026-12-29T11:56:28.000Z",
+   "modified": "2026-12-29T11:56:28.000Z",
+   "name": "Løsepengegruppen Sanguis hevder angrep på SIRA KVINA",
+   "published": "2026-12-29T11:56:28.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot SIRA KVINA innen energi og kraft. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: Sanguis). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor: stjålne påloggingsdata.",
+   "labels": [
+    "prioritet:høy"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "ransomware.live – norske ofre",
+     "url": "https://www.ransomware.live/group/Sanguis?victim=SIRA%20KVINA"
+    }
+   ]
   },
   {
    "type": "report",

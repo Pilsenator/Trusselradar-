@@ -1,0 +1,94 @@
+{
+ "id": "4aed1c031c17",
+ "url": "https://www.ransomware.live/group/Sanguis?victim=SIRA%20KVINA",
+ "title": "Løsepengegruppen Sanguis hevder angrep på SIRA KVINA",
+ "source_id": "ransomware-live-no",
+ "source_name": "ransomware.live – norske ofre",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-29T11:56:28Z",
+ "first_seen": "2026-12-29T17:25:16Z",
+ "feed_excerpt": "CASE-17. 9 hydropower plants · 16 turbines · 38,320 signals · 37,566 live attributes · 172,591 rows · 69.1 MB raw Sector: Hydropower / SCADA. Records: 172,591. Ransom ask: 69.1 MB (XMR). Status: open. Claimed data: system: Production SCADA historian — PostgreSQL 15.5 on Windows, ",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "api",
+  "chars": 1077,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "kriminell",
+  "actor_type_label": "Kriminell",
+  "actor_type_basis": "løsepengegruppe på egen lekkasjeside: Sanguis",
+  "claimed": true,
+  "groups": [
+   "Sanguis"
+  ],
+  "methods": [
+   "Datatyveri/lekkasje",
+   "Løsepengevirus"
+  ],
+  "vectors": [
+   "Stjålne påloggingsdata"
+  ],
+  "sectors": [
+   "Energi og kraft"
+  ],
+  "victim": {
+   "name": "SIRA KVINA",
+   "website": "",
+   "group": "Sanguis",
+   "activity": "Energy & Utilities",
+   "data_size": null
+  },
+  "scope": {
+   "basis": "ransomware.live: norsk offer på lekkasjeside",
+   "attack_terms": [
+    "ransomware"
+   ],
+   "norway_terms": [
+    "NO"
+   ]
+  },
+  "kind": "hendelse"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "ransomware.live – norske ofre melder om datatyveri/lekkasje og løsepengevirus mot SIRA KVINA innen energi og kraft. Antatt aktørtype: kriminell (løsepengegruppe på egen lekkasjeside: Sanguis). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor: stjålne påloggingsdata.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Energi og kraft"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt.",
+   "Sjekk om virksomheten er leverandør eller kunde, og om delte data kan være lekket."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "høy",
+ "priority_score": 60
+}

@@ -1,17 +1,19 @@
 {
- "generated_at": "2026-12-29T07:19:50Z",
+ "generated_at": "2026-12-29T17:25:16Z",
  "weeks": [
   {
    "week": "2026-W53",
    "start": "2026-12-28",
    "end": "2027-01-03",
-   "total": 5,
+   "total": 7,
    "iocs_network": 0,
    "iocs_hashes": 0,
-   "no_claimed": 0,
-   "no_incidents": 5,
+   "no_claimed": 1,
+   "no_incidents": 6,
    "no_context": 0,
    "item_ids": [
+    "64944d28a85c",
+    "4aed1c031c17",
     "68711043ac73",
     "27c62e12beed",
     "0c40c046d072",
@@ -19,26 +21,34 @@
     "c1995ba44d8b"
    ],
    "tracks": {
-    "norge": 5
+    "norge": 6,
+    "statlig": 1
    },
    "priority": {
-    "middels": 5
+    "middels": 5,
+    "lav": 1,
+    "høy": 1
    },
-   "countries": {},
+   "countries": {
+    "russia": 1
+   },
    "no_actor_types": {
-    "Ukjent": 5
+    "Ukjent": 5,
+    "Kriminell": 1
    },
    "no_methods": {
-    "Datatyveri/lekkasje": 2
+    "Datatyveri/lekkasje": 3,
+    "Løsepengevirus": 1
    },
    "no_vectors": {
     "Leverandør/tredjepart": 3,
-    "Ikke oppgitt": 2,
-    "Stjålne påloggingsdata": 1
+    "Stjålne påloggingsdata": 2,
+    "Ikke oppgitt": 2
    },
    "no_sectors": {
     "Transport og logistikk": 2,
     "Finans og forsikring": 2,
+    "Energi og kraft": 1,
     "Offentlig forvaltning": 1
    },
    "actors": [],
@@ -48,12 +58,25 @@
      4
     ],
     [
+     "The Record",
+     1
+    ],
+    [
+     "ransomware.live – norske ofre",
+     1
+    ],
+    [
      "Digi.no",
      1
     ]
    ],
    "cves": [],
-   "no_groups": []
+   "no_groups": [
+    [
+     "Sanguis",
+     1
+    ]
+   ]
   },
   {
    "week": "2026-W52",

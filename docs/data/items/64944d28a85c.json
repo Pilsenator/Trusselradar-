@@ -1,0 +1,84 @@
+{
+ "id": "64944d28a85c",
+ "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+ "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+ "source_id": "the-record",
+ "source_name": "The Record",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-29T13:00:00Z",
+ "first_seen": "2026-12-29T17:25:16Z",
+ "feed_excerpt": "Russia’s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine.",
+ "attribution": {
+  "state_score": 17.0,
+  "countries": [
+   "russia"
+  ],
+  "primary_actors": [],
+  "actors": [
+   {
+    "name": "APT28",
+    "country": "russia",
+    "sponsor": "GRU enhet 26165",
+    "telecom_focus": false,
+    "mentions": 1,
+    "matched": [
+     "Fancy Bear"
+    ],
+    "in_title": false,
+    "weak_only": false
+   }
+  ],
+  "other_actor_names": [],
+  "attribution_phrases": [
+   "FSB",
+   "Russian intelligence",
+   "Russian military intelligence",
+   "mønster: russisk aktør"
+  ]
+ },
+ "relevance": {
+  "score": 3,
+  "categories": {
+   "exploitation": {
+    "label": "Aktiv utnyttelse",
+    "score": 2.0,
+    "keywords": [
+     "sabotage"
+    ]
+   }
+  },
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "ok",
+  "method": "html",
+  "chars": 3606,
+  "template_lines_removed": 1
+ },
+ "tracks": [
+  "statlig"
+ ],
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "russia",
+  "state_nexus_rationale": "Regelbasert: basert på aktørnavn og attribusjonsfraser i teksten.",
+  "actors": [],
+  "executive_summary": "The Record omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: aktiv utnyttelse.",
+  "key_points": [],
+  "targeted_sectors": [],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden for TTP-er og deteksjonslogikk."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "weak_attribution": true,
+ "priority": "lav",
+ "priority_score": 24
+}
