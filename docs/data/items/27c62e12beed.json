@@ -1,0 +1,87 @@
+{
+ "id": "27c62e12beed",
+ "url": "https://techwatch.no/nyheter/strategi/article19959166.ece",
+ "title": "Avinor rammet av datainnbrudd",
+ "source_id": "no-nyheter",
+ "source_name": "Norske nyheter (Bing News-søk)",
+ "source_kind": "news",
+ "source_tier": 3,
+ "published": "2026-12-28T09:47:00Z",
+ "first_seen": "2026-12-29T07:19:49Z",
+ "feed_excerpt": "En underleverandør hos Avinor er blitt utsatt for dataangrep, melder Bergens Tidende. Det har ført til at personopplysninger er lekket ut.",
+ "attribution": {
+  "state_score": 0.0,
+  "countries": [],
+  "primary_actors": [],
+  "actors": [],
+  "other_actor_names": [],
+  "attribution_phrases": []
+ },
+ "relevance": {
+  "score": 0,
+  "categories": {},
+  "telecom_actor": false
+ },
+ "iocs": [],
+ "attachments": [],
+ "extraction": {
+  "status": "thin",
+  "method": "html",
+  "chars": 0,
+  "template_lines_removed": 0
+ },
+ "tracks": [
+  "norge"
+ ],
+ "norway": {
+  "actor_type": "ukjent",
+  "actor_type_label": "Ukjent",
+  "actor_type_basis": "ingen opplysninger om aktør i teksten",
+  "claimed": false,
+  "groups": [],
+  "methods": [
+   "Datatyveri/lekkasje"
+  ],
+  "vectors": [
+   "Leverandør/tredjepart"
+  ],
+  "sectors": [
+   "Transport og logistikk"
+  ],
+  "scope": {
+   "basis": "norsk kilde, norsk tilknytning i teksten",
+   "attack_terms": [
+    "dataangrep",
+    "datainnbrudd"
+   ],
+   "norway_terms": [
+    "Avinor"
+   ]
+  },
+  "kind": "hendelse"
+ },
+ "ioc_counts": {},
+ "summary": {
+  "state_nexus": "unclear",
+  "state_nexus_rationale": "",
+  "actors": [],
+  "executive_summary": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen transport og logistikk. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.",
+  "key_points": [],
+  "targeted_sectors": [
+   "Transport og logistikk"
+  ],
+  "telecom_tech_relevance": null,
+  "relevance_rationale": "",
+  "recommended_actions": [
+   "Les primærkilden og vurder om egne leverandører, kunder eller samme bransje er berørt."
+  ],
+  "confidence": "lav",
+  "benign_iocs": [],
+  "generated_by": "regelbasert"
+ },
+ "priority": "middels",
+ "priority_score": 38,
+ "quality_warnings": [
+  "Artikkelteksten kunne ikke hentes ut (0 tegn etter fjerning av sidemal). Relevans, IOC-er og prioritet bygger bare på tittel og feed-utdrag. Les primærkilden."
+ ]
+}

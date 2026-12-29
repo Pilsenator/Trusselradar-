@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--82268c4a-2928-5441-ba78-8993c872404f",
+ "id": "bundle--6e8fc26f-7602-562b-b112-144b16a0f819",
  "objects": [
   {
    "type": "identity",
@@ -34,6 +34,32 @@
     {
      "source_name": "Norske nyheter (Bing News-søk)",
      "url": "https://ua.news/en/dovkolo-svitu/kiberataka-rozkrila-dani-koristuvachiv-droniv-u-norvegiyi-anadolu-agency"
+    }
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--80b182bb-c5d7-5087-9ec0-2afa5c54c980",
+   "created": "2026-12-28T09:47:00.000Z",
+   "modified": "2026-12-28T09:47:00.000Z",
+   "name": "Avinor rammet av datainnbrudd",
+   "published": "2026-12-28T09:47:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet innen transport og logistikk. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor: leverandør/tredjepart.",
+   "labels": [
+    "prioritet:middels"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://techwatch.no/nyheter/strategi/article19959166.ece"
     }
    ]
   },

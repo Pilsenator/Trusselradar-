@@ -90,5 +90,13 @@
   "generated_by": "regelbasert"
  },
  "priority": "middels",
- "priority_score": 40
+ "priority_score": 40,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Cyberattack on Norwegian airport subcontractor exposes drone app users’ data",
+   "url": "https://www.aa.com.tr/en/europe/cyberattack-on-norwegian-airport-subcontractor-exposes-drone-app-users-data/4173883",
+   "published": "2026-12-28T11:53:00Z"
+  }
+ ]
 }

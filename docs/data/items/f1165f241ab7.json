@@ -77,5 +77,13 @@
   "generated_by": "regelbasert"
  },
  "priority": "middels",
- "priority_score": 38
+ "priority_score": 38,
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Datainnbrudd hos DNB: Kan ha fått info om nesten 10.000 kunder",
+   "url": "https://www.folkebladet.no/norgeogverden/n/7P5vkW/datainnbrudd-hos-dnb-tar-hendelsen-svaert-alvorlig",
+   "published": "2026-12-27T04:09:00Z"
+  }
+ ]
 }
