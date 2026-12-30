@@ -80,5 +80,13 @@
  "priority_score": 38,
  "quality_warnings": [
   "Artikkelteksten kunne ikke hentes ut (0 tegn etter fjerning av sidemal). Relevans, IOC-er og prioritet bygger bare på tittel og feed-utdrag. Les primærkilden."
+ ],
+ "also_reported": [
+  {
+   "source": "Norske nyheter (Bing News-søk)",
+   "title": "Åtvarar mot nettsvindel i jula",
+   "url": "https://www.fjordabladet.no/nyhende/n/bkz0A3/aatvarar-mot-nettsvindel-i-jula",
+   "published": "2026-12-29T16:00:00Z"
+  }
  ]
 }
