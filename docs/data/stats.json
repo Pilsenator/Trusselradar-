@@ -1,17 +1,18 @@
 {
- "generated_at": "2026-12-31T06:40:07Z",
+ "generated_at": "2026-12-31T17:19:39Z",
  "weeks": [
   {
    "week": "2026-W53",
    "start": "2026-12-28",
    "end": "2027-01-03",
-   "total": 7,
+   "total": 8,
    "iocs_network": 0,
    "iocs_hashes": 0,
    "no_claimed": 1,
    "no_incidents": 6,
-   "no_context": 0,
+   "no_context": 1,
    "item_ids": [
+    "cfbe079a92bf",
     "64944d28a85c",
     "4aed1c031c17",
     "68711043ac73",
@@ -21,12 +22,12 @@
     "c1995ba44d8b"
    ],
    "tracks": {
-    "norge": 6,
+    "norge": 7,
     "statlig": 1
    },
    "priority": {
     "middels": 5,
-    "lav": 1,
+    "lav": 2,
     "høy": 1
    },
    "countries": {
@@ -55,7 +56,7 @@
    "sources": [
     [
      "Norske nyheter (Bing News-søk)",
-     4
+     5
     ],
     [
      "The Record",

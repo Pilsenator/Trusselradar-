@@ -2,7 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2026-12-31T06:40:07Z</updated>
+<updated>2026-12-31T17:19:39Z</updated>
+<entry>
+<title>[LAV] Hvor raskt blir datainnbrudd anmeldt?</title>
+<id>urn:trusselradar:item:cfbe079a92bf</id>
+<link href="https://www.ung.no/oss/IE6nej2DFlTaE69owOXWiw"/>
+<link rel="related" href="https://www.ung.no/oss/IE6nej2DFlTaE69owOXWiw"/>
+<updated>2026-12-30T16:00:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
 <entry>
 <title>[LAV] Russia arrests cybersecurity executive suspected of spying for Ukraine</title>
 <id>urn:trusselradar:item:64944d28a85c</id>
@@ -533,14 +542,5 @@
 <updated>2026-12-14T06:12:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: norden og europa.</summary>
-</entry>
-<entry>
-<title>[MIDDELS] PST etterforsker hackerangrep mot norske kjøleanlegg</title>
-<id>urn:trusselradar:item:89404dfa1511</id>
-<link href="https://www.tu.no/sikkerhet/pst-etterforsker-hackerangrep-mot-norske-kjoleanlegg/7194010"/>
-<link rel="related" href="https://www.tu.no/sikkerhet/pst-etterforsker-hackerangrep-mot-norske-kjoleanlegg/7194010"/>
-<updated>2026-12-12T08:41:24Z</updated>
-<author><name>Teknisk Ukeblad</name></author>
-<summary>Teknisk Ukeblad melder om et cyberangrep mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
 </entry>
 </feed>
