@@ -98,5 +98,13 @@
   "generated_by": "regelbasert"
  },
  "priority": "middels",
- "priority_score": 48
+ "priority_score": 48,
+ "also_reported": [
+  {
+   "source": "ransomware.live – norske ofre",
+   "title": "Løsepengegruppen Whitearmor hevder angrep på Klinikk Hausken",
+   "url": "https://www.ransomware.live/group/Whitearmor?victim=Klinikk%20Hausken",
+   "published": "2026-12-28T08:13:35Z"
+  }
+ ]
 }
