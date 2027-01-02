@@ -2,7 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Trusselradar – russiske og kinesiske statlige aktører</title>
 <id>urn:trusselradar:feed</id>
-<updated>2027-01-02T06:38:58Z</updated>
+<updated>2027-01-02T16:24:31Z</updated>
+<entry>
+<title>[LAV] Fagne-sjefen advarer om økt trussel mot strømnettet</title>
+<id>urn:trusselradar:item:0253f89303c6</id>
+<link href="https://radioh.no/fagne-sjefen-advarer-om-okt-trussel-mot-stromnettet/"/>
+<link rel="related" href="https://radioh.no/fagne-sjefen-advarer-om-okt-trussel-mot-stromnettet/"/>
+<updated>2027-01-02T05:29:00Z</updated>
+<author><name>Norske nyheter (Bing News-søk)</name></author>
+<summary>Norske nyheter (Bing News-søk) melder om sabotasje/destruktivt mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.</summary>
+</entry>
 <entry>
 <title>[LAV] Hvor raskt blir datainnbrudd anmeldt?</title>
 <id>urn:trusselradar:item:cfbe079a92bf</id>
@@ -533,14 +542,5 @@
 <updated>2026-12-14T06:12:00Z</updated>
 <author><name>Norske nyheter (Bing News-søk)</name></author>
 <summary>Norske nyheter (Bing News-søk) melder om datatyveri/lekkasje mot norsk virksomhet. Antatt aktørtype: kriminell (stikkord: kriminelle). Aktøren har selv tatt på seg angrepet (påstand, ikke verifisert). Inngangsvektor: stjålne påloggingsdata.</summary>
-</entry>
-<entry>
-<title>[LAV] Russland sto bak cyberangrep på Storbritannia</title>
-<id>urn:trusselradar:item:9cceac4c0882</id>
-<link href="https://www.nettavisen.no/nyheter/andy-burnham-sier-russland-sto-bak-cyberangrep-pa-storbritannia/s/80-95-334877"/>
-<link rel="related" href="https://www.nettavisen.no/nyheter/andy-burnham-sier-russland-sto-bak-cyberangrep-pa-storbritannia/s/80-95-334877"/>
-<updated>2026-12-14T06:12:00Z</updated>
-<author><name>Norske nyheter (Bing News-søk)</name></author>
-<summary>Norske nyheter (Bing News-søk) omtaler statlig aktivitet knyttet til Russland. Ingen enkeltaktør står sentralt i teksten. Relevansområder for oss: norden og europa.</summary>
 </entry>
 </feed>

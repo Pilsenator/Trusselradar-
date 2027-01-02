@@ -1,6 +1,6 @@
 {
  "type": "bundle",
- "id": "bundle--6f5e19c0-b20c-5721-a46a-4ce125a0af00",
+ "id": "bundle--06e0d204-af3f-59a1-910c-78e5866816ae",
  "objects": [
   {
    "type": "identity",
@@ -10,6 +10,32 @@
    "modified": "2026-01-01T00:00:00.000Z",
    "name": "Trusselradar (automatisk OSINT-innsamling)",
    "identity_class": "system"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--b088b6bf-2959-5aea-afb6-40c07b7fd492",
+   "created": "2027-01-02T05:29:00.000Z",
+   "modified": "2027-01-02T05:29:00.000Z",
+   "name": "Fagne-sjefen advarer om økt trussel mot strømnettet",
+   "published": "2027-01-02T05:29:00.000Z",
+   "report_types": [
+    "threat-report"
+   ],
+   "description": "Norske nyheter (Bing News-søk) melder om sabotasje/destruktivt mot norsk virksomhet. Antatt aktørtype: ukjent (ingen opplysninger om aktør i teksten). Inngangsvektor er ikke oppgitt i kilden.",
+   "labels": [
+    "prioritet:lav"
+   ],
+   "object_refs": [
+    "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29"
+   ],
+   "created_by_ref": "identity--c42ea013-c4e9-59e3-a978-f7e84f15cd29",
+   "external_references": [
+    {
+     "source_name": "Norske nyheter (Bing News-søk)",
+     "url": "https://radioh.no/fagne-sjefen-advarer-om-okt-trussel-mot-stromnettet/"
+    }
+   ]
   },
   {
    "type": "report",
